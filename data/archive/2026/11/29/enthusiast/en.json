@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-11-29",
+  "issue_id": "daily-2026-11-29",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-11-28T21:16:51Z",
+  "title": "What stays on the map after a turn?",
+  "lead": "Robbyant’s software can retain observations of objects and places for future requests. At a postal centre in Hangzhou, robots in a trial turn parcels before feeding them into sorting.",
+  "news": [
+    {
+      "id": "robbyant-lingbot-map-navi-release",
+      "title": "Robbyant releases mapping and navigation models with spatial memory",
+      "summary": "Ant Group’s robotics team Robbyant has released a model that builds a three-dimensional map from images. A second model uses that map to act on new commands. The company reports that mean trajectory error fell from 31.12 to 4.72 metres on a 5.2-kilometre urban route.",
+      "details": "A camera loses sight of a table when the robot rounds a corner. Robbyant, Ant Group’s robotics team, released two models so a later request can still refer to something seen earlier. LingBot-Map 2.0 builds a three-dimensional map from images. LingBot-Navi matches the new instruction to the current view and to the places and objects kept in that map.",
+      "technical_novelty": "The mapping model corrects its stored representation of a scene, which the navigation model can consult to locate a target.",
+      "engineering_impact": "The release provides code, trained model parameters and data for studying accumulated mapping error and target selection.",
+      "limitations": "The map error and navigation success figures come from different tests. The navigation numbers cited here are from simulation.",
+      "evidence_status": "The developer reported the results and published code and evaluation examples on GitHub.",
+      "published_at": "2026-11-26",
+      "organization": "Robbyant",
+      "source_ids": [
+        "robbyant-navi-github",
+        "robbyant-open-release"
+      ],
+      "time_window": "72h",
+      "body": "A camera loses sight of a table when the robot rounds a corner. Robbyant, Ant Group’s robotics team, released two models so a later request can still refer to something seen earlier. LingBot-Map 2.0 builds a three-dimensional map from images. LingBot-Navi matches the new instruction to the current view and to the places and objects kept in that map.\n\nSmall errors in estimating the camera’s position can build up over a long route. Geometric Context Reshaping is the new method for matching extracted geometry against what the model already remembers. The update changes the stored representation without encoding the old images again. On a 5.2-kilometre urban trajectory, Robbyant reports mean trajectory error of 31.12 metres for the first mapping model and 4.72 metres for the second.\n\nThe navigation tests asked different questions. When the model selected the target and the simulator handled movement, success reached 68.60% on a subset of GOAT-Bench. A setup that also tested route planning and execution recorded 56.09% on GOAT-Bench. The team published code and trained parameters alongside a collection of 511 reconstructed scenes, based on captures from actual locations.\n\nA request can mention an object the camera saw earlier, such as something around a corner. Reaching targets outside the current image is a way to test whether storing those earlier views helped.",
+      "image": null
+    },
+    {
+      "id": "robotera-hangzhou-post-fleet-trial",
+      "title": "ROBOTERA reports a 45-robot trial at a Hangzhou postal centre",
+      "summary": "ROBOTERA says 45 humanoid robots have been deployed for testing at China Post’s Hangzhou centre. The machines feed parcels into sorting, with throughput reaching approximately 1,200 parcels an hour during specific test periods.",
+      "details": "ROBOTERA reported on November 26 that China Post’s Hangzhou sorting centre had received 45 humanoid robots for parcel handling trials. Testing began in April. The automated task is parcel induction, the process of placing incoming packages onto a platform that feeds the sorting line. The machines can pick up parcels, turn them into a suitable position and set them down on that platform. The company also says they can identify and divert parcels with irregular shapes and handle exceptions during operation.",
+      "technical_novelty": "The trial combines picking, turning, feeding and diverting parcels whose shape does not suit the line.",
+      "engineering_impact": "Parcel feed rates can be evaluated alongside stops and interventions at the postal centre.",
+      "limitations": "The supplier did not specify how many machines were operating during the throughput measurements or how long the intervals lasted.",
+      "evidence_status": "Robot supplier ROBOTERA published the deployment count and test figures.",
+      "published_at": "2026-11-26",
+      "organization": "ROBOTERA and China Post",
+      "source_ids": [
+        "robotera-hangzhou-release"
+      ],
+      "time_window": "72h",
+      "body": "ROBOTERA reported on November 26 that China Post’s Hangzhou sorting centre had received 45 humanoid robots for parcel handling trials. Testing began in April. The automated task is parcel induction, the process of placing incoming packages onto a platform that feeds the sorting line. The machines can pick up parcels, turn them into a suitable position and set them down on that platform. The company also says they can identify and divert parcels with irregular shapes and handle exceptions during operation.\n\nThe reported feed rate rose from 500–600 parcels per hour in early testing to about 1,200 during specific test periods, after several rounds of adjustments. The developer says operational accuracy exceeded 90%, without defining precisely how it counted the results. A parcel placed correctly on a second attempt, for example, still has to spend extra time at the station. A count of packages that reached the belt and a count of first-time placements would answer different questions about that same run.\n\nThe machines work at a point where packages arrive in different positions and shapes. Diverting an irregular parcel sends it along a different branch of the process. The pace also depends on what the next equipment can accept. The release does not specify how many robots ran concurrently during the measurements or the length of the high-rate periods.\n\nThe way a parcel is turned matters because it has to arrive in a usable position on the next platform. That is why sending awkward packages aside is also part of the trial.",
+      "image": null
+    },
+    {
+      "id": "volvo-ghent-aeon-imitation-training",
+      "title": "Volvo Cars teaches humanoids to place parts at its Ghent plant",
+      "summary": "Volvo Cars has brought wheeled humanoids from Hexagon Robotics to its factory in Ghent, Belgium. Staff are teaching them to place parts in two fixtures ahead of a planned 2027 factory pilot.",
+      "details": "A fixture holds the same part in a precise position every time. At Volvo Cars’ plant in Ghent, Belgium, workers are teaching an AEON robot from Hexagon Robotics how to set parts in two of these devices. Volvo announced the training on November 26. Ghent is the first of its factories to try humanoids, with the aim of easing repetitive work that puts strain on people.",
+      "technical_novelty": "Staff demonstrations provide examples of the movements needed for the first factory task.",
+      "engineering_impact": "Work on two fixtures comes before training the robots to move through the plant and work with its equipment.",
+      "limitations": "Volvo Cars has not published placement tolerances, cycle times or the share of correctly fitted parts.",
+      "evidence_status": "Volvo Cars announced the current training. The factory pilot and production dates are company targets.",
+      "published_at": "2026-11-26",
+      "organization": "Volvo Cars and Hexagon Robotics",
+      "source_ids": [
+        "volvo-ghent-announcement"
+      ],
+      "time_window": "72h",
+      "body": "A fixture holds the same part in a precise position every time. At Volvo Cars’ plant in Ghent, Belgium, workers are teaching an AEON robot from Hexagon Robotics how to set parts in two of these devices. Volvo announced the training on November 26. Ghent is the first of its factories to try humanoids, with the aim of easing repetitive work that puts strain on people.\n\nThe team uses imitation learning, a method that uses demonstrations of the task to teach the robot how to move. Cameras and other sensors give the machine information about its surroundings and the parts it handles. The robot stands 1.65 metres tall and weighs 60 kilograms. It rolls on wheels, with a stated top speed of 2.4 metres per second and a stated carrying capacity of 10 kilograms. Volvo Cars gave those figures for the platform and did not specify the speed or load needed at the Ghent fixtures.\n\nVolvo Cars plans to bring more units to Ghent for a pilot in the first half of 2027. Once the team has verified the first steps, the plan is to handle multiple parts, move around the production area and interact with existing automation. The company is aiming to use the robots in production from mid-2027.\n\nWheels let the robot change workstations. The movement that matters in this first lesson is smaller: the robot’s hands have to bring a part into the position where the fixture can hold it.",
+      "image": null
+    },
+    {
+      "id": "sumitomo-nagato-conversation-robot-trial",
+      "title": "Nagato tests a talking robot as part of its support for older residents",
+      "summary": "Nagato City in Japan’s Yamaguchi Prefecture, its local cable operator and Sumitomo Electric have begun a trial of a conversational robot for older people. They will study whether daily conversation and schedule reminders help residents and the people who support them.",
+      "details": "In Nagato, western Japan, Sumitomo Electric, the local cable operator Nagato Television and the city are testing whether a talking robot can support older residents. The trial in Yamaguchi Prefecture runs from November 2026 and is due to finish in March 2027. The device can offer daily prompts and reminders about plans. It uses generative AI, software that puts together a response based on what a person says.",
+      "technical_novelty": "The service combines an in-home conversational robot with support from local organisations.",
+      "engineering_impact": "The trial covers connectivity, setup, ongoing assistance and the sharing of relevant information with families and care workers.",
+      "limitations": "The partners have yet to report changes in residents’ daily lives or in carers’ workload.",
+      "evidence_status": "Sumitomo Electric published the trial plan and each partner’s responsibilities. The trial is scheduled through March 2027.",
+      "published_at": "2026-11-25",
+      "organization": "Sumitomo Electric, Nagato City and Nagato Television",
+      "source_ids": [
+        "sumitomo-nagato-release"
+      ],
+      "time_window": "7d",
+      "body": "In Nagato, western Japan, Sumitomo Electric, the local cable operator Nagato Television and the city are testing whether a talking robot can support older residents. The trial in Yamaguchi Prefecture runs from November 2026 and is due to finish in March 2027. The device can offer daily prompts and reminders about plans. It uses generative AI, software that puts together a response based on what a person says.\n\nThe study includes older households and people who use care facilities. Organisers want to find out whether participants welcome the device, whether it helps with daily life and whether it changes the workload for families or carers. The service is designed to let those involved in providing support see information they need. Installing the device is the beginning of that work. Someone still has to connect it to the internet, explain it to the participant and help resolve problems after setup.\n\nNagato Television handles the internet connection, installation and ongoing support. Sumitomo Electric supplies the robot and service software, provides technical support and analyses the trial data. The city helps select participants and coordinates with local organisations. The trial can therefore examine whether those organisations are able to keep the service running over time.\n\nA reminder can only help if the resident is comfortable making it part of a routine. Organisers will look at how people respond to the device alongside changes in the work done by families and carers.",
+      "image": null
+    },
+    {
+      "id": "kitakyushu-hackathon-humanoid-demos",
+      "title": "Six teams prepare humanoid robot demonstrations in Kitakyushu",
+      "summary": "Kitakyushu announced a two-day event for robot developers at Kyushu Institute of Technology. Six teams are developing movements for manufacturing and infrastructure challenges, with public demonstrations scheduled for November 29.",
+      "details": "The city of Kitakyushu is holding a two-day development event at Kyushu Institute of Technology. In its November 25 announcement, the city said six teams of students and working professionals would tackle problems from manufacturing and infrastructure using Unitree G1 humanoid robots. November 28 was reserved for development, and the organisers scheduled live demonstrations for November 29.",
+      "technical_novelty": "The teams develop and test movements on a physical humanoid.",
+      "engineering_impact": "Students and working professionals get a common platform for trying out ideas and demonstrating how the machines move.",
+      "limitations": "Organisers have published the programme. Results from the teams and judges are still pending.",
+      "evidence_status": "The city of Kitakyushu issued the event announcement.",
+      "published_at": "2026-11-25",
+      "organization": "City of Kitakyushu and Kyushu Institute of Technology",
+      "source_ids": [
+        "kitakyushu-hackathon-release"
+      ],
+      "time_window": "7d",
+      "body": "The city of Kitakyushu is holding a two-day development event at Kyushu Institute of Technology. In its November 25 announcement, the city said six teams of students and working professionals would tackle problems from manufacturing and infrastructure using Unitree G1 humanoid robots. November 28 was reserved for development, and the organisers scheduled live demonstrations for November 29.\n\nThe event asks teams to turn an idea into an action that a physical machine can perform within the time available. Take the example of moving towards an object. That may look like one action to a viewer, but the control program has to decide where the object is and when the robot should stop. A team might also have to deal with an object turning up in a different position. The city describes the broad areas for the competition. Moving towards an object illustrates the kind of problem that can arise when the code has to work on a real machine.\n\nThe first day was closed to spectators so the teams could work. The public schedule calls for demonstrations and presentations on day two at the Tobata campus, followed by awards. The session is scheduled to start at 2 p.m. The organisers offered around 100 places by advance registration.\n\nA shared robot model gives the audience something concrete to compare across presentations. The programme lists when to watch, with the individual results due at the event.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A map can help locate objects the camera saw earlier",
+    "summary": "Robbyant’s navigation software brings together the instruction, the current image and the stored locations of objects.",
+    "implications": "A test in simulation can ask the program to find an object outside the current camera view."
+  },
+  "sources": [
+    {
+      "id": "robbyant-navi-github",
+      "url": "https://github.com/Robbyant/lingbot-navi",
+      "domain": "github.com",
+      "organization": "Robbyant",
+      "published_at": "2026-11-26",
+      "title": "LingBot-Navi: Scene-aware Navigation with Spatial Memory"
+    },
+    {
+      "id": "robbyant-open-release",
+      "url": "https://www.cna.com.tw/postwrite/eng/451466",
+      "domain": "www.cna.com.tw",
+      "organization": "Robbyant",
+      "published_at": "2026-11-27",
+      "title": "Robbyant Open-Sources LingBot-Map 2.0 and LingBot-Navi, Enabling Long-Term Spatial Memory and Autonomous Navigation for Robots"
+    },
+    {
+      "id": "robotera-hangzhou-release",
+      "url": "https://www.prnewswire.com/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-302951216.html",
+      "domain": "www.prnewswire.com",
+      "organization": "ROBOTERA",
+      "published_at": "2026-11-26",
+      "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post"
+    },
+    {
+      "id": "volvo-ghent-announcement",
+      "url": "https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/",
+      "domain": "www.volvocars.com",
+      "organization": "Volvo Cars",
+      "published_at": "2026-11-26",
+      "title": "Volvo Cars trains Hexagon Robotics’ humanoids for manufacturing"
+    },
+    {
+      "id": "sumitomo-nagato-release",
+      "url": "https://sumitomoelectric.com/jp/press/2026/11/prs138",
+      "domain": "sumitomoelectric.com",
+      "organization": "Sumitomo Electric",
+      "published_at": "2026-11-25",
+      "title": "生成AI対話型ロボットで高齢者の暮らしを支援～長門市・ながとてれびと地域見守りサービスの実証を開始～"
+    },
+    {
+      "id": "kitakyushu-hackathon-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000719.000076777.html",
+      "domain": "prtimes.jp",
+      "organization": "City of Kitakyushu",
+      "published_at": "2026-11-25",
+      "title": "人型ロボットの実機デモを11月29日に公開！「北九州フィジカルAIハッカソン2026」観覧者募集中！"
+    }
+  ]
+}
