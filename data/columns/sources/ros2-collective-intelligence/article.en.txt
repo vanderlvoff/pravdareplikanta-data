@@ -1,0 +1,217 @@
+# ROS2 as the collective intelligence of introverted specialists
+
+## What ROS is—and what it is not
+
+It is time to talk about ROS: what it is and the role it plays in modern robotics.
+
+The abbreviation stands for Robot Operating System. An operating system for robots. It sounds attractive, if a little grand. Yet ROS is not an operating system in the usual sense of the term.
+
+An operating system manages a computer’s resources: its processor, memory, file system, and input and output devices. It allocates computing resources to programs and allows them to run. Linux, Windows, and macOS are all operating systems. ROS itself runs on top of an ordinary operating system, most often Linux, and uses the resources that system provides.
+
+So what is ROS, then?
+
+ROS is a software platform for building robotic systems. It provides ready-made mechanisms that allow separate software components to discover one another, exchange data, and work together on a shared task. Developers also have a whole set of tools for launching, configuring, diagnosing, and debugging these components, and for recording and replaying data.
+
+From here on, we will mainly be discussing ROS2, the second generation of the platform.
+
+One of ROS’s most important functions is to enable the different parts of a robotic system to interact. To understand why that matters, let us step away from robotics for a moment.
+
+Imagine a small tourist town—a true town of craftspeople. Its residents are all masters of their trades. One bakes wonderful bread, another makes excellent cheese, a third roasts fragrant coffee, and a fourth grows fresh vegetables.
+
+One day a tourist arrives. He has heard about all these craftspeople and hopes to try the famous local breakfast. Naturally, he will not have to walk around town collecting a piece of bread here, a slice of cheese there, and a cup of coffee somewhere else. Especially since our craftspeople live at opposite ends of town. Instead, he heads for a cozy café.
+
+The café owner orders fresh bread from the baker, cheese from the cheesemaker, and coffee from the roaster. A local delivery service makes sure all the ingredients arrive on time. All that remains is for the owner to prepare that famous breakfast, arrange it nicely, and serve it to the customer.
+
+The tourist is happy and promises to return. Perhaps he never even thinks about how many people helped make his breakfast, how much work they did, or how well their cooperation was organized.
+
+Something similar happens with robots.
+
+## When the robot wakes up
+
+Imagine a large industrial plant where a mobile robot checks the condition of equipment and keeps an eye on the production areas.
+
+Sensors measuring temperature, humidity, smoke, and other environmental conditions are installed throughout the plant. They transmit readings around the clock. Our robot has access to this data and, when it has no assignment, rests peacefully at its charging station.
+
+At some point, a sensor detects an unusually rapid rise in temperature near a piece of production equipment. The monitoring system spots an anomaly. The robot seems to wake up: the systems needed for the task are activated, the location of the sensor that raised the alarm is identified, and a route to the site is calculated.
+
+The robot leaves its charging station and heads for the relevant part of the factory floor. Along the way, it navigates, avoids obstacles, and gives way to workers and forklifts. On arrival, it begins a closer inspection. It points its conventional and thermal cameras at the equipment, gathers additional data, and tries to establish why the temperature has risen. Perhaps an electric motor is overheating, a cooling system has failed, or an entirely normal production process is responsible.
+
+Depending on its configuration, the robot may process the data on board using its own computing hardware, or send it to an external computing center for a more powerful system to analyze in detail. The inspection results go to the responsible member of staff, who decides what to do next.
+
+At first glance, it all looks quite natural. The robot noticed a problem, went to the site, inspected the equipment, and reported its findings. We might even say it showed initiative.
+
+Now let us think about what happened inside that system.
+
+One program watched the sensor readings, another detected the anomaly, and a third found its source. Other programs handled the assignment, route planning, robot motion, cameras, image processing, and analysis of the data.
+
+Each program performed its own specific task. Some ran on the robot itself; others might have been on the plant’s server. They could have been written by entirely different people, or even different companies. Yet their outputs came together in a coherent, meaningful sequence of actions that, watching the robot from outside, we perceived as its own behavior.
+
+This is where ROS’s role becomes especially clear. It supplies mechanisms for joining many separate software components into a single robotic system, organizing the exchange of information between them, and enabling them to work together.
+
+Let us now look at who takes part in this system and how they interact.
+
+## Nodes, or a society of introverts
+
+From this point on, dear reader, the story becomes a little more demanding. We will meet some of the technical concepts and terminology engineers use when developing robotic systems. I will keep trying to explain everything in accessible language, and I hope that by the end of this chapter many of these terms will feel familiar.
+
+Let us imagine one possible software architecture for our robot. By architecture, I mean which software components make up the system, what responsibilities each has, and how their interaction is organized.
+
+To do that, allow me to introduce a rather unusual company.
+
+Imagine a company that, by a remarkable coincidence, employs only introverts. Each is an excellent specialist, handles their responsibilities very well, and prefers to work independently. Everyone has a separate office, their own tools, and their own professional interests. Some employees even work remotely and have never met one another in all the time the company has existed.
+
+One employee collects temperature sensor readings. This person knows exactly how to obtain them and prepare them for further use. Another specializes in analyzing the data and detecting departures from normal values. A third knows the plant inside out, has a detailed map of its production areas, and can calculate a route between any two accessible points. A fourth controls our robot’s motors, a fifth processes images, and a sixth diagnoses industrial equipment.
+
+Each has the knowledge and skills needed for their work. The image processing specialist does not need to understand the construction of electric motors, and the navigation specialist does not need to know how a thermal camera produces an image.
+
+In ROS2 architecture, these participants are called nodes. A node is a logically distinct software component that performs a particular task and can interact with other components through the mechanisms ROS2 provides.
+
+When designing a robotic system, we try to give each node a clearly defined set of responsibilities. This makes the system much easier to develop, test, and improve.
+
+Interestingly, our nodes do not all have to run on the same computer. Some may run on the robot’s onboard computer, some on the plant’s server, and others even on the computer of an engineer diagnosing the system. With the appropriate network connection and ROS2 configuration, they can interact with one another.
+
+## Loose coupling, or the right to get on with your own work
+
+Suppose one employee decides to retire. A young specialist takes over, using quite different tools and methods and perhaps doing the job much faster than their predecessor.
+
+How much should this affect everyone else in the company?
+
+Ideally, they might not even notice. If the new employee continues to accept information in the familiar format and deliver results according to the existing agreements, the company will carry on as before.
+
+Software development has a concept called loose coupling. It means organizing a system so that its components depend as little as possible on one another’s internal workings.
+
+Back to our robot. Suppose the engineers develop a new and more effective anomaly detection algorithm. In a well-designed system, they can replace the corresponding node while leaving the other components almost unchanged. The new node must still follow the established rules for exchanging data and provide the behavior expected of it.
+
+This set of rules and ways of interacting is called an interface. An interface defines what data a component can accept and provide, what requests it can handle, and what operations it can perform.
+
+This allows different engineering teams to work in parallel on separate parts of the same robotic system. They can use different programming languages, algorithms, and computing platforms. What they need to agree on is the interfaces through which their components will interact.
+
+Of course, loose coupling does not mean complete independence. If our navigation specialist stops doing the job properly, the robot may lose the ability to move around the plant. Functional dependencies remain, but the internal workings of the components can change relatively independently.
+
+That is why I like the analogy with introverts so much. Each is free to organize their work as they see fit, improve their professional skills, and change their tools. To work together, they simply need to honor their shared agreements.
+
+But how do our introverts exchange information?
+
+## Topics, or the art of communicating at a distance
+
+Our company has an internal mail service that operates in a rather unusual way. There are many mailboxes, each with its own name and intended for a particular kind of correspondence. Employees can leave messages in these boxes and subscribe to receive messages from the boxes that interest them. Several employees can receive a copy of the same message.
+
+Our temperature sensor specialist regularly sends measurements to a mailbox named “Temperature.” There is no need to know who reads these messages, how many subscribers there are, or whether any subscribers exist at that moment. The specialist simply does the job diligently and publishes the results at regular intervals.
+
+In ROS2 terminology, this named channel for exchanging data is called a topic. To publish data on a topic, a node creates a software object called a publisher. To receive data from a topic, it creates a subscription. A participant receiving data this way is called a subscriber. We will call each unit of transmitted information a message.
+
+Let us give our topic a specific name: /factory/temperature. Names with slashes like this are common in real robotic systems. This naming structure helps us keep things organized even when the system contains hundreds of topics.
+
+Naturally, our specialists must agree in advance on what information their messages will contain. For temperature readings, we need to know which sensor took the measurement, when it was taken, and what value it recorded. ROS2 uses message types to define the structure of transmitted data.
+
+Suppose three nodes subscribe to /factory/temperature. The first analyzes the readings to detect anomalies, the second saves a measurement history for later analysis, and the third displays current temperatures on the duty engineer’s computer. All three subscribe to the same data stream, but use the information in entirely different ways.
+
+Notice something interesting. If a new specialist joins tomorrow and wants to use temperature readings to predict equipment wear, all they need is a compatible subscription to the existing topic. The specialist collecting sensor readings does not have to change anything at all.
+
+Here is an excellent example of loose coupling between system components.
+
+This interaction pattern is called Publish/Subscribe, and it is one of the fundamental principles of ROS2 architecture.
+
+Incidentally, the same node can subscribe to several topics while publishing messages on several others. Multiple nodes can also publish on a single topic. One specialist’s results become another’s input, and those specialists pass their own results onward. Gradually, a whole network of information flows takes shape.
+
+Just remember that our mailboxes are only an analogy. In ROS2, a topic is a logical channel for exchanging messages. It does not require a single central server through which all correspondence must pass. Message delivery, storage, and availability to new subscribers depend on system settings that we will discuss later.
+
+## From a sensor reading to a mission
+
+We now know enough to trace what happened inside our system at the moment a sensor detected an abnormal rise in temperature.
+
+The anomaly detection node receives another message from /factory/temperature. Comparing the new value with previous measurements, it concludes that the temperature is rising suspiciously fast. It publishes its findings on another topic, which we will call /factory/alerts. The message contains the nature of the anomaly, the time of detection, and the sensor’s identifier.
+
+One subscriber to this topic is the node coordinating our robot’s assignments. Let us call it the Mission Manager. Its job is to organize the robot’s work in response to events at the plant. After receiving the anomaly message and assessing the situation, it decides that the equipment needs an additional inspection.
+
+For now, however, the coordinator only knows which sensor raised the alarm. To send the robot to the site, it needs to find out exactly where that sensor is.
+
+One of our specialists has information about the locations of every sensor and item of equipment at the plant. The coordinator would like to ask a very specific question: where is this particular sensor?
+
+The nature of our introverts’ conversation now changes a little. Until now, they mainly published information and received messages from topics that interested them. Now one of them needs an answer to a specific request.
+
+## Services, or the art of asking questions
+
+ROS2 provides a mechanism called a service for this kind of interaction.
+
+The principle is straightforward. One node sends a request; another processes it and returns a response. The node initiating the request acts as the service client, while the node providing the functionality acts as the service server.
+
+Our specialist who knows where the sensors are provides a service we might call /factory/get_sensor_location. To obtain the information, the coordinator simply sends the identifier of the sensor in question. In return, it receives the coordinates of the point the robot should reach to carry out its inspection.
+
+Services are useful for relatively short operations, when one node needs information from another or asks it to perform a small task and return a result.
+
+With the coordinates in hand, our coordinator can organize the inspection itself. It initiates preparation of the necessary system components, then assigns the navigation subsystem the task of taking the robot to the specified point.
+
+Traveling across the plant may take several minutes, however. During that time, the coordinator would like to know how the assignment is progressing, how far the robot is from its destination, and whether any difficulties have arisen. It may also need to cancel the assignment if circumstances change. For example, the duty engineer may already have identified the reason for the temperature rise and reported that no further inspection is needed.
+
+For this kind of interaction, we need another mechanism.
+
+## Actions, or the art of assigning work
+
+For long-running operations, ROS2 provides a mechanism called an action.
+
+Imagine one of our introverts asks a colleague to carry out a job that will take some time. They would like to receive progress updates, be able to request cancellation, and, of course, learn the final outcome.
+
+ROS2 provides three main elements for this: a Goal, progress information called Feedback, and the final Result. The node sending the assignment acts as the Action Client; the node accepting and carrying it out acts as the Action Server.
+
+In our example, the goal is a specified robot pose on the plant’s map. For feedback, the navigation subsystem might report the robot’s current position, the remaining distance, and its estimated arrival time. When the action finishes, the coordinator can find out whether the robot reached its destination. It can also request cancellation if necessary.
+
+While the navigation task is running, there is a lively exchange of messages within the navigation subsystem itself. Some nodes publish lidar data—measurements of distances to surrounding objects using laser light. Others process wheel rotation data, and others locate the robot relative to the plant’s map. This information is used to plan a route and, as the robot moves, generate and adjust commands sent to the components controlling its motors.
+
+Our coordinator does not need to follow every one of these processes. It can receive progress information while getting on with other responsibilities, such as monitoring new anomaly reports and taking account of changes at the plant.
+
+All of this happens concurrently, at different rates, and often on different computing devices.
+
+## Where does the computing happen?
+
+Finally, the robot reaches its destination. The coordinator receives confirmation that the navigation task has succeeded and moves on to the next stage: inspecting the equipment.
+
+The cameras are activated, images begin appearing on their topics, and the subscribing nodes start processing the incoming data. One may look for visible equipment damage, another analyze thermal images, and a third compare their findings with stationary sensor readings.
+
+Here I would like to draw your attention to another interesting feature of ROS2 architecture.
+
+So far, we have hardly considered which computers our introverts actually work on. Yet the robot’s onboard computing resources may be quite limited. Image processing, especially with modern AI models, often demands substantial computing power.
+
+Suppose the plant has a powerful server equipped with GPUs for precisely these tasks. We can place the image analysis nodes directly on that server. With the right network configuration, they can subscribe to the topics where the robot publishes images, process the data, and publish their results.
+
+For many other participants, practically nothing changes as long as the interfaces remain the same. The coordinator can still receive the inspection results, and the camera node keeps publishing images on its topic. Figuratively speaking, one of our introverts has simply moved to another office and acquired a more powerful computer.
+
+Of course, engineers designing such a system must account for network bandwidth, transmission delays, loss of connectivity, and many other factors. Tasks requiring an immediate response to dangerous situations should run on board the robot, with independent safety mechanisms provided as well.
+
+Nevertheless, distributing computing tasks across devices opens up some interesting possibilities. A single powerful server, for example, may serve several robots working at the plant.
+
+Once the inspection is complete, the coordinator receives the analysis results, arranges for a report to reach the responsible employee, and, if the robot is no longer needed at the site, assigns it to return to its charging station.
+
+Our robot returns to its usual place. Some systems enter standby, while the nodes monitoring the plant continue their work. Perhaps in just a few minutes they will need the other specialists’ help again.
+
+## The collective intelligence of introverted specialists
+
+Now that we have met ROS2’s main interaction mechanisms, let us look once more at our system from the outside.
+
+We have many relatively independent software components, each with a limited range of abilities. They receive and process data, publish results, send requests to one another, and carry out assignments. Some work continuously; others begin only when needed.
+
+No single node can carry out the whole scenario we described. Even our coordinator, with its understanding of the overall task, cannot control motors, analyze images, or navigate on its own. To do its job, it relies entirely on the professional abilities of the other participants.
+
+Interestingly, each specialist holds only a small fragment of information about the world. The temperature specialist knows how hot the equipment is. The navigation specialist knows where the robot is and how to reach the destination. The image processing specialist can detect signs of a fault. The coordinator has their results and determines what should happen next.
+
+The knowledge needed for the shared task is distributed among many participants. So are the abilities needed to turn that knowledge into physical actions.
+
+Loose coupling gives our system another valuable quality: it can evolve piece by piece. We can improve individual specialists’ abilities, broaden their horizons, give them more powerful computing resources, and invite new employees into the company. The system’s overall capabilities will gradually expand.
+
+Watching the robot from outside, we perceive the results of this collective activity as the behavior of a single entity. The robot detects environmental changes, responds, moves around, gathers more information, and reports its observations.
+
+Remember our tourist enjoying breakfast in the little town of craftspeople. Before him are a cup of fragrant coffee and a wonderful cheese sandwich. Behind this simple, complete result is the work of many people, each making a small contribution.
+
+In much the same way, behind every apparently purposeful action of our robot is the collective work of many specialized software components.
+
+It is in this sense that I suggest viewing ROS2 architecture as a kind of collective intelligence of introverted specialists. ROS2 itself has no intelligence. It provides an infrastructure for interaction through which the knowledge and abilities of separate components can be combined to solve shared problems.
+
+What is especially interesting is that traditional algorithms, predefined rules, and a well-designed architecture may be quite sufficient for our scenario. We can already achieve fairly complex robotic behavior even if none of the components uses modern AI technology.
+
+Now imagine the possibilities if some of our specialists learn to acquire new skills on their own, recognize unfamiliar situations, predict how events will develop, and make decisions under uncertainty.
+
+How will the whole system’s behavior change if we give even a few members of our team these abilities?
+
+We will return to this question many times in the pages of this book. For now, I would like you to remember one simple thought: the interaction of many relatively simple elements can produce behavior far more complex than any individual element could achieve.
+
+And our society of introverts still has plenty of work ahead.
