@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" lang="ru" role="img" aria-labelledby="title description">
+<title id="title">Действия: длительная задача</title>
+<desc id="description">Показан смысл обмена, не все сообщения протокола. Сервер может отклонить цель или запрос отмены.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#9d2222" /></marker></defs>
+<rect width="720" height="840" fill="white" />
+<g font-family="Arial, sans-serif">
+<text x="40" y="48" font-size="22" font-weight="bold" text-anchor="start" fill="#9d2222">ROS 2</text>
+<text x="40" y="92" font-size="32" font-weight="bold" text-anchor="start" fill="#191919">Действия: длительная задача</text>
+<rect x="35" y="128" width="290" height="100" rx="6" fill="#fff" stroke="#191919" stroke-width="2" /><text x="180.0" y="166" font-size="27" font-weight="bold" text-anchor="middle" fill="#191919">Координатор</text><text x="180.0" y="200" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">Клиент / Client</text>
+<rect x="395" y="128" width="290" height="100" rx="6" fill="#fff" stroke="#191919" stroke-width="2" /><text x="540.0" y="166" font-size="27" font-weight="bold" text-anchor="middle" fill="#191919">Навигация</text><text x="540.0" y="200" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">Сервер / Server</text>
+<path d="M 180 228 V 710 M 540 228 V 710" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 7" />
+<text x="360" y="264" font-size="24" font-weight="bold" text-anchor="middle" fill="#191919" id="action-label-1"><tspan x="360" y="264">1. Цель / Goal</tspan><tspan x="360" y="292">куда ехать</tspan></text>
+<path d="M 180 316 L 540 316" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="354" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919" id="action-label-2"><tspan x="360" y="354">2. Ответ на цель</tspan><tspan x="360" y="382">принять / отклонить</tspan></text>
+<path d="M 540 406 L 180 406" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="444" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919" id="action-label-3"><tspan x="360" y="444">3. Feedback</tspan><tspan x="360" y="472">как идёт движение</tspan></text>
+<path d="M 540 496 L 180 496" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="534" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919" id="action-label-4"><tspan x="360" y="534">Запрос отмены</tspan><tspan x="360" y="562">при необходимости</tspan></text>
+<path d="M 180 586 L 540 586" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="8 6" />
+<text x="360" y="624" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919" id="action-label-5"><tspan x="360" y="624">4. Result</tspan><tspan x="360" y="652">итог выполнения</tspan></text>
+<path d="M 540 676 L 180 676" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="763" font-size="23" font-weight="normal" text-anchor="middle" fill="#191919">Показан смысл обмена, не все сообщения протокола.</text>
+<text x="360" y="800" font-size="22" font-weight="normal" text-anchor="middle" fill="#191919">Сервер может отклонить цель или запрос отмены.</text>
+</g></svg>

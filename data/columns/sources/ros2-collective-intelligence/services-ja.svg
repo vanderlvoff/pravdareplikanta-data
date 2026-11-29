@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" lang="ja" role="img" aria-labelledby="title description">
+<title id="title">サービス：要求と応答</title>
+<desc id="description">短い処理に対して、一つの応答。 進捗を返す別の仕組みはない。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#9d2222" /></marker></defs>
+<rect width="720" height="840" fill="white" />
+<g font-family="Arial, sans-serif">
+<text x="40" y="48" font-size="22" font-weight="bold" text-anchor="start" fill="#9d2222">ROS 2</text>
+<text x="40" y="92" font-size="32" font-weight="bold" text-anchor="start" fill="#191919">サービス：要求と応答</text>
+<rect x="35" y="128" width="290" height="130" rx="6" fill="#fff" stroke="#191919" stroke-width="2" /><text x="180.0" y="176" font-size="27" font-weight="bold" text-anchor="middle" fill="#191919">ミッション管理</text><text x="180.0" y="218" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">クライアント / Client</text>
+<rect x="395" y="128" width="290" height="130" rx="6" fill="#fff" stroke="#191919" stroke-width="2" /><text x="540.0" y="176" font-size="27" font-weight="bold" text-anchor="middle" fill="#191919">センサー台帳</text><text x="540.0" y="218" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">サーバー / Server</text>
+<path d="M 180 258 V 710 M 540 258 V 710" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 7" />
+<text x="360" y="300" font-size="24" font-weight="bold" text-anchor="middle" fill="#191919">/factory/get_sensor_location</text>
+<text x="360" y="350" font-size="26" font-weight="bold" text-anchor="middle" fill="#191919">1. リクエスト / Request</text>
+<text x="360" y="388" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">センサーの識別子</text>
+<path d="M 180 416 L 540 416" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="530" font-size="26" font-weight="bold" text-anchor="middle" fill="#191919">2. レスポンス / Response</text>
+<text x="360" y="568" font-size="24" font-weight="normal" text-anchor="middle" fill="#191919">点検場所の座標</text>
+<path d="M 540 596 L 180 596" fill="none" stroke="#9d2222" stroke-width="3" marker-end="url(#arrow)" />
+<text x="360" y="763" font-size="23" font-weight="normal" text-anchor="middle" fill="#191919">短い処理に対して、一つの応答。</text>
+<text x="360" y="800" font-size="22" font-weight="normal" text-anchor="middle" fill="#191919">進捗を返す別の仕組みはない。</text>
+</g></svg>
