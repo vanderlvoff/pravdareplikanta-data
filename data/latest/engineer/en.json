@@ -2,168 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-11-30",
-  "issue_id": "daily-2026-11-30",
+  "issue_date": "2026-12-01",
+  "issue_id": "daily-2026-12-01",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-11-29T21:11:40Z",
-  "title": "What to measure when a robot misses",
-  "lead": "The Skeptic team checked how logs change a robot program’s diagnosis after a miss. Robots’ Last Exam tests complete jobs with different ways of controlling the grippers.",
+  "generated_at": "2026-11-30T21:12:21Z",
+  "title": "A robot arm corrects course as the object moves",
+  "lead": "Researchers tried a controller for moving objects by a specified distance. The robot checks the object’s estimated position between batches of movements, and the researchers judge success by where the object ends up.",
   "news": [
     {
-      "id": "skeptic-robot-failure-diagnosis",
-      "title": "Skeptic checks why a robot’s attempt failed",
-      "summary": "Wenfang Sun and colleagues tested a way to diagnose failed actions in robot simulation. Across 60 audited tasks, the mean number of tasks incorrectly judged impossible fell from 19.5 to 8.5 per campaign.",
-      "details": "Wenfang Sun and colleagues have developed Skeptic, a method for checking why a robot program failed while it is being developed. In simulation they saw Qwen3.8-27B close a gripper without reaching the handle of a drawer, then conclude that the drawer was physically blocked. That explanation could enter a shared skill library and affect a later task. The authors tested whether measured outcomes and stricter rules for storing skills would improve the process.",
-      "technical_novelty": "The event log separates observed effects of an action from the explanation for a failure.",
-      "engineering_impact": "A reusable skill needs a successful source program and an independently reproduced result before it is stored.",
-      "limitations": "The authors tested one main control model in simulated environments. Some incorrect stop decisions remained.",
-      "evidence_status": "The method and measurements are reported in a November 25 preprint.",
-      "published_at": "2026-11-25",
-      "organization": "Wenfang Sun and coauthors",
+      "id": "metric-vla-object-pose-feedback",
+      "title": "A robot arm checks where the object lands",
+      "summary": "A team at the Technical University of Munich and its collaborators introduced Metric-VLA, a robot controller that uses images and written instructions, in an arXiv preprint. With a physical Franka arm, the method succeeded in 88 of 121 tasks scored on the object’s final pose.",
+      "details": "Researchers at the Technical University of Munich and collaborating institutions tested a way to make a robot arm follow instructions such as moving a bottle ten centimeters to the right. In an arXiv preprint they describe Metric-VLA, a controller that uses images and written instructions to produce movements while tracking the object in three dimensions. The authors scored the object’s final position and orientation, so stopping too soon can count as a failure even when the robot moves in the right direction.",
+      "technical_novelty": "The controller receives both the object’s current position and orientation and its remaining offset from the target. The system refreshes those inputs after each batch of commands.",
+      "engineering_impact": "The feedback lets the controller adjust its next move to the object’s measured displacement.",
+      "limitations": "The authors ran the physical evaluation on one arm model, the Franka Research 3, and reported simulation results separately. The figures describe their test suites.",
+      "evidence_status": "The arXiv preprint reports the authors’ method, comparison conditions and results.",
+      "published_at": "2026-11-27",
+      "organization": "Technical University of Munich and collaborators",
       "source_ids": [
-        "skeptic-arxiv"
+        "metric-vla-arxiv"
       ],
       "time_window": "7d",
-      "body": "Wenfang Sun and colleagues have developed Skeptic, a method for checking why a robot program failed while it is being developed. In simulation they saw Qwen3.8-27B close a gripper without reaching the handle of a drawer, then conclude that the drawer was physically blocked. That explanation could enter a shared skill library and affect a later task. The authors tested whether measured outcomes and stricter rules for storing skills would improve the process.\n\nThe event log records effects based on depth images and readings of the robot’s own position. It records what changed in the workspace before the program offers an explanation. A second part changes admission to the skill library: a skill must come from a program that completes its task during development, and a verifier must reproduce the result independently. The authors kept the model weights and the program revision budget fixed.\n\nAcross 60 audited tasks, the average number of tasks wrongly classified as impossible fell from 19.5 to 8.5 per campaign. Across all 80 tasks in LIBERO-Pro, a manipulation simulation benchmark, the reported success rate on held-out runs rose from 63.4% to 78.3%. Another task still exposed a gap: the log showed that the gripper held an object, but did not measure how far a stove knob had turned.\n\nThe diagnostic value depends on the signal recorded. A gripper holding an object gives no measurement of the angle of a rotary control.",
+      "body": "Researchers at the Technical University of Munich and collaborating institutions tested a way to make a robot arm follow instructions such as moving a bottle ten centimeters to the right. In an arXiv preprint they describe Metric-VLA, a controller that uses images and written instructions to produce movements while tracking the object in three dimensions. The authors scored the object’s final position and orientation, so stopping too soon can count as a failure even when the robot moves in the right direction.\n\nThe system first identifies the named object in the image and converts the instruction into a target position and orientation. It supplies the controller with two numerical descriptions, one for where the object is and another for what still has to change. Once the arm has executed a short batch of commands, the tracker updates the estimate using visual motion and the measured movement of the gripper. This tracker works without a prebuilt 3D model of the object.\n\nOn LIBERO-Pose, the simulated suite, the method reached 71.3 percent success against 17.4 percent for the strongest of seven learned baselines. On ROP, a separate suite run with a physical Franka Research 3 arm, it succeeded in 88 of 121 cases, or 72.7 percent. The comparison model π₀.₅ succeeded in 29 of 121, or 24.0 percent.\n\nThe authors also froze the position inputs in a simulation experiment. Success then fell to 26.7 percent. That test isolates the value of refreshing the feedback within Metric-VLA, whereas the comparisons with other systems combine several architectural changes.",
       "image": null
     },
     {
-      "id": "robots-last-exam-first-results",
-      "title": "Robots’ Last Exam evaluates complete jobs in simulated workplaces",
-      "summary": "The Robots’ Last Exam team has released a benchmark for control models in simulated workplaces. The best score with independently movable grippers was five of 16 full workflows, while none of the nine models completed a workflow under the constraints of a two-armed robot.",
-      "details": "The Robots’ Last Exam team has published a benchmark, a set of tests in which control models attempt complete jobs inside simulated workplaces. Examples include preparing a drink and operating equipment. Its initial evaluation comprises 16 complete workflows across eight workplaces. It also evaluates individual steps, such as pouring a liquid, with tools and containers already set out for that stage.",
-      "technical_novelty": "The benchmark measures complete jobs separately from individual stages that start in a prepared state.",
-      "engineering_impact": "The tests can show where a movement that works on its own breaks down in a longer procedure.",
-      "limitations": "The figures are an initial evaluation in simulation. The two modes use different control interfaces.",
-      "evidence_status": "The project team published the method and results. Launch coverage was dated November 28.",
-      "published_at": "2026-11-28",
-      "organization": "Robots’ Last Exam team",
+      "id": "vstone-airzero-order-opening",
+      "title": "Vstone opens orders for a two-armed robot on wheels",
+      "summary": "Japan’s Vstone is taking orders for AirZero, a two-armed indoor robot. A lift changes how high its hands can reach, and the wheeled version can move sideways without turning its body.",
+      "details": "Osaka-based Vstone has opened orders for AirZero, a two-armed robot for indoor work. Its arms sit above a lift, which lets them reach objects near the floor and at the top of a cupboard. On the mobile version, each of the four wheels steers independently. That allows the robot to shift sideways while its body keeps facing the same direction.",
+      "technical_novelty": "A lift extends the arms’ vertical reach while independently steered wheels position the body on the floor.",
+      "engineering_impact": "Buyers can select a wheeled or fixed configuration and change the tooling at the ends of the arms.",
+      "limitations": "AirZero is built to order for indoor use. The published prices and dimensions apply to example configurations.",
+      "evidence_status": "Vstone confirmed the order opening and published sample configurations. The release provides no customer operating data.",
+      "published_at": "2026-11-30",
+      "organization": "Vstone",
       "source_ids": [
-        "rle-team-method",
-        "rle-synced-launch"
-      ],
-      "time_window": "72h",
-      "body": "The Robots’ Last Exam team has published a benchmark, a set of tests in which control models attempt complete jobs inside simulated workplaces. Examples include preparing a drink and operating equipment. Its initial evaluation comprises 16 complete workflows across eight workplaces. It also evaluates individual steps, such as pouring a liquid, with tools and containers already set out for that stage.\n\nOne mode lets the model move each unattached gripper and the camera independently. The other mode gives it a simulated Astribot S1 with a mobile base and two arms, so what it can reach depends on where the base and arms are. A model receives instructions, available manuals and sensor observations. The simulator does not reveal its hidden state to the model or report whether it has passed while it is still acting. A separate check then looks at the final result, the relevant processing history and whether the result remains stable.\n\nClaude Fable 5.2 completed five of 16 full workflows and 46 of 80 independent subtasks in the mode with free-moving grippers. With the Astribot constraints, none of the nine models completed a full workflow. In the illustrated tea order, the model noticed a shortfall and topped up the cup in the first mode. In the other mode, its run broke down soon after it picked up the cup.\n\nThe separate scores help locate failures introduced by the initial arrangement or the transition between two steps. Those failures disappear when a step starts from a prepared configuration.",
-      "image": null
-    },
-    {
-      "id": "nsk-robot-actuator-range-qdd",
-      "title": "NSK broadens its range of robot joint actuators",
-      "summary": "Japanese manufacturer NSK has developed small and large rotary and linear actuators for humanoid robots. It also developed a low-reduction rotary drive and plans to show the new products in Osaka in December.",
-      "details": "Japanese manufacturer NSK announced on November 26 that it had developed new actuators for humanoids and other robots. An actuator moves a mechanism. A rotary actuator turns its output, and a linear actuator moves it along an axis. The company added small and large sizes to the medium units it announced a year earlier. Its proposed rotary applications include wrists and elbows for the small size, knees and shoulders for the medium one, and waist and hip joints for the large one.",
-      "technical_novelty": "A new quasi-direct drive, or QDD, uses a planetary gear with a low reduction ratio.",
-      "engineering_impact": "The sizes give robot designers more options for joints and other moving parts.",
-      "limitations": "NSK has not published numerical torque, thrust or service-life ratings for the new units.",
-      "evidence_status": "NSK announced development. Sampling and market introduction are scheduled for later.",
-      "published_at": "2026-11-26",
-      "organization": "NSK",
-      "source_ids": [
-        "nsk-actuator-release"
-      ],
-      "time_window": "7d",
-      "body": "Japanese manufacturer NSK announced on November 26 that it had developed new actuators for humanoids and other robots. An actuator moves a mechanism. A rotary actuator turns its output, and a linear actuator moves it along an axis. The company added small and large sizes to the medium units it announced a year earlier. Its proposed rotary applications include wrists and elbows for the small size, knees and shoulders for the medium one, and waist and hip joints for the large one.\n\nA separate development is a quasi-direct drive, or QDD. It has a planetary gear with a low reduction ratio between the motor and the output. The gear changes rotational speed, but the difference between motor speed and output speed is relatively small. NSK says the actuator responds quickly and that an external force can move it smoothly in reverse through the transmission. It envisages the design in wrists and elbows, as well as leg joints on four-legged robots.\n\nThe company plans to show the actuators at RoboNext in Osaka from December 2 to 4. It will then make samples available in stages and aims for market introduction by the end of fiscal 2027. The announcement gives no numerical torque, thrust, service-life or price figures. The requirements for those specifications vary from joint to joint.\n\nFor an elbow, compare torque at the intended speed and the force needed to drive the output from outside. The announcement does not include those curves.",
-      "image": null
-    },
-    {
-      "id": "ubtech-walker-s3-industrial-launch",
-      "title": "UBTECH introduces the industrial humanoid Walker S3",
-      "summary": "China’s UBTECH introduced its industrial humanoid Walker S3 on November 29. The company says the 59.3-kilogram machine can exchange a battery without powering down and is designed to handle parts.",
-      "details": "China’s UBTECH introduced Walker S3, its latest humanoid robot for industrial tasks, on November 29. The Paper and Sina Technology reported the manufacturer’s figures. The robot stands 1.74 metres tall and weighs 59.3 kilograms, with a stated top walking speed of 2 metres per second. The company lists 51 degrees of freedom, the number of independent coordinates needed to describe the machine’s motion. Proposed applications include moving components, sorting, loading machines and inspecting parts.",
-      "technical_novelty": "UBTECH describes battery changes without shutdown and quick-release arms and tools.",
-      "engineering_impact": "The machine is designed for sorting, carrying objects, tending equipment and inspecting parts.",
-      "limitations": "UBTECH did not disclose the conditions behind its eight-hour figure, pricing or long-run customer results.",
-      "evidence_status": "The Paper and Sina Technology reported the launch and the manufacturer’s specifications.",
-      "published_at": "2026-11-29",
-      "organization": "UBTECH Robotics",
-      "source_ids": [
-        "walker-s3-thepaper",
-        "walker-s3-sina"
+        "vstone-airzero-sales"
       ],
       "time_window": "24h",
-      "body": "China’s UBTECH introduced Walker S3, its latest humanoid robot for industrial tasks, on November 29. The Paper and Sina Technology reported the manufacturer’s figures. The robot stands 1.74 metres tall and weighs 59.3 kilograms, with a stated top walking speed of 2 metres per second. The company lists 51 degrees of freedom, the number of independent coordinates needed to describe the machine’s motion. Proposed applications include moving components, sorting, loading machines and inspecting parts.\n\nUBTECH says it uses a vision-language-action model, which connects what the cameras see and the words in an instruction to actions the robot can take. The redesigned hip assembly allows it to work lower down on one knee. The Paper reports that UBTECH also redesigned the wrists and made the arms and tools at their ends quick to remove. The coverage does not specify what parts were handled or the conditions used to measure precision.\n\nThe company says the machine can swap batteries without shutting down and can work for up to eight hours. Those capabilities matter for repetitive jobs, where downtime may interrupt the flow of parts. The reports do not specify the load or duty cycle behind the eight-hour figure. They also give no price, delivery schedule or results from a long trial on a customer line.\n\nA maintenance assessment needs the time to replace a module and set the tool up again. That interval should be tracked separately from time spent moving parts.",
+      "body": "Osaka-based Vstone has opened orders for AirZero, a two-armed robot for indoor work. Its arms sit above a lift, which lets them reach objects near the floor and at the top of a cupboard. On the mobile version, each of the four wheels steers independently. That allows the robot to shift sideways while its body keeps facing the same direction.\n\nVstone first announced the machine in July. It says it subsequently ran internal tests and demonstrated the robot at exhibitions. For the launch, it based the standard gripper on YUBI, an open hardware design with publicly documented construction. The gripper can be exchanged for another tool. The company also offers a fixed mount for installations where the robot works in one place.\n\nA three-dimensional model of the robot’s parts comes with the machine. Vstone illustrates its use in NVIDIA Isaac Sim, software for testing robot movement in a virtual scene before trying it on hardware. A mobile example with the lift, computers and a suite of sensors is priced at 7.15 million yen including tax. The fixed example with a computing unit and cameras is listed at 3.85 million yen including tax.\n\nOne example weighs about 97 kilograms and stands 1,522 millimeters tall with the lift fully extended. The company lists support for ROS 2, software infrastructure for communication between robot components. The dimensions are tied to the published configuration and can change with the lift, sensors or other hardware options. The mobile example lists two laser range sensors, a color and depth camera and one camera per hand. A separate computer controls the base.",
       "image": null
     },
     {
-      "id": "tokuiten-inochio-tahara-tomato-trial",
-      "title": "Four robots trial cherry tomato harvesting in Tahara",
-      "summary": "Japan’s Tokuiten and Inochio have started a joint trial in a 4,000-square-metre greenhouse in Aichi Prefecture. They are testing four harvesters together and separately evaluating heating and environmental sensors.",
-      "details": "Four cherry tomato harvesters are being tested in a 4,000-square-metre greenhouse at Inochio Farm Tahara in Japan’s Aichi Prefecture. Tokuiten and Inochio Agriculture disclosed the trial on November 25. They want to find out how steadily the machines can work together for long periods in a larger greenhouse. Tokuiten has used harvesting robots in its daily operations at its own 2,000-square-metre farm since May 2026.",
-      "technical_novelty": "The machines travel on rails between the beds and use gentle suction in the fruit-picking mechanism.",
-      "engineering_impact": "The trial measures whether several robots can work together for extended periods in a larger greenhouse.",
-      "limitations": "The partners have not published picking rates, fruit damage rates or staff interventions.",
-      "evidence_status": "Tokuiten announced the trial with Inochio. The partners have yet to publish results.",
-      "published_at": "2026-11-25",
-      "organization": "Tokuiten and Inochio Agriculture",
+      "id": "suzuki-mitra-commercial-launch",
+      "title": "Suzuki sets a shipping date for its electric robot base",
+      "summary": "Suzuki announced in Japan that it plans to ship its MITRA electric cart starting in February 2027. Partners can build different machines around the same wheeled base by adding navigation, sensors and job-specific equipment.",
+      "details": "Suzuki announced on November 30 that it plans to begin shipping an electric cart for work robots in February 2027. The cart, called MITRA, supplies the wheeled base. Partners can fit it with equipment for jobs such as moving goods, working on farms or inspecting facilities. Suzuki drew on more than fifty years of experience developing powered wheelchairs.",
+      "technical_novelty": "Suzuki adapted chassis and suspension know-how from powered wheelchairs for a common cart that partners can outfit.",
+      "engineering_impact": "A common chassis gives developers a starting point for different vehicles while leaving the job-specific equipment open.",
+      "limitations": "Suzuki quotes a climbing ability of around 10 degrees for the cart. Suitability of a completed machine depends on its equipment and site.",
+      "evidence_status": "Suzuki’s launch announcement gives the shipping plan, design claims and business targets.",
+      "published_at": "2026-11-30",
+      "organization": "Suzuki Motor Corporation",
       "source_ids": [
-        "tokuiten-inochio-press"
+        "suzuki-mitra-launch"
       ],
-      "time_window": "7d",
-      "body": "Four cherry tomato harvesters are being tested in a 4,000-square-metre greenhouse at Inochio Farm Tahara in Japan’s Aichi Prefecture. Tokuiten and Inochio Agriculture disclosed the trial on November 25. They want to find out how steadily the machines can work together for long periods in a larger greenhouse. Tokuiten has used harvesting robots in its daily operations at its own 2,000-square-metre farm since May 2026.\n\nThe robots follow rails installed between the growing beds. The harvesting mechanism uses gentle suction to separate the fruit from its calyx, the leafy part attached to the top of the tomato. The partners are testing travel inside the greenhouse, cooperation between the machines and stability over longer runs. The announced facility area gives the scale of that test. The partners did not give hourly harvest weight or report when a worker had to step in.\n\nThe programme is scheduled for fiscal 2026 and 2027. There are also separate tests of electric heat pumps and insulating curtains for greenhouse temperature control, and of environmental sensors. A heat pump uses electricity to move heat into or out of a space. Temperature and energy use describe the greenhouse, whereas the harvesting trial needs observations of machine movement and picked produce.\n\nRecords for each machine should distinguish time spent moving, picking and stopped. Those measurements would help explain whether delays come from the picking mechanism or from scheduling travel.",
+      "time_window": "24h",
+      "body": "Suzuki announced on November 30 that it plans to begin shipping an electric cart for work robots in February 2027. The cart, called MITRA, supplies the wheeled base. Partners can fit it with equipment for jobs such as moving goods, working on farms or inspecting facilities. Suzuki drew on more than fifty years of experience developing powered wheelchairs.\n\nThe wheelchair work informed the chassis, suspension and setup of the vehicle. Suzuki designed the cart to cross places where a mobile robot might stall, such as a warehouse threshold or a cable crossing. It says the cart can climb slopes of about 10 degrees and travel over gravel and grass. Suzuki aimed for a size that could fit through spaces already used by wheelchair users.\n\nA partner can supply the sensors, communications, software that steers the vehicle and equipment that sits on top. An inspection robot and a warehouse carrier can require different upper modules and different ways of navigating their surroundings. The shared chassis gives each developer a known starting point while leaving the parts that touch the job to the integrator.\n\nThe quoted slope is a chassis claim. Any equipment fitted above the base affects the loading of the completed system. The launch release describes the platform and possible applications, with no comparable slope results for differently equipped machines alongside that figure.",
+      "image": null
+    },
+    {
+      "id": "china-robot-export-controls-announcement-63",
+      "title": "China sets licensing rules for exports of some robots and components",
+      "summary": "China’s commerce ministry and customs authority announced export controls covering certain legged robots, joint assemblies and specialized software. The rules take effect on December 29 and require export licenses for items on the list.",
+      "details": "China’s Ministry of Commerce and General Administration of Customs issued a notice on November 30 controlling exports of certain robots that walk or use a combination of legs and wheels. The measures take effect on December 29. Exporters must apply to the Chinese authorities for permission to ship covered items. The notice also sets out categories for some components, software and technical knowledge.",
+      "technical_novelty": "The notice treats complete robots, joint assemblies, software and technology as separate categories.",
+      "engineering_impact": "Suppliers planning exports and maintenance need to establish which items are covered in each shipment.",
+      "limitations": "Applicability to any given shipment depends on the notice’s categories and technical criteria. Application processing times have yet to be established in practice.",
+      "evidence_status": "The two Chinese agencies published the notice. Reuters independently confirmed the scope and effective date.",
+      "published_at": "2026-11-30",
+      "organization": "China Ministry of Commerce and General Administration of Customs",
+      "source_ids": [
+        "china-announcement-63",
+        "reuters-robot-export-controls"
+      ],
+      "time_window": "24h",
+      "body": "China’s Ministry of Commerce and General Administration of Customs issued a notice on November 30 controlling exports of certain robots that walk or use a combination of legs and wheels. The measures take effect on December 29. Exporters must apply to the Chinese authorities for permission to ship covered items. The notice also sets out categories for some components, software and technical knowledge.\n\nThe notice groups finished machines according to characteristics that include weight under a rated load and the ability to operate in specified conditions. Some joint assemblies have separate criteria. A joint assembly puts a motor and other drive components together to move an articulation such as a robot’s knee. The software section covers some tools built specifically for legged machines, including systems that simulate robot operation and tools for gathering data and training control models.\n\nExporters are responsible for accurately describing what they ship. For items close to the specified criteria, the notice calls for corresponding information on the customs declaration. Customs can hold shipments while it investigates declarations whose accuracy is in question. Reuters confirmed the effective date and licensing requirement. The agencies have published the procedure, while the time it takes to process the first applications remains to be seen.\n\nFor replacement orders, the specification of the actual installed part matters because the notice has a distinct entry for integrated joints. For software, the intended use matters too. The notice describes categories of software designed specifically for legged robots, including systems that share computing work between the cloud and equipment on site.",
+      "image": null
+    },
+    {
+      "id": "tokyo-distribution-center-robovan-service-trial",
+      "title": "A Tokyo logistics hub plans to test self-driving vans between warehouses",
+      "summary": "Tokyo Ryutsu Center in Tokyo’s Ota ward and six partners signed an agreement to trial transport within the complex. They will test whether tenants can use self-driving vans as a service that bundles dispatch, maintenance and insurance.",
+      "details": "At a logistics complex in Tokyo’s Ota ward, seven companies including Tokyo Ryutsu Center and Macnica agreed to test cargo trips between warehouses using self-driving vans. The partners will run the trials within the complex. They plan to measure what tenants need, what the trips cost to operate and whether there is enough demand to support a service.",
+      "technical_novelty": "The partners plan separate trials with vehicles from Zelostech and Neolix. Both trials will take place at the same complex, where the service can be tested with multiple tenant scenarios.",
+      "engineering_impact": "Tenants could use the vehicles without buying them and taking on maintenance.",
+      "limitations": "The trials cover the logistics site. The agreement sets out plans, with costs and operating results still to be measured.",
+      "evidence_status": "Macnica published the partners’ announcement describing the trial plan and division of roles.",
+      "published_at": "2026-11-30",
+      "organization": "Tokyo Ryutsu Center and six partners",
+      "source_ids": [
+        "macnica-trc-robovan"
+      ],
+      "time_window": "24h",
+      "body": "At a logistics complex in Tokyo’s Ota ward, seven companies including Tokyo Ryutsu Center and Macnica agreed to test cargo trips between warehouses using self-driving vans. The partners will run the trials within the complex. They plan to measure what tenants need, what the trips cost to operate and whether there is enough demand to support a service.\n\nThe trial covers trips between warehouses belonging to one tenant, trips between different tenants and shared transport. The team plans separate trials for vans from Zelostech and Neolix. It will provide safety personnel, remote monitoring and insurance arrangements. Macnica will build the overall operating system and manage dispatch. The logistics center will provide the site and charging facilities.\n\nThe proposed bundle gives tenants access to a vehicle, dispatch, maintenance and insurance. Its economics depend on how different tenants use the site and what it takes to serve each type of trip. The partners aim to conduct trials in stages within Japan’s fiscal 2026, which ends in March 2027.\n\nThe site boundary and arrangements for human supervision are part of the test conditions. Comparing the two trials would require details on routes, trip times and how supervisors intervene. The announcement establishes separate trials and supplies no common performance measures yet. Each manufacturer will provide its own fleet management system and technical support.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Measurements narrow down why a grasp failed",
-    "summary": "Skeptic separates sensor readings from the program’s explanation and verifies a skill before it is reused.",
-    "implications": "On 60 audited tasks, erroneous impossibility judgments fell from 19.5 to 8.5 per campaign on average."
+    "title": "Object pose becomes a control input",
+    "summary": "The Munich team’s Metric-VLA feeds the controller the object’s current position and orientation and how far it remains from its target. It updates both after a batch of movements.",
+    "implications": "To compare performance, keep simulation and hardware results separate and check how the researchers scored the object’s final position."
   },
   "sources": [
     {
-      "id": "skeptic-arxiv",
-      "url": "https://arxiv.org/abs/2611.33560",
+      "id": "metric-vla-arxiv",
+      "url": "https://arxiv.org/abs/2611.37830",
       "domain": "arxiv.org",
-      "organization": "Wenfang Sun and coauthors",
-      "published_at": "2026-11-25",
-      "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery"
+      "organization": "Weihang Li and coauthors",
+      "published_at": "2026-11-27",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action"
     },
     {
-      "id": "rle-team-method",
-      "url": "https://robots-last-exam.com/blog/from-robot-skills-to-real-work/",
-      "domain": "robots-last-exam.com",
-      "organization": "Robots’ Last Exam team",
-      "published_at": "2026-11-28",
-      "title": "From robot skills to real work"
+      "id": "vstone-airzero-sales",
+      "url": "https://www.vstone.co.jp/news/pdf/press261130.pdf",
+      "domain": "www.vstone.co.jp",
+      "organization": "Vstone",
+      "published_at": "2026-11-30",
+      "title": "フィジカルAIに対応した台車移動型双腕ロボット AirZero（エアゼロ）の販売を開始しました"
     },
     {
-      "id": "rle-synced-launch",
-      "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkaftxr2847621.shtml",
-      "domain": "finance.sina.com.cn",
-      "organization": "Synced",
-      "published_at": "2026-11-28",
-      "title": "Robots’ Last Exam launch coverage"
+      "id": "suzuki-mitra-launch",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1130/",
+      "domain": "www.suzuki.co.jp",
+      "organization": "Suzuki Motor Corporation",
+      "published_at": "2026-11-30",
+      "title": "スズキ、多目的電動台車「MITRA」事業を開始"
     },
     {
-      "id": "nsk-actuator-release",
-      "url": "https://www.nsk.com/jp-ja/company/news/2026/actuator-robot-202611/",
-      "domain": "www.nsk.com",
-      "organization": "NSK",
-      "published_at": "2026-11-26",
-      "title": "ロボット向けアクチュエータを開発"
+      "id": "china-announcement-63",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+      "domain": "www.mofcom.gov.cn",
+      "organization": "China Ministry of Commerce and General Administration of Customs",
+      "published_at": "2026-11-30",
+      "title": "商务部 海关总署公告2026年第63号"
     },
     {
-      "id": "walker-s3-thepaper",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34587961",
-      "domain": "www.thepaper.cn",
-      "organization": "The Paper",
-      "published_at": "2026-11-29",
-      "title": "优必选发布新一代人形机器人：可自主拆解和分配任务，支持作业技能自进化"
+      "id": "reuters-robot-export-controls",
+      "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-11-30",
+      "title": "China imposes export controls on certain robots and related technology"
     },
     {
-      "id": "walker-s3-sina",
-      "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml",
-      "domain": "finance.sina.com.cn",
-      "organization": "Sina Technology",
-      "published_at": "2026-11-29",
-      "title": "优必选发布全新一代人形机器人 Walker S3"
-    },
-    {
-      "id": "tokuiten-inochio-press",
-      "url": "https://prtimes.jp/main/html/rd/p/000000018.000087526.html",
-      "domain": "prtimes.jp",
-      "organization": "Tokuiten",
-      "published_at": "2026-11-25",
-      "title": "トクイテンとイノチオ、ミニトマト収穫ロボットの実証実験を開始"
+      "id": "macnica-trc-robovan",
+      "url": "https://www.macnica.co.jp/public-relations/news/2026/150850/",
+      "domain": "www.macnica.co.jp",
+      "organization": "Macnica",
+      "published_at": "2026-11-30",
+      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動"
     }
   ]
 }

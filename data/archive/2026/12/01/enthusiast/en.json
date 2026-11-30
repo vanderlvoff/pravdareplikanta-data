@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-01",
+  "issue_id": "daily-2026-12-01",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-11-30T21:12:21Z",
+  "title": "Getting two robot hands to the right shelf",
+  "lead": "A robot now on sale in Osaka can lift both arms and shift sideways on wheels. The design makes it easier to see how several kinds of movement help a robot approach one object.",
+  "news": [
+    {
+      "id": "vstone-airzero-order-opening",
+      "title": "Vstone opens orders for a two-armed robot on wheels",
+      "summary": "Japan’s Vstone is taking orders for AirZero, a two-armed indoor robot. A lift changes how high its hands can reach, and the wheeled version can move sideways without turning its body.",
+      "details": "Osaka-based Vstone has opened orders for AirZero, a two-armed robot for indoor work. Its arms sit above a lift, which lets them reach objects near the floor and at the top of a cupboard. On the mobile version, each of the four wheels steers independently. That allows the robot to shift sideways while its body keeps facing the same direction.",
+      "technical_novelty": "A lift extends the arms’ vertical reach while independently steered wheels position the body on the floor.",
+      "engineering_impact": "Buyers can select a wheeled or fixed configuration and change the tooling at the ends of the arms.",
+      "limitations": "AirZero is built to order for indoor use. The published prices and dimensions apply to example configurations.",
+      "evidence_status": "Vstone confirmed the order opening and published sample configurations. The release provides no customer operating data.",
+      "published_at": "2026-11-30",
+      "organization": "Vstone",
+      "source_ids": [
+        "vstone-airzero-sales"
+      ],
+      "time_window": "24h",
+      "body": "Osaka-based Vstone has opened orders for AirZero, a two-armed robot for indoor work. Its arms sit above a lift, which lets them reach objects near the floor and at the top of a cupboard. On the mobile version, each of the four wheels steers independently. That allows the robot to shift sideways while its body keeps facing the same direction.\n\nVstone first announced the machine in July. It says it subsequently ran internal tests and demonstrated the robot at exhibitions. For the launch, it based the standard gripper on YUBI, an open hardware design with publicly documented construction. The gripper can be exchanged for another tool. The company also offers a fixed mount for installations where the robot works in one place.\n\nA three-dimensional model of the robot’s parts comes with the machine. Vstone illustrates its use in NVIDIA Isaac Sim, software for testing robot movement in a virtual scene before trying it on hardware. A mobile example with the lift, computers and a suite of sensors is priced at 7.15 million yen including tax. The fixed example with a computing unit and cameras is listed at 3.85 million yen including tax.\n\nEach part of the design solves a different positioning problem. The wheels take the robot to the right side of a cupboard, the lift lines up its arms with the shelf, and the gripper takes hold. Vstone’s fixed example replaces the wheeled base with a mount for a workstation.",
+      "image": null
+    },
+    {
+      "id": "metric-vla-object-pose-feedback",
+      "title": "How a robot notices it has moved a bottle only partway",
+      "summary": "Researchers at the Technical University of Munich and their collaborators published a way for a robot arm to check where an object is between movements. A real arm using the method succeeded in 88 of 121 tasks that asked it to move or turn objects.",
+      "details": "Moving a bottle to the right is one instruction. Moving it exactly ten centimeters is another. A team from the Technical University of Munich and collaborating institutions tested a program called Metric-VLA that checks how far a robot arm has moved an object and adjusts the next move. In its arXiv preprint, the team judged the results by where the object ended up and which way it faced.",
+      "technical_novelty": "The controller receives both the object’s current position and orientation and its remaining offset from the target. The system refreshes those inputs after each batch of commands.",
+      "engineering_impact": "The feedback lets the controller adjust its next move to the object’s measured displacement.",
+      "limitations": "The authors ran the physical evaluation on one arm model, the Franka Research 3, and reported simulation results separately. The figures describe their test suites.",
+      "evidence_status": "The arXiv preprint reports the authors’ method, comparison conditions and results.",
+      "published_at": "2026-11-27",
+      "organization": "Technical University of Munich and collaborators",
+      "source_ids": [
+        "metric-vla-arxiv"
+      ],
+      "time_window": "7d",
+      "body": "Moving a bottle to the right is one instruction. Moving it exactly ten centimeters is another. A team from the Technical University of Munich and collaborating institutions tested a program called Metric-VLA that checks how far a robot arm has moved an object and adjusts the next move. In its arXiv preprint, the team judged the results by where the object ended up and which way it faced.\n\nThe system first identifies the named object in the image and converts the instruction into a target position and orientation. It supplies the controller with two numerical descriptions, one for where the object is and another for what still has to change. Once the arm has executed a short batch of commands, the tracker updates the estimate using visual motion and the measured movement of the gripper. This tracker works without a prebuilt 3D model of the object.\n\nOn LIBERO-Pose, the simulated suite, the method reached 71.3 percent success against 17.4 percent for the strongest of seven learned baselines. On ROP, a separate suite run with a physical Franka Research 3 arm, it succeeded in 88 of 121 cases, or 72.7 percent. The comparison model π₀.₅ succeeded in 29 of 121, or 24.0 percent.\n\nPutting a cup beside something else can leave much of the table available. A specified distance gives the arm less room for error. On the physical arm, the researchers found a smaller gap between the methods for qualitative placement than for measured translations.",
+      "image": null
+    },
+    {
+      "id": "tokyo-distribution-center-robovan-service-trial",
+      "title": "A Tokyo logistics hub plans to test self-driving vans between warehouses",
+      "summary": "Tokyo Ryutsu Center in Tokyo’s Ota ward and six partners signed an agreement to trial transport within the complex. They will test whether tenants can use self-driving vans as a service that bundles dispatch, maintenance and insurance.",
+      "details": "At a logistics complex in Tokyo’s Ota ward, seven companies including Tokyo Ryutsu Center and Macnica agreed to test cargo trips between warehouses using self-driving vans. The partners will run the trials within the complex. They plan to measure what tenants need, what the trips cost to operate and whether there is enough demand to support a service.",
+      "technical_novelty": "The partners plan separate trials with vehicles from Zelostech and Neolix. Both trials will take place at the same complex, where the service can be tested with multiple tenant scenarios.",
+      "engineering_impact": "Tenants could use the vehicles without buying them and taking on maintenance.",
+      "limitations": "The trials cover the logistics site. The agreement sets out plans, with costs and operating results still to be measured.",
+      "evidence_status": "Macnica published the partners’ announcement describing the trial plan and division of roles.",
+      "published_at": "2026-11-30",
+      "organization": "Tokyo Ryutsu Center and six partners",
+      "source_ids": [
+        "macnica-trc-robovan"
+      ],
+      "time_window": "24h",
+      "body": "At a logistics complex in Tokyo’s Ota ward, seven companies including Tokyo Ryutsu Center and Macnica agreed to test cargo trips between warehouses using self-driving vans. The partners will run the trials within the complex. They plan to measure what tenants need, what the trips cost to operate and whether there is enough demand to support a service.\n\nThe trial covers trips between warehouses belonging to one tenant, trips between different tenants and shared transport. The team plans separate trials for vans from Zelostech and Neolix. It will provide safety personnel, remote monitoring and insurance arrangements. Macnica will build the overall operating system and manage dispatch. The logistics center will provide the site and charging facilities.\n\nThe proposed bundle gives tenants access to a vehicle, dispatch, maintenance and insurance. Its economics depend on how different tenants use the site and what it takes to serve each type of trip. The partners aim to conduct trials in stages within Japan’s fiscal 2026, which ends in March 2027.\n\nEven a trip between neighboring warehouses requires someone to schedule the job and check that the van is ready and charged. Using a short route gives the partners a place to study the process that surrounds each move, including who follows the trip remotely.",
+      "image": null
+    },
+    {
+      "id": "suzuki-mitra-commercial-launch",
+      "title": "Suzuki sets a shipping date for its electric robot base",
+      "summary": "Suzuki announced in Japan that it plans to ship its MITRA electric cart starting in February 2027. Partners can build different machines around the same wheeled base by adding navigation, sensors and job-specific equipment.",
+      "details": "Suzuki announced on November 30 that it plans to begin shipping an electric cart for work robots in February 2027. The cart, called MITRA, supplies the wheeled base. Partners can fit it with equipment for jobs such as moving goods, working on farms or inspecting facilities. Suzuki drew on more than fifty years of experience developing powered wheelchairs.",
+      "technical_novelty": "Suzuki adapted chassis and suspension know-how from powered wheelchairs for a common cart that partners can outfit.",
+      "engineering_impact": "A common chassis gives developers a starting point for different vehicles while leaving the job-specific equipment open.",
+      "limitations": "Suzuki quotes a climbing ability of around 10 degrees for the cart. Suitability of a completed machine depends on its equipment and site.",
+      "evidence_status": "Suzuki’s launch announcement gives the shipping plan, design claims and business targets.",
+      "published_at": "2026-11-30",
+      "organization": "Suzuki Motor Corporation",
+      "source_ids": [
+        "suzuki-mitra-launch"
+      ],
+      "time_window": "24h",
+      "body": "Suzuki announced on November 30 that it plans to begin shipping an electric cart for work robots in February 2027. The cart, called MITRA, supplies the wheeled base. Partners can fit it with equipment for jobs such as moving goods, working on farms or inspecting facilities. Suzuki drew on more than fifty years of experience developing powered wheelchairs.\n\nThe wheelchair work informed the chassis, suspension and setup of the vehicle. Suzuki designed the cart to cross places where a mobile robot might stall, such as a warehouse threshold or a cable crossing. It says the cart can climb slopes of about 10 degrees and travel over gravel and grass. Suzuki aimed for a size that could fit through spaces already used by wheelchair users.\n\nA partner can supply the sensors, communications, software that steers the vehicle and equipment that sits on top. An inspection robot and a warehouse carrier can require different upper modules and different ways of navigating their surroundings. The shared chassis gives each developer a known starting point while leaving the parts that touch the job to the integrator.\n\nA company making several kinds of robots can run into the same problem of getting them across the floor. Suzuki has set up a site in India where it can work with local startups and parts makers. It plans to use those relationships to explore how the same cart could be equipped for different jobs in India.",
+      "image": null
+    },
+    {
+      "id": "china-robot-export-controls-announcement-63",
+      "title": "China sets licensing rules for exports of some robots and components",
+      "summary": "China’s commerce ministry and customs authority announced export controls covering certain legged robots, joint assemblies and specialized software. The rules take effect on December 29 and require export licenses for items on the list.",
+      "details": "China’s Ministry of Commerce and General Administration of Customs issued a notice on November 30 controlling exports of certain robots that walk or use a combination of legs and wheels. The measures take effect on December 29. Exporters must apply to the Chinese authorities for permission to ship covered items. The notice also sets out categories for some components, software and technical knowledge.",
+      "technical_novelty": "The notice treats complete robots, joint assemblies, software and technology as separate categories.",
+      "engineering_impact": "Suppliers planning exports and maintenance need to establish which items are covered in each shipment.",
+      "limitations": "Applicability to any given shipment depends on the notice’s categories and technical criteria. Application processing times have yet to be established in practice.",
+      "evidence_status": "The two Chinese agencies published the notice. Reuters independently confirmed the scope and effective date.",
+      "published_at": "2026-11-30",
+      "organization": "China Ministry of Commerce and General Administration of Customs",
+      "source_ids": [
+        "china-announcement-63",
+        "reuters-robot-export-controls"
+      ],
+      "time_window": "24h",
+      "body": "China’s Ministry of Commerce and General Administration of Customs issued a notice on November 30 controlling exports of certain robots that walk or use a combination of legs and wheels. The measures take effect on December 29. Exporters must apply to the Chinese authorities for permission to ship covered items. The notice also sets out categories for some components, software and technical knowledge.\n\nThe notice groups finished machines according to characteristics that include weight under a rated load and the ability to operate in specified conditions. Some joint assemblies have separate criteria. A joint assembly puts a motor and other drive components together to move an articulation such as a robot’s knee. The software section covers some tools built specifically for legged machines, including systems that simulate robot operation and tools for gathering data and training control models.\n\nExporters are responsible for accurately describing what they ship. For items close to the specified criteria, the notice calls for corresponding information on the customs declaration. Customs can hold shipments while it investigates declarations whose accuracy is in question. Reuters confirmed the effective date and licensing requirement. The agencies have published the procedure, while the time it takes to process the first applications remains to be seen.\n\nA replacement for a worn mechanical joint may travel on its own, long after the robot has been delivered. The rules describe complete machines and certain parts separately, so what sits inside the shipping box matters alongside the kind of robot it serves.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Wheels, lift and hands each have a job",
+    "summary": "On Vstone’s AirZero robot, the wheels position the body, the lift sets the height of the arms and the gripper holds the object.",
+    "implications": "Vstone also sells a fixed version for work in one place. The choice depends on whether the arms have to travel between work areas."
+  },
+  "sources": [
+    {
+      "id": "vstone-airzero-sales",
+      "url": "https://www.vstone.co.jp/news/pdf/press261130.pdf",
+      "domain": "www.vstone.co.jp",
+      "organization": "Vstone",
+      "published_at": "2026-11-30",
+      "title": "フィジカルAIに対応した台車移動型双腕ロボット AirZero（エアゼロ）の販売を開始しました"
+    },
+    {
+      "id": "metric-vla-arxiv",
+      "url": "https://arxiv.org/abs/2611.37830",
+      "domain": "arxiv.org",
+      "organization": "Weihang Li and coauthors",
+      "published_at": "2026-11-27",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action"
+    },
+    {
+      "id": "macnica-trc-robovan",
+      "url": "https://www.macnica.co.jp/public-relations/news/2026/150850/",
+      "domain": "www.macnica.co.jp",
+      "organization": "Macnica",
+      "published_at": "2026-11-30",
+      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動"
+    },
+    {
+      "id": "suzuki-mitra-launch",
+      "url": "https://www.suzuki.co.jp/release/d/2026/1130/",
+      "domain": "www.suzuki.co.jp",
+      "organization": "Suzuki Motor Corporation",
+      "published_at": "2026-11-30",
+      "title": "スズキ、多目的電動台車「MITRA」事業を開始"
+    },
+    {
+      "id": "china-announcement-63",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+      "domain": "www.mofcom.gov.cn",
+      "organization": "China Ministry of Commerce and General Administration of Customs",
+      "published_at": "2026-11-30",
+      "title": "商务部 海关总署公告2026年第63号"
+    },
+    {
+      "id": "reuters-robot-export-controls",
+      "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-11-30",
+      "title": "China imposes export controls on certain robots and related technology"
+    }
+  ]
+}
