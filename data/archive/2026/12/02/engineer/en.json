@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-02",
+  "issue_id": "daily-2026-12-02",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-01T21:11:09Z",
+  "title": "Robot training data keeps the steps in view",
+  "lead": "Japan’s AIRoA project recorded both driving and object handling. Its release provides 5,025 hours of training examples and reports how controllers performed when tested on individual steps.",
+  "news": [
+    {
+      "id": "airoa-moma-mobile-manipulation-data",
+      "title": "Japanese researchers release 5,025 hours of robot training recordings",
+      "summary": "The AIRoA team published a preprint on collecting examples with mobile Toyota robots and released 5,025 hours of successful steps. In tests on physical robots, its trained controllers succeeded on 60 of 70 trials.",
+      "details": "Researchers in Japan’s AIRoA project published a preprint about collecting training examples for robots that have to drive somewhere and then handle objects. Operators remotely controlled 56 Toyota Human Support Robots across eight sites. The team collected more than 80,000 hours of remote operation data. For a job such as restocking a shelf, recordings need to show how the mobile base moves as well as what the arm does with an object.",
+      "technical_novelty": "The platform records the order and outcome of steps so researchers can select examples with their surrounding task context intact.",
+      "engineering_impact": "Teams can use the published data, converter and saved model parameters to compare ways of training mobile robots.",
+      "limitations": "Each of the 14 steps from five tasks was tested from its designated starting state. The 5,025 public hours are a subset of the material collected.",
+      "evidence_status": "The authors report their own data collection and physical tests in an arXiv preprint.",
+      "published_at": "2026-11-30",
+      "organization": "AIRoA and research collaborators",
+      "source_ids": [
+        "airoa-moma-paper"
+      ],
+      "time_window": "72h",
+      "body": "Researchers in Japan’s AIRoA project published a preprint about collecting training examples for robots that have to drive somewhere and then handle objects. Operators remotely controlled 56 Toyota Human Support Robots across eight sites. The team collected more than 80,000 hours of remote operation data. For a job such as restocking a shelf, recordings need to show how the mobile base moves as well as what the arm does with an object.\n\nThe team recorded the sequence of steps and the outcome of each one. This lets researchers select useful examples while preserving where each action fitted in the task. The released AIRoA MoMa 5k dataset contains 5,025 hours of successful steps. A converter called rebake turns recordings from ROS, a system for exchanging data between robot components, into LeRobot episodes that can be used by training tools.\n\nThe team extended the training of π₀.₅, a vision-language-action model that turns observations and language instructions into robot commands, using 15,952 hours of internal data. It released the saved model parameters and training code. After further training for particular actions, the controllers succeeded in 60 of 70 physical trials, or 85.7 percent.\n\nThe evaluation covered 14 steps drawn from five tasks, with each step starting from a designated state. Measuring the handoff between consecutive steps would require a separate protocol in which the next controller inherits the real state left by the previous action.",
+      "image": null
+    },
+    {
+      "id": "alps-alpine-yaskawa-five-function-touch",
+      "title": "One sensor in a robot’s fingertip reads approach, contact and load",
+      "summary": "Alps Alpine and Yaskawa Electric announced a jointly developed fingertip sensor that detects proximity, contact, pressure, sideways force and features used to identify an object. The companies plan to show a robot hand using it at RoboNext in Osaka from December 2 to 4.",
+      "details": "Japanese companies Alps Alpine and Yaskawa Electric announced joint development of a sensor for robot fingertips. Their aim is to give a hand enough information to adjust its grip on objects of different shapes and stiffness. They plan to mount the sensor at the fingertips and demonstrate the hand at RoboNext in Osaka, running December 2 through 4. The planned demonstration includes taking hold of an object and using the readings to judge its condition.",
+      "technical_novelty": "The sensor begins measuring before contact and continues during the grip, using one compact unit.",
+      "engineering_impact": "A sideways-force signal can help the robot adjust its grip when an object is at risk of slipping.",
+      "limitations": "The Osaka demonstration is planned. The companies have yet to provide numerical figures for response time or durability.",
+      "evidence_status": "Alps Alpine announced the development and demonstration plan on December 1.",
+      "published_at": "2026-12-01",
+      "organization": "Alps Alpine and Yaskawa Electric",
+      "source_ids": [
+        "alps-yaskawa-touch-release"
+      ],
+      "time_window": "24h",
+      "body": "Japanese companies Alps Alpine and Yaskawa Electric announced joint development of a sensor for robot fingertips. Their aim is to give a hand enough information to adjust its grip on objects of different shapes and stiffness. They plan to mount the sensor at the fingertips and demonstrate the hand at RoboNext in Osaka, running December 2 through 4. The planned demonstration includes taking hold of an object and using the readings to judge its condition.\n\nThe sensor is capacitive. It uses changes in the sensing element’s electrical capacitance when an object approaches or acts on it. Alps Alpine combines proximity, contact, pressure, sideways force and object identification in one device. The approach reading gives the hand information before the fingers touch the object. After contact, pressure describes how hard the finger presses in, while sideways force refers to the load along the surface.\n\nWhen an object begins to slide between the fingers, the hand may need to adjust how hard it squeezes. Too much pressure can crush soft packaging. The sensor gives the controller distinct signals about pressing and sideways load so it can use both when deciding how strongly to grip. Alps Alpine plans to reduce the device’s size and thickness and improve its response and durability.\n\nPressure and sideways force describe different components of fingertip loading. Designing feedback around those readings requires information about how quickly they update and whether they remain stable across repeated grips. The release did not give those measurements.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-electric-cube-record-081",
+      "title": "Mitsubishi Electric’s robot solves a cube in 81 milliseconds",
+      "summary": "Mitsubishi Electric announced that a robot from its Nagoya team solved a puzzle cube in 0.081 seconds. Guinness World Records confirms the time and dates the attempt to November 26.",
+      "details": "On December 1, Mitsubishi Electric described how a robot built at its Nagoya Works solved a puzzle cube in 0.081 seconds. Guinness World Records recorded the attempt on November 26. The previous record for a robot solving the puzzle was 0.103 seconds, set by a Purdue University team in 2025. The difference is 22 milliseconds.",
+      "technical_novelty": "A synchronized camera and light capture rapid turns. The team matched measurements to controller data on a common timeline.",
+      "engineering_impact": "Comparing what moves with when commands were sent can reveal where a motion sequence loses time.",
+      "limitations": "The figure is the time for a record attempt in the puzzle-cube category. It does not measure throughput in other operations.",
+      "evidence_status": "Guinness World Records confirms the time. Mitsubishi Electric describes how it tuned the machine.",
+      "published_at": "2026-12-01",
+      "organization": "Mitsubishi Electric",
+      "source_ids": [
+        "mitsubishi-cube-record",
+        "guinness-cube-record"
+      ],
+      "time_window": "24h",
+      "body": "On December 1, Mitsubishi Electric described how a robot built at its Nagoya Works solved a puzzle cube in 0.081 seconds. Guinness World Records recorded the attempt on November 26. The previous record for a robot solving the puzzle was 0.103 seconds, set by a Purdue University team in 2025. The difference is 22 milliseconds.\n\nA fast-moving face can blur on camera, making it difficult to measure how far it turned. Engineers precisely synchronized a high-speed camera with bright lighting to record clear images. Image processing then measured changes in angle and position. An industrial network called CC-Link IE TSN provided a common time reference for the camera readings and controller data, allowing the team to compare the planned motion with what the cube did.\n\nThe faces were turned by servo motors, whose position and speed can be controlled. The MELSERVO-J5 motors combined low rotational inertia with high torque, or turning force, to accelerate and slow down quickly. The engineers used measurements of the cube itself alongside the commands and motor data to tune the movements. That arrangement distinguishes the moment a controller issues a command from when the face actually reaches its intended position.\n\nThe number represents a single certified solve. On a production line, the same measurement approach could track whether commands and actual part motion stay aligned over repeated cycles, including runs in which parts vary within their allowed dimensions.",
+      "image": null
+    },
+    {
+      "id": "shimizu-xnova-robo-buddy-crew",
+      "title": "A four-legged robot puts construction patrol findings on a floor plan",
+      "summary": "Shimizu and XNOVA developed a four-legged robot to patrol construction sites in Japan. It plots a route to a requested destination and can show where it found people and equipment on a floor plan.",
+      "details": "Japanese contractor Shimizu and robotics startup XNOVA developed Robo Buddy Crew, a four-legged robot for gathering information during construction patrols. A site supervisor gives it a destination, and the robot walks there while collecting images. Its software can mark the locations of materials, equipment and workers after a patrol. Shimizu announced the development on December 1 and expects to put the robot into initial use at one of its own sites by the end of 2026.",
+      "technical_novelty": "The robot matches measurements of its surroundings to a site map and produces a report linked to the floor plan.",
+      "engineering_impact": "Site engineers can review observations by the rooms and areas they are responsible for.",
+      "limitations": "Shimizu plans initial use on one of its own sites by the end of 2026. It did not report a patrol completion rate.",
+      "evidence_status": "Shimizu announced the system, planned first use and cost estimate. XNOVA confirmed its role in development.",
+      "published_at": "2026-12-01",
+      "organization": "Shimizu and XNOVA",
+      "source_ids": [
+        "shimizu-robo-buddy-crew",
+        "xnova-shimizu-agreement"
+      ],
+      "time_window": "24h",
+      "body": "Japanese contractor Shimizu and robotics startup XNOVA developed Robo Buddy Crew, a four-legged robot for gathering information during construction patrols. A site supervisor gives it a destination, and the robot walks there while collecting images. Its software can mark the locations of materials, equipment and workers after a patrol. Shimizu announced the development on December 1 and expects to put the robot into initial use at one of its own sites by the end of 2026.\n\nBefore work starts, a scan of the site’s three-dimensional shape goes into the application. The robot matches measurements of nearby surfaces to the site information. A lidar, which measures distances using laser light, provides those readings. If an obstacle blocks the original route and cannot be passed, the software looks for a detour to the requested destination. Patrol findings can be shared with colleagues working elsewhere.\n\nA camera captures a 360-degree view. After a patrol, the software can indicate where it saw workers and equipment and draw up a count. For progress checks it marks the apparent stage of installation or finishing work by room or section. Shimizu quotes up to four hours per charge and an indicative cost of about 300,000 yen per robot per month.\n\nOn a changing site, the location of passages and equipment affects navigation and the placement of observations on the plan. Shimizu described how it gets and uses the initial map. Its release did not quantify report accuracy or how often the map needs refreshing as construction proceeds.",
+      "image": null
+    },
+    {
+      "id": "realworld-five-finger-japan-sorting-demo",
+      "title": "A five-fingered robot picks parcels from a moving belt in Tokyo",
+      "summary": "Realworld showed a humanoid robot taking parcels off a conveyor at the France-Japan Business Summit in Tokyo. TV Asahi reported the company’s estimate of roughly two seconds per parcel.",
+      "details": "At the France-Japan Business Summit in Tokyo’s Nikkei Hall on December 1, Realworld showed a humanoid robot picking parcels from a moving conveyor. The robot took the items one at a time and moved them to a designated spot. It used a five-fingered hand and a control model called RLDX-1, which Realworld is developing for tasks that require coordinated movements of individual fingers.",
+      "technical_novelty": "The demonstration used RLDX-1, Realworld’s robot control model designed for five-fingered hands.",
+      "engineering_impact": "The demonstration shows how a robot can take a parcel off a moving belt. Deployment depends on how it handles a particular warehouse’s parcel stream.",
+      "limitations": "Two seconds is a company estimate for the operation shown. The sources give neither a test duration nor an error rate.",
+      "evidence_status": "Realworld described the demonstration. TV Asahi reported the demonstration, the speed claim and plans for trials.",
+      "published_at": "2026-12-01",
+      "organization": "Realworld",
+      "source_ids": [
+        "realworld-tokyo-demo",
+        "tv-asahi-realworld-demo"
+      ],
+      "time_window": "24h",
+      "body": "At the France-Japan Business Summit in Tokyo’s Nikkei Hall on December 1, Realworld showed a humanoid robot picking parcels from a moving conveyor. The robot took the items one at a time and moved them to a designated spot. It used a five-fingered hand and a control model called RLDX-1, which Realworld is developing for tasks that require coordinated movements of individual fingers.\n\nTV Asahi reported that sensors identified parcel colors and shapes. Realworld says it trains the model to use visual signals, touch and movement control together. They give the robot different information. Shape can guide the placement of a hand before a grasp, while contact information becomes available once the fingers touch the parcel. The company described its approach to training, although the release did not specify which signals were used at each step of the Tokyo demonstration.\n\nTV Asahi reported the company’s estimate that the robot can handle a parcel in about two seconds. Realworld plans to test the approach at logistics centers in Japan and is aiming for use at work sites around 2030. The demonstration belt represented a selected warehouse operation. The public accounts did not give the parcel mix or grasp success rate in a sustained test.\n\nTo reproduce the timing figure, a team would need to know exactly when the two-second interval starts and ends. Processing time per item and the proportion of successfully handled items are separate metrics.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Record what each action did and where it fit",
+    "summary": "AIRoA’s mobile robot dataset preserves the order and outcome of each step. Researchers can select a training example and still see its place in the larger task.",
+    "implications": "Testing individual steps shows how a robot performs from prepared starting states. Testing an entire job also requires observing the transitions."
+  },
+  "sources": [
+    {
+      "id": "airoa-moma-paper",
+      "url": "https://arxiv.org/abs/2611.40310",
+      "domain": "arxiv.org",
+      "organization": "Ryosuke Takanami and coauthors",
+      "published_at": "2026-11-30",
+      "title": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training"
+    },
+    {
+      "id": "alps-yaskawa-touch-release",
+      "url": "https://www.alpsalpine.com/cms.media/yasukawa_en_20261201_329cd01342.pdf",
+      "domain": "www.alpsalpine.com",
+      "organization": "Alps Alpine",
+      "published_at": "2026-12-01",
+      "title": "Alps Alpine and Yaskawa Electric Advance Joint Development of Tactile Sensor for Robot Hands to Enable Delicate Gripping"
+    },
+    {
+      "id": "mitsubishi-cube-record",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1201_fa/",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric",
+      "published_at": "2026-12-01",
+      "title": "三菱電機の「パズルキューブを最速で解くロボット」ギネス世界記録を更新"
+    },
+    {
+      "id": "guinness-cube-record",
+      "url": "https://www.guinnessworldrecords.com/world-records/fastest-robot-to-solve-a-rubiks-cube?sf6111476=1",
+      "domain": "www.guinnessworldrecords.com",
+      "organization": "Guinness World Records",
+      "published_at": "2026-11-26",
+      "title": "Fastest robot to solve a puzzle cube"
+    },
+    {
+      "id": "shimizu-robo-buddy-crew",
+      "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html",
+      "domain": "www.shimz.co.jp",
+      "organization": "Shimizu",
+      "published_at": "2026-12-01",
+      "title": "建設現場に4足歩行の自律型巡回ロボットが登場"
+    },
+    {
+      "id": "xnova-shimizu-agreement",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000086773.html",
+      "domain": "prtimes.jp",
+      "organization": "XNOVA",
+      "published_at": "2026-12-01",
+      "title": "XNOVA、清水建設と業務連携の基本合意を締結し、現場巡回ロボット「Robo Buddy Crew」の開発を支援"
+    },
+    {
+      "id": "realworld-tokyo-demo",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000183256.html",
+      "domain": "prtimes.jp",
+      "organization": "Realworld",
+      "published_at": "2026-12-01",
+      "title": "リアルワールド（RLWRLD）、「フランス・日本ビジネスサミット2026」に出展"
+    },
+    {
+      "id": "tv-asahi-realworld-demo",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000551891.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi",
+      "published_at": "2026-12-01",
+      "title": "人間の指のように…仕分けロボットを公開"
+    }
+  ]
+}

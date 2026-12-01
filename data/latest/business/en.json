@@ -2,168 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-01",
-  "issue_id": "daily-2026-12-01",
+  "issue_date": "2026-12-02",
+  "issue_id": "daily-2026-12-02",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-11-30T21:12:21Z",
-  "title": "Robot shipments and spares face separate export checks",
-  "lead": "China set export licensing rules for certain robots and components. In Japan, Suzuki and a Tokyo logistics trial illustrate different ways of dividing responsibility between vendors and operators.",
+  "generated_at": "2026-12-01T21:11:09Z",
+  "title": "Shimizu prices a robot for construction patrols",
+  "lead": "Shimizu is preparing to put a robot that maps construction patrol findings to work on a site. Realworld showed parcel handling in Tokyo and plans trials in warehouses.",
   "news": [
     {
-      "id": "china-robot-export-controls-announcement-63",
-      "title": "China’s export controls will reach some robot spares as well as finished machines",
-      "summary": "China’s commerce and customs authorities released separate categories for certain legged robots, joint assemblies and software. Exporters shipping covered items will need a license from December 29.",
-      "details": "A buyer can sign one contract for a robot and later take delivery of replacement drives under a maintenance agreement. China’s commerce ministry and customs authority published rules on November 30 that put certain complete robots and particular joint assemblies in separate categories. From December 29 a Chinese exporter will need permission to send a shipment if its contents are covered.",
-      "technical_novelty": "The notice treats complete robots, joint assemblies, software and technology as separate categories.",
-      "engineering_impact": "Suppliers planning exports and maintenance need to establish which items are covered in each shipment.",
-      "limitations": "Applicability to any given shipment depends on the notice’s categories and technical criteria. Application processing times have yet to be established in practice.",
-      "evidence_status": "The two Chinese agencies published the notice. Reuters independently confirmed the scope and effective date.",
-      "published_at": "2026-11-30",
-      "organization": "China Ministry of Commerce and General Administration of Customs",
+      "id": "nvidia-huang-december-house-interview",
+      "title": "NVIDIA CEO answers House panels’ questions on chip exports",
+      "summary": "NVIDIA CEO Jensen Huang gave a closed-door interview to two US House committees on December 1. In a published opening statement, he set out the company’s position on the risk that restricted chips could reach unauthorized recipients.",
+      "details": "NVIDIA chief executive Jensen Huang answered questions from two US House committees in a closed-door interview on December 1. Reuters and The Washington Post reported on the session with members of the Foreign Affairs Committee and the Select Committee on China. Lawmakers are examining how NVIDIA oversees advanced processor shipments and what the company knew about the risk that intermediaries could redirect them.",
+      "technical_novelty": "The interview adds Huang’s account of what the company knew about its customers to the measures NVIDIA announced the previous day.",
+      "engineering_impact": "Companies renting computing capacity through intermediaries need to understand what checks can establish where the chips are installed and who can use them.",
+      "limitations": "The meeting took place behind closed doors. The published prepared statement records Huang’s position.",
+      "evidence_status": "Reuters and The Washington Post confirmed the interview. Reuters published the prepared statement.",
+      "published_at": "2026-12-01",
+      "organization": "NVIDIA and US House panels",
       "source_ids": [
-        "china-announcement-63",
-        "reuters-robot-export-controls"
+        "huang-prepared-statement",
+        "reuters-nvidia-house-interview",
+        "wp-nvidia-house-panels"
       ],
       "time_window": "24h",
-      "body": "A buyer can sign one contract for a robot and later take delivery of replacement drives under a maintenance agreement. China’s commerce ministry and customs authority published rules on November 30 that put certain complete robots and particular joint assemblies in separate categories. From December 29 a Chinese exporter will need permission to send a shipment if its contents are covered.\n\nThe notice groups finished machines according to characteristics that include weight under a rated load and the ability to operate in specified conditions. Some joint assemblies have separate criteria. A joint assembly puts a motor and other drive components together to move an articulation such as a robot’s knee. The software section covers some tools built specifically for legged machines, including systems that simulate robot operation and tools for gathering data and training control models.\n\nExporters are responsible for accurately describing what they ship. For items close to the specified criteria, the notice calls for corresponding information on the customs declaration. Customs can hold shipments while it investigates declarations whose accuracy is in question. Reuters confirmed the effective date and licensing requirement. The agencies have published the procedure, while the time it takes to process the first applications remains to be seen.\n\nAn agreement can cover a robot sale and later deliveries of spare drives. The notice places those items in separate categories. Buyers can clarify who will seek authorization and establish what the maintenance agreement includes before relying on a replacement schedule.",
+      "body": "NVIDIA chief executive Jensen Huang answered questions from two US House committees in a closed-door interview on December 1. Reuters and The Washington Post reported on the session with members of the Foreign Affairs Committee and the Select Committee on China. Lawmakers are examining how NVIDIA oversees advanced processor shipments and what the company knew about the risk that intermediaries could redirect them.\n\nIn prepared remarks published by Reuters, Huang said NVIDIA had not sold restricted chips to customers it believed were likely to divert them to China. He also said he did not believe he had provided confidential information. These are the chief executive’s statements. Reuters had previously reported questions about how NVIDIA processors reached a data center in China. Establishing how a particular shipment was handled requires evidence about that transaction.\n\nThe processors at issue accelerate the computations needed to train and run AI models. A robotics company developing control software can rent access to those processors from a cloud provider without owning the equipment. Its service can depend on where the hardware sits and how the provider verifies access. NVIDIA announced an expansion of its export oversight the previous day.\n\nThe substantive update is the interview and Huang’s published account. The material examined for this issue contains no transcript of the committee members’ questioning. It gives buyers no announced change to their cloud contracts or access dates.",
       "image": null
     },
     {
-      "id": "nvidia-nov30-export-compliance-leadership",
-      "title": "NVIDIA changes who oversees chip export compliance",
-      "summary": "US chipmaker NVIDIA said its new compliance chief will report to CEO Jensen Huang and the board. It also plans to require specialized cloud providers outside the United States to use a tool that verifies the location of chips for audits.",
-      "details": "NVIDIA said on November 30 that it is expanding oversight of where its chips are shipped and how they are used. It created a senior role responsible for trade rules and export controls across the company. The chipmaker says it is considering outside candidates and that the person it selects will report to both CEO Jensen Huang and the board of directors.",
-      "technical_novelty": "NVIDIA created a company-wide role covering trade compliance and export controls.",
-      "engineering_impact": "Cloud providers covered by the announced requirements will need to incorporate equipment verification into their dealings with NVIDIA.",
-      "limitations": "NVIDIA is evaluating outside candidates. The effectiveness of oversight and the results of future audits are still unknown.",
-      "evidence_status": "NVIDIA confirmed the role and reporting lines. Reuters reported the change from an earlier plan and examined questions about independent oversight.",
-      "published_at": "2026-11-30",
-      "organization": "NVIDIA",
+      "id": "shimizu-xnova-robo-buddy-crew",
+      "title": "Shimizu puts a monthly figure on automated site patrols",
+      "summary": "Japanese contractor Shimizu and XNOVA developed a four-legged patrol robot. Shimizu plans an initial installation at one of its own sites and estimates a monthly cost of about 300,000 yen per machine.",
+      "details": "Japanese contractor Shimizu plans to begin using a four-legged construction patrol robot at one of its own sites by the end of 2026. It developed Robo Buddy Crew with robotics startup XNOVA and quotes an indicative cost of about 300,000 yen per robot per month. A supervisor gives the machine a destination and the patrol report can show where it saw people and equipment on a floor plan.",
+      "technical_novelty": "The robot matches measurements of its surroundings to a site map and produces a report linked to the floor plan.",
+      "engineering_impact": "Site engineers can review observations by the rooms and areas they are responsible for.",
+      "limitations": "Shimizu plans initial use on one of its own sites by the end of 2026. It did not report a patrol completion rate.",
+      "evidence_status": "Shimizu announced the system, planned first use and cost estimate. XNOVA confirmed its role in development.",
+      "published_at": "2026-12-01",
+      "organization": "Shimizu and XNOVA",
       "source_ids": [
-        "nvidia-export-compliance",
-        "reuters-nvidia-reporting-lines"
+        "shimizu-robo-buddy-crew",
+        "xnova-shimizu-agreement"
       ],
       "time_window": "24h",
-      "body": "NVIDIA said on November 30 that it is expanding oversight of where its chips are shipped and how they are used. It created a senior role responsible for trade rules and export controls across the company. The chipmaker says it is considering outside candidates and that the person it selects will report to both CEO Jensen Huang and the board of directors.\n\nReuters reported that this revises an earlier plan to route oversight through a board committee. NVIDIA also described two roles that report to Huang: its chief security officer and a vice president leading a national security team. Reuters placed the announcement in the run-up to US congressional hearings and raised a question that bears on independent oversight. Who has the power to appoint the compliance chief, determine their pay or remove them?\n\nNVIDIA says it will require Fleet Intelligence for specialized cloud providers outside the United States. The tool helps verify the identity and location of equipment for audits by the US Bureau of Industry and Security. These cloud providers rent access to computing power customers can use for work such as training robot control models. NVIDIA also says it will continue checking the location of equipment at customer sites after shipment.\n\nFor teams buying cloud capacity, the changes raise a concrete question for suppliers about how they will verify the location of equipment and customers’ eligibility for remote access. The announcement describes the measures. It gives neither an appointment date for the compliance chief nor results from future audits.",
+      "body": "Japanese contractor Shimizu plans to begin using a four-legged construction patrol robot at one of its own sites by the end of 2026. It developed Robo Buddy Crew with robotics startup XNOVA and quotes an indicative cost of about 300,000 yen per robot per month. A supervisor gives the machine a destination and the patrol report can show where it saw people and equipment on a floor plan.\n\nBefore work starts, a scan of the site’s three-dimensional shape goes into the application. The robot matches measurements of nearby surfaces to the site information. A lidar, which measures distances using laser light, provides those readings. If an obstacle blocks the original route and cannot be passed, the software looks for a detour to the requested destination. Patrol findings can be shared with colleagues working elsewhere.\n\nA camera captures a 360-degree view. After a patrol, the software can indicate where it saw workers and equipment and draw up a count. For progress checks it marks the apparent stage of installation or finishing work by room or section. Shimizu quotes up to four hours per charge and an indicative cost of about 300,000 yen per robot per month.\n\nXNOVA plans to offer a separately configurable product to outside customers from April 2027. A buying decision depends on the work required to prepare a map and check reports at each site. The monthly cost estimate comes without a measurement of staff time saved.",
       "image": null
     },
     {
-      "id": "suzuki-mitra-commercial-launch",
-      "title": "Suzuki’s cart launch puts partners in charge of the job-specific equipment",
-      "summary": "Suzuki said in Japan that shipments of its MITRA electric cart are due to start in February 2027. Partners will help add the equipment and install the resulting machines at customer sites.",
-      "details": "Suzuki plans to start shipping its MITRA electric cart in February 2027. In its Japanese launch announcement, the company described a division of work: it will supply the wheeled base, and partners can help outfit and install complete machines for warehouses, farms and facility inspections. The base draws on more than fifty years of Suzuki’s powered wheelchair development.",
-      "technical_novelty": "Suzuki adapted chassis and suspension know-how from powered wheelchairs for a common cart that partners can outfit.",
-      "engineering_impact": "A common chassis gives developers a starting point for different vehicles while leaving the job-specific equipment open.",
-      "limitations": "Suzuki quotes a climbing ability of around 10 degrees for the cart. Suitability of a completed machine depends on its equipment and site.",
-      "evidence_status": "Suzuki’s launch announcement gives the shipping plan, design claims and business targets.",
-      "published_at": "2026-11-30",
-      "organization": "Suzuki Motor Corporation",
+      "id": "realworld-five-finger-japan-sorting-demo",
+      "title": "Realworld takes aim at Japanese warehouse trials after a Tokyo demo",
+      "summary": "At the France-Japan Business Summit in Tokyo, Realworld showed a robot taking parcels off a moving belt. TV Asahi reported that the company plans trials at logistics centers in Japan.",
+      "details": "On December 1 at Tokyo’s Nikkei Hall, Realworld demonstrated one part of a warehouse sorting job it wants robots to handle. Its five-fingered machine lifted parcels from a display conveyor one at a time and set them in a designated spot. TV Asahi reported that the company plans follow-up trials at logistics centers in Japan.",
+      "technical_novelty": "The demonstration used RLDX-1, Realworld’s robot control model designed for five-fingered hands.",
+      "engineering_impact": "The demonstration shows how a robot can take a parcel off a moving belt. Deployment depends on how it handles a particular warehouse’s parcel stream.",
+      "limitations": "Two seconds is a company estimate for the operation shown. The sources give neither a test duration nor an error rate.",
+      "evidence_status": "Realworld described the demonstration. TV Asahi reported the demonstration, the speed claim and plans for trials.",
+      "published_at": "2026-12-01",
+      "organization": "Realworld",
       "source_ids": [
-        "suzuki-mitra-launch"
+        "realworld-tokyo-demo",
+        "tv-asahi-realworld-demo"
       ],
       "time_window": "24h",
-      "body": "Suzuki plans to start shipping its MITRA electric cart in February 2027. In its Japanese launch announcement, the company described a division of work: it will supply the wheeled base, and partners can help outfit and install complete machines for warehouses, farms and facility inspections. The base draws on more than fifty years of Suzuki’s powered wheelchair development.\n\nThe wheelchair work informed the chassis, suspension and setup of the vehicle. Suzuki designed the cart to cross places where a mobile robot might stall, such as a warehouse threshold or a cable crossing. It says the cart can climb slopes of about 10 degrees and travel over gravel and grass. Suzuki aimed for a size that could fit through spaces already used by wheelchair users.\n\nA partner can supply the sensors, communications, software that steers the vehicle and equipment that sits on top. An inspection robot and a warehouse carrier can require different upper modules and different ways of navigating their surroundings. The shared chassis gives each developer a known starting point while leaving the parts that touch the job to the integrator.\n\nSuzuki plans a staged rollout in fiscal 2027 and 2028 and expects to expand the business from fiscal 2029. It is targeting annual revenue of 5 billion yen in fiscal 2030. Its ability to address multiple markets depends on partners that can provide the equipment and install the finished systems.",
+      "body": "On December 1 at Tokyo’s Nikkei Hall, Realworld demonstrated one part of a warehouse sorting job it wants robots to handle. Its five-fingered machine lifted parcels from a display conveyor one at a time and set them in a designated spot. TV Asahi reported that the company plans follow-up trials at logistics centers in Japan.\n\nTV Asahi reported that sensors identified parcel colors and shapes. Realworld says it trains the model to use visual signals, touch and movement control together. They give the robot different information. Shape can guide the placement of a hand before a grasp, while contact information becomes available once the fingers touch the parcel. The company described its approach to training, although the release did not specify which signals were used at each step of the Tokyo demonstration.\n\nTV Asahi reported the company’s estimate that the robot can handle a parcel in about two seconds. Realworld plans to test the approach at logistics centers in Japan and is aiming for use at work sites around 2030. The demonstration belt represented a selected warehouse operation. The public accounts did not give the parcel mix or grasp success rate in a sustained test.\n\nA shift-level cost estimate also needs to allow for conveyor stops, missed parcels and recovery. Those are operating costs that a trial in a customer’s warehouse can help establish.",
       "image": null
     },
     {
-      "id": "tokyo-distribution-center-robovan-service-trial",
-      "title": "Tokyo warehouse tenants could share a self-driving van service",
-      "summary": "Seven partners in Tokyo agreed to trial cargo trips inside Tokyo Ryutsu Center. Tenants would get access to a van with dispatch, maintenance and insurance bundled into the service.",
-      "details": "Seven companies in Tokyo’s Ota ward agreed to test whether tenants at a logistics hub would pay for a shared transport service. Tokyo Ryutsu Center will host the trials and Macnica will help manage trips. The companies plan to assess demand for warehouse-to-warehouse journeys, the cost of operating self-driving vans and whether the service could turn a profit.",
-      "technical_novelty": "The partners plan separate trials with vehicles from Zelostech and Neolix. Both trials will take place at the same complex, where the service can be tested with multiple tenant scenarios.",
-      "engineering_impact": "Tenants could use the vehicles without buying them and taking on maintenance.",
-      "limitations": "The trials cover the logistics site. The agreement sets out plans, with costs and operating results still to be measured.",
-      "evidence_status": "Macnica published the partners’ announcement describing the trial plan and division of roles.",
-      "published_at": "2026-11-30",
-      "organization": "Tokyo Ryutsu Center and six partners",
+      "id": "alps-alpine-yaskawa-five-function-touch",
+      "title": "Alps Alpine and Yaskawa fit multiple measurements into a fingertip",
+      "summary": "Alps Alpine and Yaskawa Electric are developing one fingertip sensor with five functions. They plan to show the Japanese collaboration in a working hand at RoboNext in Osaka from December 2 to 4.",
+      "details": "There is only so much space at the tip of a robot finger. Japanese companies Alps Alpine and Yaskawa Electric are developing a single sensor that can gather several kinds of data on approach and during a grip. At RoboNext in Osaka from December 2 to 4 they plan to show a hand taking hold of an object and using those measurements to assess its condition.",
+      "technical_novelty": "The sensor begins measuring before contact and continues during the grip, using one compact unit.",
+      "engineering_impact": "A sideways-force signal can help the robot adjust its grip when an object is at risk of slipping.",
+      "limitations": "The Osaka demonstration is planned. The companies have yet to provide numerical figures for response time or durability.",
+      "evidence_status": "Alps Alpine announced the development and demonstration plan on December 1.",
+      "published_at": "2026-12-01",
+      "organization": "Alps Alpine and Yaskawa Electric",
       "source_ids": [
-        "macnica-trc-robovan"
+        "alps-yaskawa-touch-release"
       ],
       "time_window": "24h",
-      "body": "Seven companies in Tokyo’s Ota ward agreed to test whether tenants at a logistics hub would pay for a shared transport service. Tokyo Ryutsu Center will host the trials and Macnica will help manage trips. The companies plan to assess demand for warehouse-to-warehouse journeys, the cost of operating self-driving vans and whether the service could turn a profit.\n\nThe trial covers trips between warehouses belonging to one tenant, trips between different tenants and shared transport. The team plans separate trials for vans from Zelostech and Neolix. It will provide safety personnel, remote monitoring and insurance arrangements. Macnica will build the overall operating system and manage dispatch. The logistics center will provide the site and charging facilities.\n\nThe proposed bundle gives tenants access to a vehicle, dispatch, maintenance and insurance. Its economics depend on how different tenants use the site and what it takes to serve each type of trip. The partners aim to conduct trials in stages within Japan’s fiscal 2026, which ends in March 2027.\n\nThe site operator will recruit and coordinate tenants, while NX Logistics Research Institute will help assess the impact and commercial prospects. Demand for each type of trip and the cost of dispatch, maintenance and insurance will shape that assessment.",
+      "body": "There is only so much space at the tip of a robot finger. Japanese companies Alps Alpine and Yaskawa Electric are developing a single sensor that can gather several kinds of data on approach and during a grip. At RoboNext in Osaka from December 2 to 4 they plan to show a hand taking hold of an object and using those measurements to assess its condition.\n\nThe sensor is capacitive. It uses changes in the sensing element’s electrical capacitance when an object approaches or acts on it. Alps Alpine combines proximity, contact, pressure, sideways force and object identification in one device. The approach reading gives the hand information before the fingers touch the object. After contact, pressure describes how hard the finger presses in, while sideways force refers to the load along the surface.\n\nWhen an object begins to slide between the fingers, the hand may need to adjust how hard it squeezes. Too much pressure can crush soft packaging. The sensor gives the controller distinct signals about pressing and sideways load so it can use both when deciding how strongly to grip. Alps Alpine plans to reduce the device’s size and thickness and improve its response and durability.\n\nThe device puts several measurements in the space available at a fingertip. Integration costs also depend on connecting those readings to the controls that drive the hand. The release describes a demonstration and further testing, including work on durability.",
       "image": null
     },
     {
-      "id": "vstone-airzero-order-opening",
-      "title": "Vstone prices mobile and fixed setups for its indoor robot",
-      "summary": "Osaka manufacturer Vstone opened orders for AirZero and gave example prices for fixed and mobile builds. The mobile example includes a lift, and either configuration can use different arm tools.",
-      "details": "Osaka-based Vstone opened orders for its AirZero indoor robot on November 30. Buyers can specify a fixed installation for one workstation or a mobile build with a lift that sets the height of both arms. The latter uses four independently steered wheels to move sideways without changing the direction the body faces.",
-      "technical_novelty": "A lift extends the arms’ vertical reach while independently steered wheels position the body on the floor.",
-      "engineering_impact": "Buyers can select a wheeled or fixed configuration and change the tooling at the ends of the arms.",
-      "limitations": "AirZero is built to order for indoor use. The published prices and dimensions apply to example configurations.",
-      "evidence_status": "Vstone confirmed the order opening and published sample configurations. The release provides no customer operating data.",
+      "id": "airoa-moma-mobile-manipulation-data",
+      "title": "AIRoA releases part of its dataset for training mobile robots",
+      "summary": "Japan’s AIRoA team opened 5,025 hours of recorded successful steps with mobile Toyota robots. Its trained controllers succeeded on 60 of 70 tests of individual steps.",
+      "details": "Teams developing mobile robots for tasks such as shelf restocking can now start with shared demonstrations. In a preprint, Japan’s AIRoA team describes collecting more than 80,000 hours of remote operation recordings with 56 mobile Toyota robots across eight sites. The release gives other developers access to examples of successfully completed steps.",
+      "technical_novelty": "The platform records the order and outcome of steps so researchers can select examples with their surrounding task context intact.",
+      "engineering_impact": "Teams can use the published data, converter and saved model parameters to compare ways of training mobile robots.",
+      "limitations": "Each of the 14 steps from five tasks was tested from its designated starting state. The 5,025 public hours are a subset of the material collected.",
+      "evidence_status": "The authors report their own data collection and physical tests in an arXiv preprint.",
       "published_at": "2026-11-30",
-      "organization": "Vstone",
+      "organization": "AIRoA and research collaborators",
       "source_ids": [
-        "vstone-airzero-sales"
+        "airoa-moma-paper"
       ],
-      "time_window": "24h",
-      "body": "Osaka-based Vstone opened orders for its AirZero indoor robot on November 30. Buyers can specify a fixed installation for one workstation or a mobile build with a lift that sets the height of both arms. The latter uses four independently steered wheels to move sideways without changing the direction the body faces.\n\nVstone first announced the machine in July. It says it subsequently ran internal tests and demonstrated the robot at exhibitions. For the launch, it based the standard gripper on YUBI, an open hardware design with publicly documented construction. The gripper can be exchanged for another tool. The company also offers a fixed mount for installations where the robot works in one place.\n\nA three-dimensional model of the robot’s parts comes with the machine. Vstone illustrates its use in NVIDIA Isaac Sim, software for testing robot movement in a virtual scene before trying it on hardware. A mobile example with the lift, computers and a suite of sensors is priced at 7.15 million yen including tax. The fixed example with a computing unit and cameras is listed at 3.85 million yen including tax.\n\nThe price examples cover different equipment. The mobile package adds a computer for running the base and two laser range sensors. For an installation beside a single workbench, a buyer can start by specifying the tools and cameras the task requires. Vstone says the machines will be built to order.",
+      "time_window": "72h",
+      "body": "Teams developing mobile robots for tasks such as shelf restocking can now start with shared demonstrations. In a preprint, Japan’s AIRoA team describes collecting more than 80,000 hours of remote operation recordings with 56 mobile Toyota robots across eight sites. The release gives other developers access to examples of successfully completed steps.\n\nThe team recorded the sequence of steps and the outcome of each one. This lets researchers select useful examples while preserving where each action fitted in the task. The released AIRoA MoMa 5k dataset contains 5,025 hours of successful steps. A converter called rebake turns recordings from ROS, a system for exchanging data between robot components, into LeRobot episodes that can be used by training tools.\n\nThe team extended the training of π₀.₅, a vision-language-action model that turns observations and language instructions into robot commands, using 15,952 hours of internal data. It released the saved model parameters and training code. After further training for particular actions, the controllers succeeded in 60 of 70 physical trials, or 85.7 percent.\n\nThe public dataset saves setup time for an experiment using actions it already contains. Buyers still need to check whether their task matches that material. The 85.7 percent figure covers individually prepared steps and cannot provide a shift-level production estimate.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Export checks can extend to spare assemblies",
-    "summary": "China’s notice treats complete robots and certain integrated joints as separate categories. Exporting a covered item will require a license starting December 29.",
-    "implications": "Purchasing and maintenance schedules depend on what each shipment contains, including replacements sent after installation."
+    "title": "Construction patrols gain a cost estimate",
+    "summary": "Shimizu estimates around 300,000 yen per robot per month. Comparing the robot with a manual patrol also requires knowing what it takes to make a site map and check the reports.",
+    "implications": "A site’s operating costs include the time engineers spend checking where the robot marked people and equipment."
   },
   "sources": [
     {
-      "id": "china-announcement-63",
-      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
-      "domain": "www.mofcom.gov.cn",
-      "organization": "China Ministry of Commerce and General Administration of Customs",
-      "published_at": "2026-11-30",
-      "title": "商务部 海关总署公告2026年第63号"
-    },
-    {
-      "id": "reuters-robot-export-controls",
-      "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+      "id": "huang-prepared-statement",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
       "domain": "www.reuters.com",
+      "organization": "Jensen Huang via Reuters",
+      "published_at": "2026-12-01",
+      "title": "Nvidia CEO statement ahead of congressional testimony"
+    },
+    {
+      "id": "reuters-nvidia-house-interview",
+      "url": "https://uk.marketscreener.com/news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-ce7851dfd18ff527",
+      "domain": "uk.marketscreener.com",
       "organization": "Reuters",
-      "published_at": "2026-11-30",
-      "title": "China imposes export controls on certain robots and related technology"
+      "published_at": "2026-12-01",
+      "title": "Nvidia CFO says everything is intact as CEO Huang denies sharing secrets"
     },
     {
-      "id": "nvidia-export-compliance",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
-      "domain": "investor.nvidia.com",
-      "organization": "NVIDIA",
-      "published_at": "2026-11-30",
-      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs"
+      "id": "wp-nvidia-house-panels",
+      "url": "https://www.washingtonpost.com/politics/2026/12/01/nvidia-jensen-huang-congress-news-updates-12-01-2026/b4fdca28-ed92-11f1-9a60-dca748881cec_story.html",
+      "domain": "www.washingtonpost.com",
+      "organization": "The Washington Post",
+      "published_at": "2026-12-01",
+      "title": "The Latest: Nvidia’s Jensen Huang faces questions from lawmakers on Capitol Hill"
     },
     {
-      "id": "reuters-nvidia-reporting-lines",
-      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-11-30",
-      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns"
+      "id": "shimizu-robo-buddy-crew",
+      "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html",
+      "domain": "www.shimz.co.jp",
+      "organization": "Shimizu",
+      "published_at": "2026-12-01",
+      "title": "建設現場に4足歩行の自律型巡回ロボットが登場"
     },
     {
-      "id": "suzuki-mitra-launch",
-      "url": "https://www.suzuki.co.jp/release/d/2026/1130/",
-      "domain": "www.suzuki.co.jp",
-      "organization": "Suzuki Motor Corporation",
-      "published_at": "2026-11-30",
-      "title": "スズキ、多目的電動台車「MITRA」事業を開始"
+      "id": "xnova-shimizu-agreement",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000086773.html",
+      "domain": "prtimes.jp",
+      "organization": "XNOVA",
+      "published_at": "2026-12-01",
+      "title": "XNOVA、清水建設と業務連携の基本合意を締結し、現場巡回ロボット「Robo Buddy Crew」の開発を支援"
     },
     {
-      "id": "macnica-trc-robovan",
-      "url": "https://www.macnica.co.jp/public-relations/news/2026/150850/",
-      "domain": "www.macnica.co.jp",
-      "organization": "Macnica",
-      "published_at": "2026-11-30",
-      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動"
+      "id": "realworld-tokyo-demo",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000183256.html",
+      "domain": "prtimes.jp",
+      "organization": "Realworld",
+      "published_at": "2026-12-01",
+      "title": "リアルワールド（RLWRLD）、「フランス・日本ビジネスサミット2026」に出展"
     },
     {
-      "id": "vstone-airzero-sales",
-      "url": "https://www.vstone.co.jp/news/pdf/press261130.pdf",
-      "domain": "www.vstone.co.jp",
-      "organization": "Vstone",
+      "id": "tv-asahi-realworld-demo",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000551891.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi",
+      "published_at": "2026-12-01",
+      "title": "人間の指のように…仕分けロボットを公開"
+    },
+    {
+      "id": "alps-yaskawa-touch-release",
+      "url": "https://www.alpsalpine.com/cms.media/yasukawa_en_20261201_329cd01342.pdf",
+      "domain": "www.alpsalpine.com",
+      "organization": "Alps Alpine",
+      "published_at": "2026-12-01",
+      "title": "Alps Alpine and Yaskawa Electric Advance Joint Development of Tactile Sensor for Robot Hands to Enable Delicate Gripping"
+    },
+    {
+      "id": "airoa-moma-paper",
+      "url": "https://arxiv.org/abs/2611.40310",
+      "domain": "arxiv.org",
+      "organization": "Ryosuke Takanami and coauthors",
       "published_at": "2026-11-30",
-      "title": "フィジカルAIに対応した台車移動型双腕ロボット AirZero（エアゼロ）の販売を開始しました"
+      "title": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training"
     }
   ]
 }
