@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-03",
+  "issue_id": "daily-2026-12-03",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-02T21:13:25Z",
+  "title": "Robots that drive, listen and carry",
+  "lead": "Today we explore how a small delivery machine finds its way among pedestrians and how a robot arm can respond to a spoken request.",
+  "news": [
+    {
+      "id": "serve-shared-space-model-rollout",
+      "title": "How a delivery robot finds its way among pedestrians",
+      "summary": "Serve Robotics has begun installing a new driving program on its delivery robots. The company says people have had to step in to help the robots about a third less often overall.",
+      "details": "A small robot carrying a restaurant order travels along a city sidewalk. On December 2, the American company Serve Robotics, which operates these machines, announced a new program. It helps the robots choose where to go in busy places.",
+      "technical_novelty": "Cameras and a laser distance sensor help the robot choose its path.",
+      "engineering_impact": "A robot needs to know when to give people room.",
+      "limitations": "The company has not said how many machines have received the update.",
+      "evidence_status": "Early results reported by the company.",
+      "published_at": "2026-12-02",
+      "organization": "Serve Robotics",
+      "source_ids": [
+        "serve-shared-space"
+      ],
+      "time_window": "24h",
+      "body": "A small robot carrying a restaurant order travels along a city sidewalk. On December 2, the American company Serve Robotics, which operates these machines, announced a new program. It helps the robots choose where to go in busy places.\n\nImagine walking behind someone pushing a stroller while a person with a dog approaches from the other direction. You need to choose when to move as well as where to go. The robot uses images from cameras and measures distances with laser light. Its new program has learned from examples of robot journeys along real sidewalks and hallways.\n\nThe company reports that people have needed to step in to help around a third less often overall, while speeds in difficult crowded places rose by more than half. Serve has deployed over two thousand machines in the United States and Australia. It has not said how many have received the update or given separate measurements of pedestrian safety.",
+      "image": null
+    },
+    {
+      "id": "konnect-link-voice-arm-interface",
+      "title": "A robot arm lifts tape when someone asks it to",
+      "summary": "Tokyo company Konnect-linK demonstrated a mechanical arm that responds to spoken requests with movements. It picked up a roll of tape and moved it across a workbench.",
+      "details": "On December 2, Tokyo company Konnect-linK showed a robot arm that could respond to requests to lift an object or bring it closer. A roll of tape lay on a workbench. The mechanical arm picked it up and moved it when a person asked.",
+      "technical_novelty": "Software connects spoken requests and distance measurements to motor commands.",
+      "engineering_impact": "In the experiment the control program ran on a computer near the robot.",
+      "limitations": "The company did not report how many attempts succeeded.",
+      "evidence_status": "Developer demonstration.",
+      "published_at": "2026-12-02",
+      "organization": "Konnect-linK",
+      "source_ids": [
+        "konnect-interface"
+      ],
+      "time_window": "24h",
+      "body": "On December 2, Tokyo company Konnect-linK showed a robot arm that could respond to requests to lift an object or bring it closer. A roll of tape lay on a workbench. The mechanical arm picked it up and moved it when a person asked.\n\nA microphone collects the words and software turns them into text. But a request alone is not enough. If someone asks you to fetch something from a table, you first have to locate it. A distance sensor at the bottom of the arm detects objects in front of it. A second sensor helps measure the distance from the gripping hand.\n\nA computer program combines the words with the measurements and chooses an action. Another part translates the decision into commands for the motors. In this demonstration, the program ran locally without sending requests to a distant computer. The developers want to connect other types of equipment too, but have not reported how often the arm successfully completes this tape-moving task.",
+      "image": null
+    },
+    {
+      "id": "sketch-controllable-robot-data",
+      "title": "Draw a movement before teaching it to a robot",
+      "summary": "Yangtao Chen and colleagues proposed making robot training examples from three-dimensional sketches. Their experiments found that increasing the number of generated examples helped a real robot succeed more often.",
+      "details": "On December 1, researchers Yangtao Chen and colleagues described a way to prepare practice examples for a robot that moves objects. Instead of recording a new movement with a real arm every time, they first draw the movement in three dimensions. A computer uses the drawing to generate a video.",
+      "technical_novelty": "A sketch specifies the movement of an object and a hand.",
+      "engineering_impact": "A generated video helps create robot training records.",
+      "limitations": "Success improved, but many attempts still failed.",
+      "evidence_status": "Preliminary research paper with experiments.",
+      "published_at": "2026-12-01",
+      "organization": "Yangtao Chen and coauthors",
+      "source_ids": [
+        "sketch-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 1, researchers Yangtao Chen and colleagues described a way to prepare practice examples for a robot that moves objects. Instead of recording a new movement with a real arm every time, they first draw the movement in three dimensions. A computer uses the drawing to generate a video.\n\nImagine building a simple box from flat shapes and representing a hand with a moving ball. The ball follows a path that the researcher can change. This specifies how the hand and object should move. The computer then produces a more detailed recording and calculates how the robot’s gripping hand should move. Images and movement commands become examples for training.\n\nThe researchers tested whether extra examples helped a real robot in five tasks. Increasing the number of generated examples from 216 to 648 raised success from 23 to 41 percent, while covering a wider variety of object positions. The number of training updates stayed the same. Even after the improvement, more than half the attempts were unsuccessful.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-estate-humanoid-handling-trial",
+      "title": "Two different robots will practise moving goods",
+      "summary": "Japan’s Mitsubishi Estate has begun testing robots that carry objects and push carts around people. The first experiments take place in offices, with further trials planned in logistics facilities.",
+      "details": "Japanese company Mitsubishi Estate and the organization TMIP have begun testing two robots in office spaces. They announced the program on December 2. The tests aim to establish whether machines can carry objects, push carts and pass things to people working nearby.",
+      "technical_novelty": "The team will compare a wheeled robot and a two-legged one.",
+      "engineering_impact": "The trials will help determine which jobs suit each machine.",
+      "limitations": "The results have not yet been announced.",
+      "evidence_status": "Official announcement from the organizers.",
+      "published_at": "2026-12-02",
+      "organization": "Mitsubishi Estate and TMIP",
+      "source_ids": [
+        "mec-humanoid"
+      ],
+      "time_window": "24h",
+      "body": "Japanese company Mitsubishi Estate and the organization TMIP have begun testing two robots in office spaces. They announced the program on December 2. The tests aim to establish whether machines can carry objects, push carts and pass things to people working nearby.\n\nOne machine walks on two legs while the other moves on wheels. The first weighs 60 kilograms and each of its arms is rated to carry one kilogram. The second weighs 185 kilograms, and each arm is rated for five kilograms. Both have a stated maximum operating time of four hours. Choosing the right machine matters even for a fairly simple job.\n\nMitsubishi Estate develops buildings where goods are stored and transported. Robots may eventually help people with some of the work that takes place inside those buildings. The trials started November 16 and are planned to continue until late February 2027. The organizers have not yet reported how much time the machines take to move goods.",
+      "image": null
+    },
+    {
+      "id": "skild-openshell-robot-agent-sandbox",
+      "title": "A robot wrote a program to fetch a drink",
+      "summary": "Skild AI showed an office robot that wrote a program to fetch a can from a refrigerator when asked. The developers restricted which settings and files the new program could change.",
+      "details": "On December 1, Skild AI described a demonstration with an office robot. Someone asked for a drink at a desk. A computer created a program that made the robot drive to the refrigerator, pick up a can and return to the desk.",
+      "technical_novelty": "The robot combines existing actions into a new program.",
+      "engineering_impact": "A separate program controls the mechanisms and protective settings.",
+      "limitations": "Detailed safety test results have not been published.",
+      "evidence_status": "Developer demonstration.",
+      "published_at": "2026-12-01",
+      "organization": "Skild AI",
+      "source_ids": [
+        "skild-openshell"
+      ],
+      "time_window": "72h",
+      "body": "On December 1, Skild AI described a demonstration with an office robot. Someone asked for a drink at a desk. A computer created a program that made the robot drive to the refrigerator, pick up a can and return to the desk.\n\nDifferent requests may require different programs. If the robot misses an object with its gripping hand, for example, it could create another program to try again. But some settings must be protected. One example is the limit on electrical current through a motor. Changing it could damage the equipment.\n\nThe developers put the new program inside a restricted workspace. It can send instructions to another program that controls the mechanisms and checks the requests. It cannot change the protective settings itself. It may read certain approved documents but cannot rewrite them. The company plans to use these robots in three of its own offices first and has not published detailed tests of their safety around people.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Giving people room",
+    "summary": "Serve Robotics teaches delivery robots to choose paths around people.",
+    "implications": "Cameras and distance sensors help delivery robots detect objects around them."
+  },
+  "sources": [
+    {
+      "id": "serve-shared-space",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-02",
+      "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks"
+    },
+    {
+      "id": "konnect-interface",
+      "url": "https://prtimes.jp/main/html/rd/p/000000018.000169450.html",
+      "domain": "prtimes.jp",
+      "organization": "Konnect-linK",
+      "published_at": "2026-12-02",
+      "title": "株式会社Konnect-linK、フィジカルAI領域における、LLMと多様なセンサー・機械をつなぐ汎用インターフェースを開発。音声指示で対象物をつかみ、運ぶロボットアームで実証"
+    },
+    {
+      "id": "sketch-paper",
+      "url": "https://arxiv.org/abs/2612.01057",
+      "domain": "arxiv.org",
+      "organization": "Yangtao Chen and coauthors",
+      "published_at": "2026-12-01",
+      "title": "3D Manipulation Sketches Make Robot Data Generation Controllable"
+    },
+    {
+      "id": "mec-humanoid",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+      "domain": "www.mec.co.jp",
+      "organization": "Mitsubishi Estate",
+      "published_at": "2026-12-02",
+      "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始"
+    },
+    {
+      "id": "skild-openshell",
+      "url": "https://www.skild.ai/blogs/openshell",
+      "domain": "www.skild.ai",
+      "organization": "Skild AI",
+      "published_at": "2026-12-01",
+      "title": "Making Agentic Robotics Safer with OpenShell"
+    }
+  ]
+}

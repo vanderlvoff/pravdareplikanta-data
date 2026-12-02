@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-03",
+  "issue_id": "daily-2026-12-03",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-02T21:13:25Z",
+  "title": "How robots choose a path and a movement",
+  "lead": "Serve Robotics reports fewer human interventions after starting to deploy a new sidewalk navigation model.",
+  "news": [
+    {
+      "id": "serve-shared-space-model-rollout",
+      "title": "How a delivery robot decides when to give way",
+      "summary": "Serve Robotics has started deploying a learned system for choosing paths along sidewalks. The company reports around one-third fewer interventions overall and more than 50% higher speed in difficult crowded environments.",
+      "details": "American delivery fleet operator Serve Robotics introduced a navigation program on December 2 to help machines move among pedestrians. Its early rollout figures indicate roughly one-third fewer interventions by people overall and speed improvements of more than 50% in difficult crowded locations. The operator itself measured and published these changes.",
+      "technical_novelty": "A single navigation model uses camera and laser ranging data to choose movement.",
+      "engineering_impact": "Serve expects higher delivery throughput per robot.",
+      "limitations": "Absolute intervention rates, evaluation sample and safety outcomes are undisclosed.",
+      "evidence_status": "Company-reported early rollout findings.",
+      "published_at": "2026-12-02",
+      "organization": "Serve Robotics",
+      "source_ids": [
+        "serve-shared-space"
+      ],
+      "time_window": "24h",
+      "body": "American delivery fleet operator Serve Robotics introduced a navigation program on December 2 to help machines move among pedestrians. Its early rollout figures indicate roughly one-third fewer interventions by people overall and speed improvements of more than 50% in difficult crowded locations. The operator itself measured and published these changes.\n\nThe model uses cameras and lidar, a laser-based distance sensing technique, to choose a path. Empty pavement alone is not enough to establish a suitable trajectory. A delivery robot must adjust to the movement of pedestrians and decide when to give them priority. Serve describes a transition toward one learned navigation model that changes the planned path as the situation evolves. The company says millions of real-world sidewalk and hallway experiences contributed to the model’s learning.\n\nServe also reports deploying over two thousand robots in the United States and Australia and supporting delivery for more than four thousand restaurants. These figures describe the extent of its existing operations and the potential supply of experience for further development. The announcement does not say what proportion of the active fleet is already running the new software, however, or identify the specific routes involved in calculating the reported improvements.\n\nOne especially useful behavior to observe is when a machine chooses to stop and let someone pass. The announcement does not separately report how the update affects its interactions with wheelchair users, parents pushing strollers or people walking pets.",
+      "image": null
+    },
+    {
+      "id": "sketch-controllable-robot-data",
+      "title": "Why a sketch can help a robot learn a movement",
+      "summary": "Yangtao Chen and colleagues specify hand and object movement with a spatial drawing before generating a training video. In physical experiments the robot controller succeeded more frequently after training on a larger set of generated examples.",
+      "details": "Yangtao Chen and colleagues posted a preprint on arXiv on December 1 describing an unusual way to prepare examples of robot movement. They first draw how a hand and an object should move in three-dimensional space, then produce video and training commands. Five physical tasks, ranging from picking up a brush to pouring water and disposing of trash, tested whether the examples could help control an actual Adam-U robot.",
+      "technical_novelty": "An editable spatial motion representation constrains video synthesis and supports robot trajectory recovery.",
+      "engineering_impact": "Researchers can specify object and hand motion before generating training examples.",
+      "limitations": "Results concern the selected tasks and do not establish general applicability.",
+      "evidence_status": "Preprint with simulated and physical experiments.",
+      "published_at": "2026-12-01",
+      "organization": "Yangtao Chen and coauthors",
+      "source_ids": [
+        "sketch-paper"
+      ],
+      "time_window": "72h",
+      "body": "Yangtao Chen and colleagues posted a preprint on arXiv on December 1 describing an unusual way to prepare examples of robot movement. They first draw how a hand and an object should move in three-dimensional space, then produce video and training commands. Five physical tasks, ranging from picking up a brush to pouring water and disposing of trash, tested whether the examples could help control an actual Adam-U robot.\n\nThe method uses an editable, coarse object representation with planar surfaces and a moving sphere representing hand position. Rendering this representation supplies a visual condition for a video generator. The researchers then align motion in time, refine contacts and reconstruct the grasp and movement of a robot arm. The resulting demonstrations contain synchronized images, robot states and actions for controller training. The spatial representation therefore offers a way to specify changes in object pose without collecting a separate physical demonstration of every variant.\n\nAcross 384 requests per method, the authors report motion-control accuracy of 70.31% versus 9.11% for text-only conditioning. A separate simulation replay experiment covering 72 cases yielded 40.3% success versus 18.1% for the strongest baseline. In five physical tasks, training the π₀.₅ robot controller with 648 rather than 216 generated demonstrations covering a wider range of object layouts raised success from 23% to 41% under an equal training update budget. With 216 demonstrations recorded through remote control, success was 37%; each physical task was evaluated over twenty trials.\n\nA spatial sketch lets researchers influence movement before producing a video. The most practical test was whether the resulting recordings helped an actual mechanism act: increasing the number of generated examples improved the reported outcome, although many attempts were still unsuccessful.",
+      "image": null
+    },
+    {
+      "id": "konnect-link-voice-arm-interface",
+      "title": "How a spoken request becomes a robot arm movement",
+      "summary": "Tokyo company Konnect-linK demonstrated moving an object with a robot arm using speech. Software combines the request with readings from two distance sensors and passes commands to the motors.",
+      "details": "Tokyo company Konnect-linK showed on December 2 how an ordinary spoken request could make a mechanical arm move a roll of tape. The developers combined a microphone, two distance sensors and Qwen3.5-4B, a language model with roughly four billion adjustable parameters. The model ran on the local machine rather than using a remote cloud computing service.",
+      "technical_novelty": "Separate input and output adapters connect hardware signals to a language model.",
+      "engineering_impact": "Running the model locally enables experiments without a cloud service.",
+      "limitations": "The announcement provides no timing, grasp success statistics or industrial safety test results.",
+      "evidence_status": "Developer demonstration.",
+      "published_at": "2026-12-02",
+      "organization": "Konnect-linK",
+      "source_ids": [
+        "konnect-interface"
+      ],
+      "time_window": "24h",
+      "body": "Tokyo company Konnect-linK showed on December 2 how an ordinary spoken request could make a mechanical arm move a roll of tape. The developers combined a microphone, two distance sensors and Qwen3.5-4B, a language model with roughly four billion adjustable parameters. The model ran on the local machine rather than using a remote cloud computing service.\n\nThe design divides processing into three layers. Inputs from different devices are converted to a common format that identifies their origin. Speech collected by a microphone is converted to text through speech recognition. The language model combines the operator’s request with measurements of the distance to the object and chooses an action. An output adapter converts its decision into the appropriate motor control signals. The company intends this arrangement to simplify changes to individual devices by adapting their interfaces rather than redesigning other parts of the system.\n\nIn the demonstrated sequence, a distance sensor at the base detects the object ahead of the arm, while another at the gripper provides distance information during the approach. The operator could also request a twenty-degree movement to the left. The interface must therefore bridge information in ordinary language and the commands that equipment actually accepts.\n\nA revealing follow-up experiment would replace the tape with a differently shaped object and see how the arm responds to the same spoken request. The developers have not reported that test or how often their demonstrated sequence succeeds.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-estate-humanoid-handling-trial",
+      "title": "Why test a wheeled robot alongside a two-legged machine?",
+      "summary": "Mitsubishi Estate and TMIP announced trials of two types of robot for carrying objects and pushing carts. The initial experiments take place in offices where people work.",
+      "details": "Japan’s Mitsubishi Estate and TMIP announced a test of two different robot designs for future goods handling on December 2. The program began November 16 in headquarters offices and is scheduled to continue until late February 2027. The organizers want to determine how robots can carry things, push carts and safely work around people.",
+      "technical_novelty": "The program explores combining humanoids with existing equipment and people.",
+      "engineering_impact": "Findings may inform requirements for future logistics facilities.",
+      "limitations": "The announcement describes a test program without measured productivity results.",
+      "evidence_status": "Official statement from a trial organizer.",
+      "published_at": "2026-12-02",
+      "organization": "Mitsubishi Estate and TMIP",
+      "source_ids": [
+        "mec-humanoid"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Mitsubishi Estate and TMIP announced a test of two different robot designs for future goods handling on December 2. The program began November 16 in headquarters offices and is scheduled to continue until late February 2027. The organizers want to determine how robots can carry things, push carts and safely work around people.\n\nTwo AGIBOT machines are listed for the trial. The bipedal A3 Ultra stands 174 centimeters tall, weighs 60 kilograms and has five-fingered hands. Its rated payload per arm is one kilogram. The wheeled G2 weighs 185 kilograms, has an adjustable height of approximately 123 to 180 centimeters and offers a gripper or a five-fingered hand. Its rated payload per arm is five kilograms. Both machines have a stated maximum operating time of four hours.\n\nResponsibilities are divided among the partners. Mitsubishi Estate provides and manages test sites and organizes the program; TMIP helps advance it, INSOL-HIGH manages the project and designs tasks, and Fuyo General Lease procures and lends the machines. Mitsubishi Estate intends to conduct further trials at its logistics properties, connecting the automation of transportation with the handling of goods inside buildings.\n\nThe two machines differ substantially in how they move and how much each arm can carry. Trials in ordinary indoor spaces can help establish where a two-legged design offers a practical advantage alongside wheeled equipment.",
+      "image": null
+    },
+    {
+      "id": "skild-openshell-robot-agent-sandbox",
+      "title": "A robot writes its own program within fixed limits",
+      "summary": "Skild AI demonstrated an office robot that writes software to fulfill requests such as delivering a drink. Its OpenShell execution environment restricts how the generated code reaches files, networks and mechanisms.",
+      "details": "Skild AI described a Dexmate mobile office robot on December 1 that can compose a Python program in response to a request. In one demonstration the machine fetched a drink from a refrigerator. The code ran inside OpenShell, an execution environment that restricts which files, network services and hardware commands the program may access.",
+      "technical_novelty": "Generated code runs separately from the service that actually drives the hardware.",
+      "engineering_impact": "Predefined access policies apply independently of the request that produced the program.",
+      "limitations": "No quantitative security or reliability evaluation is reported.",
+      "evidence_status": "Developer architecture description and demonstration.",
+      "published_at": "2026-12-01",
+      "organization": "Skild AI",
+      "source_ids": [
+        "skild-openshell"
+      ],
+      "time_window": "72h",
+      "body": "Skild AI described a Dexmate mobile office robot on December 1 that can compose a Python program in response to a request. In one demonstration the machine fetched a drink from a refrigerator. The code ran inside OpenShell, an execution environment that restricts which files, network services and hardware commands the program may access.\n\nThe code runs on an onboard NVIDIA Jetson AGX Orin computer. Hardware requests pass through a programming interface belonging to a separate robot service, which checks them against predefined limits. The service holds the device drivers, calibration information, stop function and motor enable controls. The generated program can request a grasp and check the gripper’s state, for example, but it cannot modify the settings that protect the motors.\n\nOpenShell policies restrict file writes to one designated workspace. Reference documents are read-only, and outgoing network connections are restricted to approved services, including the language model and the Skild blog. This narrows the sources from which the agent can receive instructions and prevents it from freely editing robot configuration files. Skild plans to deploy the approach in its own offices in Pittsburgh, San Mateo and Bengaluru.\n\nWriting a new program can help the robot retry a missed grasp differently. Its ability to improvise in software still depends on the range of actions exposed by the independent hardware service, whose protective settings it cannot change.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Navigation among pedestrians",
+    "summary": "Serve Robotics uses examples from sidewalk and hallway journeys to train its navigation model.",
+    "implications": "Evaluating Serve’s delivery robots requires human intervention rates and evidence of pedestrian safety in specific situations."
+  },
+  "sources": [
+    {
+      "id": "serve-shared-space",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-02",
+      "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks"
+    },
+    {
+      "id": "sketch-paper",
+      "url": "https://arxiv.org/abs/2612.01057",
+      "domain": "arxiv.org",
+      "organization": "Yangtao Chen and coauthors",
+      "published_at": "2026-12-01",
+      "title": "3D Manipulation Sketches Make Robot Data Generation Controllable"
+    },
+    {
+      "id": "konnect-interface",
+      "url": "https://prtimes.jp/main/html/rd/p/000000018.000169450.html",
+      "domain": "prtimes.jp",
+      "organization": "Konnect-linK",
+      "published_at": "2026-12-02",
+      "title": "株式会社Konnect-linK、フィジカルAI領域における、LLMと多様なセンサー・機械をつなぐ汎用インターフェースを開発。音声指示で対象物をつかみ、運ぶロボットアームで実証"
+    },
+    {
+      "id": "mec-humanoid",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+      "domain": "www.mec.co.jp",
+      "organization": "Mitsubishi Estate",
+      "published_at": "2026-12-02",
+      "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始"
+    },
+    {
+      "id": "skild-openshell",
+      "url": "https://www.skild.ai/blogs/openshell",
+      "domain": "www.skild.ai",
+      "organization": "Skild AI",
+      "published_at": "2026-12-01",
+      "title": "Making Agentic Robotics Safer with OpenShell"
+    }
+  ]
+}
