@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-03",
+  "issue_id": "daily-2026-12-03",
+  "edition": "business",
+  "language": "en",
+  "generated_at": "2026-12-02T21:13:25Z",
+  "title": "Robot routes and computing budgets",
+  "lead": "Mitsubishi Estate is extending logistics automation to indoor goods handling. Reuters reports that Chinese technology companies are reconsidering computing budgets.",
+  "news": [
+    {
+      "id": "china-cloud-providers-2027-chip-budget-reuters",
+      "title": "Reuters: Chinese cloud providers rethink their 2027 chip budgets",
+      "summary": "Reuters cited four informed sources in reporting that Tencent, Alibaba and ByteDance intend to redirect part of their Nvidia hardware and computing-service spending toward Chinese alternatives. The amounts are still undecided.",
+      "details": "Reuters reported on December 2 that three major Chinese technology companies are revisiting their plans to acquire artificial intelligence computing capacity for 2027. According to four people familiar with the matter, Tencent, Alibaba and ByteDance intend to divert some money previously earmarked for Nvidia hardware and computing services toward Chinese alternatives. The reported change follows new US restrictions on remote access to advanced computing resources. On December 1, the US Bureau of Industry and Security published guidance on the rule effective November 19. Certain existing services have until February 17, 2027 to obtain authorization. The sources said the amounts have not yet been decided.",
+      "technical_novelty": "Switching accelerators could require software compatibility checks.",
+      "engineering_impact": "Compute access is a factor in choosing infrastructure for AI.",
+      "limitations": "The plans come from anonymous sources rather than confirmed purchase agreements.",
+      "evidence_status": "Reuters report on unconfirmed budget plans.",
+      "published_at": "2026-12-02",
+      "organization": "Tencent, Alibaba and ByteDance",
+      "source_ids": [
+        "reuters-china-chip-budgets",
+        "bis-remote-access-faq",
+        "reuters-huang-gtc-dec2"
+      ],
+      "time_window": "24h",
+      "body": "Reuters reported on December 2 that three major Chinese technology companies are revisiting their plans to acquire artificial intelligence computing capacity for 2027. According to four people familiar with the matter, Tencent, Alibaba and ByteDance intend to divert some money previously earmarked for Nvidia hardware and computing services toward Chinese alternatives. The reported change follows new US restrictions on remote access to advanced computing resources. On December 1, the US Bureau of Industry and Security published guidance on the rule effective November 19. Certain existing services have until February 17, 2027 to obtain authorization. The sources said the amounts have not yet been decided.\n\nThe companies have different routes to pursue. Alibaba may direct more spending toward its own T-Head chip division, while ByteDance may increase spending on its own designs alongside purchases from Huawei and Cambricon. Reuters also noted capacity constraints affecting Chinese chip manufacturing. An accelerator is a chip designed to perform many computations in parallel. Designing one is only one part of the supply chain: its commercial availability depends on access to factories capable of manufacturing the required chips in adequate quantities.\n\nFor robotics projects, the potential effect concerns computing capacity used for training large models and processing accumulated recordings. Migrating these workloads to different accelerators could require checks of software libraries and training performance. Reuters did not report the migration of any specific robotics project at these companies.\n\nAmid heightened US scrutiny, Nvidia chief executive Jensen Huang appeared at the company’s GTC developer conference in Washington on December 2. Reuters published photographs of him speaking and reported his remarks about continuing as CEO. The proposed budget reallocations remain information attributed to unnamed sources rather than completed supply agreements. Nvidia declined to comment, and Tencent, Alibaba and ByteDance did not respond to the agency’s requests. Reuters indicated that the scale of the reallocation would depend on how the United States enforces its new rules.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-estate-humanoid-handling-trial",
+      "title": "Mitsubishi Estate takes logistics automation indoors",
+      "summary": "Japanese property developer Mitsubishi Estate and TMIP have begun testing humanoids for goods handling. The goal is to connect automated transportation with the work done inside logistics properties.",
+      "details": "Mitsubishi Estate, a Japanese developer of logistics properties, and innovation platform TMIP announced a new direction for their automation work on December 2. The program began on November 16 and explores carrying objects, pushing carts and interacting safely with people in headquarters offices. It is scheduled to run until late February 2027, preparing the ground for tests at logistics properties.",
+      "technical_novelty": "The program explores combining humanoids with existing equipment and people.",
+      "engineering_impact": "Findings may inform requirements for future logistics facilities.",
+      "limitations": "The announcement describes a test program without measured productivity results.",
+      "evidence_status": "Official statement from a trial organizer.",
+      "published_at": "2026-12-02",
+      "organization": "Mitsubishi Estate and TMIP",
+      "source_ids": [
+        "mec-humanoid"
+      ],
+      "time_window": "24h",
+      "body": "Mitsubishi Estate, a Japanese developer of logistics properties, and innovation platform TMIP announced a new direction for their automation work on December 2. The program began on November 16 and explores carrying objects, pushing carts and interacting safely with people in headquarters offices. It is scheduled to run until late February 2027, preparing the ground for tests at logistics properties.\n\nTwo AGIBOT machines are listed for the trial. The bipedal A3 Ultra stands 174 centimeters tall, weighs 60 kilograms and has five-fingered hands. Its rated payload per arm is one kilogram. The wheeled G2 weighs 185 kilograms, has an adjustable height of approximately 123 to 180 centimeters and offers a gripper or a five-fingered hand. Its rated payload per arm is five kilograms. Both machines have a stated maximum operating time of four hours.\n\nResponsibilities are divided among the partners. Mitsubishi Estate provides and manages test sites and organizes the program; TMIP helps advance it, INSOL-HIGH manages the project and designs tasks, and Fuyo General Lease procures and lends the machines. Mitsubishi Estate intends to conduct further trials at its logistics properties, connecting the automation of transportation with the handling of goods inside buildings.\n\nFor a warehouse property owner, the business question extends beyond road transport infrastructure to how an entire facility operates. Mitsubishi Estate plans to assess staffing needs and costs against benefits, then use the findings to inform building specifications.",
+      "image": null
+    },
+    {
+      "id": "serve-shared-space-model-rollout",
+      "title": "Serve Robotics targets more deliveries per machine",
+      "summary": "Serve Robotics has started deploying a learned driving system for its sidewalk fleet. The company reports roughly one-third fewer human interventions overall and more than 50% higher speeds in difficult crowded locations.",
+      "details": "Delivery operator Serve Robotics introduced a sidewalk navigation system on December 2 that it expects to reduce the time spent driving and the need for human assistance. In early rollout figures calculated by the company, human interventions declined roughly one third overall and speeds rose by more than 50% in difficult crowded places. The company has not yet reported a financial outcome.",
+      "technical_novelty": "A single navigation model uses camera and laser ranging data to choose movement.",
+      "engineering_impact": "Serve expects higher delivery throughput per robot.",
+      "limitations": "Absolute intervention rates, evaluation sample and safety outcomes are undisclosed.",
+      "evidence_status": "Company-reported early rollout findings.",
+      "published_at": "2026-12-02",
+      "organization": "Serve Robotics",
+      "source_ids": [
+        "serve-shared-space"
+      ],
+      "time_window": "24h",
+      "body": "Delivery operator Serve Robotics introduced a sidewalk navigation system on December 2 that it expects to reduce the time spent driving and the need for human assistance. In early rollout figures calculated by the company, human interventions declined roughly one third overall and speeds rose by more than 50% in difficult crowded places. The company has not yet reported a financial outcome.\n\nThe model uses cameras and lidar, a laser-based distance sensing technique, to choose a path. Empty pavement alone is not enough to establish a suitable trajectory. A delivery robot must adjust to the movement of pedestrians and decide when to give them priority. Serve describes a transition toward one learned navigation model that changes the planned path as the situation evolves. The company says millions of real-world sidewalk and hallway experiences contributed to the model’s learning.\n\nServe also reports deploying over two thousand robots in the United States and Australia and supporting delivery for more than four thousand restaurants. These figures describe the extent of its existing operations and the potential supply of experience for further development. The announcement does not say what proportion of the active fleet is already running the new software, however, or identify the specific routes involved in calculating the reported improvements.\n\nThe economic benefit depends on delivery duration, supervisor staffing and how heavily each robot is utilized. Serve expects each machine to handle more orders, but its announcement does not quantify the resulting labor cost per delivery or improved profit margins.",
+      "image": null
+    },
+    {
+      "id": "skild-openshell-robot-agent-sandbox",
+      "title": "Skild AI puts access controls around an office robot",
+      "summary": "Skild AI described an office robot that writes programs to fulfill requests. Its OpenShell environment lets administrators predefine the files, network services and hardware functions accessible to the generated code.",
+      "details": "Skild AI described an office robot on December 1 that writes short programs in the Python language to carry out staff requests. In one demonstration a Dexmate machine brought a can from a refrigerator to a desk. The company runs the generated programs inside an isolated environment called OpenShell to prevent unrestricted changes to files or unrestricted access to corporate network addresses.",
+      "technical_novelty": "Generated code runs separately from the service that actually drives the hardware.",
+      "engineering_impact": "Predefined access policies apply independently of the request that produced the program.",
+      "limitations": "No quantitative security or reliability evaluation is reported.",
+      "evidence_status": "Developer architecture description and demonstration.",
+      "published_at": "2026-12-01",
+      "organization": "Skild AI",
+      "source_ids": [
+        "skild-openshell"
+      ],
+      "time_window": "72h",
+      "body": "Skild AI described an office robot on December 1 that writes short programs in the Python language to carry out staff requests. In one demonstration a Dexmate machine brought a can from a refrigerator to a desk. The company runs the generated programs inside an isolated environment called OpenShell to prevent unrestricted changes to files or unrestricted access to corporate network addresses.\n\nThe code runs on an onboard NVIDIA Jetson AGX Orin computer. Hardware requests pass through a programming interface belonging to a separate robot service, which checks them against predefined limits. The service holds the device drivers, calibration information, stop function and motor enable controls. The generated program can request a grasp and check the gripper’s state, for example, but it cannot modify the settings that protect the motors.\n\nOpenShell policies restrict file writes to one designated workspace. Reference documents are read-only, and outgoing network connections are restricted to approved services, including the language model and the Skild blog. This narrows the sources from which the agent can receive instructions and prevents it from freely editing robot configuration files. Skild plans to deploy the approach in its own offices in Pittsburgh, San Mateo and Bengaluru.\n\nCorporate deployment would benefit from administrators being able to restrict files and network services separately. The first planned sites are Skild’s own offices, so the company has not yet publicly quantified the effort to integrate with customer information systems or maintain machines at external sites.",
+      "image": null
+    },
+    {
+      "id": "konnect-link-voice-arm-interface",
+      "title": "Konnect-linK proposes reusable connections for robot hardware",
+      "summary": "Tokyo-based Konnect-linK demonstrated an interface linking a language model to sensors and motors. A robot arm moved tape in response to speech while running the model locally.",
+      "details": "Tokyo-based Konnect-linK introduced a software interface on December 2 intended to simplify equipment changes when automating physical tasks. On a test bench a mechanical arm moved a roll of tape in response to speech. It used a microphone, two distance sensors and a locally executed Qwen3.5-4B language model with approximately four billion parameters.",
+      "technical_novelty": "Separate input and output adapters connect hardware signals to a language model.",
+      "engineering_impact": "Running the model locally enables experiments without a cloud service.",
+      "limitations": "The announcement provides no timing, grasp success statistics or industrial safety test results.",
+      "evidence_status": "Developer demonstration.",
+      "published_at": "2026-12-02",
+      "organization": "Konnect-linK",
+      "source_ids": [
+        "konnect-interface"
+      ],
+      "time_window": "24h",
+      "body": "Tokyo-based Konnect-linK introduced a software interface on December 2 intended to simplify equipment changes when automating physical tasks. On a test bench a mechanical arm moved a roll of tape in response to speech. It used a microphone, two distance sensors and a locally executed Qwen3.5-4B language model with approximately four billion parameters.\n\nThe design divides processing into three layers. Inputs from different devices are converted to a common format that identifies their origin. Speech collected by a microphone is converted to text through speech recognition. The language model combines the operator’s request with measurements of the distance to the object and chooses an action. An output adapter converts its decision into the appropriate motor control signals. The company intends this arrangement to simplify changes to individual devices by adapting their interfaces rather than redesigning other parts of the system.\n\nIn the demonstrated sequence, a distance sensor at the base detects the object ahead of the arm, while another at the gripper provides distance information during the approach. The operator could also request a twenty-degree movement to the left. The interface must therefore bridge information in ordinary language and the commands that equipment actually accepts.\n\nAn organization evaluating local automation still needs to estimate the cost of adapting the software to its sensors and drives. A modular connection is a plausible way to reduce integration work, but the company has not quantified labor savings for an actual production operation.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Goods handling inside logistics buildings",
+    "summary": "Mitsubishi Estate has begun testing robots around people ahead of further logistics trials.",
+    "implications": "Mitsubishi Estate plans to assess safety, task duration, staffing and costs for robot goods handling."
+  },
+  "sources": [
+    {
+      "id": "reuters-china-chip-budgets",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-02",
+      "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say"
+    },
+    {
+      "id": "bis-remote-access-faq",
+      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+      "domain": "www.bis.gov",
+      "organization": "US Bureau of Industry and Security",
+      "published_at": "2026-12-01",
+      "title": "Remote Access Rule Frequently Asked Questions"
+    },
+    {
+      "id": "reuters-huang-gtc-dec2",
+      "url": "https://www.reuters.com/technology/jensen-huang-attends-nvidia-gtc-conference-fox-business-reports-2026-12-02/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-02",
+      "title": "Jensen Huang attends Nvidia GTC conference, Fox Business reports"
+    },
+    {
+      "id": "mec-humanoid",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+      "domain": "www.mec.co.jp",
+      "organization": "Mitsubishi Estate",
+      "published_at": "2026-12-02",
+      "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始"
+    },
+    {
+      "id": "serve-shared-space",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-02",
+      "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks"
+    },
+    {
+      "id": "skild-openshell",
+      "url": "https://www.skild.ai/blogs/openshell",
+      "domain": "www.skild.ai",
+      "organization": "Skild AI",
+      "published_at": "2026-12-01",
+      "title": "Making Agentic Robotics Safer with OpenShell"
+    },
+    {
+      "id": "konnect-interface",
+      "url": "https://prtimes.jp/main/html/rd/p/000000018.000169450.html",
+      "domain": "prtimes.jp",
+      "organization": "Konnect-linK",
+      "published_at": "2026-12-02",
+      "title": "株式会社Konnect-linK、フィジカルAI領域における、LLMと多様なセンサー・機械をつなぐ汎用インターフェースを開発。音声指示で対象物をつかみ、運ぶロボットアームで実証"
+    }
+  ]
+}
