@@ -2,150 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-03",
-  "issue_id": "daily-2026-12-03",
+  "issue_date": "2026-12-04",
+  "issue_id": "daily-2026-12-04",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-02T21:13:25Z",
-  "title": "How robots choose a path and a movement",
-  "lead": "Serve Robotics reports fewer human interventions after starting to deploy a new sidewalk navigation model.",
+  "generated_at": "2026-12-03T21:10:15Z",
+  "title": "How robots touch objects and cross difficult terrain",
+  "lead": "UC Irvine describes a flexible robotic hand for delicate objects, while Pudu Robotics reports on a four-legged machine carrying equipment on a glacier.",
   "news": [
     {
-      "id": "serve-shared-space-model-rollout",
-      "title": "How a delivery robot decides when to give way",
-      "summary": "Serve Robotics has started deploying a learned system for choosing paths along sidewalks. The company reports around one-third fewer interventions overall and more than 50% higher speed in difficult crowded environments.",
-      "details": "American delivery fleet operator Serve Robotics introduced a navigation program on December 2 to help machines move among pedestrians. Its early rollout figures indicate roughly one-third fewer interventions by people overall and speed improvements of more than 50% in difficult crowded locations. The operator itself measured and published these changes.",
-      "technical_novelty": "A single navigation model uses camera and laser ranging data to choose movement.",
-      "engineering_impact": "Serve expects higher delivery throughput per robot.",
-      "limitations": "Absolute intervention rates, evaluation sample and safety outcomes are undisclosed.",
-      "evidence_status": "Company-reported early rollout findings.",
+      "id": "craft-hand-december-research-update",
+      "title": "Why a flexible joint helps a robot handle a berry",
+      "summary": "UC Irvine has described a robotic hand with rigid fingers and flexible joints developed with the University of Illinois Urbana-Champaign. Other research organizations are already using its open design.",
+      "details": "How can a robot pick up a raspberry without crushing it? Researchers at the University of California, Irvine and the University of Illinois Urbana-Champaign developed the CRAFT hand to handle such objects. The university’s December 2 update describes delicate-object handling under remote control and adoption of the open design by other researchers. It weighs 800 grams and costs around $600 to build. Its design paper was first posted in March and revised in June.",
+      "technical_novelty": "Rigid finger links, flexible rolling-contact joints and cable actuation combine compliance with repeatability.",
+      "engineering_impact": "An open design allows researchers to reproduce the mechanism and replace printed parts.",
+      "limitations": "Teleoperation results do not establish autonomous task performance.",
+      "evidence_status": "University project update and previously published research paper.",
       "published_at": "2026-12-02",
-      "organization": "Serve Robotics",
+      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
       "source_ids": [
-        "serve-shared-space"
-      ],
-      "time_window": "24h",
-      "body": "American delivery fleet operator Serve Robotics introduced a navigation program on December 2 to help machines move among pedestrians. Its early rollout figures indicate roughly one-third fewer interventions by people overall and speed improvements of more than 50% in difficult crowded locations. The operator itself measured and published these changes.\n\nThe model uses cameras and lidar, a laser-based distance sensing technique, to choose a path. Empty pavement alone is not enough to establish a suitable trajectory. A delivery robot must adjust to the movement of pedestrians and decide when to give them priority. Serve describes a transition toward one learned navigation model that changes the planned path as the situation evolves. The company says millions of real-world sidewalk and hallway experiences contributed to the model’s learning.\n\nServe also reports deploying over two thousand robots in the United States and Australia and supporting delivery for more than four thousand restaurants. These figures describe the extent of its existing operations and the potential supply of experience for further development. The announcement does not say what proportion of the active fleet is already running the new software, however, or identify the specific routes involved in calculating the reported improvements.\n\nOne especially useful behavior to observe is when a machine chooses to stop and let someone pass. The announcement does not separately report how the update affects its interactions with wheelchair users, parents pushing strollers or people walking pets.",
-      "image": null
-    },
-    {
-      "id": "sketch-controllable-robot-data",
-      "title": "Why a sketch can help a robot learn a movement",
-      "summary": "Yangtao Chen and colleagues specify hand and object movement with a spatial drawing before generating a training video. In physical experiments the robot controller succeeded more frequently after training on a larger set of generated examples.",
-      "details": "Yangtao Chen and colleagues posted a preprint on arXiv on December 1 describing an unusual way to prepare examples of robot movement. They first draw how a hand and an object should move in three-dimensional space, then produce video and training commands. Five physical tasks, ranging from picking up a brush to pouring water and disposing of trash, tested whether the examples could help control an actual Adam-U robot.",
-      "technical_novelty": "An editable spatial motion representation constrains video synthesis and supports robot trajectory recovery.",
-      "engineering_impact": "Researchers can specify object and hand motion before generating training examples.",
-      "limitations": "Results concern the selected tasks and do not establish general applicability.",
-      "evidence_status": "Preprint with simulated and physical experiments.",
-      "published_at": "2026-12-01",
-      "organization": "Yangtao Chen and coauthors",
-      "source_ids": [
-        "sketch-paper"
+        "uci-craft-update",
+        "craft-paper"
       ],
       "time_window": "72h",
-      "body": "Yangtao Chen and colleagues posted a preprint on arXiv on December 1 describing an unusual way to prepare examples of robot movement. They first draw how a hand and an object should move in three-dimensional space, then produce video and training commands. Five physical tasks, ranging from picking up a brush to pouring water and disposing of trash, tested whether the examples could help control an actual Adam-U robot.\n\nThe method uses an editable, coarse object representation with planar surfaces and a moving sphere representing hand position. Rendering this representation supplies a visual condition for a video generator. The researchers then align motion in time, refine contacts and reconstruct the grasp and movement of a robot arm. The resulting demonstrations contain synchronized images, robot states and actions for controller training. The spatial representation therefore offers a way to specify changes in object pose without collecting a separate physical demonstration of every variant.\n\nAcross 384 requests per method, the authors report motion-control accuracy of 70.31% versus 9.11% for text-only conditioning. A separate simulation replay experiment covering 72 cases yielded 40.3% success versus 18.1% for the strongest baseline. In five physical tasks, training the π₀.₅ robot controller with 648 rather than 216 generated demonstrations covering a wider range of object layouts raised success from 23% to 41% under an equal training update budget. With 216 demonstrations recorded through remote control, success was 37%; each physical task was evaluated over twenty trials.\n\nA spatial sketch lets researchers influence movement before producing a video. The most practical test was whether the resulting recordings helped an actual mechanism act: increasing the number of generated examples improved the reported outcome, although many attempts were still unsuccessful.",
+      "body": "How can a robot pick up a raspberry without crushing it? Researchers at the University of California, Irvine and the University of Illinois Urbana-Champaign developed the CRAFT hand to handle such objects. The university’s December 2 update describes delicate-object handling under remote control and adoption of the open design by other researchers. It weighs 800 grams and costs around $600 to build. Its design paper was first posted in March and revised in June.\n\nThe finger links are made of rigid polylactic acid, while the joints use flexible thermoplastic polyurethane. The two joints nearest each fingertip use surfaces that roll against one another as the finger bends. Compared with a conventional hinge that concentrates stress at a pivot, this construction distributes the load across a wider region. Mechanical linkage allows the outer two joints to bend through the action of one motor. Motors behind the wrist transmit motion to the fingers through thin cables.\n\nMechanical testing found motion repeatability comparable to the LEAP Hand Lite, with almost twice the applied load before a fingertip bent noticeably out of place. In remotely controlled experiments, participants achieved higher success rates handling delicate and slippery objects than with a stiff robotic hand. The operators controlled the mechanism using a virtual reality headset and hand controller. Recordings of such demonstrations are used to train software that can select movements autonomously.\n\nPicking up a coin from a flat table illustrates the usefulness of flexible joints. A fingertip must press against a hard surface and slide beneath a thin object. A little mechanical give makes that motion easier; researchers are continuing to develop software for performing such movements without continuous instructions from a person.",
       "image": null
     },
     {
-      "id": "konnect-link-voice-arm-interface",
-      "title": "How a spoken request becomes a robot arm movement",
-      "summary": "Tokyo company Konnect-linK demonstrated moving an object with a robot arm using speech. Software combines the request with readings from two distance sensors and passes commands to the motors.",
-      "details": "Tokyo company Konnect-linK showed on December 2 how an ordinary spoken request could make a mechanical arm move a roll of tape. The developers combined a microphone, two distance sensors and Qwen3.5-4B, a language model with roughly four billion adjustable parameters. The model ran on the local machine rather than using a remote cloud computing service.",
-      "technical_novelty": "Separate input and output adapters connect hardware signals to a language model.",
-      "engineering_impact": "Running the model locally enables experiments without a cloud service.",
-      "limitations": "The announcement provides no timing, grasp success statistics or industrial safety test results.",
-      "evidence_status": "Developer demonstration.",
+      "id": "duag-attention-guidance-vla",
+      "title": "How a robot controller can respond better to reworded instructions",
+      "summary": "Two researchers at the Gwangju Institute of Science and Technology proposed changing the way a pretrained robot controller processes information. In simulated tasks the controller succeeded more often when instruction wording changed.",
+      "details": "Researchers Kwanjoon Park and Kwanyoung Kim at South Korea’s Gwangju Institute of Science and Technology posted a preprint on December 2 about helping trained robot controllers respond to altered instructions. A controller receives images, written commands and information about the machine’s state. They tested a change to its internal calculations to improve movement selection when the command wording or the starting configuration differed in the LIBERO-Plus virtual tasks.",
+      "technical_novelty": "The method adjusts text attention and interactions among internal representations without additional training.",
+      "engineering_impact": "It improves simulated robustness while retaining the number of action-model evaluations.",
+      "limitations": "The work uses simulations and adds processing time per action chunk.",
+      "evidence_status": "Research preprint reporting simulated experiments.",
       "published_at": "2026-12-02",
-      "organization": "Konnect-linK",
+      "organization": "Gwangju Institute of Science and Technology",
       "source_ids": [
-        "konnect-interface"
-      ],
-      "time_window": "24h",
-      "body": "Tokyo company Konnect-linK showed on December 2 how an ordinary spoken request could make a mechanical arm move a roll of tape. The developers combined a microphone, two distance sensors and Qwen3.5-4B, a language model with roughly four billion adjustable parameters. The model ran on the local machine rather than using a remote cloud computing service.\n\nThe design divides processing into three layers. Inputs from different devices are converted to a common format that identifies their origin. Speech collected by a microphone is converted to text through speech recognition. The language model combines the operator’s request with measurements of the distance to the object and chooses an action. An output adapter converts its decision into the appropriate motor control signals. The company intends this arrangement to simplify changes to individual devices by adapting their interfaces rather than redesigning other parts of the system.\n\nIn the demonstrated sequence, a distance sensor at the base detects the object ahead of the arm, while another at the gripper provides distance information during the approach. The operator could also request a twenty-degree movement to the left. The interface must therefore bridge information in ordinary language and the commands that equipment actually accepts.\n\nA revealing follow-up experiment would replace the tape with a differently shaped object and see how the arm responds to the same spoken request. The developers have not reported that test or how often their demonstrated sequence succeeds.",
-      "image": null
-    },
-    {
-      "id": "mitsubishi-estate-humanoid-handling-trial",
-      "title": "Why test a wheeled robot alongside a two-legged machine?",
-      "summary": "Mitsubishi Estate and TMIP announced trials of two types of robot for carrying objects and pushing carts. The initial experiments take place in offices where people work.",
-      "details": "Japan’s Mitsubishi Estate and TMIP announced a test of two different robot designs for future goods handling on December 2. The program began November 16 in headquarters offices and is scheduled to continue until late February 2027. The organizers want to determine how robots can carry things, push carts and safely work around people.",
-      "technical_novelty": "The program explores combining humanoids with existing equipment and people.",
-      "engineering_impact": "Findings may inform requirements for future logistics facilities.",
-      "limitations": "The announcement describes a test program without measured productivity results.",
-      "evidence_status": "Official statement from a trial organizer.",
-      "published_at": "2026-12-02",
-      "organization": "Mitsubishi Estate and TMIP",
-      "source_ids": [
-        "mec-humanoid"
-      ],
-      "time_window": "24h",
-      "body": "Japan’s Mitsubishi Estate and TMIP announced a test of two different robot designs for future goods handling on December 2. The program began November 16 in headquarters offices and is scheduled to continue until late February 2027. The organizers want to determine how robots can carry things, push carts and safely work around people.\n\nTwo AGIBOT machines are listed for the trial. The bipedal A3 Ultra stands 174 centimeters tall, weighs 60 kilograms and has five-fingered hands. Its rated payload per arm is one kilogram. The wheeled G2 weighs 185 kilograms, has an adjustable height of approximately 123 to 180 centimeters and offers a gripper or a five-fingered hand. Its rated payload per arm is five kilograms. Both machines have a stated maximum operating time of four hours.\n\nResponsibilities are divided among the partners. Mitsubishi Estate provides and manages test sites and organizes the program; TMIP helps advance it, INSOL-HIGH manages the project and designs tasks, and Fuyo General Lease procures and lends the machines. Mitsubishi Estate intends to conduct further trials at its logistics properties, connecting the automation of transportation with the handling of goods inside buildings.\n\nThe two machines differ substantially in how they move and how much each arm can carry. Trials in ordinary indoor spaces can help establish where a two-legged design offers a practical advantage alongside wheeled equipment.",
-      "image": null
-    },
-    {
-      "id": "skild-openshell-robot-agent-sandbox",
-      "title": "A robot writes its own program within fixed limits",
-      "summary": "Skild AI demonstrated an office robot that writes software to fulfill requests such as delivering a drink. Its OpenShell execution environment restricts how the generated code reaches files, networks and mechanisms.",
-      "details": "Skild AI described a Dexmate mobile office robot on December 1 that can compose a Python program in response to a request. In one demonstration the machine fetched a drink from a refrigerator. The code ran inside OpenShell, an execution environment that restricts which files, network services and hardware commands the program may access.",
-      "technical_novelty": "Generated code runs separately from the service that actually drives the hardware.",
-      "engineering_impact": "Predefined access policies apply independently of the request that produced the program.",
-      "limitations": "No quantitative security or reliability evaluation is reported.",
-      "evidence_status": "Developer architecture description and demonstration.",
-      "published_at": "2026-12-01",
-      "organization": "Skild AI",
-      "source_ids": [
-        "skild-openshell"
+        "duag-paper"
       ],
       "time_window": "72h",
-      "body": "Skild AI described a Dexmate mobile office robot on December 1 that can compose a Python program in response to a request. In one demonstration the machine fetched a drink from a refrigerator. The code ran inside OpenShell, an execution environment that restricts which files, network services and hardware commands the program may access.\n\nThe code runs on an onboard NVIDIA Jetson AGX Orin computer. Hardware requests pass through a programming interface belonging to a separate robot service, which checks them against predefined limits. The service holds the device drivers, calibration information, stop function and motor enable controls. The generated program can request a grasp and check the gripper’s state, for example, but it cannot modify the settings that protect the motors.\n\nOpenShell policies restrict file writes to one designated workspace. Reference documents are read-only, and outgoing network connections are restricted to approved services, including the language model and the Skild blog. This narrows the sources from which the agent can receive instructions and prevents it from freely editing robot configuration files. Skild plans to deploy the approach in its own offices in Pittsburgh, San Mateo and Bengaluru.\n\nWriting a new program can help the robot retry a missed grasp differently. Its ability to improvise in software still depends on the range of actions exposed by the independent hardware service, whose protective settings it cannot change.",
+      "body": "Researchers Kwanjoon Park and Kwanyoung Kim at South Korea’s Gwangju Institute of Science and Technology posted a preprint on December 2 about helping trained robot controllers respond to altered instructions. A controller receives images, written commands and information about the machine’s state. They tested a change to its internal calculations to improve movement selection when the command wording or the starting configuration differed in the LIBERO-Plus virtual tasks.\n\nAn attention mechanism calculates how strongly different parts of the input and internal representations influence a computation. The authors adjust two different attention operations: the mechanism that interacts with text and the mechanism that links representations inside the model. They sharpen the text-related weighting and adjust an asymmetric component of the internal interactions. The authors observed changes in that asymmetry around grasp and release events. These adjustments are applied during action generation rather than by retraining the pretrained model’s weights.\n\nThe GR00T N1.7 results on LIBERO-Plus showed average success rising from 82.9% to 85.4% across four test conditions. When instruction wording was varied, success increased from 84.7% to 89.9%. The action generator still used four evaluations per batch of commands, matching the baseline. Its average processing time on an NVIDIA RTX A6000 graphics processor increased from 117.6 to 150.6 milliseconds, however.\n\nThe study illustrates why researchers investigate a model’s operation after training: information weighting affects how movements are selected. The experiments took place inside a computer; handling slippery objects, obstacles and changing light in real workplaces would require further physical testing.",
+      "image": null
+    },
+    {
+      "id": "pudu-d5-glacier-expedition-report",
+      "title": "What a robot can do inside an ice cave",
+      "summary": "Pudu Robotics reported on a four-legged machine joining a Chinese scientific expedition. It carried equipment and ice samples and recorded the interior of a cave.",
+      "details": "During a Chinese scientific expedition in late October, a four-legged machine carrying a camera entered a natural ice cave. Its developer Pudu Robotics described the work on December 3. Researchers were studying glacier change and environmental effects at an altitude above 3,860 meters. The D5 robot also helped carry supplies across rocky, icy and uneven terrain.",
+      "technical_novelty": "The platform combines travel over uneven terrain with payload transport and imaging equipment.",
+      "engineering_impact": "Field tasks provide evidence of the usefulness of a mobile platform beyond a test course.",
+      "limitations": "Payload mass, range, intervention frequency and autonomy mode are not disclosed.",
+      "evidence_status": "Manufacturer report on a field expedition.",
+      "published_at": "2026-12-03",
+      "organization": "Pudu Robotics",
+      "source_ids": [
+        "pudu-glacier"
+      ],
+      "time_window": "24h",
+      "body": "During a Chinese scientific expedition in late October, a four-legged machine carrying a camera entered a natural ice cave. Its developer Pudu Robotics described the work on December 3. Researchers were studying glacier change and environmental effects at an altitude above 3,860 meters. The D5 robot also helped carry supplies across rocky, icy and uneven terrain.\n\nAccording to Pudu, China Science Expedition and the China Association for Scientific Expedition carried out the expedition jointly. The account describes three types of work. In the first, reflective insulating materials and measurement stakes were loaded onto the machine and transported to research locations. In the second, the robot carried insulated containers holding ice cores, samples of ice retrieved during drilling. These samples can help scientists examine the glacier’s condition, so transporting them from the drilling location to the next stage of the research is important.\n\nThe machine also served as a mobile platform for imaging equipment rather than only carrying research supplies. Fitted with a camera, it entered a selected natural ice cave and recorded video as it travelled through confined interior spaces. The recordings gave the scientists a view of areas difficult for people to enter. The same walking platform thus supported tasks with different types of equipment mounted or loaded onto it.\n\nThe same robot was used to carry equipment, move ice samples and record video. The cave recording offers an especially interesting way to examine a confined space without asking researchers to reach every spot themselves. Pudu does not specify whether the robot selected its own route inside the cave.",
+      "image": null
+    },
+    {
+      "id": "yaskawa-motoman-next-nhc10de",
+      "title": "Why does each robot arm have seven moving axes?",
+      "summary": "Yaskawa Electric has begun selling a two-armed robot for assembly and packing. It has fifteen controlled axes in total, with a rated payload of ten kilograms per arm.",
+      "details": "Japan’s Yaskawa Electric announced on December 1 that its MOTOMAN NEXT-NHC10DE robot was going on sale, intended for tasks requiring two hands. Each arm has seven controlled axes of movement, while the waist can rotate about another axis. The machine has fifteen in total. The stated maximum reach is 1,091 millimeters and each arm is rated to carry ten kilograms.",
+      "technical_novelty": "Two independently articulated arms let the machine hold a part with one hand while operating with the other.",
+      "engineering_impact": "An open controller platform can accommodate functions supplied by integrators.",
+      "limitations": "The price, task success rates and quantified collision test results are not disclosed.",
+      "evidence_status": "Official product sales announcement.",
+      "published_at": "2026-12-01",
+      "organization": "Yaskawa Electric",
+      "source_ids": [
+        "yaskawa-dual-arm"
+      ],
+      "time_window": "72h",
+      "body": "Japan’s Yaskawa Electric announced on December 1 that its MOTOMAN NEXT-NHC10DE robot was going on sale, intended for tasks requiring two hands. Each arm has seven controlled axes of movement, while the waist can rotate about another axis. The machine has fifteen in total. The stated maximum reach is 1,091 millimeters and each arm is rated to carry ten kilograms.\n\nHaving fifteen axes gives the system different configurations of its moving links for a particular operation. For example, one arm can hold a component while the other inserts another object into it. Yaskawa identifies path planning as a way to simplify programming such motions. The torso contains a camera, while torque sensors on the arm axes provide measurements of the load on the mechanism and its reaction during contact.\n\nThe YNX1000 controller includes an environment for running artificial intelligence software. The manufacturer offers an open software platform that customers and system integrators can use to add their own functions. This allows software for a specific production operation to be developed separately from designing the entire mechanical system. Yaskawa also claims a faster reaction to collisions using its newly developed torque sensors.\n\nHolding an object with one hand while working on it with the other helps explain why the machine has so many articulated joints. The December release describes intended applications and mechanical specifications, but gives no count of successful assemblies completed in a specified period.",
+      "image": null
+    },
+    {
+      "id": "t2-plusai-technology-partnership",
+      "title": "How automated trucks could learn to handle Japanese road conditions",
+      "summary": "Japanese company T2 signed a technology agreement with US developer PlusAI. It plans to evaluate driving software using Japanese driving records for future freight journeys without continuous driver supervision.",
+      "details": "Japan’s T2 announced on December 3 that it had concluded a technology contract with US developer PlusAI during November. It wants to test how the partner’s software handles varied Japanese road situations. The goal is Level 4 automation, meaning that a truck can perform the driving task without ongoing driver supervision within specified conditions and areas.",
+      "technical_novelty": "T2 intends to evaluate learned processing that links road perception to path planning.",
+      "engineering_impact": "The agreement supports development of trucks for Level 4 automation.",
+      "limitations": "The performance of PlusAI software in Japan and its suitability for series production remain to be evaluated.",
+      "evidence_status": "Official announcement of a signed agreement and planned evaluation.",
+      "published_at": "2026-12-03",
+      "organization": "T2 and PlusAI",
+      "source_ids": [
+        "t2-plusai-contract",
+        "plusai-t2-license"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s T2 announced on December 3 that it had concluded a technology contract with US developer PlusAI during November. It wants to test how the partner’s software handles varied Japanese road situations. The goal is Level 4 automation, meaning that a truck can perform the driving task without ongoing driver supervision within specified conditions and areas.\n\nT2 has been developing its own Level 2 automated trucks, which require drivers to supervise their operation. According to the company, freight trials involving about 60 businesses have been conducted since 2024. Regular commercial journeys on expressways between Kanto and Kansai began in 2025 and now serve about 30 companies. In March 2026, a truck completed approximately 500 kilometers on the highway without the driver temporarily taking over steering. Subsequent experiments included automated passage through a toll gate and departures from facilities near highway interchanges.\n\nPlusAI’s December 2 announcement identifies two products to be licensed by T2: HyperFoundry, a platform for training, simulation and validation, and SuperDrive, software that controls the truck’s driving. PlusAI uses an end-to-end approach in which learned software participates in the sequence from recognizing road objects to making decisions and planning the path. T2 plans to train its partner’s software on its own driving records and assess how well it handles the particular characteristics of Japanese roads. The companies began exploring a partnership under a memorandum signed in November 2025; they have now concluded a contract.\n\nA truck’s transition from a facility near an interchange onto an expressway is a particularly interesting part of the journey. Such a route can involve more varied situations than a straight highway segment. T2 specifically intends to evaluate how well its partner’s software adapts to the local driving environment.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Navigation among pedestrians",
-    "summary": "Serve Robotics uses examples from sidewalk and hallway journeys to train its navigation model.",
-    "implications": "Evaluating Serve’s delivery robots requires human intervention rates and evidence of pedestrian safety in specific situations."
+    "title": "Flexible mechanics for a robot hand",
+    "summary": "UC Irvine and the University of Illinois Urbana-Champaign built a robot hand with rigid finger parts, flexible joints and motion-transmitting cables.",
+    "implications": "The design helps manage contact with objects; research into autonomous motion continues."
   },
   "sources": [
     {
-      "id": "serve-shared-space",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html",
-      "domain": "www.globenewswire.com",
-      "organization": "Serve Robotics",
+      "id": "uci-craft-update",
+      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
+      "domain": "techxplore.com",
+      "organization": "University of California, Irvine",
       "published_at": "2026-12-02",
-      "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks"
+      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
     },
     {
-      "id": "sketch-paper",
-      "url": "https://arxiv.org/abs/2612.01057",
+      "id": "craft-paper",
+      "url": "https://arxiv.org/abs/2603.12120",
       "domain": "arxiv.org",
-      "organization": "Yangtao Chen and coauthors",
-      "published_at": "2026-12-01",
-      "title": "3D Manipulation Sketches Make Robot Data Generation Controllable"
+      "organization": "Leo Lin and coauthors",
+      "published_at": "2026-06-23",
+      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
     },
     {
-      "id": "konnect-interface",
-      "url": "https://prtimes.jp/main/html/rd/p/000000018.000169450.html",
+      "id": "duag-paper",
+      "url": "https://arxiv.org/abs/2612.03855",
+      "domain": "arxiv.org",
+      "organization": "Kwanjoon Park and Kwanyoung Kim",
+      "published_at": "2026-12-02",
+      "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies"
+    },
+    {
+      "id": "pudu-glacier",
+      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
       "domain": "prtimes.jp",
-      "organization": "Konnect-linK",
-      "published_at": "2026-12-02",
-      "title": "株式会社Konnect-linK、フィジカルAI領域における、LLMと多様なセンサー・機械をつなぐ汎用インターフェースを開発。音声指示で対象物をつかみ、運ぶロボットアームで実証"
+      "organization": "Pudu Technology",
+      "published_at": "2026-12-03",
+      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
     },
     {
-      "id": "mec-humanoid",
-      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
-      "domain": "www.mec.co.jp",
-      "organization": "Mitsubishi Estate",
-      "published_at": "2026-12-02",
-      "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始"
-    },
-    {
-      "id": "skild-openshell",
-      "url": "https://www.skild.ai/blogs/openshell",
-      "domain": "www.skild.ai",
-      "organization": "Skild AI",
+      "id": "yaskawa-dual-arm",
+      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+      "domain": "www.yaskawa.co.jp",
+      "organization": "Yaskawa Electric",
       "published_at": "2026-12-01",
-      "title": "Making Agentic Robotics Safer with OpenShell"
+      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
+    },
+    {
+      "id": "t2-plusai-contract",
+      "url": "https://t2.auto/news/2026/1203.pdf",
+      "domain": "t2.auto",
+      "organization": "T2",
+      "published_at": "2026-12-03",
+      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
+    },
+    {
+      "id": "plusai-t2-license",
+      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
+      "domain": "www.plus.ai",
+      "organization": "PlusAI",
+      "published_at": "2026-12-02",
+      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
     }
   ]
 }
