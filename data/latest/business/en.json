@@ -2,168 +2,195 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-03",
-  "issue_id": "daily-2026-12-03",
+  "issue_date": "2026-12-04",
+  "issue_id": "daily-2026-12-04",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-02T21:13:25Z",
-  "title": "Robot routes and computing budgets",
-  "lead": "Mitsubishi Estate is extending logistics automation to indoor goods handling. Reuters reports that Chinese technology companies are reconsidering computing budgets.",
+  "generated_at": "2026-12-03T21:10:15Z",
+  "title": "Technology partners and traceable supply chains",
+  "lead": "Japan’s T2 signed an agreement with PlusAI to evaluate driving software for future driverless trucks. The US Senate directed NVIDIA to preserve records relating to named trading partners.",
   "news": [
     {
-      "id": "china-cloud-providers-2027-chip-budget-reuters",
-      "title": "Reuters: Chinese cloud providers rethink their 2027 chip budgets",
-      "summary": "Reuters cited four informed sources in reporting that Tencent, Alibaba and ByteDance intend to redirect part of their Nvidia hardware and computing-service spending toward Chinese alternatives. The amounts are still undecided.",
-      "details": "Reuters reported on December 2 that three major Chinese technology companies are revisiting their plans to acquire artificial intelligence computing capacity for 2027. According to four people familiar with the matter, Tencent, Alibaba and ByteDance intend to divert some money previously earmarked for Nvidia hardware and computing services toward Chinese alternatives. The reported change follows new US restrictions on remote access to advanced computing resources. On December 1, the US Bureau of Industry and Security published guidance on the rule effective November 19. Certain existing services have until February 17, 2027 to obtain authorization. The sources said the amounts have not yet been decided.",
-      "technical_novelty": "Switching accelerators could require software compatibility checks.",
-      "engineering_impact": "Compute access is a factor in choosing infrastructure for AI.",
-      "limitations": "The plans come from anonymous sources rather than confirmed purchase agreements.",
-      "evidence_status": "Reuters report on unconfirmed budget plans.",
-      "published_at": "2026-12-02",
-      "organization": "Tencent, Alibaba and ByteDance",
+      "id": "nvidia-dec3-senate-record-preservation",
+      "title": "US Senate directs NVIDIA to preserve chip supply records",
+      "summary": "On December 3, NVIDIA chief executive Jensen Huang appeared before the US Senate Banking Committee at a public hearing on export controls. Committee chair Tim Scott directed the company to retain records concerning customer checks and supplies associated with several named entities.",
+      "details": "The US Senate Banking Committee held a public hearing on artificial intelligence export controls in Washington on December 3. Jensen Huang, identified by the committee as president and chief executive officer of NVIDIA, testified. On the same day, committee chair Tim Scott sent the company a letter directing it to preserve documents relating to named entities including Megaspeed and Super Micro Computer.",
+      "technical_novelty": "Oversight of advanced computing supplies involves records of customers, licenses and cloud service arrangements.",
+      "engineering_impact": "Computing procurement requires attention to equipment provenance and compliance with operating restrictions.",
+      "limitations": "The hearing and document preservation instruction do not establish final corporate liability.",
+      "evidence_status": "Official Senate documents and recording of the public hearing.",
+      "published_at": "2026-12-03",
+      "organization": "US Senate Banking Committee and NVIDIA",
       "source_ids": [
-        "reuters-china-chip-budgets",
-        "bis-remote-access-faq",
-        "reuters-huang-gtc-dec2"
+        "senate-hearing-dec3",
+        "senate-preservation-letter",
+        "cspan-huang-hearing",
+        "ap-senate-hearing-dec3"
       ],
       "time_window": "24h",
-      "body": "Reuters reported on December 2 that three major Chinese technology companies are revisiting their plans to acquire artificial intelligence computing capacity for 2027. According to four people familiar with the matter, Tencent, Alibaba and ByteDance intend to divert some money previously earmarked for Nvidia hardware and computing services toward Chinese alternatives. The reported change follows new US restrictions on remote access to advanced computing resources. On December 1, the US Bureau of Industry and Security published guidance on the rule effective November 19. Certain existing services have until February 17, 2027 to obtain authorization. The sources said the amounts have not yet been decided.\n\nThe companies have different routes to pursue. Alibaba may direct more spending toward its own T-Head chip division, while ByteDance may increase spending on its own designs alongside purchases from Huawei and Cambricon. Reuters also noted capacity constraints affecting Chinese chip manufacturing. An accelerator is a chip designed to perform many computations in parallel. Designing one is only one part of the supply chain: its commercial availability depends on access to factories capable of manufacturing the required chips in adequate quantities.\n\nFor robotics projects, the potential effect concerns computing capacity used for training large models and processing accumulated recordings. Migrating these workloads to different accelerators could require checks of software libraries and training performance. Reuters did not report the migration of any specific robotics project at these companies.\n\nAmid heightened US scrutiny, Nvidia chief executive Jensen Huang appeared at the company’s GTC developer conference in Washington on December 2. Reuters published photographs of him speaking and reported his remarks about continuing as CEO. The proposed budget reallocations remain information attributed to unnamed sources rather than completed supply agreements. Nvidia declined to comment, and Tencent, Alibaba and ByteDance did not respond to the agency’s requests. Reuters indicated that the scale of the reallocation would depend on how the United States enforces its new rules.",
+      "body": "The US Senate Banking Committee held a public hearing on artificial intelligence export controls in Washington on December 3. Jensen Huang, identified by the committee as president and chief executive officer of NVIDIA, testified. On the same day, committee chair Tim Scott sent the company a letter directing it to preserve documents relating to named entities including Megaspeed and Super Micro Computer.\n\nThe directive covers records from January 1, 2023, including export permits, customer screening, end-use checks, lists of customers refused sales and cloud partnership arrangements. It also covers communications and specified internal investigation and board records. The company was asked to suspend automated removal of relevant material and confirm by December 10 that a preservation instruction had been issued.\n\nAt the hearing, Huang acknowledged that computers containing NVIDIA chips were, in his view, being illegally diverted to China and discussed cooperation between industry and government to address supply chain risks. He said he did not believe Megaspeed had diverted chips to China. These remarks describe his position rather than findings established by an investigation. The public hearing and subsequent preservation directive mark a new stage of congressional oversight following closed interviews with lawmakers.\n\nFor organizations using NVIDIA accelerators to train robotics models, the underlying issue involves verifiable procurement chains and computing-service contracts. The letter itself introduces neither a new export restriction nor a chip performance threshold. The committee expects written confirmation by December 10 that a preservation instruction was issued.",
       "image": null
     },
     {
-      "id": "mitsubishi-estate-humanoid-handling-trial",
-      "title": "Mitsubishi Estate takes logistics automation indoors",
-      "summary": "Japanese property developer Mitsubishi Estate and TMIP have begun testing humanoids for goods handling. The goal is to connect automated transportation with the work done inside logistics properties.",
-      "details": "Mitsubishi Estate, a Japanese developer of logistics properties, and innovation platform TMIP announced a new direction for their automation work on December 2. The program began on November 16 and explores carrying objects, pushing carts and interacting safely with people in headquarters offices. It is scheduled to run until late February 2027, preparing the ground for tests at logistics properties.",
-      "technical_novelty": "The program explores combining humanoids with existing equipment and people.",
-      "engineering_impact": "Findings may inform requirements for future logistics facilities.",
-      "limitations": "The announcement describes a test program without measured productivity results.",
-      "evidence_status": "Official statement from a trial organizer.",
-      "published_at": "2026-12-02",
-      "organization": "Mitsubishi Estate and TMIP",
+      "id": "t2-plusai-technology-partnership",
+      "title": "T2 licenses US development tools and driving software for Japanese trucks",
+      "summary": "Japanese freight company T2 has signed a technology agreement with PlusAI to develop driverless highway trucking. The agreement covers a development platform and driving software that T2 intends to evaluate for Japanese conditions.",
+      "details": "T2, a Japanese company already providing commercial freight services under driver supervision, announced on December 3 that it had reached a technology agreement with US developer PlusAI in November. The agreement supports evaluation of software for future Level 4 automated trucks, which must perform the entire driving task without ongoing driver supervision within a specified operating area and conditions.",
+      "technical_novelty": "T2 intends to evaluate learned processing that links road perception to path planning.",
+      "engineering_impact": "The agreement supports development of trucks for Level 4 automation.",
+      "limitations": "The performance of PlusAI software in Japan and its suitability for series production remain to be evaluated.",
+      "evidence_status": "Official announcement of a signed agreement and planned evaluation.",
+      "published_at": "2026-12-03",
+      "organization": "T2 and PlusAI",
       "source_ids": [
-        "mec-humanoid"
+        "t2-plusai-contract",
+        "plusai-t2-license"
       ],
       "time_window": "24h",
-      "body": "Mitsubishi Estate, a Japanese developer of logistics properties, and innovation platform TMIP announced a new direction for their automation work on December 2. The program began on November 16 and explores carrying objects, pushing carts and interacting safely with people in headquarters offices. It is scheduled to run until late February 2027, preparing the ground for tests at logistics properties.\n\nTwo AGIBOT machines are listed for the trial. The bipedal A3 Ultra stands 174 centimeters tall, weighs 60 kilograms and has five-fingered hands. Its rated payload per arm is one kilogram. The wheeled G2 weighs 185 kilograms, has an adjustable height of approximately 123 to 180 centimeters and offers a gripper or a five-fingered hand. Its rated payload per arm is five kilograms. Both machines have a stated maximum operating time of four hours.\n\nResponsibilities are divided among the partners. Mitsubishi Estate provides and manages test sites and organizes the program; TMIP helps advance it, INSOL-HIGH manages the project and designs tasks, and Fuyo General Lease procures and lends the machines. Mitsubishi Estate intends to conduct further trials at its logistics properties, connecting the automation of transportation with the handling of goods inside buildings.\n\nFor a warehouse property owner, the business question extends beyond road transport infrastructure to how an entire facility operates. Mitsubishi Estate plans to assess staffing needs and costs against benefits, then use the findings to inform building specifications.",
+      "body": "T2, a Japanese company already providing commercial freight services under driver supervision, announced on December 3 that it had reached a technology agreement with US developer PlusAI in November. The agreement supports evaluation of software for future Level 4 automated trucks, which must perform the entire driving task without ongoing driver supervision within a specified operating area and conditions.\n\nT2 has been developing its own Level 2 automated trucks, which require drivers to supervise their operation. According to the company, freight trials involving about 60 businesses have been conducted since 2024. Regular commercial journeys on expressways between Kanto and Kansai began in 2025 and now serve about 30 companies. In March 2026, a truck completed approximately 500 kilometers on the highway without the driver temporarily taking over steering. Subsequent experiments included automated passage through a toll gate and departures from facilities near highway interchanges.\n\nPlusAI’s December 2 announcement identifies two products to be licensed by T2: HyperFoundry, a platform for training, simulation and validation, and SuperDrive, software that controls the truck’s driving. PlusAI uses an end-to-end approach in which learned software participates in the sequence from recognizing road objects to making decisions and planning the path. T2 plans to train its partner’s software on its own driving records and assess how well it handles the particular characteristics of Japanese roads. The companies began exploring a partnership under a memorandum signed in November 2025; they have now concluded a contract.\n\nT2 already has customers for commercial journeys conducted under driver supervision. Its next business question is whether the partner’s software can meet driverless operating requirements and be incorporated into production trucks. Neither the evaluation results nor the revised business plan has yet been released.",
       "image": null
     },
     {
-      "id": "serve-shared-space-model-rollout",
-      "title": "Serve Robotics targets more deliveries per machine",
-      "summary": "Serve Robotics has started deploying a learned driving system for its sidewalk fleet. The company reports roughly one-third fewer human interventions overall and more than 50% higher speeds in difficult crowded locations.",
-      "details": "Delivery operator Serve Robotics introduced a sidewalk navigation system on December 2 that it expects to reduce the time spent driving and the need for human assistance. In early rollout figures calculated by the company, human interventions declined roughly one third overall and speeds rose by more than 50% in difficult crowded places. The company has not yet reported a financial outcome.",
-      "technical_novelty": "A single navigation model uses camera and laser ranging data to choose movement.",
-      "engineering_impact": "Serve expects higher delivery throughput per robot.",
-      "limitations": "Absolute intervention rates, evaluation sample and safety outcomes are undisclosed.",
-      "evidence_status": "Company-reported early rollout findings.",
-      "published_at": "2026-12-02",
-      "organization": "Serve Robotics",
-      "source_ids": [
-        "serve-shared-space"
-      ],
-      "time_window": "24h",
-      "body": "Delivery operator Serve Robotics introduced a sidewalk navigation system on December 2 that it expects to reduce the time spent driving and the need for human assistance. In early rollout figures calculated by the company, human interventions declined roughly one third overall and speeds rose by more than 50% in difficult crowded places. The company has not yet reported a financial outcome.\n\nThe model uses cameras and lidar, a laser-based distance sensing technique, to choose a path. Empty pavement alone is not enough to establish a suitable trajectory. A delivery robot must adjust to the movement of pedestrians and decide when to give them priority. Serve describes a transition toward one learned navigation model that changes the planned path as the situation evolves. The company says millions of real-world sidewalk and hallway experiences contributed to the model’s learning.\n\nServe also reports deploying over two thousand robots in the United States and Australia and supporting delivery for more than four thousand restaurants. These figures describe the extent of its existing operations and the potential supply of experience for further development. The announcement does not say what proportion of the active fleet is already running the new software, however, or identify the specific routes involved in calculating the reported improvements.\n\nThe economic benefit depends on delivery duration, supervisor staffing and how heavily each robot is utilized. Serve expects each machine to handle more orders, but its announcement does not quantify the resulting labor cost per delivery or improved profit margins.",
-      "image": null
-    },
-    {
-      "id": "skild-openshell-robot-agent-sandbox",
-      "title": "Skild AI puts access controls around an office robot",
-      "summary": "Skild AI described an office robot that writes programs to fulfill requests. Its OpenShell environment lets administrators predefine the files, network services and hardware functions accessible to the generated code.",
-      "details": "Skild AI described an office robot on December 1 that writes short programs in the Python language to carry out staff requests. In one demonstration a Dexmate machine brought a can from a refrigerator to a desk. The company runs the generated programs inside an isolated environment called OpenShell to prevent unrestricted changes to files or unrestricted access to corporate network addresses.",
-      "technical_novelty": "Generated code runs separately from the service that actually drives the hardware.",
-      "engineering_impact": "Predefined access policies apply independently of the request that produced the program.",
-      "limitations": "No quantitative security or reliability evaluation is reported.",
-      "evidence_status": "Developer architecture description and demonstration.",
+      "id": "yaskawa-motoman-next-nhc10de",
+      "title": "Yaskawa brings two-handed automation to assembly and packing lines",
+      "summary": "Yaskawa Electric has begun selling a two-armed industrial robot for assembly and packing. It combines a camera, torque sensors and a software platform that integrators can extend.",
+      "details": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE robot on December 1, targeting assembly and packing operations in environments shared with people. Each arm has seven independently controlled axes and a rated payload of ten kilograms. An additional rotation axis moves the waist, and the maximum reach is 1,091 millimeters.",
+      "technical_novelty": "Two independently articulated arms let the machine hold a part with one hand while operating with the other.",
+      "engineering_impact": "An open controller platform can accommodate functions supplied by integrators.",
+      "limitations": "The price, task success rates and quantified collision test results are not disclosed.",
+      "evidence_status": "Official product sales announcement.",
       "published_at": "2026-12-01",
-      "organization": "Skild AI",
+      "organization": "Yaskawa Electric",
       "source_ids": [
-        "skild-openshell"
+        "yaskawa-dual-arm"
       ],
       "time_window": "72h",
-      "body": "Skild AI described an office robot on December 1 that writes short programs in the Python language to carry out staff requests. In one demonstration a Dexmate machine brought a can from a refrigerator to a desk. The company runs the generated programs inside an isolated environment called OpenShell to prevent unrestricted changes to files or unrestricted access to corporate network addresses.\n\nThe code runs on an onboard NVIDIA Jetson AGX Orin computer. Hardware requests pass through a programming interface belonging to a separate robot service, which checks them against predefined limits. The service holds the device drivers, calibration information, stop function and motor enable controls. The generated program can request a grasp and check the gripper’s state, for example, but it cannot modify the settings that protect the motors.\n\nOpenShell policies restrict file writes to one designated workspace. Reference documents are read-only, and outgoing network connections are restricted to approved services, including the language model and the Skild blog. This narrows the sources from which the agent can receive instructions and prevents it from freely editing robot configuration files. Skild plans to deploy the approach in its own offices in Pittsburgh, San Mateo and Bengaluru.\n\nCorporate deployment would benefit from administrators being able to restrict files and network services separately. The first planned sites are Skild’s own offices, so the company has not yet publicly quantified the effort to integrate with customer information systems or maintain machines at external sites.",
+      "body": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE robot on December 1, targeting assembly and packing operations in environments shared with people. Each arm has seven independently controlled axes and a rated payload of ten kilograms. An additional rotation axis moves the waist, and the maximum reach is 1,091 millimeters.\n\nHaving fifteen axes gives the system different configurations of its moving links for a particular operation. For example, one arm can hold a component while the other inserts another object into it. Yaskawa identifies path planning as a way to simplify programming such motions. The torso contains a camera, while torque sensors on the arm axes provide measurements of the load on the mechanism and its reaction during contact.\n\nThe YNX1000 controller includes an environment for running artificial intelligence software. The manufacturer offers an open software platform that customers and system integrators can use to add their own functions. This allows software for a specific production operation to be developed separately from designing the entire mechanical system. Yaskawa also claims a faster reaction to collisions using its newly developed torque sensors.\n\nFor a factory contemplating two-handed automation, tooling requirements and the cost of integrating its own controller functions will influence the business case. Sales have begun, but Yaskawa does not specify a list price or report reductions in task duration on customers’ production lines. A demonstration is scheduled for the RoboNext show in Osaka.",
       "image": null
     },
     {
-      "id": "konnect-link-voice-arm-interface",
-      "title": "Konnect-linK proposes reusable connections for robot hardware",
-      "summary": "Tokyo-based Konnect-linK demonstrated an interface linking a language model to sensors and motors. A robot arm moved tape in response to speech while running the model locally.",
-      "details": "Tokyo-based Konnect-linK introduced a software interface on December 2 intended to simplify equipment changes when automating physical tasks. On a test bench a mechanical arm moved a roll of tape in response to speech. It used a microphone, two distance sensors and a locally executed Qwen3.5-4B language model with approximately four billion parameters.",
-      "technical_novelty": "Separate input and output adapters connect hardware signals to a language model.",
-      "engineering_impact": "Running the model locally enables experiments without a cloud service.",
-      "limitations": "The announcement provides no timing, grasp success statistics or industrial safety test results.",
-      "evidence_status": "Developer demonstration.",
+      "id": "craft-hand-december-research-update",
+      "title": "A roughly $600 robot hand broadens laboratory access to manipulation experiments",
+      "summary": "UC Irvine reports that CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign, is being used by other research groups. Its build cost is approximately $600, with printable parts.",
+      "details": "On December 2, the University of California, Irvine reported on CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign. Other research institutions are already using and adapting the design, according to the university. The 800-gram mechanism costs around $600 to build and can handle delicate items under remote control. Its mechanical design paper first appeared in March and was revised in June.",
+      "technical_novelty": "Rigid finger links, flexible rolling-contact joints and cable actuation combine compliance with repeatability.",
+      "engineering_impact": "An open design allows researchers to reproduce the mechanism and replace printed parts.",
+      "limitations": "Teleoperation results do not establish autonomous task performance.",
+      "evidence_status": "University project update and previously published research paper.",
       "published_at": "2026-12-02",
-      "organization": "Konnect-linK",
+      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
       "source_ids": [
-        "konnect-interface"
+        "uci-craft-update",
+        "craft-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 2, the University of California, Irvine reported on CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign. Other research institutions are already using and adapting the design, according to the university. The 800-gram mechanism costs around $600 to build and can handle delicate items under remote control. Its mechanical design paper first appeared in March and was revised in June.\n\nThe finger links are made of rigid polylactic acid, while the joints use flexible thermoplastic polyurethane. The two joints nearest each fingertip use surfaces that roll against one another as the finger bends. Compared with a conventional hinge that concentrates stress at a pivot, this construction distributes the load across a wider region. Mechanical linkage allows the outer two joints to bend through the action of one motor. Motors behind the wrist transmit motion to the fingers through thin cables.\n\nMechanical testing found motion repeatability comparable to the LEAP Hand Lite, with almost twice the applied load before a fingertip bent noticeably out of place. In remotely controlled experiments, participants achieved higher success rates handling delicate and slippery objects than with a stiff robotic hand. The operators controlled the mechanism using a virtual reality headset and hand controller. Recordings of such demonstrations are used to train software that can select movements autonomously.\n\nAn affordable mechanism can lower the cost of early manipulation experiments, especially if a lab can replace a damaged printed part itself. The build estimate does not establish the cost of industrial operation, however. The university describes research adoption rather than delivery of production workcells with a guaranteed service life.",
+      "image": null
+    },
+    {
+      "id": "pudu-d5-glacier-expedition-report",
+      "title": "A glacier expedition puts a Pudu robot to work carrying equipment and filming",
+      "summary": "Pudu Robotics reported on its quadruped participating in a scientific expedition in China. The robot carried instruments and ice samples and worked as a camera platform inside a cave.",
+      "details": "Chinese developer Pudu Robotics published a field-use account of its D5 quadruped on December 3. During a late October expedition to study glacier change in China, the machine supported researchers by carrying instruments, ice samples and camera equipment. The team worked above 3,860 meters amid rocky ground, slippery ice, uneven glacial deposits and meltwater streams.",
+      "technical_novelty": "The platform combines travel over uneven terrain with payload transport and imaging equipment.",
+      "engineering_impact": "Field tasks provide evidence of the usefulness of a mobile platform beyond a test course.",
+      "limitations": "Payload mass, range, intervention frequency and autonomy mode are not disclosed.",
+      "evidence_status": "Manufacturer report on a field expedition.",
+      "published_at": "2026-12-03",
+      "organization": "Pudu Robotics",
+      "source_ids": [
+        "pudu-glacier"
       ],
       "time_window": "24h",
-      "body": "Tokyo-based Konnect-linK introduced a software interface on December 2 intended to simplify equipment changes when automating physical tasks. On a test bench a mechanical arm moved a roll of tape in response to speech. It used a microphone, two distance sensors and a locally executed Qwen3.5-4B language model with approximately four billion parameters.\n\nThe design divides processing into three layers. Inputs from different devices are converted to a common format that identifies their origin. Speech collected by a microphone is converted to text through speech recognition. The language model combines the operator’s request with measurements of the distance to the object and chooses an action. An output adapter converts its decision into the appropriate motor control signals. The company intends this arrangement to simplify changes to individual devices by adapting their interfaces rather than redesigning other parts of the system.\n\nIn the demonstrated sequence, a distance sensor at the base detects the object ahead of the arm, while another at the gripper provides distance information during the approach. The operator could also request a twenty-degree movement to the left. The interface must therefore bridge information in ordinary language and the commands that equipment actually accepts.\n\nAn organization evaluating local automation still needs to estimate the cost of adapting the software to its sensors and drives. A modular connection is a plausible way to reduce integration work, but the company has not quantified labor savings for an actual production operation.",
+      "body": "Chinese developer Pudu Robotics published a field-use account of its D5 quadruped on December 3. During a late October expedition to study glacier change in China, the machine supported researchers by carrying instruments, ice samples and camera equipment. The team worked above 3,860 meters amid rocky ground, slippery ice, uneven glacial deposits and meltwater streams.\n\nAccording to Pudu, China Science Expedition and the China Association for Scientific Expedition carried out the expedition jointly. The account describes three types of work. In the first, reflective insulating materials and measurement stakes were loaded onto the machine and transported to research locations. In the second, the robot carried insulated containers holding ice cores, samples of ice retrieved during drilling. These samples can help scientists examine the glacier’s condition, so transporting them from the drilling location to the next stage of the research is important.\n\nThe machine also served as a mobile platform for imaging equipment rather than only carrying research supplies. Fitted with a camera, it entered a selected natural ice cave and recorded video as it travelled through confined interior spaces. The recordings gave the scientists a view of areas difficult for people to enter. The same walking platform thus supported tasks with different types of equipment mounted or loaded onto it.\n\nThe value of a mobile platform on an expedition depends on the amount of work it performs as well as its ability to cross rough terrain. The company reports that the robot relieved some physical burden on the researchers. It does not quantify how much equipment was delivered or how much working time was saved.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Goods handling inside logistics buildings",
-    "summary": "Mitsubishi Estate has begun testing robots around people ahead of further logistics trials.",
-    "implications": "Mitsubishi Estate plans to assess safety, task duration, staffing and costs for robot goods handling."
+    "title": "A partnership for automated highway freight",
+    "summary": "T2 plans to evaluate US developer PlusAI’s software using Japanese driving data for trucks designed to operate without a driver within defined conditions.",
+    "implications": "T2’s existing service requires driver supervision; results of the new software evaluation are not yet available."
   },
   "sources": [
     {
-      "id": "reuters-china-chip-budgets",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-02",
-      "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say"
+      "id": "senate-hearing-dec3",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
+      "domain": "www.banking.senate.gov",
+      "organization": "US Senate Banking Committee",
+      "published_at": "2026-12-03",
+      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls"
     },
     {
-      "id": "bis-remote-access-faq",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
-      "domain": "www.bis.gov",
-      "organization": "US Bureau of Industry and Security",
+      "id": "senate-preservation-letter",
+      "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf",
+      "domain": "www.scott.senate.gov",
+      "organization": "US Senate Banking Committee",
+      "published_at": "2026-12-03",
+      "title": "Document preservation letter to NVIDIA"
+    },
+    {
+      "id": "cspan-huang-hearing",
+      "url": "https://www.youtube.com/watch?v=6ILt0UDr2WY",
+      "domain": "www.youtube.com",
+      "organization": "C-SPAN",
+      "published_at": "2026-12-03",
+      "title": "Huang acknowledges Nvidia chips are being smuggled into China"
+    },
+    {
+      "id": "ap-senate-hearing-dec3",
+      "url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-03",
+      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
+    },
+    {
+      "id": "t2-plusai-contract",
+      "url": "https://t2.auto/news/2026/1203.pdf",
+      "domain": "t2.auto",
+      "organization": "T2",
+      "published_at": "2026-12-03",
+      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
+    },
+    {
+      "id": "plusai-t2-license",
+      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
+      "domain": "www.plus.ai",
+      "organization": "PlusAI",
+      "published_at": "2026-12-02",
+      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
+    },
+    {
+      "id": "yaskawa-dual-arm",
+      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+      "domain": "www.yaskawa.co.jp",
+      "organization": "Yaskawa Electric",
       "published_at": "2026-12-01",
-      "title": "Remote Access Rule Frequently Asked Questions"
+      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
     },
     {
-      "id": "reuters-huang-gtc-dec2",
-      "url": "https://www.reuters.com/technology/jensen-huang-attends-nvidia-gtc-conference-fox-business-reports-2026-12-02/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
+      "id": "uci-craft-update",
+      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
+      "domain": "techxplore.com",
+      "organization": "University of California, Irvine",
       "published_at": "2026-12-02",
-      "title": "Jensen Huang attends Nvidia GTC conference, Fox Business reports"
+      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
     },
     {
-      "id": "mec-humanoid",
-      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
-      "domain": "www.mec.co.jp",
-      "organization": "Mitsubishi Estate",
-      "published_at": "2026-12-02",
-      "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始"
+      "id": "craft-paper",
+      "url": "https://arxiv.org/abs/2603.12120",
+      "domain": "arxiv.org",
+      "organization": "Leo Lin and coauthors",
+      "published_at": "2026-06-23",
+      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
     },
     {
-      "id": "serve-shared-space",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html",
-      "domain": "www.globenewswire.com",
-      "organization": "Serve Robotics",
-      "published_at": "2026-12-02",
-      "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks"
-    },
-    {
-      "id": "skild-openshell",
-      "url": "https://www.skild.ai/blogs/openshell",
-      "domain": "www.skild.ai",
-      "organization": "Skild AI",
-      "published_at": "2026-12-01",
-      "title": "Making Agentic Robotics Safer with OpenShell"
-    },
-    {
-      "id": "konnect-interface",
-      "url": "https://prtimes.jp/main/html/rd/p/000000018.000169450.html",
+      "id": "pudu-glacier",
+      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
       "domain": "prtimes.jp",
-      "organization": "Konnect-linK",
-      "published_at": "2026-12-02",
-      "title": "株式会社Konnect-linK、フィジカルAI領域における、LLMと多様なセンサー・機械をつなぐ汎用インターフェースを開発。音声指示で対象物をつかみ、運ぶロボットアームで実証"
+      "organization": "Pudu Technology",
+      "published_at": "2026-12-03",
+      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
     }
   ]
 }

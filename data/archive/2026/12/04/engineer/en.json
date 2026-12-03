@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-04",
+  "issue_id": "daily-2026-12-04",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-03T21:10:15Z",
+  "title": "Robot control from attention weights to flexible joints",
+  "lead": "Researchers at the Gwangju Institute of Science and Technology improved a pretrained controller’s virtual task success by changing its computations. The CRAFT hand illustrates a mechanical route to better manipulation.",
+  "news": [
+    {
+      "id": "duag-attention-guidance-vla",
+      "title": "Two attention adjustments improve virtual robot task performance",
+      "summary": "Researchers at the Gwangju Institute of Science and Technology proposed DuAG, a way to modify the internal computation of a pretrained robot controller. In simulation, the GR00T N1.7 model completed more tasks when instructions and robot states changed.",
+      "details": "Kwanjoon Park and Kwanyoung Kim of the Gwangju Institute of Science and Technology submitted a preprint on December 2 describing a method to improve the operation of pretrained robot controllers. Their method, DuAG, modifies computations inside a model that receives visual observations, written instructions and robot state information, then generates movement commands. On the LIBERO-Plus simulated task suite, the researchers found that it increased task completion even when instruction wording or the robot’s initial state changed.",
+      "technical_novelty": "The method adjusts text attention and interactions among internal representations without additional training.",
+      "engineering_impact": "It improves simulated robustness while retaining the number of action-model evaluations.",
+      "limitations": "The work uses simulations and adds processing time per action chunk.",
+      "evidence_status": "Research preprint reporting simulated experiments.",
+      "published_at": "2026-12-02",
+      "organization": "Gwangju Institute of Science and Technology",
+      "source_ids": [
+        "duag-paper"
+      ],
+      "time_window": "72h",
+      "body": "Kwanjoon Park and Kwanyoung Kim of the Gwangju Institute of Science and Technology submitted a preprint on December 2 describing a method to improve the operation of pretrained robot controllers. Their method, DuAG, modifies computations inside a model that receives visual observations, written instructions and robot state information, then generates movement commands. On the LIBERO-Plus simulated task suite, the researchers found that it increased task completion even when instruction wording or the robot’s initial state changed.\n\nAn attention mechanism calculates how strongly different parts of the input and internal representations influence a computation. The authors adjust two different attention operations: the mechanism that interacts with text and the mechanism that links representations inside the model. They sharpen the text-related weighting and adjust an asymmetric component of the internal interactions. The authors observed changes in that asymmetry around grasp and release events. These adjustments are applied during action generation rather than by retraining the pretrained model’s weights.\n\nThe GR00T N1.7 results on LIBERO-Plus showed average success rising from 82.9% to 85.4% across four test conditions. When instruction wording was varied, success increased from 84.7% to 89.9%. The action generator still used four evaluations per batch of commands, matching the baseline. Its average processing time on an NVIDIA RTX A6000 graphics processor increased from 117.6 to 150.6 milliseconds, however.\n\nThat timing covers the action generator with visual-language features already computed, rather than the whole control stack. A real system would additionally incur sensor, communication and actuator delays. The authors also tested the method with MolmoAct2 on simulated tasks.",
+      "image": null
+    },
+    {
+      "id": "yaskawa-motoman-next-nhc10de",
+      "title": "Yaskawa starts selling a robot with two seven-axis arms",
+      "summary": "Japan’s Yaskawa Electric has started selling the MOTOMAN NEXT-NHC10DE robot for work alongside people. It has two seven-axis arms, a rotating waist, a camera and joint torque sensors.",
+      "details": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE industrial robot on December 1. The machine is designed for assembly, packaging and other work in environments shared with people. Each arm has seven controlled axes and the body has an additional rotation axis, making fifteen in total. The rated payload is ten kilograms per arm and the maximum reach is 1,091 millimeters.",
+      "technical_novelty": "Two independently articulated arms let the machine hold a part with one hand while operating with the other.",
+      "engineering_impact": "An open controller platform can accommodate functions supplied by integrators.",
+      "limitations": "The price, task success rates and quantified collision test results are not disclosed.",
+      "evidence_status": "Official product sales announcement.",
+      "published_at": "2026-12-01",
+      "organization": "Yaskawa Electric",
+      "source_ids": [
+        "yaskawa-dual-arm"
+      ],
+      "time_window": "72h",
+      "body": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE industrial robot on December 1. The machine is designed for assembly, packaging and other work in environments shared with people. Each arm has seven controlled axes and the body has an additional rotation axis, making fifteen in total. The rated payload is ten kilograms per arm and the maximum reach is 1,091 millimeters.\n\nHaving fifteen axes gives the system different configurations of its moving links for a particular operation. For example, one arm can hold a component while the other inserts another object into it. Yaskawa identifies path planning as a way to simplify programming such motions. The torso contains a camera, while torque sensors on the arm axes provide measurements of the load on the mechanism and its reaction during contact.\n\nThe YNX1000 controller includes an environment for running artificial intelligence software. The manufacturer offers an open software platform that customers and system integrators can use to add their own functions. This allows software for a specific production operation to be developed separately from designing the entire mechanical system. Yaskawa also claims a faster reaction to collisions using its newly developed torque sensors.\n\nA production installation still needs measurements of response times, permissible contact forces, effective coordination without arm-to-arm collisions and positioning accuracy. The announcement provides no quantitative results for those checks. Yaskawa scheduled a demonstration at RoboNext in Osaka on December 2–4 and has not set a public list price.",
+      "image": null
+    },
+    {
+      "id": "craft-hand-december-research-update",
+      "title": "An open robot hand combines rigid fingers with flexible joints",
+      "summary": "UC Irvine reported on December 2 that CRAFT, a robot hand developed with the University of Illinois Urbana-Champaign, is being adapted by other research institutions. The printable design weighs 800 grams and costs approximately $600 to build.",
+      "details": "The University of California, Irvine reported on December 2 on CRAFT, a robotic hand developed in collaboration with the University of Illinois Urbana-Champaign. Under remote control, the hand can pick up delicate items such as berries and eggs; the university also reported that other research institutions are already using and adapting the design. It weighs 800 grams and costs approximately $600 to construct. The paper describing its mechanical design was first posted in March and revised in June.",
+      "technical_novelty": "Rigid finger links, flexible rolling-contact joints and cable actuation combine compliance with repeatability.",
+      "engineering_impact": "An open design allows researchers to reproduce the mechanism and replace printed parts.",
+      "limitations": "Teleoperation results do not establish autonomous task performance.",
+      "evidence_status": "University project update and previously published research paper.",
+      "published_at": "2026-12-02",
+      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
+      "source_ids": [
+        "uci-craft-update",
+        "craft-paper"
+      ],
+      "time_window": "72h",
+      "body": "The University of California, Irvine reported on December 2 on CRAFT, a robotic hand developed in collaboration with the University of Illinois Urbana-Champaign. Under remote control, the hand can pick up delicate items such as berries and eggs; the university also reported that other research institutions are already using and adapting the design. It weighs 800 grams and costs approximately $600 to construct. The paper describing its mechanical design was first posted in March and revised in June.\n\nThe finger links are made of rigid polylactic acid, while the joints use flexible thermoplastic polyurethane. The two joints nearest each fingertip use surfaces that roll against one another as the finger bends. Compared with a conventional hinge that concentrates stress at a pivot, this construction distributes the load across a wider region. Mechanical linkage allows the outer two joints to bend through the action of one motor. Motors behind the wrist transmit motion to the fingers through thin cables.\n\nMechanical testing found motion repeatability comparable to the LEAP Hand Lite, with almost twice the applied load before a fingertip bent noticeably out of place. In remotely controlled experiments, participants achieved higher success rates handling delicate and slippery objects than with a stiff robotic hand. The operators controlled the mechanism using a virtual reality headset and hand controller. Recordings of such demonstrations are used to train software that can select movements autonomously.\n\nOpen construction and assembly instructions allow experiments on the mechanism and control algorithms to be conducted separately. UC Irvine reports ongoing work on transferring skills from simulation to the physical hand, without publishing quantitative transfer results in this December update.",
+      "image": null
+    },
+    {
+      "id": "pudu-d5-glacier-expedition-report",
+      "title": "A four-legged robot helped scientists on a glacier",
+      "summary": "Pudu Robotics reported on December 3 that its D5 robot joined a Chinese scientific expedition in late October. At an altitude above 3,860 meters, it carried equipment and ice samples and recorded video inside a natural ice cave.",
+      "details": "On December 3, Pudu Robotics published an account of its D5 quadruped robot participating in a Chinese scientific expedition in late October. Scientists studied changes in glaciers and their environmental effects. Working at an altitude above 3,860 meters, they encountered rocky surfaces, slippery ice, uneven deposits left by moving glaciers and streams of meltwater. The robot assisted with equipment and ice sample transport and with video recording.",
+      "technical_novelty": "The platform combines travel over uneven terrain with payload transport and imaging equipment.",
+      "engineering_impact": "Field tasks provide evidence of the usefulness of a mobile platform beyond a test course.",
+      "limitations": "Payload mass, range, intervention frequency and autonomy mode are not disclosed.",
+      "evidence_status": "Manufacturer report on a field expedition.",
+      "published_at": "2026-12-03",
+      "organization": "Pudu Robotics",
+      "source_ids": [
+        "pudu-glacier"
+      ],
+      "time_window": "24h",
+      "body": "On December 3, Pudu Robotics published an account of its D5 quadruped robot participating in a Chinese scientific expedition in late October. Scientists studied changes in glaciers and their environmental effects. Working at an altitude above 3,860 meters, they encountered rocky surfaces, slippery ice, uneven deposits left by moving glaciers and streams of meltwater. The robot assisted with equipment and ice sample transport and with video recording.\n\nAccording to Pudu, China Science Expedition and the China Association for Scientific Expedition carried out the expedition jointly. The account describes three types of work. In the first, reflective insulating materials and measurement stakes were loaded onto the machine and transported to research locations. In the second, the robot carried insulated containers holding ice cores, samples of ice retrieved during drilling. These samples can help scientists examine the glacier’s condition, so transporting them from the drilling location to the next stage of the research is important.\n\nThe machine also served as a mobile platform for imaging equipment rather than only carrying research supplies. Fitted with a camera, it entered a selected natural ice cave and recorded video as it travelled through confined interior spaces. The recordings gave the scientists a view of areas difficult for people to enter. The same walking platform thus supported tasks with different types of equipment mounted or loaded onto it.\n\nComparing locomotion systems in this environment would require measurements of slope, surface friction, payload mass, endurance and falls. The report does not provide these measurements. It also does not specify how often humans directed routes or movements and which control functions were automated.",
+      "image": null
+    },
+    {
+      "id": "t2-plusai-technology-partnership",
+      "title": "T2 and PlusAI sign a technology agreement for automated trucks",
+      "summary": "Japan’s T2 announced on December 3 that it signed a technology partnership agreement with US developer PlusAI in November. T2 plans to evaluate its partner’s software using Japanese driving data for future driverless journeys within specified conditions.",
+      "details": "Japanese company T2 announced on December 3 that it had signed a technology partnership agreement with American developer PlusAI during November. The purpose is to assess whether PlusAI software is suitable for trucks being developed by T2 for Level 4 highway freight transportation. At that level, the vehicle must perform the full driving task within a defined operating area and set of conditions without requiring continuous supervision by a driver.",
+      "technical_novelty": "T2 intends to evaluate learned processing that links road perception to path planning.",
+      "engineering_impact": "The agreement supports development of trucks for Level 4 automation.",
+      "limitations": "The performance of PlusAI software in Japan and its suitability for series production remain to be evaluated.",
+      "evidence_status": "Official announcement of a signed agreement and planned evaluation.",
+      "published_at": "2026-12-03",
+      "organization": "T2 and PlusAI",
+      "source_ids": [
+        "t2-plusai-contract",
+        "plusai-t2-license"
+      ],
+      "time_window": "24h",
+      "body": "Japanese company T2 announced on December 3 that it had signed a technology partnership agreement with American developer PlusAI during November. The purpose is to assess whether PlusAI software is suitable for trucks being developed by T2 for Level 4 highway freight transportation. At that level, the vehicle must perform the full driving task within a defined operating area and set of conditions without requiring continuous supervision by a driver.\n\nT2 has been developing its own Level 2 automated trucks, which require drivers to supervise their operation. According to the company, freight trials involving about 60 businesses have been conducted since 2024. Regular commercial journeys on expressways between Kanto and Kansai began in 2025 and now serve about 30 companies. In March 2026, a truck completed approximately 500 kilometers on the highway without the driver temporarily taking over steering. Subsequent experiments included automated passage through a toll gate and departures from facilities near highway interchanges.\n\nPlusAI’s December 2 announcement identifies two products to be licensed by T2: HyperFoundry, a platform for training, simulation and validation, and SuperDrive, software that controls the truck’s driving. PlusAI uses an end-to-end approach in which learned software participates in the sequence from recognizing road objects to making decisions and planning the path. T2 plans to train its partner’s software on its own driving records and assess how well it handles the particular characteristics of Japanese roads. The companies began exploring a partnership under a memorandum signed in November 2025; they have now concluded a contract.\n\nAssessing suitability for series production requires checking whether the training environment represents the conditions in which a truck will operate. T2 has announced plans to begin this evaluation, but not the resulting performance of PlusAI’s software on Japanese roads.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Improving robot control without retraining",
+    "summary": "Gwangju Institute of Science and Technology researchers modify two attention mechanisms in a pretrained robot controller.",
+    "implications": "Simulated task improvements need to be considered alongside the extra time required to generate commands."
+  },
+  "sources": [
+    {
+      "id": "duag-paper",
+      "url": "https://arxiv.org/abs/2612.03855",
+      "domain": "arxiv.org",
+      "organization": "Kwanjoon Park and Kwanyoung Kim",
+      "published_at": "2026-12-02",
+      "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies"
+    },
+    {
+      "id": "yaskawa-dual-arm",
+      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+      "domain": "www.yaskawa.co.jp",
+      "organization": "Yaskawa Electric",
+      "published_at": "2026-12-01",
+      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
+    },
+    {
+      "id": "uci-craft-update",
+      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
+      "domain": "techxplore.com",
+      "organization": "University of California, Irvine",
+      "published_at": "2026-12-02",
+      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
+    },
+    {
+      "id": "craft-paper",
+      "url": "https://arxiv.org/abs/2603.12120",
+      "domain": "arxiv.org",
+      "organization": "Leo Lin and coauthors",
+      "published_at": "2026-06-23",
+      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
+    },
+    {
+      "id": "pudu-glacier",
+      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
+      "domain": "prtimes.jp",
+      "organization": "Pudu Technology",
+      "published_at": "2026-12-03",
+      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
+    },
+    {
+      "id": "t2-plusai-contract",
+      "url": "https://t2.auto/news/2026/1203.pdf",
+      "domain": "t2.auto",
+      "organization": "T2",
+      "published_at": "2026-12-03",
+      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
+    },
+    {
+      "id": "plusai-t2-license",
+      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
+      "domain": "www.plus.ai",
+      "organization": "PlusAI",
+      "published_at": "2026-12-02",
+      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
+    }
+  ]
+}
