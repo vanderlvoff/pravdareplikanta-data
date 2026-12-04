@@ -2,168 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-04",
-  "issue_id": "daily-2026-12-04",
+  "issue_date": "2026-12-05",
+  "issue_id": "daily-2026-12-05",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-03T21:10:15Z",
-  "title": "Robot control from attention weights to flexible joints",
-  "lead": "Researchers at the Gwangju Institute of Science and Technology improved a pretrained controller’s virtual task success by changing its computations. The CRAFT hand illustrates a mechanical route to better manipulation.",
+  "generated_at": "2026-12-04T21:10:25Z",
+  "title": "Training several skills and predicting movements",
+  "lead": "Maven Robotics researchers examined why learning several tasks can impair precise robot motions. Runway measured how errors in future-video prediction affect calculated robot actions.",
   "news": [
     {
-      "id": "duag-attention-guidance-vla",
-      "title": "Two attention adjustments improve virtual robot task performance",
-      "summary": "Researchers at the Gwangju Institute of Science and Technology proposed DuAG, a way to modify the internal computation of a pretrained robot controller. In simulation, the GR00T N1.7 model completed more tasks when instructions and robot states changed.",
-      "details": "Kwanjoon Park and Kwanyoung Kim of the Gwangju Institute of Science and Technology submitted a preprint on December 2 describing a method to improve the operation of pretrained robot controllers. Their method, DuAG, modifies computations inside a model that receives visual observations, written instructions and robot state information, then generates movement commands. On the LIBERO-Plus simulated task suite, the researchers found that it increased task completion even when instruction wording or the robot’s initial state changed.",
-      "technical_novelty": "The method adjusts text attention and interactions among internal representations without additional training.",
-      "engineering_impact": "It improves simulated robustness while retaining the number of action-model evaluations.",
-      "limitations": "The work uses simulations and adds processing time per action chunk.",
-      "evidence_status": "Research preprint reporting simulated experiments.",
-      "published_at": "2026-12-02",
-      "organization": "Gwangju Institute of Science and Technology",
-      "source_ids": [
-        "duag-paper"
-      ],
-      "time_window": "72h",
-      "body": "Kwanjoon Park and Kwanyoung Kim of the Gwangju Institute of Science and Technology submitted a preprint on December 2 describing a method to improve the operation of pretrained robot controllers. Their method, DuAG, modifies computations inside a model that receives visual observations, written instructions and robot state information, then generates movement commands. On the LIBERO-Plus simulated task suite, the researchers found that it increased task completion even when instruction wording or the robot’s initial state changed.\n\nAn attention mechanism calculates how strongly different parts of the input and internal representations influence a computation. The authors adjust two different attention operations: the mechanism that interacts with text and the mechanism that links representations inside the model. They sharpen the text-related weighting and adjust an asymmetric component of the internal interactions. The authors observed changes in that asymmetry around grasp and release events. These adjustments are applied during action generation rather than by retraining the pretrained model’s weights.\n\nThe GR00T N1.7 results on LIBERO-Plus showed average success rising from 82.9% to 85.4% across four test conditions. When instruction wording was varied, success increased from 84.7% to 89.9%. The action generator still used four evaluations per batch of commands, matching the baseline. Its average processing time on an NVIDIA RTX A6000 graphics processor increased from 117.6 to 150.6 milliseconds, however.\n\nThat timing covers the action generator with visual-language features already computed, rather than the whole control stack. A real system would additionally incur sensor, communication and actuator delays. The authors also tested the method with MolmoAct2 on simulated tasks.",
-      "image": null
-    },
-    {
-      "id": "yaskawa-motoman-next-nhc10de",
-      "title": "Yaskawa starts selling a robot with two seven-axis arms",
-      "summary": "Japan’s Yaskawa Electric has started selling the MOTOMAN NEXT-NHC10DE robot for work alongside people. It has two seven-axis arms, a rotating waist, a camera and joint torque sensors.",
-      "details": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE industrial robot on December 1. The machine is designed for assembly, packaging and other work in environments shared with people. Each arm has seven controlled axes and the body has an additional rotation axis, making fifteen in total. The rated payload is ten kilograms per arm and the maximum reach is 1,091 millimeters.",
-      "technical_novelty": "Two independently articulated arms let the machine hold a part with one hand while operating with the other.",
-      "engineering_impact": "An open controller platform can accommodate functions supplied by integrators.",
-      "limitations": "The price, task success rates and quantified collision test results are not disclosed.",
-      "evidence_status": "Official product sales announcement.",
-      "published_at": "2026-12-01",
-      "organization": "Yaskawa Electric",
-      "source_ids": [
-        "yaskawa-dual-arm"
-      ],
-      "time_window": "72h",
-      "body": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE industrial robot on December 1. The machine is designed for assembly, packaging and other work in environments shared with people. Each arm has seven controlled axes and the body has an additional rotation axis, making fifteen in total. The rated payload is ten kilograms per arm and the maximum reach is 1,091 millimeters.\n\nHaving fifteen axes gives the system different configurations of its moving links for a particular operation. For example, one arm can hold a component while the other inserts another object into it. Yaskawa identifies path planning as a way to simplify programming such motions. The torso contains a camera, while torque sensors on the arm axes provide measurements of the load on the mechanism and its reaction during contact.\n\nThe YNX1000 controller includes an environment for running artificial intelligence software. The manufacturer offers an open software platform that customers and system integrators can use to add their own functions. This allows software for a specific production operation to be developed separately from designing the entire mechanical system. Yaskawa also claims a faster reaction to collisions using its newly developed torque sensors.\n\nA production installation still needs measurements of response times, permissible contact forces, effective coordination without arm-to-arm collisions and positioning accuracy. The announcement provides no quantitative results for those checks. Yaskawa scheduled a demonstration at RoboNext in Osaka on December 2–4 and has not set a public list price.",
-      "image": null
-    },
-    {
-      "id": "craft-hand-december-research-update",
-      "title": "An open robot hand combines rigid fingers with flexible joints",
-      "summary": "UC Irvine reported on December 2 that CRAFT, a robot hand developed with the University of Illinois Urbana-Champaign, is being adapted by other research institutions. The printable design weighs 800 grams and costs approximately $600 to build.",
-      "details": "The University of California, Irvine reported on December 2 on CRAFT, a robotic hand developed in collaboration with the University of Illinois Urbana-Champaign. Under remote control, the hand can pick up delicate items such as berries and eggs; the university also reported that other research institutions are already using and adapting the design. It weighs 800 grams and costs approximately $600 to construct. The paper describing its mechanical design was first posted in March and revised in June.",
-      "technical_novelty": "Rigid finger links, flexible rolling-contact joints and cable actuation combine compliance with repeatability.",
-      "engineering_impact": "An open design allows researchers to reproduce the mechanism and replace printed parts.",
-      "limitations": "Teleoperation results do not establish autonomous task performance.",
-      "evidence_status": "University project update and previously published research paper.",
-      "published_at": "2026-12-02",
-      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
-      "source_ids": [
-        "uci-craft-update",
-        "craft-paper"
-      ],
-      "time_window": "72h",
-      "body": "The University of California, Irvine reported on December 2 on CRAFT, a robotic hand developed in collaboration with the University of Illinois Urbana-Champaign. Under remote control, the hand can pick up delicate items such as berries and eggs; the university also reported that other research institutions are already using and adapting the design. It weighs 800 grams and costs approximately $600 to construct. The paper describing its mechanical design was first posted in March and revised in June.\n\nThe finger links are made of rigid polylactic acid, while the joints use flexible thermoplastic polyurethane. The two joints nearest each fingertip use surfaces that roll against one another as the finger bends. Compared with a conventional hinge that concentrates stress at a pivot, this construction distributes the load across a wider region. Mechanical linkage allows the outer two joints to bend through the action of one motor. Motors behind the wrist transmit motion to the fingers through thin cables.\n\nMechanical testing found motion repeatability comparable to the LEAP Hand Lite, with almost twice the applied load before a fingertip bent noticeably out of place. In remotely controlled experiments, participants achieved higher success rates handling delicate and slippery objects than with a stiff robotic hand. The operators controlled the mechanism using a virtual reality headset and hand controller. Recordings of such demonstrations are used to train software that can select movements autonomously.\n\nOpen construction and assembly instructions allow experiments on the mechanism and control algorithms to be conducted separately. UC Irvine reports ongoing work on transferring skills from simulation to the physical hand, without publishing quantitative transfer results in this December update.",
-      "image": null
-    },
-    {
-      "id": "pudu-d5-glacier-expedition-report",
-      "title": "A four-legged robot helped scientists on a glacier",
-      "summary": "Pudu Robotics reported on December 3 that its D5 robot joined a Chinese scientific expedition in late October. At an altitude above 3,860 meters, it carried equipment and ice samples and recorded video inside a natural ice cave.",
-      "details": "On December 3, Pudu Robotics published an account of its D5 quadruped robot participating in a Chinese scientific expedition in late October. Scientists studied changes in glaciers and their environmental effects. Working at an altitude above 3,860 meters, they encountered rocky surfaces, slippery ice, uneven deposits left by moving glaciers and streams of meltwater. The robot assisted with equipment and ice sample transport and with video recording.",
-      "technical_novelty": "The platform combines travel over uneven terrain with payload transport and imaging equipment.",
-      "engineering_impact": "Field tasks provide evidence of the usefulness of a mobile platform beyond a test course.",
-      "limitations": "Payload mass, range, intervention frequency and autonomy mode are not disclosed.",
-      "evidence_status": "Manufacturer report on a field expedition.",
+      "id": "suga-multitask-gradient-alignment",
+      "title": "Gradient-aware training helps a robot learn several skills together",
+      "summary": "Researchers from Maven Robotics and the University of Southern California proposed SuGA, a method for improving shared robot control models during training. In tests on a physical two-arm workstation, average full-task success for the pi0.5 controller increased from 20 to 55 percent.",
+      "details": "Researchers at Maven Robotics and the University of Southern California posted a study on December 3 investigating how to train a single robot controller for several distinct jobs. Their method, SuGA, changes post-training to prevent simpler movements from undermining precise object handling. The authors tested three operations on a physical I2RT YAM-Ultra dual-arm workstation: sorting bricks by color, inserting a marker into its cap and unscrewing a bottle cap.",
+      "technical_novelty": "Training updates are coordinated by task, noise level and model module.",
+      "engineering_impact": "Shared control models can retain precise skills while learning multiple operations.",
+      "limitations": "The physical experiments cover three tasks; diagnostic costs rise as the skill library expands.",
+      "evidence_status": "Author preprint with simulations and physical robot experiments.",
       "published_at": "2026-12-03",
-      "organization": "Pudu Robotics",
+      "organization": "Maven Robotics and University of Southern California",
       "source_ids": [
-        "pudu-glacier"
+        "suga-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Maven Robotics and the University of Southern California posted a study on December 3 investigating how to train a single robot controller for several distinct jobs. Their method, SuGA, changes post-training to prevent simpler movements from undermining precise object handling. The authors tested three operations on a physical I2RT YAM-Ultra dual-arm workstation: sorting bricks by color, inserting a marker into its cap and unscrewing a bottle cap.\n\nIn controllers that construct actions by progressively removing noise, early stages can establish the broad trajectory while later stages refine its details. A training gradient indicates how the model parameters should change to reduce error. The study found that updates from different tasks could reinforce one another at high noise levels while interfering at low noise levels. Interactions also differed between modules processing visual inputs, instructions and actions. Measuring the entire model's gradient together could conceal these local conflicts.\n\nThe new method jointly adjusts how often individual tasks are sampled and which noise levels are used for them. During backpropagation it attenuates conflicting updates within specific modules, using low-rank adaptation, or LoRA, to modify selected model weights where necessary. The physical evaluation used twenty matched trials per skill. The mean rate of full task completion increased from 20.0 to 55.0 percent for the pi0.5 controller, and from 55.0 to 66.7 percent for the XR-1 controller.\n\nThe authors report no additional inference latency once training is complete. Diagnostic probing added one to six percent to training wall time with five tasks, but the cost rises with the number of task and noise-level combinations. Scaling the diagnostic process to a much larger skill library is an unresolved engineering problem.",
+      "image": null
+    },
+    {
+      "id": "praxis-one-video-robot-control-report",
+      "title": "A video model predicts future scenes to generate robot actions",
+      "summary": "Runway published a technical report on Praxis-1, a model that generates future video and robot commands jointly. In an offline comparison using recorded robot actions from the DROID dataset, action error was about five times higher with predicted future video than with the true future frames.",
+      "details": "On December 2, Runway posted a technical report on Praxis-1, a robot controller built around a video generation model. The authors investigated how accurately the model needs to predict the appearance of a future scene to calculate manipulation commands. On held-out windows of the DROID robot dataset, action prediction error was about five times higher when the action module used predicted future video rather than actual future frames.",
+      "technical_novelty": "A smaller action-generation component reads representations from a 27-billion-parameter video model.",
+      "engineering_impact": "Video-based training can support adaptation to robots with different mechanical structures.",
+      "limitations": "The Moby evaluation was entirely simulated; offline prediction error differs from closed-loop operating performance.",
+      "evidence_status": "Developer technical preprint with simulation, hardware testing and released weights.",
+      "published_at": "2026-12-02",
+      "organization": "Runway",
+      "source_ids": [
+        "praxis-report"
+      ],
+      "time_window": "72h",
+      "body": "On December 2, Runway posted a technical report on Praxis-1, a robot controller built around a video generation model. The authors investigated how accurately the model needs to predict the appearance of a future scene to calculate manipulation commands. On held-out windows of the DROID robot dataset, action prediction error was about five times higher when the action module used predicted future video rather than actual future frames.\n\nAt the center of the system is a 27-billion-parameter mixture-of-experts video model, an architecture that activates selected specialized computation blocks for input representations. A smaller action component extracts information from the video network. The two components jointly refine initially noisy representations of future images and commands. This binds the generated sequence of motor commands to the model's prediction of what will happen to objects in the scene.\n\nThe authors describe fine-tuning the system for several different robots. For Noble Machines' Moby robot, they used 154 teleoperated episodes recorded in simulation, totaling approximately 29 minutes. After four thousand fine-tuning steps on sixteen graphics processors, the controller succeeded in all fifteen trials on two layouts close to the training data, moving wooden pieces into a container. In a harder task requiring three planks to be cleared in one episode, eight of ten attempts succeeded. The simulator paused its virtual clock during inference.\n\nThe team reported real-time control on a single graphics processor using two joint denoising steps for configurations trained on DROID records and on the YAM two-arm platform. The Moby evaluation used a different configuration. Four model checkpoints and the code for running and fine-tuning them are released under the Apache 2.0 license.",
+      "image": null
+    },
+    {
+      "id": "stretch-50-million-boxes",
+      "title": "Stretch warehouse robots pass 50 million unloaded boxes",
+      "summary": "Boston Dynamics reported that its Stretch robots have unloaded more than 50 million boxes since their commercial introduction. The fleet currently handles around 800,000 boxes a week at customer sites.",
+      "details": "On December 2, Boston Dynamics announced a cumulative milestone for its mobile warehouse robot Stretch. Machines deployed commercially since 2022 have unloaded more than fifty million boxes from trailers and shipping containers at customer facilities. The company says its fleet now handles approximately 800,000 boxes each week. Named customers include DHL, Gap and Maersk, among other retail and logistics operators.",
+      "technical_novelty": "Vision and sensors identify cartons and trailer boundaries without prior programming of each product type.",
+      "engineering_impact": "Mobile unloading automation can work with existing warehouse layouts and downstream sorting equipment.",
+      "limitations": "Peak throughput depends on freight arrangement; fleet size and customer-specific cost savings are undisclosed.",
+      "evidence_status": "Manufacturer announcement and technical account of deployment experience.",
+      "published_at": "2026-12-02",
+      "organization": "Boston Dynamics",
+      "source_ids": [
+        "stretch-milestone",
+        "stretch-field-report"
+      ],
+      "time_window": "72h",
+      "body": "On December 2, Boston Dynamics announced a cumulative milestone for its mobile warehouse robot Stretch. Machines deployed commercially since 2022 have unloaded more than fifty million boxes from trailers and shipping containers at customer facilities. The company says its fleet now handles approximately 800,000 boxes each week. Named customers include DHL, Gap and Maersk, among other retail and logistics operators.\n\nInside a trailer, cartons can be tightly packed, vary in appearance and size, or shift during transportation. Stretch uses computer vision and other sensors to locate cartons and recognize the walls and ceiling of the compartment. An operator drives the machine into position and starts the unloading process. It handles boxes weighing up to fifty pounds, or roughly twenty-three kilograms, and the manufacturer specifies up to sixteen hours of operation on a charge. Peak unloading throughput can reach one thousand cases an hour, but the actual rate depends strongly on the freight and how it is stacked.\n\nWarehouse work continues once a carton leaves the trailer. Boston Dynamics has introduced a way to place boxes with their labels facing a specified direction, facilitating scanning further along the conveyor. Another feature enables the machine to move multiple boxes in a single arm movement. In November the company introduced a second-generation Stretch with mechanical and hardware changes intended to improve durability and maintenance.\n\nField experience has informed those changes: the manufacturer reports an 81 percent reduction in cabling in the second generation to address wiring-related faults. The published cumulative unloading figure applies to the whole deployed fleet, so neither average per-robot throughput nor individual machine downtime can be inferred from it.",
+      "image": null
+    },
+    {
+      "id": "asylon-agility-aircraft-inspection-contract",
+      "title": "Digit to join a team of robots for aircraft inspections",
+      "summary": "Asylon Robotics and Agility Robotics announced an Air Force contract awarded to Asylon to integrate Agility's Digit humanoid into aircraft inspections. The eighteen-month program will bring aerial, quadruped and humanoid systems together.",
+      "details": "On December 3, Asylon Robotics and Agility Robotics announced that Asylon had received a contract from the United States Air Force. During an eighteen-month program, Asylon plans to integrate Agility's two-legged Digit robot into aircraft inspections at the Warner Robins Air Logistics Complex in Georgia. The project aims to coordinate multiple robot types under a single operator. The companies describe the contract as worth millions of dollars but did not disclose its precise value.",
+      "technical_novelty": "Asylon plans to use its DroneIQ control software to coordinate assignments across different robot types.",
+      "engineering_impact": "Combining different kinds of robot requires shared control interfaces and effective human oversight.",
+      "limitations": "Targets of up to 50 percent shorter task time and one operator supervising at least five robots are not measured outcomes.",
+      "evidence_status": "Joint company announcement of a contract; new program results are not yet available.",
+      "published_at": "2026-12-03",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "source_ids": [
+        "asylon-joint-release",
+        "agility-press-list"
       ],
       "time_window": "24h",
-      "body": "On December 3, Pudu Robotics published an account of its D5 quadruped robot participating in a Chinese scientific expedition in late October. Scientists studied changes in glaciers and their environmental effects. Working at an altitude above 3,860 meters, they encountered rocky surfaces, slippery ice, uneven deposits left by moving glaciers and streams of meltwater. The robot assisted with equipment and ice sample transport and with video recording.\n\nAccording to Pudu, China Science Expedition and the China Association for Scientific Expedition carried out the expedition jointly. The account describes three types of work. In the first, reflective insulating materials and measurement stakes were loaded onto the machine and transported to research locations. In the second, the robot carried insulated containers holding ice cores, samples of ice retrieved during drilling. These samples can help scientists examine the glacier’s condition, so transporting them from the drilling location to the next stage of the research is important.\n\nThe machine also served as a mobile platform for imaging equipment rather than only carrying research supplies. Fitted with a camera, it entered a selected natural ice cave and recorded video as it travelled through confined interior spaces. The recordings gave the scientists a view of areas difficult for people to enter. The same walking platform thus supported tasks with different types of equipment mounted or loaded onto it.\n\nComparing locomotion systems in this environment would require measurements of slope, surface friction, payload mass, endurance and falls. The report does not provide these measurements. It also does not specify how often humans directed routes or movements and which control functions were automated.",
+      "body": "On December 3, Asylon Robotics and Agility Robotics announced that Asylon had received a contract from the United States Air Force. During an eighteen-month program, Asylon plans to integrate Agility's two-legged Digit robot into aircraft inspections at the Warner Robins Air Logistics Complex in Georgia. The project aims to coordinate multiple robot types under a single operator. The companies describe the contract as worth millions of dollars but did not disclose its precise value.\n\nAsylon's Guardian aerial platforms and four-legged DroneDog robots already carry out general visual inspection at the site under a separate program. Digit is intended to add the ability to manipulate objects using its arms. Asylon will integrate the humanoid with its DroneIQ command and control software, and develop an additional component to distribute assignments among the robots. The precise list of physical inspection tasks intended for Digit was not disclosed.\n\nThe program aims to reduce task completion time by up to fifty percent while one operator supervises five or more autonomous robots. Those figures are objectives of the contract. Agility reports that Digit has previously accumulated more than 65,000 hours of real-world operation, including industrial deployments at GXO, Toyota Motor Manufacturing Canada and Schaeffler. That experience reflects the platform's earlier industrial work.\n\nCoordinating several machine types in software will require reliable communication of task status and completion to the supervising operator. The announcement does not describe the interfaces for exchanging this information, stopping criteria or the measurement procedure for the inspection-time target.",
       "image": null
     },
     {
-      "id": "t2-plusai-technology-partnership",
-      "title": "T2 and PlusAI sign a technology agreement for automated trucks",
-      "summary": "Japan’s T2 announced on December 3 that it signed a technology partnership agreement with US developer PlusAI in November. T2 plans to evaluate its partner’s software using Japanese driving data for future driverless journeys within specified conditions.",
-      "details": "Japanese company T2 announced on December 3 that it had signed a technology partnership agreement with American developer PlusAI during November. The purpose is to assess whether PlusAI software is suitable for trucks being developed by T2 for Level 4 highway freight transportation. At that level, the vehicle must perform the full driving task within a defined operating area and set of conditions without requiring continuous supervision by a driver.",
-      "technical_novelty": "T2 intends to evaluate learned processing that links road perception to path planning.",
-      "engineering_impact": "The agreement supports development of trucks for Level 4 automation.",
-      "limitations": "The performance of PlusAI software in Japan and its suitability for series production remain to be evaluated.",
-      "evidence_status": "Official announcement of a signed agreement and planned evaluation.",
-      "published_at": "2026-12-03",
-      "organization": "T2 and PlusAI",
+      "id": "lawson-techmagic-ramen-menu",
+      "title": "Lawson adds ramen to its robot-assisted store kitchens",
+      "summary": "Japanese retailer Lawson announced a staged launch of five ramen dishes in three Tokyo and Kanagawa stores. The dishes use TechMagic's I-Robo 2 cooking robot and are priced between 399 and 699 yen.",
+      "details": "On December 2, Japanese convenience-store chain Lawson announced a phased introduction of five ramen dishes prepared using TechMagic's I-Robo 2 cooking robot. The program covers three stores in Tokyo, Yokohama and Ebina. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3. Two miso and vegetable dishes follow on December 10, and a vegetable ramen in pork-and-chicken broth is scheduled for December 17.",
+      "technical_novelty": "The machine controls heating, pan rotation, mixing and post-cooking washing.",
+      "engineering_impact": "A broader menu tests the use of one cooking machine for different recipes in a working store.",
+      "limitations": "Sales and service times come from the retailer; order volume, costs and remaining manual work are undisclosed.",
+      "evidence_status": "Lawson announcement dated December 2, with a staged launch from December 3.",
+      "published_at": "2026-12-02",
+      "organization": "Lawson and TechMagic",
       "source_ids": [
-        "t2-plusai-contract",
-        "plusai-t2-license"
+        "lawson-ramen-release",
+        "lawson-tv-asahi"
       ],
-      "time_window": "24h",
-      "body": "Japanese company T2 announced on December 3 that it had signed a technology partnership agreement with American developer PlusAI during November. The purpose is to assess whether PlusAI software is suitable for trucks being developed by T2 for Level 4 highway freight transportation. At that level, the vehicle must perform the full driving task within a defined operating area and set of conditions without requiring continuous supervision by a driver.\n\nT2 has been developing its own Level 2 automated trucks, which require drivers to supervise their operation. According to the company, freight trials involving about 60 businesses have been conducted since 2024. Regular commercial journeys on expressways between Kanto and Kansai began in 2025 and now serve about 30 companies. In March 2026, a truck completed approximately 500 kilometers on the highway without the driver temporarily taking over steering. Subsequent experiments included automated passage through a toll gate and departures from facilities near highway interchanges.\n\nPlusAI’s December 2 announcement identifies two products to be licensed by T2: HyperFoundry, a platform for training, simulation and validation, and SuperDrive, software that controls the truck’s driving. PlusAI uses an end-to-end approach in which learned software participates in the sequence from recognizing road objects to making decisions and planning the path. T2 plans to train its partner’s software on its own driving records and assess how well it handles the particular characteristics of Japanese roads. The companies began exploring a partnership under a memorandum signed in November 2025; they have now concluded a contract.\n\nAssessing suitability for series production requires checking whether the training environment represents the conditions in which a truck will operate. T2 has announced plans to begin this evaluation, but not the resulting performance of PlusAI’s software on Japanese roads.",
+      "time_window": "7d",
+      "body": "On December 2, Japanese convenience-store chain Lawson announced a phased introduction of five ramen dishes prepared using TechMagic's I-Robo 2 cooking robot. The program covers three stores in Tokyo, Yokohama and Ebina. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3. Two miso and vegetable dishes follow on December 10, and a vegetable ramen in pork-and-chicken broth is scheduled for December 17.\n\nFor each order the machine heats approximately 200 grams of noodles and 350 milliliters of broth. Lawson estimates five to ten minutes from ordering to serving, depending on the dish and the volume of orders. The target serving temperature is approximately 85 degrees Celsius, although room temperature can affect it. Customers can order using a smartphone, an order card at the register or, at the Ebina store, a dedicated terminal.\n\nI-Robo 2 automates mixing, heating and pan cleaning. Recipes can specify different heating temperatures and durations as well as the speed and direction of pan rotation. Compared with the previous version, the unit is more compact and designed to make cleaning and touchscreen operation easier. Lawson began trial sales of other robot-cooked dishes in July 2025.\n\nLawson says sales of all food prepared in the Ebina store rose by more than thirty percent after the robot's installation in August 2026 compared with before installation. Computing machine utilization would require separate timing for cooking and washing, since the five-to-ten-minute service estimate covers the entire order-to-handover process.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Improving robot control without retraining",
-    "summary": "Gwangju Institute of Science and Technology researchers modify two attention mechanisms in a pretrained robot controller.",
-    "implications": "Simulated task improvements need to be considered alongside the extra time required to generate commands."
+    "title": "Conflicting updates in multi-task training",
+    "summary": "Maven Robotics and the University of Southern California proposed measuring the interaction of training gradients separately in different parts of a robot controller.",
+    "implications": "Average success across three physical manipulation tasks improved; the cost of diagnostic measurements grows with the number of tasks and noise levels."
   },
   "sources": [
     {
-      "id": "duag-paper",
-      "url": "https://arxiv.org/abs/2612.03855",
+      "id": "suga-preprint",
+      "url": "https://arxiv.org/html/2612.06289v1",
       "domain": "arxiv.org",
-      "organization": "Kwanjoon Park and Kwanyoung Kim",
-      "published_at": "2026-12-02",
-      "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies"
+      "organization": "Maven Robotics and University of Southern California",
+      "published_at": "2026-12-03",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
     },
     {
-      "id": "yaskawa-dual-arm",
-      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
-      "domain": "www.yaskawa.co.jp",
-      "organization": "Yaskawa Electric",
-      "published_at": "2026-12-01",
-      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
-    },
-    {
-      "id": "uci-craft-update",
-      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
-      "domain": "techxplore.com",
-      "organization": "University of California, Irvine",
-      "published_at": "2026-12-02",
-      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
-    },
-    {
-      "id": "craft-paper",
-      "url": "https://arxiv.org/abs/2603.12120",
+      "id": "praxis-report",
+      "url": "https://arxiv.org/html/2612.04352v1",
       "domain": "arxiv.org",
-      "organization": "Leo Lin and coauthors",
-      "published_at": "2026-06-23",
-      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
-    },
-    {
-      "id": "pudu-glacier",
-      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
-      "domain": "prtimes.jp",
-      "organization": "Pudu Technology",
-      "published_at": "2026-12-03",
-      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
-    },
-    {
-      "id": "t2-plusai-contract",
-      "url": "https://t2.auto/news/2026/1203.pdf",
-      "domain": "t2.auto",
-      "organization": "T2",
-      "published_at": "2026-12-03",
-      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
-    },
-    {
-      "id": "plusai-t2-license",
-      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
-      "domain": "www.plus.ai",
-      "organization": "PlusAI",
+      "organization": "Runway",
       "published_at": "2026-12-02",
-      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
+      "title": "Praxis-1: From Video Pretraining to Robot Control"
+    },
+    {
+      "id": "stretch-milestone",
+      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
+    },
+    {
+      "id": "stretch-field-report",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "50 Million Boxes Unloaded and Counting"
+    },
+    {
+      "id": "asylon-joint-release",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+    },
+    {
+      "id": "agility-press-list",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+    },
+    {
+      "id": "lawson-ramen-release",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "domain": "www.lawson.co.jp",
+      "organization": "Lawson",
+      "published_at": "2026-12-02",
+      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+    },
+    {
+      "id": "lawson-tv-asahi",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi / ABEMA NEWS",
+      "published_at": "2026-12-03",
+      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
     }
   ]
 }

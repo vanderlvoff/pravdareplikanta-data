@@ -2,168 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-04",
-  "issue_id": "daily-2026-12-04",
+  "issue_date": "2026-12-05",
+  "issue_id": "daily-2026-12-05",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-03T21:10:15Z",
-  "title": "Four feet on ice, flexible joints in a hand",
-  "lead": "Today we explore how a machine helped scientists on a glacier and why a mechanical hand can lift a raspberry gently.",
+  "generated_at": "2026-12-04T21:10:25Z",
+  "title": "Hot noodles, heavy boxes and robots with two arms",
+  "lead": "Japanese Lawson stores are adding five ramen dishes prepared with a robot's help. Other researchers tested how a single robot program can learn to sort bricks and fit a marker cap.",
   "news": [
     {
-      "id": "pudu-d5-glacier-expedition-report",
-      "title": "A four-legged robot crossed a glacier with scientists",
-      "summary": "Pudu Robotics reported on a four-legged robot’s work during a scientific expedition in China. It carried equipment and ice samples and recorded video inside an ice cave.",
-      "details": "In late October, scientists travelled to a glacier in China to study how it changes and affects the environment. A four-legged machine worked with them. Pudu Robotics reported on the expedition on December 3. At an altitude above 3,860 meters, the researchers encountered rocks, slippery ice and streams of meltwater.",
-      "technical_novelty": "The robot can carry supplies or camera equipment.",
-      "engineering_impact": "The machine can help deliver equipment to places difficult to reach.",
-      "limitations": "The report does not say how often people controlled its movements.",
-      "evidence_status": "Report by the robot’s manufacturer.",
-      "published_at": "2026-12-03",
-      "organization": "Pudu Robotics",
+      "id": "lawson-techmagic-ramen-menu",
+      "title": "A robot helps prepare hot ramen in a shop",
+      "summary": "Japanese chain Lawson announced five ramen dishes for three stores in Tokyo and Kanagawa. A cooking robot will heat the noodles and broth.",
+      "details": "At a Japanese Lawson shop, a customer can order hot food to be prepared on the premises. On December 2 the chain announced ramen made with a kitchen robot from Japanese company TechMagic in three stores in Tokyo and Kanagawa. Two soy-sauce broth dishes were scheduled for December 3, and the remaining three for December 10 and 17. The prices range from 399 to 699 yen.",
+      "technical_novelty": "The machine can vary heat and cooking time, mix ingredients and wash the pan.",
+      "engineering_impact": "One machine can help make different dishes after a customer orders.",
+      "limitations": "Waiting time depends on the number of orders and the chosen dish.",
+      "evidence_status": "Lawson announcement of the launch starting December 3.",
+      "published_at": "2026-12-02",
+      "organization": "Lawson and TechMagic",
       "source_ids": [
-        "pudu-glacier"
+        "lawson-ramen-release",
+        "lawson-tv-asahi"
+      ],
+      "time_window": "7d",
+      "body": "At a Japanese Lawson shop, a customer can order hot food to be prepared on the premises. On December 2 the chain announced ramen made with a kitchen robot from Japanese company TechMagic in three stores in Tokyo and Kanagawa. Two soy-sauce broth dishes were scheduled for December 3, and the remaining three for December 10 and 17. The prices range from 399 to 699 yen.\n\nEach serving includes about 200 grams of noodles and 350 milliliters of broth. The machine heats the food and can mix ingredients by moving its cooking pan according to a recipe. Different meals need different heat settings and cooking times. After cooking, the machine can wash the pan.\n\nThe Ebina shop installed such a machine in August. According to Lawson, revenue from meals cooked on the premises is now over thirty percent higher than before. A customer is expected to wait about five to ten minutes for ramen; the wait can change if many people order at once.",
+      "image": null
+    },
+    {
+      "id": "stretch-50-million-boxes",
+      "title": "Warehouse robots have unloaded millions of boxes",
+      "summary": "Boston Dynamics says its robots have unloaded over fifty million boxes since their first commercial deployment in 2022. Together they now handle around 800,000 boxes a week.",
+      "details": "Imagine the inside of a truck packed with boxes from floor to ceiling. Moving each box by hand is hard work. On December 2 Boston Dynamics announced that its warehouse robots had unloaded more than fifty million boxes since they started working commercially in 2022. Together the machines now handle about 800,000 boxes each week.",
+      "technical_novelty": "Cameras and other sensors help locate boxes and detect the walls of trailers.",
+      "engineering_impact": "The robot handles a heavy, repetitive part of unloading work.",
+      "limitations": "The unloading rate depends on the freight and the way boxes are stacked.",
+      "evidence_status": "Boston Dynamics' report on its own robots.",
+      "published_at": "2026-12-02",
+      "organization": "Boston Dynamics",
+      "source_ids": [
+        "stretch-milestone",
+        "stretch-field-report"
+      ],
+      "time_window": "72h",
+      "body": "Imagine the inside of a truck packed with boxes from floor to ceiling. Moving each box by hand is hard work. On December 2 Boston Dynamics announced that its warehouse robots had unloaded more than fifty million boxes since they started working commercially in 2022. Together the machines now handle about 800,000 boxes each week.\n\nA warehouse worker drives the robot to the trailer and starts the unloading operation. Cameras and other sensors help the machine locate boxes and recognize the walls and ceiling. Each box can weigh up to about twenty-three kilograms. The developer says the machine can move as many as a thousand boxes in an hour in favorable freight conditions, but actual speed depends on the load.\n\nOnce unloaded, boxes often travel on a conveyor belt toward a scanner. The robot can place a box so that its label faces the right way for the scanner. It can also move several boxes with one arm movement. The company has not announced how many robots contributed to the cumulative figure.",
+      "image": null
+    },
+    {
+      "id": "suga-multitask-gradient-alignment",
+      "title": "Teaching a robot to sort bricks and fit a pen cap",
+      "summary": "Researchers at Maven Robotics and the University of Southern California tested how one robot program could learn several different skills. Changing the way it trained helped it finish more tasks on a real machine.",
+      "details": "Sorting bricks by color and fitting a tiny cap onto a marker are quite different jobs. On December 3, researchers at Maven Robotics and the University of Southern California described how they trained one computer program to control a robot with two arms. The machine had to sort bricks, fit the cap onto a marker and unscrew a bottle cap.",
+      "technical_novelty": "The researchers adjust the choice of practice tasks and the way the program changes while learning.",
+      "engineering_impact": "One program may learn several jobs while improving its precise movements.",
+      "limitations": "The physical experiments covered three specific tasks on one kind of robot workstation.",
+      "evidence_status": "A research report that other scientists have not yet formally reviewed.",
+      "published_at": "2026-12-03",
+      "organization": "Maven Robotics and University of Southern California",
+      "source_ids": [
+        "suga-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Sorting bricks by color and fitting a tiny cap onto a marker are quite different jobs. On December 3, researchers at Maven Robotics and the University of Southern California described how they trained one computer program to control a robot with two arms. The machine had to sort bricks, fit the cap onto a marker and unscrew a bottle cap.\n\nA computer program can learn from examples by adjusting numbers inside itself to improve its movements. The researchers discovered that changes which helped one task sometimes made another one harder. This matters especially when a large movement is followed by carefully fitting small objects together. They changed how often the program practiced each task and adjusted different parts of it in different ways.\n\nThe team ran twenty tests per task on a real machine. One model's average rate of completed tasks rose from twenty to fifty-five percent, and another's rose from fifty-five to about sixty-seven percent. Fitting the little marker cap remained difficult: after the change, the first model completed that task in six of twenty attempts.",
+      "image": null
+    },
+    {
+      "id": "praxis-one-video-robot-control-report",
+      "title": "A robot learns to predict where objects will move",
+      "summary": "Runway developers described a program that predicts future images and calculates robot movements together. They tested the approach in virtual tasks involving pieces of wood.",
+      "details": "If you push a brick across a table, it will be in a different place a moment later. On December 2, developers at Runway described a computer program that learns to predict changes like these and choose robot movements. They tested how much accurate predictions could help the program calculate actions.",
+      "technical_novelty": "The computer calculates future pictures and movements together.",
+      "engineering_impact": "Learning from video may help adapt the program to different robots.",
+      "limitations": "The wooden-plank experiments took place in simulation.",
+      "evidence_status": "Developer technical report.",
+      "published_at": "2026-12-02",
+      "organization": "Runway",
+      "source_ids": [
+        "praxis-report"
+      ],
+      "time_window": "72h",
+      "body": "If you push a brick across a table, it will be in a different place a moment later. On December 2, developers at Runway described a computer program that learns to predict changes like these and choose robot movements. They tested how much accurate predictions could help the program calculate actions.\n\nThe researchers used earlier recordings of robots. In one experiment the program received actual pictures from later in the recording; in another it received pictures that it had predicted itself. In the second experiment its action errors were about five times greater. That suggests improving the prediction of future pictures can help improve robot movements.\n\nFor a different kind of virtual robot, the team used about twenty-nine minutes of movements recorded while people controlled it in a computer environment. The robot had to place pieces of wood inside a container. It succeeded in all fifteen trials with two familiar arrangements and in eight of ten harder trials involving three planks. The team has not yet tested that result on the physical robot of that design.",
+      "image": null
+    },
+    {
+      "id": "asylon-agility-aircraft-inspection-contract",
+      "title": "Three kinds of robot will work together to inspect aircraft",
+      "summary": "Asylon and Agility Robotics announced a new United States Air Force project. A two-legged robot is to join flying and four-legged machines that help inspect aircraft.",
+      "details": "To check a large airplane, people have to look at many different parts. Some are high above the ground, while others are easier to reach on foot. On December 3 Asylon and Agility Robotics announced a plan to add a two-legged robot to the machines that help inspect aircraft at a United States Air Force maintenance facility in Georgia.",
+      "technical_novelty": "Software is intended to assign work to machines with different abilities.",
+      "engineering_impact": "A person will be able to supervise a team and give the robots tasks.",
+      "limitations": "Five or more robots per operator is an objective of the new program.",
+      "evidence_status": "Joint company announcement of a contract.",
+      "published_at": "2026-12-03",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "source_ids": [
+        "asylon-joint-release",
+        "agility-press-list"
       ],
       "time_window": "24h",
-      "body": "In late October, scientists travelled to a glacier in China to study how it changes and affects the environment. A four-legged machine worked with them. Pudu Robotics reported on the expedition on December 3. At an altitude above 3,860 meters, the researchers encountered rocks, slippery ice and streams of meltwater.\n\nThe robot carried equipment, including materials that protect against heat and stakes used for measurements. It delivered these supplies to research locations. The scientists also drilled into the glacier to remove samples called ice cores. The machine carried containers holding those samples, helping people carry fewer supplies themselves.\n\nThe team also equipped the robot with a camera and sent it inside a natural ice cave. It recorded video in narrow spaces that were difficult for people to enter. The report does not explain whether people controlled the robot on every part of its route or how much equipment it transported in total.",
-      "image": null
-    },
-    {
-      "id": "craft-hand-december-research-update",
-      "title": "A robot hand picks up a berry without crushing it",
-      "summary": "Researchers at two American universities built a robot hand with rigid fingers and flexible joints. On December 2, UC Irvine reported that other laboratories were already using the open design.",
-      "details": "Picking up a raspberry without squashing it is a tricky job for a mechanical hand. Researchers at the University of California, Irvine and the University of Illinois built a robot hand that can handle delicate objects like these. On December 2, the university reported that other laboratories were already using the open design. The hand weighs 800 grams and costs around $600 to build.",
-      "technical_novelty": "Flexible joints allow the fingers to give a little on contact.",
-      "engineering_impact": "Replacement parts can be made with a 3D printer.",
-      "limitations": "Tests with a human operator do not show how often the robot can succeed independently.",
-      "evidence_status": "University report and research paper.",
-      "published_at": "2026-12-02",
-      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
-      "source_ids": [
-        "uci-craft-update",
-        "craft-paper"
-      ],
-      "time_window": "72h",
-      "body": "Picking up a raspberry without squashing it is a tricky job for a mechanical hand. Researchers at the University of California, Irvine and the University of Illinois built a robot hand that can handle delicate objects like these. On December 2, the university reported that other laboratories were already using the open design. The hand weighs 800 grams and costs around $600 to build.\n\nThe finger segments are made from stiff plastic, but the joints between them can bend a little under pressure. Motors behind the wrist pull thin cables that work rather like tendons in a human hand. One motor can bend two joints together. If a part wears out, a new one can be made with a 3D printer.\n\nTo teach the machine to pick up things, a researcher wears a virtual reality headset and controls the hand remotely. Recordings of those movements can train a computer program. The team is working on helping the hand perform more difficult movements by itself. The December report does not give success figures for transferring skills learned in a computer simulation onto the actual hand.",
-      "image": null
-    },
-    {
-      "id": "yaskawa-motoman-next-nhc10de",
-      "title": "Two robot arms can hold and assemble parts together",
-      "summary": "Japan’s Yaskawa Electric has started selling a two-armed robot for assembly and packing. Each arm is rated to carry ten kilograms.",
-      "details": "When building with construction bricks, you might hold one part with one hand while placing another with the other hand. Japan’s Yaskawa Electric started selling a robot on December 1 designed for similar tasks in factories. It has two arms and a rotating body. Each arm has seven controlled axes of motion, and the whole machine has fifteen.",
-      "technical_novelty": "The robot can rotate its waist and control each arm separately.",
-      "engineering_impact": "A camera and sensors provide information about objects and forces.",
-      "limitations": "The announcement does not state how many assemblies were successful.",
-      "evidence_status": "Manufacturer sales announcement.",
-      "published_at": "2026-12-01",
-      "organization": "Yaskawa Electric",
-      "source_ids": [
-        "yaskawa-dual-arm"
-      ],
-      "time_window": "72h",
-      "body": "When building with construction bricks, you might hold one part with one hand while placing another with the other hand. Japan’s Yaskawa Electric started selling a robot on December 1 designed for similar tasks in factories. It has two arms and a rotating body. Each arm has seven controlled axes of motion, and the whole machine has fifteen.\n\nA camera built into the body provides information about where parts are located. The arms contain torque sensors, which measure the twisting load on a joint. This can matter if a robot needs to insert a part without pushing too hard. The company says its new sensors also help the machine respond faster if it hits something.\n\nEngineers setting up the machine for a particular job can add their own programs. According to the published specifications, each arm is rated for a load of ten kilograms. The company scheduled a demonstration at a trade show in Osaka on December 2–4. It has not yet reported how many parts the machine can assemble in an hour.",
-      "image": null
-    },
-    {
-      "id": "t2-plusai-technology-partnership",
-      "title": "Trucks will learn from records of Japanese roads",
-      "summary": "Japan’s T2 signed an agreement with an American driving software developer. It plans to test whether the software can help trucks drive on Japanese roads without constant driver supervision in defined conditions.",
-      "details": "Japanese company T2 already moves goods between the Kanto and Kansai regions in trucks equipped with technology that helps drivers. On December 3 it announced an agreement with the American developer PlusAI. The companies intend to evaluate new software so that trucks can eventually drive themselves within a set of specific conditions.",
-      "technical_novelty": "Software connects information about the road with decisions about where to drive.",
-      "engineering_impact": "Driving records from Japan will be used to train and evaluate the program.",
-      "limitations": "The results of testing the new software have not been released.",
-      "evidence_status": "Company announcement of a signed contract.",
-      "published_at": "2026-12-03",
-      "organization": "T2 and PlusAI",
-      "source_ids": [
-        "t2-plusai-contract",
-        "plusai-t2-license"
-      ],
-      "time_window": "24h",
-      "body": "Japanese company T2 already moves goods between the Kanto and Kansai regions in trucks equipped with technology that helps drivers. On December 3 it announced an agreement with the American developer PlusAI. The companies intend to evaluate new software so that trucks can eventually drive themselves within a set of specific conditions.\n\nToday, T2’s trucks have drivers who supervise their journeys. In March one truck travelled about 500 kilometers along an expressway without the driver having to take over steering momentarily. Later the company tested automatic passage through a toll gate and departure from a facility near an interchange. These road situations require different driving decisions.\n\nFor its evaluation of the new program, T2 plans to use recordings collected on Japanese roads. Software must process information about vehicles around the truck and work out a suitable path. T2 has not yet published how well the partner’s program performs such tasks in Japan.",
-      "image": null
-    },
-    {
-      "id": "duag-attention-guidance-vla",
-      "title": "A robot program gets better at following changed instructions",
-      "summary": "Two researchers at the Gwangju Institute of Science and Technology tested a way to modify a robot’s movement program. In virtual experiments it completed more tasks when the wording of instructions changed.",
-      "details": "There is more than one way to ask a robot to put a cup on a plate. On December 2 two researchers from the Gwangju Institute of Science and Technology in South Korea posted a study about improving a program that chooses a robot’s movements. They tested whether a new way of processing words and other information helped a virtual robot complete tasks.",
-      "technical_novelty": "The program adjusts the influence of words and relationships between its internal information.",
-      "engineering_impact": "An already trained program can be modified without training it again.",
-      "limitations": "The experiments were conducted in a computer environment.",
-      "evidence_status": "Preliminary research paper reporting virtual experiments.",
-      "published_at": "2026-12-02",
-      "organization": "Gwangju Institute of Science and Technology",
-      "source_ids": [
-        "duag-paper"
-      ],
-      "time_window": "72h",
-      "body": "There is more than one way to ask a robot to put a cup on a plate. On December 2 two researchers from the Gwangju Institute of Science and Technology in South Korea posted a study about improving a program that chooses a robot’s movements. They tested whether a new way of processing words and other information helped a virtual robot complete tasks.\n\nInside the program, calculations decide how much influence different pieces of information should have on its answer. This is known as an attention mechanism. The researchers changed two kinds of attention: one uses the person’s written instructions and the other connects pieces of information inside the program itself. They did not need to train the program again.\n\nWhen the wording of instructions changed, success in one set of virtual tests rose from about 85 to 90 percent. Across four test conditions the average rose from about 83 to 85 percent. The computer took somewhat longer to calculate the next group of commands. Researchers still need to find out how useful the changes are for physical robots.",
+      "body": "To check a large airplane, people have to look at many different parts. Some are high above the ground, while others are easier to reach on foot. On December 3 Asylon and Agility Robotics announced a plan to add a two-legged robot to the machines that help inspect aircraft at a United States Air Force maintenance facility in Georgia.\n\nFlying machines and four-legged robots are already used at the facility for visual inspections. The new machine has two arms and is intended to handle objects. Asylon plans to develop computer software that can assign jobs to several different machines and allow one person to supervise their progress.\n\nThe project will last eighteen months. The developers aim to let one person supervise five or more robots and reduce the time needed for some tasks by up to half. They still have to test those targets. The companies have not explained which aircraft parts the two-legged machine will work on.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A robot helps explore a glacier",
-    "summary": "Pudu Robotics reported how a four-legged machine carried equipment and ice samples.",
-    "implications": "A camera mounted on the robot recorded video inside a narrow ice cave."
+    "title": "One robot helps cook different dishes",
+    "summary": "Lawson announced ramen prepared with a cooking robot in three stores.",
+    "implications": "The machine adjusts heating time and temperature for the recipe, preparing food after the customer orders."
   },
   "sources": [
     {
-      "id": "pudu-glacier",
-      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
-      "domain": "prtimes.jp",
-      "organization": "Pudu Technology",
+      "id": "lawson-ramen-release",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "domain": "www.lawson.co.jp",
+      "organization": "Lawson",
+      "published_at": "2026-12-02",
+      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+    },
+    {
+      "id": "lawson-tv-asahi",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi / ABEMA NEWS",
       "published_at": "2026-12-03",
-      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
+      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
     },
     {
-      "id": "uci-craft-update",
-      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
-      "domain": "techxplore.com",
-      "organization": "University of California, Irvine",
+      "id": "stretch-milestone",
+      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
       "published_at": "2026-12-02",
-      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
     },
     {
-      "id": "craft-paper",
-      "url": "https://arxiv.org/abs/2603.12120",
+      "id": "stretch-field-report",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "50 Million Boxes Unloaded and Counting"
+    },
+    {
+      "id": "suga-preprint",
+      "url": "https://arxiv.org/html/2612.06289v1",
       "domain": "arxiv.org",
-      "organization": "Leo Lin and coauthors",
-      "published_at": "2026-06-23",
-      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
-    },
-    {
-      "id": "yaskawa-dual-arm",
-      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
-      "domain": "www.yaskawa.co.jp",
-      "organization": "Yaskawa Electric",
-      "published_at": "2026-12-01",
-      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
-    },
-    {
-      "id": "t2-plusai-contract",
-      "url": "https://t2.auto/news/2026/1203.pdf",
-      "domain": "t2.auto",
-      "organization": "T2",
+      "organization": "Maven Robotics and University of Southern California",
       "published_at": "2026-12-03",
-      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
     },
     {
-      "id": "plusai-t2-license",
-      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
-      "domain": "www.plus.ai",
-      "organization": "PlusAI",
-      "published_at": "2026-12-02",
-      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
-    },
-    {
-      "id": "duag-paper",
-      "url": "https://arxiv.org/abs/2612.03855",
+      "id": "praxis-report",
+      "url": "https://arxiv.org/html/2612.04352v1",
       "domain": "arxiv.org",
-      "organization": "Kwanjoon Park and Kwanyoung Kim",
+      "organization": "Runway",
       "published_at": "2026-12-02",
-      "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies"
+      "title": "Praxis-1: From Video Pretraining to Robot Control"
+    },
+    {
+      "id": "asylon-joint-release",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+    },
+    {
+      "id": "agility-press-list",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
     }
   ]
 }

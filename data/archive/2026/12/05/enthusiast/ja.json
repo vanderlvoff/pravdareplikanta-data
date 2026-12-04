@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-05",
+  "issue_id": "daily-2026-12-05",
+  "edition": "enthusiast",
+  "language": "ja",
+  "generated_at": "2026-12-04T21:10:25Z",
+  "title": "物の動きを予測するロボットと調理を助けるロボット",
+  "lead": "Runwayは物の位置がこの先どう変わるかを予測してロボットを動かす研究を進めている。日本のローソンでは調理ロボットを使ったメニューが増える。",
+  "news": [
+    {
+      "id": "praxis-one-video-robot-control-report",
+      "title": "物が動いた後の映像を予測するとロボットの操作はどう変わるか",
+      "summary": "Runwayは将来の映像を予測しながらロボットの動作を決める手法を研究している。記録にある動作後の画像を与えた場合に比べ、予測画像を使うと動作の計算誤差は約5倍になった。",
+      "details": "物を箱に入れる時、ロボットの手を動かした後に物がどこに移るかを予測できれば、動作を選びやすくなる。Runwayの研究者は12月2日、将来の映像と動作指令を一緒に計算するPraxis-1の報告を公開した。DROIDというロボットの動作記録を使った試験では、記録にある動作後の画像から動作を計算した場合よりも、自ら予測した画像を利用した時の誤差が約5倍になった。",
+      "technical_novelty": "270億パラメーターの映像モデルの内部表現を、小規模な動作生成部が利用する。",
+      "engineering_impact": "映像を使った学習により、異なる構造のロボットへ制御機能を移す手法が広がる。",
+      "limitations": "Mobyの試験は仮想環境で行われた。記録データ上の予測誤差は実際の連続動作の成功率とは異なる。",
+      "evidence_status": "開発元の技術報告。シミュレーションと実機の試験、モデルの重みの公開を含む。",
+      "published_at": "2026-12-02",
+      "organization": "Runway",
+      "source_ids": [
+        "praxis-report"
+      ],
+      "time_window": "72h",
+      "body": "物を箱に入れる時、ロボットの手を動かした後に物がどこに移るかを予測できれば、動作を選びやすくなる。Runwayの研究者は12月2日、将来の映像と動作指令を一緒に計算するPraxis-1の報告を公開した。DROIDというロボットの動作記録を使った試験では、記録にある動作後の画像から動作を計算した場合よりも、自ら予測した画像を利用した時の誤差が約5倍になった。\n\n映像処理の基盤は270億パラメーターのモデルで、入力に応じて複数の専門的な処理部の一部を使う混合エキスパート方式を採用する。映像モデルから情報を受け取る、比較的小さな動作生成用の処理部を設けている。両方の処理部が連携し、最初はノイズを含んでいる映像と動作の表現を段階的に整える。物体の位置がどう変わるかという予測と、ロボットに送る動作指令とを結びつけることができる仕組みだ。\n\n異なる機体に対応するための追加学習についても報告した。Noble MachinesのロボットMobyには、コンピューター上の仮想環境で遠隔操作して集めた154回分、合計約29分の動作記録を使った。16基のGPU（画像処理などを高速化する演算装置）で4000ステップの追加学習を行った後、木片を容器に入れる試験では、学習時に近い二つの配置で15回すべて成功した。一度に3枚の板を片づける難しい条件では10回中8回成功した。なお、動作を計算している間は仮想環境の時計を止めていた。\n\n動作後の実際の記録画像を見せたときに動作をより正確に計算できたことから、物がこの先どのように変化するかを正確に予測することが、この方式の重要な課題として浮かび上がった。Mobyについては追加学習後のモデルを実際の機体で動かした結果はまだ示されていない。",
+      "image": null
+    },
+    {
+      "id": "suga-multitask-gradient-alignment",
+      "title": "ブロックの仕分けを学ぶとキャップをはめにくくなる理由",
+      "summary": "Maven Roboticsと南カリフォルニア大学は、複数の技能を一緒に学ぶとロボットの操作にどんな影響があるか調べた。学習方法を変えると、実機の3種類の操作で二つの制御モデルの平均成功率が向上した。",
+      "details": "Maven Roboticsと南カリフォルニア大学の研究者は12月3日、2本の腕を持つロボットを一つのプログラムで動かす研究について報告した。ロボットは色ごとにブロックを分け、マーカーにキャップをはめ、ボトルのふたを回して外す。SuGAという新手法は、大きな動作を覚える過程で細かな動作を学びにくくなる問題に取り組む。",
+      "technical_novelty": "作業ごとの学習勾配の関係を、ノイズの段階とモデル内の処理部ごとに調べる。",
+      "engineering_impact": "複数の技能を一つの制御モデルにまとめる際に、精密な操作の性能低下を抑えられる可能性がある。",
+      "limitations": "実機の評価は3種類の作業であり、学習時に勾配を調べるための計算負荷は技能数やノイズの段階数とともに増える。",
+      "evidence_status": "著者のプレプリント。仮想環境と実機の実験を含む。",
+      "published_at": "2026-12-03",
+      "organization": "Maven Robotics and University of Southern California",
+      "source_ids": [
+        "suga-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Maven Roboticsと南カリフォルニア大学の研究者は12月3日、2本の腕を持つロボットを一つのプログラムで動かす研究について報告した。ロボットは色ごとにブロックを分け、マーカーにキャップをはめ、ボトルのふたを回して外す。SuGAという新手法は、大きな動作を覚える過程で細かな動作を学びにくくなる問題に取り組む。\n\n行動を生成する際にノイズを段階的に取り除くタイプのモデルでは、早い段階で動きの大まかな形が決まり、その後に細部が整えられる。学習勾配とは、予測の誤差を小さくするためにモデルのパラメーターをどう変えるべきかを表す量である。研究者は異なる作業の勾配が、ノイズの大きい段階では互いに役立つ一方、小さい段階では反対に悪影響を及ぼす場合があると確認した。さらに、画像や文章、動作を扱う各処理部によってもその関係が異なるため、モデル全体でまとめて勾配を調べるだけでは、処理部ごとの勾配の対立に気づけないことがある。\n\n新手法では学習用データから各作業を選ぶ確率と、その作業に適用するノイズの分布を同時に調整する。誤差を逆伝播させる際も、処理部ごとに勾配が対立する更新を抑え、必要な箇所ではLoRAという低ランクの行列を使う追加学習手法で調整する。実機の試験では各技能について同じ条件で20回ずつ試した。3種類の作業を完全に終えた割合の平均は制御モデルpi0.5で20.0％から55.0％、XR-1で55.0％から66.7％に向上した。\n\n特に差が大きかったのはマーカーのキャップを取り付ける作業だった。通常の共同学習を行ったpi0.5では最後まで成功した例がなかったが、新手法を使うと成功率が30％になった。両方の手で別々の部品を持つだけでなく、細い部品の位置を正確に合わせる必要がある作業だ。",
+      "image": null
+    },
+    {
+      "id": "lawson-techmagic-ramen-menu",
+      "title": "一台の調理ロボットで異なるラーメンを作るには",
+      "summary": "ローソンは3店舗でTechMagicの調理ロボットを使うラーメン5品を順次発売する。料理に応じて加熱やかき混ぜ方を変えることができる。",
+      "details": "ローソンの東京・神奈川の3店舗では、注文を受けた後にTechMagicの調理ロボットI-Robo 2を使って温かいラーメンを作る。12月2日に発表した5品のうち、しょうゆ味の2品は3日に399円と599円で発売する予定だ。10日にはみそ味2品、17日には豚と鶏のだしを使った野菜ラーメンを加える。最高価格は税込699円となる。",
+      "technical_novelty": "加熱、鍋の回転、かき混ぜ、調理後の洗浄を自動化する。",
+      "engineering_impact": "一台の調理機器で異なるレシピに対応し、営業中の店舗で出来たてのメニューを増やせる。",
+      "limitations": "販売高や提供時間はローソンによる説明で、注文数や費用、人が担当する作業の割合は不明。",
+      "evidence_status": "12月2日のローソン公式発表。12月3日から順次発売。",
+      "published_at": "2026-12-02",
+      "organization": "Lawson and TechMagic",
+      "source_ids": [
+        "lawson-ramen-release",
+        "lawson-tv-asahi"
+      ],
+      "time_window": "7d",
+      "body": "ローソンの東京・神奈川の3店舗では、注文を受けた後にTechMagicの調理ロボットI-Robo 2を使って温かいラーメンを作る。12月2日に発表した5品のうち、しょうゆ味の2品は3日に399円と599円で発売する予定だ。10日にはみそ味2品、17日には豚と鶏のだしを使った野菜ラーメンを加える。最高価格は税込699円となる。\n\n注文を受けた後に、店内の厨房で約200グラムの麺と約350ミリリットルのスープをロボットで加熱する。注文から受け取りまで約5〜10分かかると見込むが、混雑の状況や商品によって変わる。盛り付け時の温度は約85度を目安とし、店内の室温によっても変化するという。注文はスマートフォンやレジでの注文カードのほか、海老名中央店では専用端末でも受け付ける。\n\nI-Robo 2は食材を加熱してかき混ぜる動作や、調理が終わった後の鍋洗浄を自動化する。料理ごとに鍋の回転速度や回転方向、加熱温度と加熱時間を調節できる。旧機種より小型化され、清掃しやすさやタッチパネルの操作性も改善した。ローソンは2025年7月から一部店舗で調理ロボットを利用したメニューの販売を試している。\n\n海老名中央店は2026年8月に機器を導入しており、それ以降、店内で調理した商品の販売高が3割以上増えたという。昼食時のほか、周囲の飲食店が閉まっている夜間にも注文が多かった。営業時間の長いコンビニで、できたての食事を求める客への対応につながっている。",
+      "image": null
+    },
+    {
+      "id": "stretch-50-million-boxes",
+      "title": "荷室にぎっしり積まれた箱をロボットが取り出す仕組み",
+      "summary": "Boston Dynamicsは顧客先でロボットが荷下ろしした箱が累計5000万個を超えたと発表した。Stretchはカメラやセンサーで箱を見つけ、次の工程に運ぶ。",
+      "details": "箱がぎっしり積まれたトラックでは、どこから箱を取り出すかを決める必要がある。Boston Dynamicsはこの仕事に使う移動式ロボットStretchについて、12月2日に累計の荷下ろし数が5000万個を超えたと発表した。2022年の商用導入以降の数で、現在はDHLやGap、Maerskなどの顧客施設で全機体が合わせて毎週約80万個を扱うという。",
+      "technical_novelty": "画像処理とセンサーで箱や荷室の壁などを捉え、商品ごとに事前設定しなくても荷下ろしできる。",
+      "engineering_impact": "既存の物流施設で荷下ろしの自動化を進められる。後工程の仕分けに合わせた荷物の置き方も重要となる。",
+      "limitations": "最大処理能力は荷物の種類や積み方で変わる。稼働台数や顧客ごとの費用削減額は不明。",
+      "evidence_status": "メーカーによる発表と実際の導入経験の紹介。",
+      "published_at": "2026-12-02",
+      "organization": "Boston Dynamics",
+      "source_ids": [
+        "stretch-milestone",
+        "stretch-field-report"
+      ],
+      "time_window": "72h",
+      "body": "箱がぎっしり積まれたトラックでは、どこから箱を取り出すかを決める必要がある。Boston Dynamicsはこの仕事に使う移動式ロボットStretchについて、12月2日に累計の荷下ろし数が5000万個を超えたと発表した。2022年の商用導入以降の数で、現在はDHLやGap、Maerskなどの顧客施設で全機体が合わせて毎週約80万個を扱うという。\n\nトラックの荷室には大きさや外観が違う箱が隣り合って積まれており、輸送途中に位置がずれることもある。Stretchは画像処理とセンサーを利用し、個々の箱の位置と荷室の壁や天井を検出し、箱を取り出す。作業員はロボットを荷下ろしする場所まで移動させ、開始操作を行う。同社の仕様によると、重量50ポンド（約23キログラム）までの箱を扱い、1回の充電で最大16時間稼働できる。最大で1時間に1000個の箱を取り出せるが、荷物の種類や積み方によって実際の処理能力は変わる。\n\n倉庫では箱をトラックから取り出した後も搬送や仕分けの作業が続く。同社は、後工程の読み取り装置がラベルを読みやすいように、箱を決められた向きに置く機能を追加してきた。一度に複数の箱をつかんで運ぶ機能も取り入れた。11月には、耐久性や保守のしやすさを改善するためにハードウェアや機構を見直した第2世代のStretchを発表した。\n\n箱を持ち上げるだけでは作業は半分しか終わっていない。ラベルが読み取り装置の側を向くように置けば、その後に箱の向きを変える必要が少なくなる。物をつかむ動作に加え、次にどこへどう置くかを決める機能も工夫されてきた。",
+      "image": null
+    },
+    {
+      "id": "asylon-agility-aircraft-inspection-contract",
+      "title": "航空機の点検に空を飛ぶ機体と四足・二足歩行機を組み合わせる理由",
+      "summary": "AsylonとAgilityは米空軍施設で航空機を目視点検している機体に、二足歩行のロボットを加える計画を発表した。契約は18カ月間である。",
+      "details": "Asylon RoboticsとAgility Roboticsは12月3日、ジョージア州の米空軍施設で航空機の点検に異なるタイプのロボットを組み合わせる計画を発表した。空や地上を移動する既存の機体に、腕を備えた二足歩行ロボットDigitを追加する。Asylonが受注した契約は18カ月で、金額は数百万ドル規模とされるが、正確な金額は公表されていない。",
+      "technical_novelty": "Asylonは複数種類のロボットに作業を割り当てるソフトウェアを、自社の制御基盤DroneIQと連携させる計画だ。",
+      "engineering_impact": "異なる機構を持つロボットを協調させるため、制御用インターフェースと人による監視方法を整える必要がある。",
+      "limitations": "作業時間を最大50％削減し、1人で5台以上を監視する数値は契約の目標である。",
+      "evidence_status": "契約締結に関する両社の発表。新しい計画の成果はまだ不明。",
+      "published_at": "2026-12-03",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "source_ids": [
+        "asylon-joint-release",
+        "agility-press-list"
+      ],
+      "time_window": "24h",
+      "body": "Asylon RoboticsとAgility Roboticsは12月3日、ジョージア州の米空軍施設で航空機の点検に異なるタイプのロボットを組み合わせる計画を発表した。空や地上を移動する既存の機体に、腕を備えた二足歩行ロボットDigitを追加する。Asylonが受注した契約は18カ月で、金額は数百万ドル規模とされるが、正確な金額は公表されていない。\n\nこの施設では別の事業の一環として、Asylonの空を飛ぶドローンGuardianと四足歩行ロボットDroneDogがすでに一般的な目視点検を行っている。そこに、腕を使って物体を扱えるDigitを加え、作業の幅を広げる考えだ。Asylonは複数のロボットを指揮する自社のソフトウェア基盤DroneIQにDigitを接続し、機体ごとに仕事を割り当てる新しいソフトウェアを開発する予定である。Digitが担当する具体的な点検項目は示されていない。\n\n計画では個別の作業を終えるまでの時間を最大50％短縮し、1人の担当者が5台以上の自律ロボットを監視することを目標としている。Agilityは、これまでDigitが実環境で累計6万5000時間以上稼働し、GXOやToyota Motor Manufacturing Canada、Schaefflerなどの工場や物流施設で使われたと説明した。これは既存の産業用途に関する稼働実績である。\n\n空を飛ぶ機体と四足歩行機、人型機ではそれぞれ移動の方法や物を扱う能力が異なる。一台で全てを行おうとするのではなく、得意な作業に合わせて担当を決めるという考え方だ。Digitが航空機のどの部分をどのように扱うかは、今回の発表では分からない。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "将来の映像からロボットの動作を決める",
+    "summary": "Runwayはロボットの動作記録を使い、記録にある動作後の画像とモデルが予測した画像から動作を計算する場合を比較した。",
+    "implications": "予測画像を使った場合は動作の誤差が約5倍になった。映像予測を改善することが今後の研究課題となる。"
+  },
+  "sources": [
+    {
+      "id": "praxis-report",
+      "url": "https://arxiv.org/html/2612.04352v1",
+      "domain": "arxiv.org",
+      "organization": "Runway",
+      "published_at": "2026-12-02",
+      "title": "Praxis-1: From Video Pretraining to Robot Control"
+    },
+    {
+      "id": "suga-preprint",
+      "url": "https://arxiv.org/html/2612.06289v1",
+      "domain": "arxiv.org",
+      "organization": "Maven Robotics and University of Southern California",
+      "published_at": "2026-12-03",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
+    },
+    {
+      "id": "lawson-ramen-release",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "domain": "www.lawson.co.jp",
+      "organization": "Lawson",
+      "published_at": "2026-12-02",
+      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+    },
+    {
+      "id": "lawson-tv-asahi",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi / ABEMA NEWS",
+      "published_at": "2026-12-03",
+      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
+    },
+    {
+      "id": "stretch-milestone",
+      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
+    },
+    {
+      "id": "stretch-field-report",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "50 Million Boxes Unloaded and Counting"
+    },
+    {
+      "id": "asylon-joint-release",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+    },
+    {
+      "id": "agility-press-list",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+    }
+  ]
+}
