@@ -2,177 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-05",
-  "issue_id": "daily-2026-12-05",
+  "issue_date": "2026-12-06",
+  "issue_id": "daily-2026-12-06",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-04T21:10:25Z",
-  "title": "Training several skills and predicting movements",
-  "lead": "Maven Robotics researchers examined why learning several tasks can impair precise robot motions. Runway measured how errors in future-video prediction affect calculated robot actions.",
+  "generated_at": "2026-12-05T21:13:24Z",
+  "title": "From demonstrations to dependable skills",
+  "lead": "Two new reports investigate how the quality of training examples and the accuracy of physical simulation affect robot performance.",
   "news": [
     {
-      "id": "suga-multitask-gradient-alignment",
-      "title": "Gradient-aware training helps a robot learn several skills together",
-      "summary": "Researchers from Maven Robotics and the University of Southern California proposed SuGA, a method for improving shared robot control models during training. In tests on a physical two-arm workstation, average full-task success for the pi0.5 controller increased from 20 to 55 percent.",
-      "details": "Researchers at Maven Robotics and the University of Southern California posted a study on December 3 investigating how to train a single robot controller for several distinct jobs. Their method, SuGA, changes post-training to prevent simpler movements from undermining precise object handling. The authors tested three operations on a physical I2RT YAM-Ultra dual-arm workstation: sorting bricks by color, inserting a marker into its cap and unscrewing a bottle cap.",
-      "technical_novelty": "Training updates are coordinated by task, noise level and model module.",
-      "engineering_impact": "Shared control models can retain precise skills while learning multiple operations.",
-      "limitations": "The physical experiments cover three tasks; diagnostic costs rise as the skill library expands.",
-      "evidence_status": "Author preprint with simulations and physical robot experiments.",
+      "id": "agentic-data-curation-teacher-student",
+      "title": "Coding agents refine robot training demonstrations",
+      "summary": "Researchers from UC Berkeley and NVIDIA propose automatically repairing the examples used to teach robotic movements. Across eleven individual tasks, average learned-policy success increased from 34.5 to 98 percent.",
+      "details": "Researchers from the University of California, Berkeley, and NVIDIA published a preprint on December 3 describing an automated method for improving demonstrations used to train robots. They call it Agentic Data Curation. In simulation, developers can write a demonstration-producing program with access to exact object positions and contacts. A learned controller trained on those successful examples, however, may perform considerably worse than the program that produced them.",
+      "technical_novelty": "A coding agent examines failures, revises the demonstration generator and repeats training.",
+      "engineering_impact": "The approach diagnoses data problems by testing the resulting learned controller.",
+      "limitations": "The preprint evaluates particular benchmark tasks; physical transfer is demonstrated for some policies.",
+      "evidence_status": "Preprint posted December 3; experiments reported by its authors.",
       "published_at": "2026-12-03",
-      "organization": "Maven Robotics and University of Southern California",
+      "organization": "UC Berkeley and NVIDIA",
       "source_ids": [
-        "suga-preprint"
+        "adc-preprint"
       ],
       "time_window": "72h",
-      "body": "Researchers at Maven Robotics and the University of Southern California posted a study on December 3 investigating how to train a single robot controller for several distinct jobs. Their method, SuGA, changes post-training to prevent simpler movements from undermining precise object handling. The authors tested three operations on a physical I2RT YAM-Ultra dual-arm workstation: sorting bricks by color, inserting a marker into its cap and unscrewing a bottle cap.\n\nIn controllers that construct actions by progressively removing noise, early stages can establish the broad trajectory while later stages refine its details. A training gradient indicates how the model parameters should change to reduce error. The study found that updates from different tasks could reinforce one another at high noise levels while interfering at low noise levels. Interactions also differed between modules processing visual inputs, instructions and actions. Measuring the entire model's gradient together could conceal these local conflicts.\n\nThe new method jointly adjusts how often individual tasks are sampled and which noise levels are used for them. During backpropagation it attenuates conflicting updates within specific modules, using low-rank adaptation, or LoRA, to modify selected model weights where necessary. The physical evaluation used twenty matched trials per skill. The mean rate of full task completion increased from 20.0 to 55.0 percent for the pi0.5 controller, and from 55.0 to 66.7 percent for the XR-1 controller.\n\nThe authors report no additional inference latency once training is complete. Diagnostic probing added one to six percent to training wall time with five tasks, but the cost rises with the number of task and noise-level combinations. Scaling the diagnostic process to a much larger skill library is an unresolved engineering problem.",
+      "body": "Researchers from the University of California, Berkeley, and NVIDIA published a preprint on December 3 describing an automated method for improving demonstrations used to train robots. They call it Agentic Data Curation. In simulation, developers can write a demonstration-producing program with access to exact object positions and contacts. A learned controller trained on those successful examples, however, may perform considerably worse than the program that produced them.\n\nThe authors put a coding agent, a program that can write and revise software, in charge of iteratively improving the data pipeline. It generates or modifies the demonstration code, trains a robot controller, evaluates its performance and investigates unsuccessful attempts. It then changes the demonstration generator and repeats the cycle. During the experiments the agents discovered excessively long pauses, ambiguous ways of performing tasks and motions that were difficult for the learned controller to reproduce.\n\nThe study covers 25 tasks across nine benchmarks. Across eleven individual tasks, average success rose from 34.5 percent with the original published data and training recipes to 98 percent using the proposed method. The authors tested several types of controller, including SmolVLA and pi0.5, models that turn visual observations and language instructions into robot actions. Some policies trained in simulation transferred to physical robots without additional training on that hardware.\n\nA key design choice is to assess the demonstration generator against the success of the policy trained from its output. A successful demonstration alone cannot establish that its trajectory is easy for a controller with different observations to reproduce.",
       "image": null
     },
     {
-      "id": "praxis-one-video-robot-control-report",
-      "title": "A video model predicts future scenes to generate robot actions",
-      "summary": "Runway published a technical report on Praxis-1, a model that generates future video and robot commands jointly. In an offline comparison using recorded robot actions from the DROID dataset, action error was about five times higher with predicted future video than with the true future frames.",
-      "details": "On December 2, Runway posted a technical report on Praxis-1, a robot controller built around a video generation model. The authors investigated how accurately the model needs to predict the appearance of a future scene to calculate manipulation commands. On held-out windows of the DROID robot dataset, action prediction error was about five times higher when the action module used predicted future video rather than actual future frames.",
-      "technical_novelty": "A smaller action-generation component reads representations from a 27-billion-parameter video model.",
-      "engineering_impact": "Video-based training can support adaptation to robots with different mechanical structures.",
-      "limitations": "The Moby evaluation was entirely simulated; offline prediction error differs from closed-loop operating performance.",
-      "evidence_status": "Developer technical preprint with simulation, hardware testing and released weights.",
-      "published_at": "2026-12-02",
-      "organization": "Runway",
-      "source_ids": [
-        "praxis-report"
-      ],
-      "time_window": "72h",
-      "body": "On December 2, Runway posted a technical report on Praxis-1, a robot controller built around a video generation model. The authors investigated how accurately the model needs to predict the appearance of a future scene to calculate manipulation commands. On held-out windows of the DROID robot dataset, action prediction error was about five times higher when the action module used predicted future video rather than actual future frames.\n\nAt the center of the system is a 27-billion-parameter mixture-of-experts video model, an architecture that activates selected specialized computation blocks for input representations. A smaller action component extracts information from the video network. The two components jointly refine initially noisy representations of future images and commands. This binds the generated sequence of motor commands to the model's prediction of what will happen to objects in the scene.\n\nThe authors describe fine-tuning the system for several different robots. For Noble Machines' Moby robot, they used 154 teleoperated episodes recorded in simulation, totaling approximately 29 minutes. After four thousand fine-tuning steps on sixteen graphics processors, the controller succeeded in all fifteen trials on two layouts close to the training data, moving wooden pieces into a container. In a harder task requiring three planks to be cleared in one episode, eight of ten attempts succeeded. The simulator paused its virtual clock during inference.\n\nThe team reported real-time control on a single graphics processor using two joint denoising steps for configurations trained on DROID records and on the YAM two-arm platform. The Moby evaluation used a different configuration. Four model checkpoints and the code for running and fine-tuning them are released under the Apache 2.0 license.",
-      "image": null
-    },
-    {
-      "id": "stretch-50-million-boxes",
-      "title": "Stretch warehouse robots pass 50 million unloaded boxes",
-      "summary": "Boston Dynamics reported that its Stretch robots have unloaded more than 50 million boxes since their commercial introduction. The fleet currently handles around 800,000 boxes a week at customer sites.",
-      "details": "On December 2, Boston Dynamics announced a cumulative milestone for its mobile warehouse robot Stretch. Machines deployed commercially since 2022 have unloaded more than fifty million boxes from trailers and shipping containers at customer facilities. The company says its fleet now handles approximately 800,000 boxes each week. Named customers include DHL, Gap and Maersk, among other retail and logistics operators.",
-      "technical_novelty": "Vision and sensors identify cartons and trailer boundaries without prior programming of each product type.",
-      "engineering_impact": "Mobile unloading automation can work with existing warehouse layouts and downstream sorting equipment.",
-      "limitations": "Peak throughput depends on freight arrangement; fleet size and customer-specific cost savings are undisclosed.",
-      "evidence_status": "Manufacturer announcement and technical account of deployment experience.",
-      "published_at": "2026-12-02",
-      "organization": "Boston Dynamics",
-      "source_ids": [
-        "stretch-milestone",
-        "stretch-field-report"
-      ],
-      "time_window": "72h",
-      "body": "On December 2, Boston Dynamics announced a cumulative milestone for its mobile warehouse robot Stretch. Machines deployed commercially since 2022 have unloaded more than fifty million boxes from trailers and shipping containers at customer facilities. The company says its fleet now handles approximately 800,000 boxes each week. Named customers include DHL, Gap and Maersk, among other retail and logistics operators.\n\nInside a trailer, cartons can be tightly packed, vary in appearance and size, or shift during transportation. Stretch uses computer vision and other sensors to locate cartons and recognize the walls and ceiling of the compartment. An operator drives the machine into position and starts the unloading process. It handles boxes weighing up to fifty pounds, or roughly twenty-three kilograms, and the manufacturer specifies up to sixteen hours of operation on a charge. Peak unloading throughput can reach one thousand cases an hour, but the actual rate depends strongly on the freight and how it is stacked.\n\nWarehouse work continues once a carton leaves the trailer. Boston Dynamics has introduced a way to place boxes with their labels facing a specified direction, facilitating scanning further along the conveyor. Another feature enables the machine to move multiple boxes in a single arm movement. In November the company introduced a second-generation Stretch with mechanical and hardware changes intended to improve durability and maintenance.\n\nField experience has informed those changes: the manufacturer reports an 81 percent reduction in cabling in the second generation to address wiring-related faults. The published cumulative unloading figure applies to the whole deployed fleet, so neither average per-robot throughput nor individual machine downtime can be inferred from it.",
-      "image": null
-    },
-    {
-      "id": "asylon-agility-aircraft-inspection-contract",
-      "title": "Digit to join a team of robots for aircraft inspections",
-      "summary": "Asylon Robotics and Agility Robotics announced an Air Force contract awarded to Asylon to integrate Agility's Digit humanoid into aircraft inspections. The eighteen-month program will bring aerial, quadruped and humanoid systems together.",
-      "details": "On December 3, Asylon Robotics and Agility Robotics announced that Asylon had received a contract from the United States Air Force. During an eighteen-month program, Asylon plans to integrate Agility's two-legged Digit robot into aircraft inspections at the Warner Robins Air Logistics Complex in Georgia. The project aims to coordinate multiple robot types under a single operator. The companies describe the contract as worth millions of dollars but did not disclose its precise value.",
-      "technical_novelty": "Asylon plans to use its DroneIQ control software to coordinate assignments across different robot types.",
-      "engineering_impact": "Combining different kinds of robot requires shared control interfaces and effective human oversight.",
-      "limitations": "Targets of up to 50 percent shorter task time and one operator supervising at least five robots are not measured outcomes.",
-      "evidence_status": "Joint company announcement of a contract; new program results are not yet available.",
+      "id": "flexion-fuse-reflect-v15",
+      "title": "Flexion accelerates simulated robot-skill training",
+      "summary": "Flexion introduced FUSE on December 3, a system for developing robot skills through repeated simulated practice. In eight selected skills trained in simulation, physical robots achieved an aggregate 98 percent success rate across 800 trials.",
+      "details": "Flexion introduced its Flexion Unified Skill Engine, or FUSE, and launched the Reflect v1.5 robot intelligence model on December 3. The company is trying to reduce the engineering work involved in developing individual robot skills. It tested eight selected skills on physical robots, including locomotion over uneven terrain and contact-intensive manipulation. Each skill was attempted one hundred times; the overall reported success rate was 98 percent.",
+      "technical_novelty": "The system integrates scene construction, reinforcement learning, real-world transfer and evaluation.",
+      "engineering_impact": "Reusing environments and objectives may reduce the work required to adapt a skill to another robot.",
+      "limitations": "The figures come from company-selected tests and do not characterize the entire skill library.",
+      "evidence_status": "Flexion technical report dated December 3.",
       "published_at": "2026-12-03",
-      "organization": "Asylon Robotics and Agility Robotics",
+      "organization": "Flexion",
       "source_ids": [
-        "asylon-joint-release",
-        "agility-press-list"
+        "flexion-fuse"
       ],
-      "time_window": "24h",
-      "body": "On December 3, Asylon Robotics and Agility Robotics announced that Asylon had received a contract from the United States Air Force. During an eighteen-month program, Asylon plans to integrate Agility's two-legged Digit robot into aircraft inspections at the Warner Robins Air Logistics Complex in Georgia. The project aims to coordinate multiple robot types under a single operator. The companies describe the contract as worth millions of dollars but did not disclose its precise value.\n\nAsylon's Guardian aerial platforms and four-legged DroneDog robots already carry out general visual inspection at the site under a separate program. Digit is intended to add the ability to manipulate objects using its arms. Asylon will integrate the humanoid with its DroneIQ command and control software, and develop an additional component to distribute assignments among the robots. The precise list of physical inspection tasks intended for Digit was not disclosed.\n\nThe program aims to reduce task completion time by up to fifty percent while one operator supervises five or more autonomous robots. Those figures are objectives of the contract. Agility reports that Digit has previously accumulated more than 65,000 hours of real-world operation, including industrial deployments at GXO, Toyota Motor Manufacturing Canada and Schaeffler. That experience reflects the platform's earlier industrial work.\n\nCoordinating several machine types in software will require reliable communication of task status and completion to the supervising operator. The announcement does not describe the interfaces for exchanging this information, stopping criteria or the measurement procedure for the inspection-time target.",
+      "time_window": "72h",
+      "body": "Flexion introduced its Flexion Unified Skill Engine, or FUSE, and launched the Reflect v1.5 robot intelligence model on December 3. The company is trying to reduce the engineering work involved in developing individual robot skills. It tested eight selected skills on physical robots, including locomotion over uneven terrain and contact-intensive manipulation. Each skill was attempted one hundred times; the overall reported success rate was 98 percent.\n\nThe system integrates reconstruction of real scenes in simulated environments, variation of object parameters, specification of objectives, reinforcement learning and transfer onto physical equipment. Reinforcement learning improves behavior using feedback from repeated attempts. For example, in learning to open a door, the virtual environment can vary its weight, hinge stiffness, handle and approach direction. Flexion modified the Newton physics engine and developed a faster policy-update algorithm to handle this workload. It reports training speeds between 1.7 and 4.8 times those of the Isaac Lab robot-learning framework using the PhysX physics engine, depending on the skill.\n\nAn experiment involving tube insertion illustrates why physical calibration matters. A basic simulator predicted 98 percent success, yet the policy learned in it failed every physical trial. After refining the company's more advanced simulation, the physical robot's success rate increased from 85 to 96 percent.\n\nThe comparison paired equivalent starting poses in simulation and on the hardware. After one real-to-simulation-to-real refinement cycle, the mean discrepancy across poses fell from 12 to 5 percentage points.",
       "image": null
     },
     {
-      "id": "lawson-techmagic-ramen-menu",
-      "title": "Lawson adds ramen to its robot-assisted store kitchens",
-      "summary": "Japanese retailer Lawson announced a staged launch of five ramen dishes in three Tokyo and Kanagawa stores. The dishes use TechMagic's I-Robo 2 cooking robot and are priced between 399 and 699 yen.",
-      "details": "On December 2, Japanese convenience-store chain Lawson announced a phased introduction of five ramen dishes prepared using TechMagic's I-Robo 2 cooking robot. The program covers three stores in Tokyo, Yokohama and Ebina. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3. Two miso and vegetable dishes follow on December 10, and a vegetable ramen in pork-and-chicken broth is scheduled for December 17.",
-      "technical_novelty": "The machine controls heating, pan rotation, mixing and post-cooking washing.",
-      "engineering_impact": "A broader menu tests the use of one cooking machine for different recipes in a working store.",
-      "limitations": "Sales and service times come from the retailer; order volume, costs and remaining manual work are undisclosed.",
-      "evidence_status": "Lawson announcement dated December 2, with a staged launch from December 3.",
-      "published_at": "2026-12-02",
-      "organization": "Lawson and TechMagic",
+      "id": "epfl-spider-web-touch-sensors",
+      "title": "A less regular sensor network locates touch more accurately",
+      "summary": "An international team led by the Swiss Federal Institute of Technology Lausanne (EPFL) built soft sensors inspired by spider webs. With the two web-inspired designs, the recognition system located pressed regions correctly more than 92 percent of the time overall.",
+      "details": "An international research group led by EPFL announced a soft tactile sensor design for robots on December 4. The scientists changed the geometry of a conductive network to determine which region had been pressed from its electrical response. Two designs followed actual orb webs, the roughly circular webs woven by some spiders. A regular grid and a symmetric radial arrangement provided two conventional alternatives for comparison.",
+      "technical_novelty": "Asymmetric conductive geometry produces more distinguishable deformation signals.",
+      "engineering_impact": "The shape of a tactile layer can improve the information available to a robot.",
+      "limitations": "Four geometries were investigated; the university report does not establish service lifetime.",
+      "evidence_status": "Research published in Advanced Science; EPFL announcement on December 4.",
+      "published_at": "2026-12-04",
+      "organization": "EPFL and international collaborators",
       "source_ids": [
-        "lawson-ramen-release",
-        "lawson-tv-asahi"
+        "epfl-web"
+      ],
+      "time_window": "72h",
+      "body": "An international research group led by EPFL announced a soft tactile sensor design for robots on December 4. The scientists changed the geometry of a conductive network to determine which region had been pressed from its electrical response. Two designs followed actual orb webs, the roughly circular webs woven by some spiders. A regular grid and a symmetric radial arrangement provided two conventional alternatives for comparison.\n\nThe researchers printed all four designs in a flexible conductive polymer and applied pressure at different positions. A neural network interpreted the sensor signals to classify the location of the deformation. The web-inspired designs identified the correct region in more than 92 percent of the tests. Computer simulations also examined how disturbances propagated through the different geometries. Moving the central hub away from the center made the patterns produced by touches in different regions easier to distinguish.\n\nThe team constructed prototypes for a gripper contact surface, a robotic fingertip and a larger tactile covering for a robot arm. Collaborators at the Max Planck Institute for Intelligent Systems made a sensor using conductive hydrogel, a water-rich material. The advantage of the irregular network persisted even when some connections were cut.\n\nSensor geometry therefore becomes a design variable in the measurement chain. The experiment classifies contact regions; spatial resolution, allowable forces and calibration stability under repeated bending require separate characterization for a particular robotic gripper.",
+      "image": null
+    },
+    {
+      "id": "asratec-topodualarm-bilateral-kit",
+      "title": "Japanese two-arm training kit gives operators force feedback",
+      "summary": "Asratec and Toukairin Fuzzy Robot Laboratory developed a kit for teaching robotic arms from human demonstrations. The operator can feel resistance encountered by the remote arms, with shipping scheduled to begin in mid-December.",
+      "details": "Japan's Asratec and Toukairin Fuzzy Robot Laboratory announced a two-arm robot kit on December 1 for research into learning from human demonstrations. It combines the ToPoDualArm-Max robot, the smaller ToPoDualArm-Mini pair of leader arms and V-Sido Bilateral control software. According to the companies, preorders opened on December 1 and initial shipments are planned from the middle of the month.",
+      "technical_novelty": "Bilateral control synchronizes the leader and follower arms and provides force feedback.",
+      "engineering_impact": "Bundled hardware and control software reduce the equipment assembly needed for a research setup.",
+      "limitations": "Preorders are open; the announcement does not measure trained-policy performance.",
+      "evidence_status": "Joint announcement dated December 1.",
+      "published_at": "2026-12-01",
+      "organization": "Asratec and Toukairin Fuzzy Robot Laboratory",
+      "source_ids": [
+        "kit-release"
       ],
       "time_window": "7d",
-      "body": "On December 2, Japanese convenience-store chain Lawson announced a phased introduction of five ramen dishes prepared using TechMagic's I-Robo 2 cooking robot. The program covers three stores in Tokyo, Yokohama and Ebina. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3. Two miso and vegetable dishes follow on December 10, and a vegetable ramen in pork-and-chicken broth is scheduled for December 17.\n\nFor each order the machine heats approximately 200 grams of noodles and 350 milliliters of broth. Lawson estimates five to ten minutes from ordering to serving, depending on the dish and the volume of orders. The target serving temperature is approximately 85 degrees Celsius, although room temperature can affect it. Customers can order using a smartphone, an order card at the register or, at the Ebina store, a dedicated terminal.\n\nI-Robo 2 automates mixing, heating and pan cleaning. Recipes can specify different heating temperatures and durations as well as the speed and direction of pan rotation. Compared with the previous version, the unit is more compact and designed to make cleaning and touchscreen operation easier. Lawson began trial sales of other robot-cooked dishes in July 2025.\n\nLawson says sales of all food prepared in the Ebina store rose by more than thirty percent after the robot's installation in August 2026 compared with before installation. Computing machine utilization would require separate timing for cooking and washing, since the five-to-ten-minute service estimate covers the entire order-to-handover process.",
+      "body": "Japan's Asratec and Toukairin Fuzzy Robot Laboratory announced a two-arm robot kit on December 1 for research into learning from human demonstrations. It combines the ToPoDualArm-Max robot, the smaller ToPoDualArm-Mini pair of leader arms and V-Sido Bilateral control software. According to the companies, preorders opened on December 1 and initial shipments are planned from the middle of the month.\n\nEach working arm has seven degrees of freedom, meaning seven independently variable movements, and comes with a gripper for handling objects. The hardware uses DYNAMIXEL actuators from ROBOTIS. Bilateral control synchronizes movements in both directions: the robot follows the operator's controller, while forces acting on the robot are reflected back to the operator. During manual operation this makes it possible to respond to resistance from an object rather than relying only on its apparent position.\n\nThe kit targets imitation learning, in which a controller is trained from records of demonstrated actions. Two-handed operations, such as transferring an object between grippers or assembling parts, require coordination between both arms. This is the companies' second kit in the series, following a single-arm system announced in September 2025. The announced price of the new bundle is 880,000 yen before tax.\n\nFor contact-rich research, synchronization accuracy, feedback latency and the signals available for logging are particularly relevant. The announcement does not provide quantitative measurements of those properties or results of training a policy with the kit.",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec4-quarterly-filing-delay",
+      "title": "NVIDIA notifies regulator of delayed quarterly filing",
+      "summary": "NVIDIA filed a notice with the US Securities and Exchange Commission on December 4 that its report for the quarter ended October 25 would be late. It identified material weaknesses in financial reporting controls and is reviewing certain shipments in Taiwan.",
+      "details": "US computing company NVIDIA notified the Securities and Exchange Commission, or SEC, on December 4 that it needed additional time to complete the quarterly report for the period ending October 25. It identified material weaknesses in its internal controls over financial reporting. The announcement adds a new development to the scrutiny of company governance following congressional hearings.",
+      "technical_novelty": "The company is reviewing financial reporting controls and export-rule compliance.",
+      "engineering_impact": "Computing customers should distinguish hardware availability from uncertainty surrounding the supplier's investigations.",
+      "limitations": "The investigations are ongoing and their consequences for shipments are not established.",
+      "evidence_status": "NVIDIA SEC filing dated December 4 and independent Associated Press reporting.",
+      "published_at": "2026-12-04",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nvidia-nt10q",
+        "nvidia-ap"
+      ],
+      "time_window": "24h",
+      "body": "US computing company NVIDIA notified the Securities and Exchange Commission, or SEC, on December 4 that it needed additional time to complete the quarterly report for the period ending October 25. It identified material weaknesses in its internal controls over financial reporting. The announcement adds a new development to the scrutiny of company governance following congressional hearings.\n\nThe company said senior managers had failed to disclose relationships covered by its internal conflict-of-interest rules. It also identified weaknesses in communicating relevant information to financial reporting staff and escalating reports received through its internal reporting channel. NVIDIA said the weaknesses had not caused a misstatement in its previously issued consolidated financial statements, but could prevent important errors from being detected promptly. It concluded that some earlier assessments of the effectiveness of its controls could no longer be relied upon.\n\nNVIDIA is separately reviewing certain shipments of controlled products in Taiwan for compliance with US regulations and reconsidering its disclosures following congressional hearings. Associated Press reported that independent board members were overseeing investigations involving outside legal counsel. Jensen Huang remains the company's chief executive; the investigation's final findings about compliance with the law have not been published.\n\nFor robotics developers, the most direct concern is the procurement chain for graphics processors and computing platforms. The filing does not establish changes to the delivery dates of particular products or to support for NVIDIA's software tools.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Conflicting updates in multi-task training",
-    "summary": "Maven Robotics and the University of Southern California proposed measuring the interaction of training gradients separately in different parts of a robot controller.",
-    "implications": "Average success across three physical manipulation tasks improved; the cost of diagnostic measurements grows with the number of tasks and noise levels."
+    "title": "Controller evaluation becomes part of data preparation",
+    "summary": "Researchers at UC Berkeley and NVIDIA revise the program generating demonstrations after testing the controller trained on them.",
+    "implications": "Reproducing the method requires tracking versions of the generator and the controller alongside the evaluation conditions."
   },
   "sources": [
     {
-      "id": "suga-preprint",
-      "url": "https://arxiv.org/html/2612.06289v1",
+      "id": "adc-preprint",
+      "url": "https://arxiv.org/abs/2612.06252",
       "domain": "arxiv.org",
-      "organization": "Maven Robotics and University of Southern California",
+      "organization": "UC Berkeley and NVIDIA",
       "published_at": "2026-12-03",
-      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
     },
     {
-      "id": "praxis-report",
-      "url": "https://arxiv.org/html/2612.04352v1",
-      "domain": "arxiv.org",
-      "organization": "Runway",
-      "published_at": "2026-12-02",
-      "title": "Praxis-1: From Video Pretraining to Robot Control"
-    },
-    {
-      "id": "stretch-milestone",
-      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics",
-      "published_at": "2026-12-02",
-      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
-    },
-    {
-      "id": "stretch-field-report",
-      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics",
-      "published_at": "2026-12-02",
-      "title": "50 Million Boxes Unloaded and Counting"
-    },
-    {
-      "id": "asylon-joint-release",
-      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
-      "domain": "www.prnewswire.com",
-      "organization": "Asylon Robotics and Agility Robotics",
+      "id": "flexion-fuse",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+      "domain": "flexion.ai",
+      "organization": "Flexion",
       "published_at": "2026-12-03",
-      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+      "title": "FUSE: A New Post-Training Paradigm for Robot Learning"
     },
     {
-      "id": "agility-press-list",
-      "url": "https://www.agilityrobotics.com/latest-press",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-12-03",
-      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+      "id": "epfl-web",
+      "url": "https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2/",
+      "domain": "actu.epfl.ch",
+      "organization": "EPFL",
+      "published_at": "2026-12-04",
+      "title": "Spider webs inspire smarter sensors"
     },
     {
-      "id": "lawson-ramen-release",
-      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
-      "domain": "www.lawson.co.jp",
-      "organization": "Lawson",
-      "published_at": "2026-12-02",
-      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+      "id": "kit-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000018583.html",
+      "domain": "prtimes.jp",
+      "organization": "Asratec",
+      "published_at": "2026-12-01",
+      "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発"
     },
     {
-      "id": "lawson-tv-asahi",
-      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
-      "domain": "news.tv-asahi.co.jp",
-      "organization": "TV Asahi / ABEMA NEWS",
-      "published_at": "2026-12-03",
-      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
+      "id": "nvidia-nt10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-12-04",
+      "title": "Form NT 10-Q"
+    },
+    {
+      "id": "nvidia-ap",
+      "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-04",
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs"
     }
   ]
 }

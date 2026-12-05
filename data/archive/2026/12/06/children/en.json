@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-06",
+  "issue_id": "daily-2026-12-06",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-05T21:13:24Z",
+  "title": "Spider webs, doors and clever hands",
+  "lead": "Scientists borrowed the shape of a spider web for a robot's fingertip, while other developers are helping robots learn two-handed movements.",
+  "news": [
+    {
+      "id": "epfl-spider-web-touch-sensors",
+      "title": "A spider web inspires a robot's sense of touch",
+      "summary": "Scientists from Switzerland and other countries built flexible sensors shaped like spider webs. In tests, the web-like sensors located touches correctly more than 92 percent of the time.",
+      "details": "On December 4, researchers at the Swiss Federal Institute of Technology Lausanne described experiments with unusual robot sensors. They wanted a covering that could tell a robot which part of its arm had been touched. They borrowed the idea from spider webs, whose threads are not always evenly spaced.",
+      "technical_novelty": "An uneven network produces different signals when its different regions are pressed.",
+      "engineering_impact": "The network could help make touch-sensitive robot fingertips.",
+      "limitations": "The lifetime of the covering in everyday use has not been established.",
+      "evidence_status": "Announcement from Swiss university EPFL on December 4.",
+      "published_at": "2026-12-04",
+      "organization": "EPFL and international collaborators",
+      "source_ids": [
+        "epfl-web"
+      ],
+      "time_window": "72h",
+      "body": "On December 4, researchers at the Swiss Federal Institute of Technology Lausanne described experiments with unusual robot sensors. They wanted a covering that could tell a robot which part of its arm had been touched. They borrowed the idea from spider webs, whose threads are not always evenly spaced.\n\nThe researchers printed four kinds of flexible networks from a material that conducts electricity. Two resembled spider webs, while two had more regular shapes. The scientists pressed different parts and let a computer program work out where the pressure happened. The web-shaped designs gave the correct answer more than 92 percent of the time.\n\nThe irregular webs still had an advantage after some connections were cut. The scientists built prototypes for a robot's fingertip and a larger covering for its arm. They plan more computer experiments to discover which network shapes work best.",
+      "image": null
+    },
+    {
+      "id": "asratec-topodualarm-bilateral-kit",
+      "title": "A robotic arm lets its operator feel resistance",
+      "summary": "Japanese developers created a kit for controlling two robot arms. A person moves smaller control arms and can feel resistance encountered by the working robot.",
+      "details": "On December 1, Japanese developers presented a kit for controlling a robot with two arms. The operator moves two smaller control arms, and the larger robot arms copy the movements. If the robot comes into contact with an object, the person can feel the resistance through the controller.",
+      "technical_novelty": "Motion and force information travel between the controller and the robot.",
+      "engineering_impact": "The kit is designed for recording examples of human-controlled movements.",
+      "limitations": "Shipping is planned to start in mid-December.",
+      "evidence_status": "Asratec and Toukairin laboratory announcement on December 1.",
+      "published_at": "2026-12-01",
+      "organization": "Asratec and Toukairin Fuzzy Robot Laboratory",
+      "source_ids": [
+        "kit-release"
+      ],
+      "time_window": "7d",
+      "body": "On December 1, Japanese developers presented a kit for controlling a robot with two arms. The operator moves two smaller control arms, and the larger robot arms copy the movements. If the robot comes into contact with an object, the person can feel the resistance through the controller.\n\nImagine passing a box from your right hand to your left. You have to wait until one hand is holding it securely before the other opens. A robot must coordinate its arms in a similar way. Researchers can record the movements that a person demonstrates and use them to teach a computer program to control the robot.\n\nThe kit was designed to support this kind of research. It includes the two working arms, two control arms and software that passes movements and forces between them. Preorders opened on December 1 at a price of 880,000 yen before tax. The developers plan to begin shipping in the middle of December.",
+      "image": null
+    },
+    {
+      "id": "flexion-fuse-reflect-v15",
+      "title": "Robots practise opening doors in a virtual world",
+      "summary": "Flexion presented a way to teach robots through computer-based practice. Eight selected skills achieved 98 percent overall success across 800 tests on physical robots.",
+      "details": "On December 3, Flexion described how it teaches robots new movements. Consider opening a door: one door may be heavier than another, and their handles and hinges may differ. To practise many times, developers create a computer world in which these properties can be changed.",
+      "technical_novelty": "A computer model allows object properties to change during repeated practice.",
+      "engineering_impact": "Skills learned in a virtual world are then tested on physical machines.",
+      "limitations": "Eight selected skills were tested, rather than all possible actions.",
+      "evidence_status": "Flexion report dated December 3.",
+      "published_at": "2026-12-03",
+      "organization": "Flexion",
+      "source_ids": [
+        "flexion-fuse"
+      ],
+      "time_window": "72h",
+      "body": "On December 3, Flexion described how it teaches robots new movements. Consider opening a door: one door may be heavier than another, and their handles and hinges may differ. To practise many times, developers create a computer world in which these properties can be changed.\n\nThe robot tries movements repeatedly and the computer scores how well the task was completed. This is called reinforcement learning. After practising in the computer world, the learned program is tested on an actual machine. The company tested eight selected skills one hundred times each. Overall, 98 percent of those trials succeeded.\n\nOne especially interesting experiment involved inserting a tube into a particular place. An early, simple computer model predicted almost every attempt would work, yet the actual robot failed every time. By improving a more detailed computer model, the company raised the real robot's success rate from 85 to 96 percent.",
+      "image": null
+    },
+    {
+      "id": "agentic-data-curation-teacher-student",
+      "title": "A computer repairs tricky examples for robot training",
+      "summary": "Researchers at UC Berkeley and NVIDIA devised a way to improve robot training examples. Across eleven tasks, their trained controllers' average success rose from 34.5 to 98 percent.",
+      "details": "On December 3, researchers from the University of California, Berkeley, and NVIDIA described a new way to teach robots. In a computer world, a special program makes examples of successful movements. Another program uses these examples to learn how to control a robot. Even a successful example can be difficult for a robot to copy.",
+      "technical_novelty": "A computer program looks for causes of failure and changes the demonstrations.",
+      "engineering_impact": "Robots can learn from examples that are easier for their controllers to follow.",
+      "limitations": "The study tested selected tasks and transferred some learned skills to physical robots.",
+      "evidence_status": "Research paper posted December 3, before peer review.",
+      "published_at": "2026-12-03",
+      "organization": "UC Berkeley and NVIDIA",
+      "source_ids": [
+        "adc-preprint"
+      ],
+      "time_window": "72h",
+      "body": "On December 3, researchers from the University of California, Berkeley, and NVIDIA described a new way to teach robots. In a computer world, a special program makes examples of successful movements. Another program uses these examples to learn how to control a robot. Even a successful example can be difficult for a robot to copy.\n\nThe researchers designed a system that checks the learned program's results and looks for problems in the examples. For instance, if an example contains a long unnecessary pause, the learned controller might stop too. The new system can change the code that makes examples and then repeat the training and testing.\n\nThe study covered 25 tasks. Across eleven individual tasks, average success increased from 34.5 percent to 98 percent. Some programs learned in the computer world could be transferred to real robots without extra training on those machines. The results concern the particular tasks examined in this research.",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec4-quarterly-filing-delay",
+      "title": "A computer-chip maker reviews how it follows rules",
+      "summary": "US company NVIDIA said its quarterly report would be late. It is reviewing how managers reported important information and whether certain shipments followed export rules.",
+      "details": "US company NVIDIA designs computing chips that help computers process large amounts of information quickly. These chips are also used to train programs that control robots. On December 4, the company told a US government regulator that it needed more time to finish its quarterly report covering three months.",
+      "technical_novelty": "The company identified weaknesses in its financial reporting controls.",
+      "engineering_impact": "Chip shipment rules matter to companies using computing equipment to teach robots.",
+      "limitations": "The review is continuing, and changes to deliveries have not been announced.",
+      "evidence_status": "US regulatory filing on December 4 and Associated Press reporting.",
+      "published_at": "2026-12-04",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nvidia-nt10q",
+        "nvidia-ap"
+      ],
+      "time_window": "24h",
+      "body": "US company NVIDIA designs computing chips that help computers process large amounts of information quickly. These chips are also used to train programs that control robots. On December 4, the company told a US government regulator that it needed more time to finish its quarterly report covering three months.\n\nThe report describes the company's financial affairs. To avoid missing serious mistakes, staff must check information and pass it to the people responsible for the report. NVIDIA acknowledged problems with some of its internal checking procedures and said that earlier assessments of certain procedures should no longer be relied upon.\n\nThe company is also reviewing certain shipments of products in Taiwan. Special rules limit where certain powerful chips can be shipped. This matters to people who buy equipment for teaching robots. The review is still in progress, and its effect on future shipments is not yet known.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Shape helps a robot notice touches",
+    "summary": "Networks shaped like spider webs helped a computer identify the area of a sensor that was pressed.",
+    "implications": "Researchers plan to search for network shapes suited to different parts of a robot."
+  },
+  "sources": [
+    {
+      "id": "epfl-web",
+      "url": "https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2/",
+      "domain": "actu.epfl.ch",
+      "organization": "EPFL",
+      "published_at": "2026-12-04",
+      "title": "Spider webs inspire smarter sensors"
+    },
+    {
+      "id": "kit-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000018583.html",
+      "domain": "prtimes.jp",
+      "organization": "Asratec",
+      "published_at": "2026-12-01",
+      "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発"
+    },
+    {
+      "id": "flexion-fuse",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+      "domain": "flexion.ai",
+      "organization": "Flexion",
+      "published_at": "2026-12-03",
+      "title": "FUSE: A New Post-Training Paradigm for Robot Learning"
+    },
+    {
+      "id": "adc-preprint",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "domain": "arxiv.org",
+      "organization": "UC Berkeley and NVIDIA",
+      "published_at": "2026-12-03",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
+    },
+    {
+      "id": "nvidia-nt10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-12-04",
+      "title": "Form NT 10-Q"
+    },
+    {
+      "id": "nvidia-ap",
+      "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-04",
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs"
+    }
+  ]
+}
