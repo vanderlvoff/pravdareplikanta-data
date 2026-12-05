@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-05",
+  "issue_id": "daily-2026-12-05",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-04T21:10:25Z",
+  "title": "How robots anticipate movement and prepare lunch",
+  "lead": "Runway studied how predicting future views of objects helps a robot choose movements. In Japan, Lawson is expanding the menu prepared with a kitchen robot.",
+  "news": [
+    {
+      "id": "praxis-one-video-robot-control-report",
+      "title": "Why a robot benefits from predicting what happens to objects",
+      "summary": "Runway studied how predicting future video can help a robot select movements. Action error was about five times higher with imagined frames than with actual future frames.",
+      "details": "To place an object inside a box, a robot controller can benefit from predicting what the scene will look like after the gripper moves. On December 2, Runway described Praxis-1, a system that calculates future pictures and movements together. The researchers used recorded robot movements from the DROID dataset to measure action prediction error, finding it about five times greater when the controller received predicted rather than actual future frames.",
+      "technical_novelty": "A smaller action-generation component reads representations from a 27-billion-parameter video model.",
+      "engineering_impact": "Video-based training can support adaptation to robots with different mechanical structures.",
+      "limitations": "The Moby evaluation was entirely simulated; offline prediction error differs from closed-loop operating performance.",
+      "evidence_status": "Developer technical preprint with simulation, hardware testing and released weights.",
+      "published_at": "2026-12-02",
+      "organization": "Runway",
+      "source_ids": [
+        "praxis-report"
+      ],
+      "time_window": "72h",
+      "body": "To place an object inside a box, a robot controller can benefit from predicting what the scene will look like after the gripper moves. On December 2, Runway described Praxis-1, a system that calculates future pictures and movements together. The researchers used recorded robot movements from the DROID dataset to measure action prediction error, finding it about five times greater when the controller received predicted rather than actual future frames.\n\nAt the center of the system is a 27-billion-parameter mixture-of-experts video model, an architecture that activates selected specialized computation blocks for input representations. A smaller action component extracts information from the video network. The two components jointly refine initially noisy representations of future images and commands. This binds the generated sequence of motor commands to the model's prediction of what will happen to objects in the scene.\n\nThe authors describe fine-tuning the system for several different robots. For Noble Machines' Moby robot, they used 154 teleoperated episodes recorded in simulation, totaling approximately 29 minutes. After four thousand fine-tuning steps on sixteen graphics processors, the controller succeeded in all fifteen trials on two layouts close to the training data, moving wooden pieces into a container. In a harder task requiring three planks to be cleared in one episode, eight of ten attempts succeeded. The simulator paused its virtual clock during inference.\n\nShowing the controller the actual future scene made predicting the required action much easier. This comparison separates errors in anticipating what will happen to objects from errors in choosing motions based on that prediction. For Moby, the report does not yet describe running the model on the physical machine.",
+      "image": null
+    },
+    {
+      "id": "suga-multitask-gradient-alignment",
+      "title": "Why learning to sort bricks can interfere with fitting a cap",
+      "summary": "Maven Robotics and the University of Southern California studied how learning several skills together can change robot performance. Two controllers succeeded more often on three physical tasks after a change to training.",
+      "details": "Researchers at Maven Robotics and the University of Southern California reported on December 3 how they trained one program to direct a robot's two arms in different situations. The machine sorted bricks, fitted a marker cap and unscrewed a bottle cap. Their new method, SuGA, aims to keep the learning of broad movements from interfering with the learning of small, precise ones.",
+      "technical_novelty": "Training updates are coordinated by task, noise level and model module.",
+      "engineering_impact": "Shared control models can retain precise skills while learning multiple operations.",
+      "limitations": "The physical experiments cover three tasks; diagnostic costs rise as the skill library expands.",
+      "evidence_status": "Author preprint with simulations and physical robot experiments.",
+      "published_at": "2026-12-03",
+      "organization": "Maven Robotics and University of Southern California",
+      "source_ids": [
+        "suga-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Maven Robotics and the University of Southern California reported on December 3 how they trained one program to direct a robot's two arms in different situations. The machine sorted bricks, fitted a marker cap and unscrewed a bottle cap. Their new method, SuGA, aims to keep the learning of broad movements from interfering with the learning of small, precise ones.\n\nIn controllers that construct actions by progressively removing noise, early stages can establish the broad trajectory while later stages refine its details. A training gradient indicates how the model parameters should change to reduce error. The study found that updates from different tasks could reinforce one another at high noise levels while interfering at low noise levels. Interactions also differed between modules processing visual inputs, instructions and actions. Measuring the entire model's gradient together could conceal these local conflicts.\n\nThe new method jointly adjusts how often individual tasks are sampled and which noise levels are used for them. During backpropagation it attenuates conflicting updates within specific modules, using low-rank adaptation, or LoRA, to modify selected model weights where necessary. The physical evaluation used twenty matched trials per skill. The mean rate of full task completion increased from 20.0 to 55.0 percent for the pi0.5 controller, and from 55.0 to 66.7 percent for the XR-1 controller.\n\nThe marker example reveals a particularly large difference. Jointly trained pi0.5 initially completed none of those attempts end to end; after the change, 30 percent succeeded. Aligning the two grippers accurately enough to join the pieces makes this a different challenge from simply moving both arms toward the table.",
+      "image": null
+    },
+    {
+      "id": "lawson-techmagic-ramen-menu",
+      "title": "How one cooking robot can prepare several ramen dishes",
+      "summary": "Lawson announced five ramen dishes made using a TechMagic cooking robot in three stores. The machine controls heating and mixing according to each recipe.",
+      "details": "In three Japanese Lawson stores, hot ramen will be prepared on demand with the help of I-Robo 2, a cooking machine from TechMagic. On December 2 the retailer announced five dishes: two soy-sauce broth varieties for December 3, priced at 399 and 599 yen; two miso varieties for December 10; and a vegetable ramen with pork-and-chicken broth for December 17. The highest price is 699 yen.",
+      "technical_novelty": "The machine controls heating, pan rotation, mixing and post-cooking washing.",
+      "engineering_impact": "A broader menu tests the use of one cooking machine for different recipes in a working store.",
+      "limitations": "Sales and service times come from the retailer; order volume, costs and remaining manual work are undisclosed.",
+      "evidence_status": "Lawson announcement dated December 2, with a staged launch from December 3.",
+      "published_at": "2026-12-02",
+      "organization": "Lawson and TechMagic",
+      "source_ids": [
+        "lawson-ramen-release",
+        "lawson-tv-asahi"
+      ],
+      "time_window": "7d",
+      "body": "In three Japanese Lawson stores, hot ramen will be prepared on demand with the help of I-Robo 2, a cooking machine from TechMagic. On December 2 the retailer announced five dishes: two soy-sauce broth varieties for December 3, priced at 399 and 599 yen; two miso varieties for December 10; and a vegetable ramen with pork-and-chicken broth for December 17. The highest price is 699 yen.\n\nFor each order the machine heats approximately 200 grams of noodles and 350 milliliters of broth. Lawson estimates five to ten minutes from ordering to serving, depending on the dish and the volume of orders. The target serving temperature is approximately 85 degrees Celsius, although room temperature can affect it. Customers can order using a smartphone, an order card at the register or, at the Ebina store, a dedicated terminal.\n\nI-Robo 2 automates mixing, heating and pan cleaning. Recipes can specify different heating temperatures and durations as well as the speed and direction of pan rotation. Compared with the previous version, the unit is more compact and designed to make cleaning and touchscreen operation easier. Lawson began trial sales of other robot-cooked dishes in July 2025.\n\nAt the Ebina shop, the retailer reports a rise exceeding thirty percent in sales of food from its kitchen since installation. Customers often ordered around lunchtime or at night when neighboring restaurants were closed. The extended menu is therefore tied to the actual rhythms of a convenience store.",
+      "image": null
+    },
+    {
+      "id": "stretch-50-million-boxes",
+      "title": "How a warehouse robot unloads tightly packed cartons",
+      "summary": "Boston Dynamics says its robots have unloaded more than fifty million boxes at customer sites. Stretch uses cameras and sensors to identify cartons in trailers and move them onward through the warehouse.",
+      "details": "Unloading a trailer means finding a suitable grasp among closely packed cartons of different sizes. Boston Dynamics builds the mobile Stretch robot for this job and reported on December 2 that its machines had unloaded more than fifty million boxes since commercial deployment began in 2022. Their combined workload is now about 800,000 boxes each week at sites operated by customers including DHL, Gap and Maersk.",
+      "technical_novelty": "Vision and sensors identify cartons and trailer boundaries without prior programming of each product type.",
+      "engineering_impact": "Mobile unloading automation can work with existing warehouse layouts and downstream sorting equipment.",
+      "limitations": "Peak throughput depends on freight arrangement; fleet size and customer-specific cost savings are undisclosed.",
+      "evidence_status": "Manufacturer announcement and technical account of deployment experience.",
+      "published_at": "2026-12-02",
+      "organization": "Boston Dynamics",
+      "source_ids": [
+        "stretch-milestone",
+        "stretch-field-report"
+      ],
+      "time_window": "72h",
+      "body": "Unloading a trailer means finding a suitable grasp among closely packed cartons of different sizes. Boston Dynamics builds the mobile Stretch robot for this job and reported on December 2 that its machines had unloaded more than fifty million boxes since commercial deployment began in 2022. Their combined workload is now about 800,000 boxes each week at sites operated by customers including DHL, Gap and Maersk.\n\nInside a trailer, cartons can be tightly packed, vary in appearance and size, or shift during transportation. Stretch uses computer vision and other sensors to locate cartons and recognize the walls and ceiling of the compartment. An operator drives the machine into position and starts the unloading process. It handles boxes weighing up to fifty pounds, or roughly twenty-three kilograms, and the manufacturer specifies up to sixteen hours of operation on a charge. Peak unloading throughput can reach one thousand cases an hour, but the actual rate depends strongly on the freight and how it is stacked.\n\nWarehouse work continues once a carton leaves the trailer. Boston Dynamics has introduced a way to place boxes with their labels facing a specified direction, facilitating scanning further along the conveyor. Another feature enables the machine to move multiple boxes in a single arm movement. In November the company introduced a second-generation Stretch with mechanical and hardware changes intended to improve durability and maintenance.\n\nPicking up a box is only the first half of the job. Placing its label toward a scanner can save an extra handling step later in the warehouse. That detail illustrates why software for arranging items after grasping can be just as important as the ability to lift them.",
+      "image": null
+    },
+    {
+      "id": "asylon-agility-aircraft-inspection-contract",
+      "title": "Why an aircraft inspection team needs different kinds of robot",
+      "summary": "Asylon and Agility are planning to add a two-legged robot to machines already used for visual aircraft inspections at a US Air Force facility. The integration contract spans eighteen months.",
+      "details": "On December 3, Asylon Robotics and Agility Robotics announced a project bringing different kinds of robots together for aircraft inspections at a US Air Force maintenance complex in Georgia. Their plan adds Digit, a two-legged robot with arms, to aerial and ground machines. Asylon received an eighteen-month contract worth millions of dollars; the exact amount was not disclosed.",
+      "technical_novelty": "Asylon plans to use its DroneIQ control software to coordinate assignments across different robot types.",
+      "engineering_impact": "Combining different kinds of robot requires shared control interfaces and effective human oversight.",
+      "limitations": "Targets of up to 50 percent shorter task time and one operator supervising at least five robots are not measured outcomes.",
+      "evidence_status": "Joint company announcement of a contract; new program results are not yet available.",
+      "published_at": "2026-12-03",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "source_ids": [
+        "asylon-joint-release",
+        "agility-press-list"
+      ],
+      "time_window": "24h",
+      "body": "On December 3, Asylon Robotics and Agility Robotics announced a project bringing different kinds of robots together for aircraft inspections at a US Air Force maintenance complex in Georgia. Their plan adds Digit, a two-legged robot with arms, to aerial and ground machines. Asylon received an eighteen-month contract worth millions of dollars; the exact amount was not disclosed.\n\nAsylon's Guardian aerial platforms and four-legged DroneDog robots already carry out general visual inspection at the site under a separate program. Digit is intended to add the ability to manipulate objects using its arms. Asylon will integrate the humanoid with its DroneIQ command and control software, and develop an additional component to distribute assignments among the robots. The precise list of physical inspection tasks intended for Digit was not disclosed.\n\nThe program aims to reduce task completion time by up to fifty percent while one operator supervises five or more autonomous robots. Those figures are objectives of the contract. Agility reports that Digit has previously accumulated more than 65,000 hours of real-world operation, including industrial deployments at GXO, Toyota Motor Manufacturing Canada and Schaeffler. That experience reflects the platform's earlier industrial work.\n\nAn aerial drone, a four-legged machine and a two-legged robot each move and interact with the physical world differently. Instead of making one machine tackle everything, the developers want to assign work according to those capabilities. The announcement does not yet specify which aircraft components Digit will handle.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Predicting future scenes to choose movements",
+    "summary": "Runway compared action calculations using actual and predicted future frames of recorded robot movements.",
+    "implications": "Action error was about five times higher with predicted frames, suggesting that improving video prediction is an important research direction."
+  },
+  "sources": [
+    {
+      "id": "praxis-report",
+      "url": "https://arxiv.org/html/2612.04352v1",
+      "domain": "arxiv.org",
+      "organization": "Runway",
+      "published_at": "2026-12-02",
+      "title": "Praxis-1: From Video Pretraining to Robot Control"
+    },
+    {
+      "id": "suga-preprint",
+      "url": "https://arxiv.org/html/2612.06289v1",
+      "domain": "arxiv.org",
+      "organization": "Maven Robotics and University of Southern California",
+      "published_at": "2026-12-03",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
+    },
+    {
+      "id": "lawson-ramen-release",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "domain": "www.lawson.co.jp",
+      "organization": "Lawson",
+      "published_at": "2026-12-02",
+      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+    },
+    {
+      "id": "lawson-tv-asahi",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi / ABEMA NEWS",
+      "published_at": "2026-12-03",
+      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
+    },
+    {
+      "id": "stretch-milestone",
+      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
+    },
+    {
+      "id": "stretch-field-report",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "50 Million Boxes Unloaded and Counting"
+    },
+    {
+      "id": "asylon-joint-release",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+    },
+    {
+      "id": "agility-press-list",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+    }
+  ]
+}

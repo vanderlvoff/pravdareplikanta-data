@@ -2,195 +2,204 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-04",
-  "issue_id": "daily-2026-12-04",
+  "issue_date": "2026-12-05",
+  "issue_id": "daily-2026-12-05",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-03T21:10:15Z",
-  "title": "Technology partners and traceable supply chains",
-  "lead": "Japan’s T2 signed an agreement with PlusAI to evaluate driving software for future driverless trucks. The US Senate directed NVIDIA to preserve records relating to named trading partners.",
+  "generated_at": "2026-12-04T21:10:25Z",
+  "title": "Depth cameras and the economics of working robots",
+  "lead": "Cognex has completed its RealSense acquisition, bringing a supplier of depth cameras into its industrial vision business. Boston Dynamics reports more than fifty million cartons unloaded at customer sites.",
   "news": [
     {
-      "id": "nvidia-dec3-senate-record-preservation",
-      "title": "US Senate directs NVIDIA to preserve chip supply records",
-      "summary": "On December 3, NVIDIA chief executive Jensen Huang appeared before the US Senate Banking Committee at a public hearing on export controls. Committee chair Tim Scott directed the company to retain records concerning customer checks and supplies associated with several named entities.",
-      "details": "The US Senate Banking Committee held a public hearing on artificial intelligence export controls in Washington on December 3. Jensen Huang, identified by the committee as president and chief executive officer of NVIDIA, testified. On the same day, committee chair Tim Scott sent the company a letter directing it to preserve documents relating to named entities including Megaspeed and Super Micro Computer.",
-      "technical_novelty": "Oversight of advanced computing supplies involves records of customers, licenses and cloud service arrangements.",
-      "engineering_impact": "Computing procurement requires attention to equipment provenance and compliance with operating restrictions.",
-      "limitations": "The hearing and document preservation instruction do not establish final corporate liability.",
-      "evidence_status": "Official Senate documents and recording of the public hearing.",
-      "published_at": "2026-12-03",
-      "organization": "US Senate Banking Committee and NVIDIA",
-      "source_ids": [
-        "senate-hearing-dec3",
-        "senate-preservation-letter",
-        "cspan-huang-hearing",
-        "ap-senate-hearing-dec3"
-      ],
-      "time_window": "24h",
-      "body": "The US Senate Banking Committee held a public hearing on artificial intelligence export controls in Washington on December 3. Jensen Huang, identified by the committee as president and chief executive officer of NVIDIA, testified. On the same day, committee chair Tim Scott sent the company a letter directing it to preserve documents relating to named entities including Megaspeed and Super Micro Computer.\n\nThe directive covers records from January 1, 2023, including export permits, customer screening, end-use checks, lists of customers refused sales and cloud partnership arrangements. It also covers communications and specified internal investigation and board records. The company was asked to suspend automated removal of relevant material and confirm by December 10 that a preservation instruction had been issued.\n\nAt the hearing, Huang acknowledged that computers containing NVIDIA chips were, in his view, being illegally diverted to China and discussed cooperation between industry and government to address supply chain risks. He said he did not believe Megaspeed had diverted chips to China. These remarks describe his position rather than findings established by an investigation. The public hearing and subsequent preservation directive mark a new stage of congressional oversight following closed interviews with lawmakers.\n\nFor organizations using NVIDIA accelerators to train robotics models, the underlying issue involves verifiable procurement chains and computing-service contracts. The letter itself introduces neither a new export restriction nor a chip performance threshold. The committee expects written confirmation by December 10 that a preservation instruction was issued.",
-      "image": null
-    },
-    {
-      "id": "t2-plusai-technology-partnership",
-      "title": "T2 licenses US development tools and driving software for Japanese trucks",
-      "summary": "Japanese freight company T2 has signed a technology agreement with PlusAI to develop driverless highway trucking. The agreement covers a development platform and driving software that T2 intends to evaluate for Japanese conditions.",
-      "details": "T2, a Japanese company already providing commercial freight services under driver supervision, announced on December 3 that it had reached a technology agreement with US developer PlusAI in November. The agreement supports evaluation of software for future Level 4 automated trucks, which must perform the entire driving task without ongoing driver supervision within a specified operating area and conditions.",
-      "technical_novelty": "T2 intends to evaluate learned processing that links road perception to path planning.",
-      "engineering_impact": "The agreement supports development of trucks for Level 4 automation.",
-      "limitations": "The performance of PlusAI software in Japan and its suitability for series production remain to be evaluated.",
-      "evidence_status": "Official announcement of a signed agreement and planned evaluation.",
-      "published_at": "2026-12-03",
-      "organization": "T2 and PlusAI",
-      "source_ids": [
-        "t2-plusai-contract",
-        "plusai-t2-license"
-      ],
-      "time_window": "24h",
-      "body": "T2, a Japanese company already providing commercial freight services under driver supervision, announced on December 3 that it had reached a technology agreement with US developer PlusAI in November. The agreement supports evaluation of software for future Level 4 automated trucks, which must perform the entire driving task without ongoing driver supervision within a specified operating area and conditions.\n\nT2 has been developing its own Level 2 automated trucks, which require drivers to supervise their operation. According to the company, freight trials involving about 60 businesses have been conducted since 2024. Regular commercial journeys on expressways between Kanto and Kansai began in 2025 and now serve about 30 companies. In March 2026, a truck completed approximately 500 kilometers on the highway without the driver temporarily taking over steering. Subsequent experiments included automated passage through a toll gate and departures from facilities near highway interchanges.\n\nPlusAI’s December 2 announcement identifies two products to be licensed by T2: HyperFoundry, a platform for training, simulation and validation, and SuperDrive, software that controls the truck’s driving. PlusAI uses an end-to-end approach in which learned software participates in the sequence from recognizing road objects to making decisions and planning the path. T2 plans to train its partner’s software on its own driving records and assess how well it handles the particular characteristics of Japanese roads. The companies began exploring a partnership under a memorandum signed in November 2025; they have now concluded a contract.\n\nT2 already has customers for commercial journeys conducted under driver supervision. Its next business question is whether the partner’s software can meet driverless operating requirements and be incorporated into production trucks. Neither the evaluation results nor the revised business plan has yet been released.",
-      "image": null
-    },
-    {
-      "id": "yaskawa-motoman-next-nhc10de",
-      "title": "Yaskawa brings two-handed automation to assembly and packing lines",
-      "summary": "Yaskawa Electric has begun selling a two-armed industrial robot for assembly and packing. It combines a camera, torque sensors and a software platform that integrators can extend.",
-      "details": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE robot on December 1, targeting assembly and packing operations in environments shared with people. Each arm has seven independently controlled axes and a rated payload of ten kilograms. An additional rotation axis moves the waist, and the maximum reach is 1,091 millimeters.",
-      "technical_novelty": "Two independently articulated arms let the machine hold a part with one hand while operating with the other.",
-      "engineering_impact": "An open controller platform can accommodate functions supplied by integrators.",
-      "limitations": "The price, task success rates and quantified collision test results are not disclosed.",
-      "evidence_status": "Official product sales announcement.",
-      "published_at": "2026-12-01",
-      "organization": "Yaskawa Electric",
-      "source_ids": [
-        "yaskawa-dual-arm"
-      ],
-      "time_window": "72h",
-      "body": "Japanese manufacturer Yaskawa Electric announced the start of sales of its MOTOMAN NEXT-NHC10DE robot on December 1, targeting assembly and packing operations in environments shared with people. Each arm has seven independently controlled axes and a rated payload of ten kilograms. An additional rotation axis moves the waist, and the maximum reach is 1,091 millimeters.\n\nHaving fifteen axes gives the system different configurations of its moving links for a particular operation. For example, one arm can hold a component while the other inserts another object into it. Yaskawa identifies path planning as a way to simplify programming such motions. The torso contains a camera, while torque sensors on the arm axes provide measurements of the load on the mechanism and its reaction during contact.\n\nThe YNX1000 controller includes an environment for running artificial intelligence software. The manufacturer offers an open software platform that customers and system integrators can use to add their own functions. This allows software for a specific production operation to be developed separately from designing the entire mechanical system. Yaskawa also claims a faster reaction to collisions using its newly developed torque sensors.\n\nFor a factory contemplating two-handed automation, tooling requirements and the cost of integrating its own controller functions will influence the business case. Sales have begun, but Yaskawa does not specify a list price or report reductions in task duration on customers’ production lines. A demonstration is scheduled for the RoboNext show in Osaka.",
-      "image": null
-    },
-    {
-      "id": "craft-hand-december-research-update",
-      "title": "A roughly $600 robot hand broadens laboratory access to manipulation experiments",
-      "summary": "UC Irvine reports that CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign, is being used by other research groups. Its build cost is approximately $600, with printable parts.",
-      "details": "On December 2, the University of California, Irvine reported on CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign. Other research institutions are already using and adapting the design, according to the university. The 800-gram mechanism costs around $600 to build and can handle delicate items under remote control. Its mechanical design paper first appeared in March and was revised in June.",
-      "technical_novelty": "Rigid finger links, flexible rolling-contact joints and cable actuation combine compliance with repeatability.",
-      "engineering_impact": "An open design allows researchers to reproduce the mechanism and replace printed parts.",
-      "limitations": "Teleoperation results do not establish autonomous task performance.",
-      "evidence_status": "University project update and previously published research paper.",
+      "id": "cognex-realsense-acquisition-closes",
+      "title": "Cognex closes acquisition of depth-camera supplier RealSense",
+      "summary": "On December 2, US machine-vision company Cognex announced the completion of its RealSense acquisition. A regulatory filing says the transaction closed on December 1 for approximately $500 million, subject to customary adjustments.",
+      "details": "On December 2, US industrial machine-vision supplier Cognex announced the completion of its purchase of RealSense, which supplies cameras and software for sensing depth. Depth data indicate the distance between a camera and objects in the surrounding space. Mobile robots can use that information when building maps, while robot arms can use it to locate objects. Cognex says the acquisition expands its business beyond conventional manufacturing inspection systems.",
+      "technical_novelty": "The combination extends Cognex's industrial machine-vision portfolio into robotic depth perception.",
+      "engineering_impact": "Robot developers have an interest in continuity of camera availability, software interfaces and support.",
+      "limitations": "The companies promise independent operations through 2027; a later product integration schedule remains unspecified.",
+      "evidence_status": "Cognex announcement, regulatory filing and joint executive letter.",
       "published_at": "2026-12-02",
-      "organization": "University of California, Irvine and University of Illinois Urbana-Champaign",
+      "organization": "Cognex and RealSense",
       "source_ids": [
-        "uci-craft-update",
-        "craft-paper"
+        "cognex-closing",
+        "cognex-form-8k",
+        "realsense-ceo-letter",
+        "cognex-september-deal"
       ],
       "time_window": "72h",
-      "body": "On December 2, the University of California, Irvine reported on CRAFT, an open robotic hand developed with the University of Illinois Urbana-Champaign. Other research institutions are already using and adapting the design, according to the university. The 800-gram mechanism costs around $600 to build and can handle delicate items under remote control. Its mechanical design paper first appeared in March and was revised in June.\n\nThe finger links are made of rigid polylactic acid, while the joints use flexible thermoplastic polyurethane. The two joints nearest each fingertip use surfaces that roll against one another as the finger bends. Compared with a conventional hinge that concentrates stress at a pivot, this construction distributes the load across a wider region. Mechanical linkage allows the outer two joints to bend through the action of one motor. Motors behind the wrist transmit motion to the fingers through thin cables.\n\nMechanical testing found motion repeatability comparable to the LEAP Hand Lite, with almost twice the applied load before a fingertip bent noticeably out of place. In remotely controlled experiments, participants achieved higher success rates handling delicate and slippery objects than with a stiff robotic hand. The operators controlled the mechanism using a virtual reality headset and hand controller. Recordings of such demonstrations are used to train software that can select movements autonomously.\n\nAn affordable mechanism can lower the cost of early manipulation experiments, especially if a lab can replace a damaged printed part itself. The build estimate does not establish the cost of industrial operation, however. The university describes research adoption rather than delivery of production workcells with a guaranteed service life.",
+      "body": "On December 2, US industrial machine-vision supplier Cognex announced the completion of its purchase of RealSense, which supplies cameras and software for sensing depth. Depth data indicate the distance between a camera and objects in the surrounding space. Mobile robots can use that information when building maps, while robot arms can use it to locate objects. Cognex says the acquisition expands its business beyond conventional manufacturing inspection systems.\n\nThe companies announced their agreement on September 22. At that time Cognex valued the purchase at approximately 500 million dollars and said it would fund the acquisition with cash and investments already on its balance sheet. Its September announcement projected 2026 RealSense revenue of 80 to 90 million dollars and estimated the robotic perception market at 600 million dollars, growing to around 1.6 billion dollars by 2030. Those were the buyer's forecasts at the time of the announcement.\n\nCognex supplies industrial identification, imaging and measurement technology, including two-dimensional and three-dimensional systems. RealSense's depth cameras serve a related purpose: collecting information about how objects and robots are positioned in space. System integrators may benefit from selecting complementary equipment and technical support from a single supplier, depending on how the product portfolios develop.\n\nThe Form 8-K regulatory filing confirms completion on December 1 at roughly $500 million, subject to customary adjustments. In a joint letter dated December 2, the two chief executives promised to operate independently through 2027, keeping existing teams, sales channels, products and support. They have not yet published a subsequent integration roadmap.",
       "image": null
     },
     {
-      "id": "pudu-d5-glacier-expedition-report",
-      "title": "A glacier expedition puts a Pudu robot to work carrying equipment and filming",
-      "summary": "Pudu Robotics reported on its quadruped participating in a scientific expedition in China. The robot carried instruments and ice samples and worked as a camera platform inside a cave.",
-      "details": "Chinese developer Pudu Robotics published a field-use account of its D5 quadruped on December 3. During a late October expedition to study glacier change in China, the machine supported researchers by carrying instruments, ice samples and camera equipment. The team worked above 3,860 meters amid rocky ground, slippery ice, uneven glacial deposits and meltwater streams.",
-      "technical_novelty": "The platform combines travel over uneven terrain with payload transport and imaging equipment.",
-      "engineering_impact": "Field tasks provide evidence of the usefulness of a mobile platform beyond a test course.",
-      "limitations": "Payload mass, range, intervention frequency and autonomy mode are not disclosed.",
-      "evidence_status": "Manufacturer report on a field expedition.",
-      "published_at": "2026-12-03",
-      "organization": "Pudu Robotics",
+      "id": "stretch-50-million-boxes",
+      "title": "Fifty million boxes put warehouse automation into operational perspective",
+      "summary": "Boston Dynamics reports more than fifty million boxes unloaded by Stretch robots at customer sites. The deployed fleet now handles roughly 800,000 boxes per week.",
+      "details": "For warehouse operators, automated unloading is already a regular activity rather than a proposed service. Boston Dynamics reported on December 2 that Stretch robots had moved more than fifty million boxes since commercial deployment began in 2022. Their combined weekly output is about 800,000 boxes. The company names retail and logistics customers including DHL, Gap and Maersk.",
+      "technical_novelty": "Vision and sensors identify cartons and trailer boundaries without prior programming of each product type.",
+      "engineering_impact": "Mobile unloading automation can work with existing warehouse layouts and downstream sorting equipment.",
+      "limitations": "Peak throughput depends on freight arrangement; fleet size and customer-specific cost savings are undisclosed.",
+      "evidence_status": "Manufacturer announcement and technical account of deployment experience.",
+      "published_at": "2026-12-02",
+      "organization": "Boston Dynamics",
       "source_ids": [
-        "pudu-glacier"
+        "stretch-milestone",
+        "stretch-field-report"
+      ],
+      "time_window": "72h",
+      "body": "For warehouse operators, automated unloading is already a regular activity rather than a proposed service. Boston Dynamics reported on December 2 that Stretch robots had moved more than fifty million boxes since commercial deployment began in 2022. Their combined weekly output is about 800,000 boxes. The company names retail and logistics customers including DHL, Gap and Maersk.\n\nInside a trailer, cartons can be tightly packed, vary in appearance and size, or shift during transportation. Stretch uses computer vision and other sensors to locate cartons and recognize the walls and ceiling of the compartment. An operator drives the machine into position and starts the unloading process. It handles boxes weighing up to fifty pounds, or roughly twenty-three kilograms, and the manufacturer specifies up to sixteen hours of operation on a charge. Peak unloading throughput can reach one thousand cases an hour, but the actual rate depends strongly on the freight and how it is stacked.\n\nWarehouse work continues once a carton leaves the trailer. Boston Dynamics has introduced a way to place boxes with their labels facing a specified direction, facilitating scanning further along the conveyor. Another feature enables the machine to move multiple boxes in a single arm movement. In November the company introduced a second-generation Stretch with mechanical and hardware changes intended to improve durability and maintenance.\n\nStaffing needs on unloading docks rise when freight volumes peak. A deployment assessment needs to capture the rate at which trailers arrive, conveyor capacity, equipment maintenance and the operator's responsibilities alongside robot motion speed. The manufacturer has not published customer-specific returns on investment.",
+      "image": null
+    },
+    {
+      "id": "lawson-techmagic-ramen-menu",
+      "title": "Lawson tests demand for fresh food from robot-assisted kitchens",
+      "summary": "Lawson is introducing five ramen dishes at three Tokyo and Kanagawa stores. Prices range from 399 to 699 yen, with service estimated at five to ten minutes.",
+      "details": "Japanese retailer Lawson is testing demand for meals made to order with TechMagic's I-Robo 2 cooking robot. On December 2 it announced five ramen varieties for three stores in Tokyo and Kanagawa. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3, two miso dishes for December 10 and another vegetable ramen in pork-and-chicken broth for December 17. The most expensive dish costs 699 yen.",
+      "technical_novelty": "The machine controls heating, pan rotation, mixing and post-cooking washing.",
+      "engineering_impact": "A broader menu tests the use of one cooking machine for different recipes in a working store.",
+      "limitations": "Sales and service times come from the retailer; order volume, costs and remaining manual work are undisclosed.",
+      "evidence_status": "Lawson announcement dated December 2, with a staged launch from December 3.",
+      "published_at": "2026-12-02",
+      "organization": "Lawson and TechMagic",
+      "source_ids": [
+        "lawson-ramen-release",
+        "lawson-tv-asahi"
+      ],
+      "time_window": "7d",
+      "body": "Japanese retailer Lawson is testing demand for meals made to order with TechMagic's I-Robo 2 cooking robot. On December 2 it announced five ramen varieties for three stores in Tokyo and Kanagawa. Two soy-sauce broth dishes priced at 399 and 599 yen were scheduled for December 3, two miso dishes for December 10 and another vegetable ramen in pork-and-chicken broth for December 17. The most expensive dish costs 699 yen.\n\nFor each order the machine heats approximately 200 grams of noodles and 350 milliliters of broth. Lawson estimates five to ten minutes from ordering to serving, depending on the dish and the volume of orders. The target serving temperature is approximately 85 degrees Celsius, although room temperature can affect it. Customers can order using a smartphone, an order card at the register or, at the Ebina store, a dedicated terminal.\n\nI-Robo 2 automates mixing, heating and pan cleaning. Recipes can specify different heating temperatures and durations as well as the speed and direction of pan rotation. Compared with the previous version, the unit is more compact and designed to make cleaning and touchscreen operation easier. Lawson began trial sales of other robot-cooked dishes in July 2025.\n\nAt Ebina, Lawson reports that total sales of in-store prepared food have risen by more than thirty percent since installation in August 2026. Around ten thousand Lawson stores already have kitchens, but a sales change at one location is not sufficient to calculate the economics of equipping the wider chain.",
+      "image": null
+    },
+    {
+      "id": "asylon-agility-aircraft-inspection-contract",
+      "title": "Aircraft inspection contract creates a new humanoid application",
+      "summary": "Asylon received an eighteen-month Air Force contract to integrate Agility's humanoid into aircraft inspections. The companies aim to reduce task time by up to fifty percent.",
+      "details": "For Agility Robotics, a new integration project extends its humanoid applications beyond familiar warehouse and manufacturing activities. On December 3 Asylon and Agility said the US Air Force had awarded Asylon an eighteen-month contract worth millions of dollars. The project will add Digit to aerial and ground robot teams at the Warner Robins Air Logistics Complex in Georgia. The precise value was not announced.",
+      "technical_novelty": "Asylon plans to use its DroneIQ control software to coordinate assignments across different robot types.",
+      "engineering_impact": "Combining different kinds of robot requires shared control interfaces and effective human oversight.",
+      "limitations": "Targets of up to 50 percent shorter task time and one operator supervising at least five robots are not measured outcomes.",
+      "evidence_status": "Joint company announcement of a contract; new program results are not yet available.",
+      "published_at": "2026-12-03",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "source_ids": [
+        "asylon-joint-release",
+        "agility-press-list"
       ],
       "time_window": "24h",
-      "body": "Chinese developer Pudu Robotics published a field-use account of its D5 quadruped on December 3. During a late October expedition to study glacier change in China, the machine supported researchers by carrying instruments, ice samples and camera equipment. The team worked above 3,860 meters amid rocky ground, slippery ice, uneven glacial deposits and meltwater streams.\n\nAccording to Pudu, China Science Expedition and the China Association for Scientific Expedition carried out the expedition jointly. The account describes three types of work. In the first, reflective insulating materials and measurement stakes were loaded onto the machine and transported to research locations. In the second, the robot carried insulated containers holding ice cores, samples of ice retrieved during drilling. These samples can help scientists examine the glacier’s condition, so transporting them from the drilling location to the next stage of the research is important.\n\nThe machine also served as a mobile platform for imaging equipment rather than only carrying research supplies. Fitted with a camera, it entered a selected natural ice cave and recorded video as it travelled through confined interior spaces. The recordings gave the scientists a view of areas difficult for people to enter. The same walking platform thus supported tasks with different types of equipment mounted or loaded onto it.\n\nThe value of a mobile platform on an expedition depends on the amount of work it performs as well as its ability to cross rough terrain. The company reports that the robot relieved some physical burden on the researchers. It does not quantify how much equipment was delivered or how much working time was saved.",
+      "body": "For Agility Robotics, a new integration project extends its humanoid applications beyond familiar warehouse and manufacturing activities. On December 3 Asylon and Agility said the US Air Force had awarded Asylon an eighteen-month contract worth millions of dollars. The project will add Digit to aerial and ground robot teams at the Warner Robins Air Logistics Complex in Georgia. The precise value was not announced.\n\nAsylon's Guardian aerial platforms and four-legged DroneDog robots already carry out general visual inspection at the site under a separate program. Digit is intended to add the ability to manipulate objects using its arms. Asylon will integrate the humanoid with its DroneIQ command and control software, and develop an additional component to distribute assignments among the robots. The precise list of physical inspection tasks intended for Digit was not disclosed.\n\nThe program aims to reduce task completion time by up to fifty percent while one operator supervises five or more autonomous robots. Those figures are objectives of the contract. Agility reports that Digit has previously accumulated more than 65,000 hours of real-world operation, including industrial deployments at GXO, Toyota Motor Manufacturing Canada and Schaeffler. That experience reflects the platform's earlier industrial work.\n\nThe contract gives the suppliers an opportunity to extend humanoid applications beyond warehouses and manufacturing lines. Project economics depend on how effectively the new tasks can be performed and how mixed robot fleets are serviced. Neither the number of humanoids to be supplied nor the exact award value was disclosed.",
+      "image": null
+    },
+    {
+      "id": "suga-multitask-gradient-alignment",
+      "title": "Multi-skill robot training faces a precision test",
+      "summary": "Maven Robotics and the University of Southern California tested a new way to train one controller for several operations on a physical two-arm station. Average success for the pi0.5 controller rose from twenty to fifty-five percent across three tasks.",
+      "details": "On December 3, researchers from Maven Robotics and the University of Southern California presented SuGA, a method for training one robot controller to perform several operations while retaining precision. They tested whether the approach could reduce interference between different tasks. On a physical I2RT YAM-Ultra dual-arm workstation, they evaluated the sorting of bricks, fitting a marker cap and unscrewing a bottle cap.",
+      "technical_novelty": "Training updates are coordinated by task, noise level and model module.",
+      "engineering_impact": "Shared control models can retain precise skills while learning multiple operations.",
+      "limitations": "The physical experiments cover three tasks; diagnostic costs rise as the skill library expands.",
+      "evidence_status": "Author preprint with simulations and physical robot experiments.",
+      "published_at": "2026-12-03",
+      "organization": "Maven Robotics and University of Southern California",
+      "source_ids": [
+        "suga-preprint"
+      ],
+      "time_window": "72h",
+      "body": "On December 3, researchers from Maven Robotics and the University of Southern California presented SuGA, a method for training one robot controller to perform several operations while retaining precision. They tested whether the approach could reduce interference between different tasks. On a physical I2RT YAM-Ultra dual-arm workstation, they evaluated the sorting of bricks, fitting a marker cap and unscrewing a bottle cap.\n\nIn controllers that construct actions by progressively removing noise, early stages can establish the broad trajectory while later stages refine its details. A training gradient indicates how the model parameters should change to reduce error. The study found that updates from different tasks could reinforce one another at high noise levels while interfering at low noise levels. Interactions also differed between modules processing visual inputs, instructions and actions. Measuring the entire model's gradient together could conceal these local conflicts.\n\nThe new method jointly adjusts how often individual tasks are sampled and which noise levels are used for them. During backpropagation it attenuates conflicting updates within specific modules, using low-rank adaptation, or LoRA, to modify selected model weights where necessary. The physical evaluation used twenty matched trials per skill. The mean rate of full task completion increased from 20.0 to 55.0 percent for the pi0.5 controller, and from 55.0 to 66.7 percent for the XR-1 controller.\n\nA factory evaluating several operations on identical workstations needs individual acceptance criteria for each task. The 55 percent mean obtained with pi0.5 after training includes the more demanding marker and bottle operations; it is still well below what many repetitive production jobs would require.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A partnership for automated highway freight",
-    "summary": "T2 plans to evaluate US developer PlusAI’s software using Japanese driving data for trucks designed to operate without a driver within defined conditions.",
-    "implications": "T2’s existing service requires driver supervision; results of the new software evaluation are not yet available."
+    "title": "Industrial vision expands into robot depth sensing",
+    "summary": "RealSense adds depth cameras used for navigation and manipulation to Cognex's product portfolio.",
+    "implications": "Integrators have a practical interest in interface compatibility and long-term product support after the acquisition; the companies promise continuity through 2027."
   },
   "sources": [
     {
-      "id": "senate-hearing-dec3",
-      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17",
-      "domain": "www.banking.senate.gov",
-      "organization": "US Senate Banking Committee",
-      "published_at": "2026-12-03",
-      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls"
-    },
-    {
-      "id": "senate-preservation-letter",
-      "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf",
-      "domain": "www.scott.senate.gov",
-      "organization": "US Senate Banking Committee",
-      "published_at": "2026-12-03",
-      "title": "Document preservation letter to NVIDIA"
-    },
-    {
-      "id": "cspan-huang-hearing",
-      "url": "https://www.youtube.com/watch?v=6ILt0UDr2WY",
-      "domain": "www.youtube.com",
-      "organization": "C-SPAN",
-      "published_at": "2026-12-03",
-      "title": "Huang acknowledges Nvidia chips are being smuggled into China"
-    },
-    {
-      "id": "ap-senate-hearing-dec3",
-      "url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-03",
-      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
-    },
-    {
-      "id": "t2-plusai-contract",
-      "url": "https://t2.auto/news/2026/1203.pdf",
-      "domain": "t2.auto",
-      "organization": "T2",
-      "published_at": "2026-12-03",
-      "title": "自動運転システム開発を手掛ける米国「PlusAI」と技術提携契約を締結"
-    },
-    {
-      "id": "plusai-t2-license",
-      "url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
-      "domain": "www.plus.ai",
-      "organization": "PlusAI",
+      "id": "cognex-closing",
+      "url": "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx",
+      "domain": "investor.cognex.com",
+      "organization": "Cognex",
       "published_at": "2026-12-02",
-      "title": "PlusAI and T2 Partner to Bring Level 4 Autonomous Trucks to Japan"
+      "title": "Cognex Completes Acquisition of RealSense"
     },
     {
-      "id": "yaskawa-dual-arm",
-      "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
-      "domain": "www.yaskawa.co.jp",
-      "organization": "Yaskawa Electric",
-      "published_at": "2026-12-01",
-      "title": "双腕AIロボット MOTOMAN NEXT-NHC10DE を販売開始"
-    },
-    {
-      "id": "uci-craft-update",
-      "url": "https://techxplore.com/news/2026-12-source-3d-printable-robotic-wine.html",
-      "domain": "techxplore.com",
-      "organization": "University of California, Irvine",
+      "id": "cognex-form-8k",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000851205/d3301df2-5caf-44a1-8484-0182610cb34e.pdf",
+      "domain": "d18rn0p25nwr6d.cloudfront.net",
+      "organization": "Cognex",
       "published_at": "2026-12-02",
-      "title": "Open-source, 3D-printable robotic hand pours wine without spilling a drop"
+      "title": "Form 8-K: Current Report"
     },
     {
-      "id": "craft-paper",
-      "url": "https://arxiv.org/abs/2603.12120",
+      "id": "realsense-ceo-letter",
+      "url": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/",
+      "domain": "www.realsenseai.com",
+      "organization": "Cognex and RealSense",
+      "published_at": "2026-12-02",
+      "title": "A Letter from the CEOs of Cognex and RealSense"
+    },
+    {
+      "id": "cognex-september-deal",
+      "url": "https://investor.cognex.com/news/news-details/2026/Cognex-to-Acquire-RealSense-Expanding-Machine-Vision-Leadership-into-High-Growth-Robotic-Perception-Market/default.aspx",
+      "domain": "investor.cognex.com",
+      "organization": "Cognex",
+      "published_at": "2026-09-22",
+      "title": "Cognex to Acquire RealSense, Expanding Machine Vision Leadership into High-Growth Robotic Perception Market"
+    },
+    {
+      "id": "stretch-milestone",
+      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
+    },
+    {
+      "id": "stretch-field-report",
+      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "published_at": "2026-12-02",
+      "title": "50 Million Boxes Unloaded and Counting"
+    },
+    {
+      "id": "lawson-ramen-release",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "domain": "www.lawson.co.jp",
+      "organization": "Lawson",
+      "published_at": "2026-12-02",
+      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+    },
+    {
+      "id": "lawson-tv-asahi",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
+      "domain": "news.tv-asahi.co.jp",
+      "organization": "TV Asahi / ABEMA NEWS",
+      "published_at": "2026-12-03",
+      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
+    },
+    {
+      "id": "asylon-joint-release",
+      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Asylon Robotics and Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
+    },
+    {
+      "id": "agility-press-list",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-03",
+      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+    },
+    {
+      "id": "suga-preprint",
+      "url": "https://arxiv.org/html/2612.06289v1",
       "domain": "arxiv.org",
-      "organization": "Leo Lin and coauthors",
-      "published_at": "2026-06-23",
-      "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance"
-    },
-    {
-      "id": "pudu-glacier",
-      "url": "https://prtimes.jp/main/html/rd/p/000000022.000158245.html",
-      "domain": "prtimes.jp",
-      "organization": "Pudu Technology",
+      "organization": "Maven Robotics and University of Southern California",
       "published_at": "2026-12-03",
-      "title": "Pudu Roboticsの四足歩行ロボット「PUDU D5」、中国における氷河科学調査隊に参加"
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
     }
   ]
 }
