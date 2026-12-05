@@ -2,177 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-05",
-  "issue_id": "daily-2026-12-05",
+  "issue_date": "2026-12-06",
+  "issue_id": "daily-2026-12-06",
   "edition": "children",
   "language": "ja",
-  "generated_at": "2026-12-04T21:10:25Z",
-  "title": "温かいラーメンと重い箱を運ぶロボット",
-  "lead": "日本のローソンでは、ロボットを使って作るラーメンが5種類登場する。研究者は、一つのプログラムでブロックの色分けとペンのキャップをはめる仕事を学ばせる方法も調べた。",
+  "generated_at": "2026-12-05T21:13:24Z",
+  "title": "クモの巣とドア、そしてロボットの手",
+  "lead": "クモの巣をヒントにロボットの指先を作る研究や、2本の腕を使う動きを教える仕組みを紹介する。",
   "news": [
     {
-      "id": "lawson-techmagic-ramen-menu",
-      "title": "コンビニでロボットがラーメン作りを手伝う",
-      "summary": "ローソンは東京と神奈川の3店舗でラーメン5品を順次売り出すと発表した。調理ロボットを使って麺（めん）やスープを温める。",
-      "details": "コンビニのローソンで、注文してから作る温かいラーメンが販売される。12月2日、ローソンは東京と神奈川の3店舗で、日本のTechMagicという会社の調理ロボットを使うと発表した。しょうゆ味の2種類を3日から売り出し、10日と17日にさらに3種類を加える予定だ。値段は399円から699円である。",
-      "technical_novelty": "料理に合わせて加熱時間や温度を変え、かき混ぜたり鍋（なべ）を洗ったりできる。",
-      "engineering_impact": "注文を受けてから、いろいろな料理を作ることができる。",
-      "limitations": "料理の種類や注文の多さによって待つ時間が変わる。",
-      "evidence_status": "12月3日からの発売に関するローソンの発表。",
-      "published_at": "2026-12-02",
-      "organization": "Lawson and TechMagic",
+      "id": "epfl-spider-web-touch-sensors",
+      "title": "クモの巣をヒントに、さわられた場所が分かるロボット",
+      "summary": "スイスなどの研究者が、クモの巣に似た柔らかいセンサーを作った。網のどこが押されたかを当てる実験で、92％をこえる正答率を記録した。",
+      "details": "12月4日、スイス連邦工科大学ローザンヌ校を中心とする研究チームが、ロボット向けの新しいセンサーの実験を紹介した。ロボットの腕（うで）のどこに物がさわったのか、電気の信号で調べる仕組みだ。研究者が参考にしたのは、形が少し不ぞろいなクモの巣だった。",
+      "technical_novelty": "不ぞろいな網は、押す場所によって異なる信号を出す。",
+      "engineering_impact": "ロボットの指先や腕の表面に使える可能性がある。",
+      "limitations": "長い間使い続けられるかは、今回の発表では分からない。",
+      "evidence_status": "12月4日のスイスの大学EPFLの発表。",
+      "published_at": "2026-12-04",
+      "organization": "EPFL and international collaborators",
       "source_ids": [
-        "lawson-ramen-release",
-        "lawson-tv-asahi"
+        "epfl-web"
+      ],
+      "time_window": "72h",
+      "body": "12月4日、スイス連邦工科大学ローザンヌ校を中心とする研究チームが、ロボット向けの新しいセンサーの実験を紹介した。ロボットの腕（うで）のどこに物がさわったのか、電気の信号で調べる仕組みだ。研究者が参考にしたのは、形が少し不ぞろいなクモの巣だった。\n\n研究チームは電気を通す柔らかい材料から、形のちがう4種類の網を作った。2種類はクモの巣を参考にして、残りはもっと規則正しい形にした。網をいろいろな場所で押して、コンピューターにどこが押されたかを当てさせた。クモの巣を参考にした網を使うと、92％をこえる割合で正しい場所を答えられた。\n\n網のつながりの一部を切っても、押された場所を見分けやすいという特長（とくちょう）は残った。研究者はロボットの指先や、腕を広くおおう部分にも使える試作品を作った。指の先でさわる場合と、腕の広い部分でさわる場合では、必要な網の形も変わるかもしれない。研究チームはこの先、コンピューターでさらに実験して、どのような形がよいかを調べる予定だ。",
+      "image": null
+    },
+    {
+      "id": "asratec-topodualarm-bilateral-kit",
+      "title": "ロボットの腕が受けた力を人の手にも伝える",
+      "summary": "日本の会社が、2本の腕を持つロボットの操作（そうさ）キットを開発した。人が小さな操作用の腕を動かすとロボットが動き、物から受けた力も人の手に伝わる。",
+      "details": "12月1日、日本のアスラテックと東海林（とうかいりん）ファジィロボット研究所は、2本の腕を持つロボットを操作するためのキットを発表した。人が小さな操作用の腕を動かすと、ロボットの大きな腕も同じように動く。ロボットの先が物に当たると、その力を人の手にも伝える仕組みだ。",
+      "technical_novelty": "操作用の腕とロボットの腕の間で、動きや力を伝える。",
+      "engineering_impact": "人が見せた動きを記録し、ロボットの学習に使うための装置。",
+      "limitations": "出荷（しゅっか）は12月中旬以降の予定。",
+      "evidence_status": "12月1日のアスラテックと東海林ファジィロボット研究所の発表。",
+      "published_at": "2026-12-01",
+      "organization": "Asratec and Toukairin Fuzzy Robot Laboratory",
+      "source_ids": [
+        "kit-release"
       ],
       "time_window": "7d",
-      "body": "コンビニのローソンで、注文してから作る温かいラーメンが販売される。12月2日、ローソンは東京と神奈川の3店舗で、日本のTechMagicという会社の調理ロボットを使うと発表した。しょうゆ味の2種類を3日から売り出し、10日と17日にさらに3種類を加える予定だ。値段は399円から699円である。\n\n一杯に使うのは、約200グラムの麺と約350ミリリットルのスープだ。ロボットは食材を温め、鍋を回して中身をかき混ぜることができる。料理によって、火を通す時間や温度を変える必要がある。作り方に合わせて設定を変え、調理の後には鍋も洗えるようにした。\n\n神奈川県の海老名（えびな）にある店では、今年8月からロボットを使っている。ローソンによると、店で作る料理全体の売り上げは、それまでより3割以上増えたそうだ。今度のラーメンは注文をしてから受け取るまで、5分から10分ほどかかる予定である。注文が多い時や料理の種類によっては、待つ時間も変わる。",
+      "body": "12月1日、日本のアスラテックと東海林（とうかいりん）ファジィロボット研究所は、2本の腕を持つロボットを操作するためのキットを発表した。人が小さな操作用の腕を動かすと、ロボットの大きな腕も同じように動く。ロボットの先が物に当たると、その力を人の手にも伝える仕組みだ。\n\n箱を右手から左手に持ちかえる場面を考えてみよう。左手でしっかり持ってから右手を開かないと、箱が落ちてしまう。ロボットも2本の腕の動きをうまく合わせる必要がある。人が操作して見せた動きを記録すれば、コンピューターにロボットの動かし方を学ばせるための材料にできる。\n\n今回のキットは、こうした学習の研究に使うためのものだ。物を扱う2本の腕と、人が動かす2本の腕、その間で動きや力を伝えるプログラムが一組になっている。12月1日から予約を受け付け、値段は税金を入れずに88万円だ。会社は12月の中ごろから、購入した人や研究機関に順番に届ける予定だ。",
       "image": null
     },
     {
-      "id": "stretch-50-million-boxes",
-      "title": "倉庫のロボットが箱を5000万個も運び出した",
-      "summary": "Boston Dynamicsという会社は、倉庫（そうこ）のロボットが2022年から5000万個を超える箱を荷下ろししたと発表した。今では全ての機体を合わせて毎週約80万個を扱うという。",
-      "details": "荷物を運ぶ大きなトラックでは、床から天井（てんじょう）まで箱がぎっしり積まれていることがある。12月2日、アメリカのBoston Dynamicsという会社は、倉庫のロボットが2022年からお客さんの施設（しせつ）で5000万個を超える箱を運び出したと発表した。今ではロボットを全て合わせて毎週約80万個の箱を扱っているそうだ。",
-      "technical_novelty": "カメラやセンサーで箱の位置と荷物を積む場所のかべを見分ける。",
-      "engineering_impact": "重い箱を何度も運び出す作業をロボットが手伝う。",
-      "limitations": "箱の種類や積み方によって運び出す速さは変わる。",
-      "evidence_status": "会社が発表したロボットの作業の記録。",
-      "published_at": "2026-12-02",
-      "organization": "Boston Dynamics",
-      "source_ids": [
-        "stretch-milestone",
-        "stretch-field-report"
-      ],
-      "time_window": "72h",
-      "body": "荷物を運ぶ大きなトラックでは、床から天井（てんじょう）まで箱がぎっしり積まれていることがある。12月2日、アメリカのBoston Dynamicsという会社は、倉庫のロボットが2022年からお客さんの施設（しせつ）で5000万個を超える箱を運び出したと発表した。今ではロボットを全て合わせて毎週約80万個の箱を扱っているそうだ。\n\n作業員はロボットを荷物の前まで動かして、荷下ろしを始める。ロボットはカメラやセンサーを使い、箱の位置やかべ、天井を調べながら箱を取り出す。約23キログラムまでの箱を扱えるという。箱が取りやすい条件では1時間に最大1000個を運び出せるが、箱の種類や積み方で速さは変わる。\n\n箱を取り出した後は、ベルトコンベヤーという動くベルトで次の場所へ運ぶことも多い。ロボットは、読み取り機がラベルを読める向きに箱を置くことができる。一度に何個かの箱を運ぶ機能もある。今回発表された5000万個の作業を、何台のロボットが行ったかは明らかにされていない。",
-      "image": null
-    },
-    {
-      "id": "suga-multitask-gradient-alignment",
-      "title": "ブロックの仕分けとペンのキャップを一つのロボットで練習",
-      "summary": "Maven Roboticsという会社と南カリフォルニア大学の研究者は、一つのプログラムでいろいろな作業を学ばせる方法を調べた。学び方を変えると、本物のロボットで成功する回数が増えた。",
-      "details": "ブロックを色ごとに分けることと、小さなキャップをペンにはめることは、同じように見えてもかなり違う仕事だ。12月3日、Maven Roboticsという会社と南カリフォルニア大学の研究者は、2本のうでを持つロボットを一つのプログラムで動かす研究を発表した。色分け、ペンのキャップをはめる作業、ボトルのふたを回して外す作業の三つを調べた。",
-      "technical_novelty": "どの練習問題を選ぶかと、プログラムの数値の変え方を調整する。",
-      "engineering_impact": "いくつかの作業を学びながら、細かい動作も上手にできるようになる可能性がある。",
-      "limitations": "本物のロボットでは3種類の作業を試した。",
-      "evidence_status": "ほかの専門家による審査（しんさ）をまだ受けていない研究報告。",
+      "id": "flexion-fuse-reflect-v15",
+      "title": "ロボットがコンピューターの中でドアを開ける練習",
+      "summary": "Flexionという会社が、コンピューターの中でロボットを練習させる方法を発表した。選んだ8種類の動作を本物のロボットで計800回試したところ、98％が成功した。",
+      "details": "ロボットがドアを開けるとき、ドアの重さや取っ手の形が変わると、必要な力や動きもちがう。12月3日、Flexionという会社は、コンピューターの中でさまざまな動作をくり返して学習させる仕組みを発表した。仮想（かそう）の世界でドアの条件を変えて練習させることもできる。",
+      "technical_novelty": "仮想の世界では物の重さや形などを変えて、何度も動作を試せる。",
+      "engineering_impact": "コンピューターの中で学んだ動きを、後で本物の機械で試す。",
+      "limitations": "8種類の選ばれた動作の結果であり、他の作業でも成功するかは分からない。",
+      "evidence_status": "12月3日のFlexionの報告。",
       "published_at": "2026-12-03",
-      "organization": "Maven Robotics and University of Southern California",
+      "organization": "Flexion",
       "source_ids": [
-        "suga-preprint"
+        "flexion-fuse"
       ],
       "time_window": "72h",
-      "body": "ブロックを色ごとに分けることと、小さなキャップをペンにはめることは、同じように見えてもかなり違う仕事だ。12月3日、Maven Roboticsという会社と南カリフォルニア大学の研究者は、2本のうでを持つロボットを一つのプログラムで動かす研究を発表した。色分け、ペンのキャップをはめる作業、ボトルのふたを回して外す作業の三つを調べた。\n\nプログラムは、動きのお手本を使って中の数値を少しずつ変えることで学習する。研究者は、一つの作業で役に立つ数値の変え方が、別の作業ではじゃまになる場合があると分かった。大きな動きの後で、小さな部品の位置をぴったり合わせる時にも関係する。そこで練習問題の選び方と、プログラムの部分ごとの数値の変え方を工夫した。\n\n本物のロボットを使って、一つの作業につき20回ずつ試した。あるプログラムは三つの作業の平均成功率が20％から55％に、別のプログラムは55％から約67％になった。ペンのキャップをはめる仕事はまだむずかしく、最初のプログラムは学び方を変えても10回に3回ほどしか最後まで成功しなかった。",
+      "body": "ロボットがドアを開けるとき、ドアの重さや取っ手の形が変わると、必要な力や動きもちがう。12月3日、Flexionという会社は、コンピューターの中でさまざまな動作をくり返して学習させる仕組みを発表した。仮想（かそう）の世界でドアの条件を変えて練習させることもできる。\n\nロボットに何度も動きを試させ、うまくできたかを点数のような情報で伝える。これを強化学習（きょうかがくしゅう）という。コンピューターの中で学んだ動きは、本物のロボットでも確かめる。会社が選んだ8種類の動作はそれぞれ100回試され、合わせて98％の試行が成功した。\n\nチューブを決められた場所に差しこむ試験では、初めの簡単なコンピューターモデルがほとんど成功すると予想したのに、本物のロボットでは一度も成功しなかった。別の、よりくわしいモデルを本物の機械から得た情報で調整すると、本物のロボットの成功率は85％から96％に上がった。物の動き方や力を正しく再現することも大切だと分かる実験だった。",
       "image": null
     },
     {
-      "id": "praxis-one-video-robot-control-report",
-      "title": "物が次にどこへ動くかを予想するロボット",
-      "summary": "Runwayという会社の研究者は、次の場面を予想する映像とロボットの動きを一緒に計算するプログラムを発表した。コンピューターの中で木の板を片づける仕事などを試した。",
-      "details": "机の上にある積み木を押すと、少し後には別の場所に移る。12月2日、Runwayという会社の研究者は、こうした物の動きを映像から予想しながらロボットのうでを動かすプログラムについて報告した。正しく予想できることが、ロボットの動きを決める時にどれほど役立つかを調べた。",
-      "technical_novelty": "少し先の映像と、その時に必要となる動作を一緒に計算する。",
-      "engineering_impact": "映像から学んだ仕組みを別のロボットでも使える可能性がある。",
-      "limitations": "木の板を片づける試験はコンピューターの中で行った。",
-      "evidence_status": "開発した研究者の技術報告。",
-      "published_at": "2026-12-02",
-      "organization": "Runway",
-      "source_ids": [
-        "praxis-report"
-      ],
-      "time_window": "72h",
-      "body": "机の上にある積み木を押すと、少し後には別の場所に移る。12月2日、Runwayという会社の研究者は、こうした物の動きを映像から予想しながらロボットのうでを動かすプログラムについて報告した。正しく予想できることが、ロボットの動きを決める時にどれほど役立つかを調べた。\n\n研究者は、ロボットが以前に動いた時の記録を使った。一つの試験では、記録の少し先にある本物の画像をプログラムに見せた。別の試験では、プログラムが自分で予想して作った画像を使った。自分で予想した画像を使った試験では、動きを計算した結果が正しい動きからどれほどずれているかを調べると、そのずれは約5倍になった。このずれを誤差（ごさ）という。\n\n別の形をしたロボットに対しては、人がコンピューターの中で動かした約29分の記録を使って学ばせた。仕事は木の板を入れ物の中に片づけることだ。学習の時と似た二つの置き方で15回試すと、すべて成功した。板を3枚片づけるもっと難しい問題では、10回中8回成功した。この形の本物のロボットで同じ仕事ができるかは、まだ確かめられていない。",
-      "image": null
-    },
-    {
-      "id": "asylon-agility-aircraft-inspection-contract",
-      "title": "3種類のロボットが協力して飛行機を点検する計画",
-      "summary": "AsylonとAgility Roboticsという会社は、アメリカ空軍（くうぐん）の飛行機を点検する新しい計画を発表した。空を飛ぶ機体と四本足のロボットに、二本足のロボットを加える予定だ。",
-      "details": "大きな飛行機を点検するには、いろいろな部分の様子を調べる必要がある。地面から高い場所もあれば、地上を歩いた方が見やすい部分もある。12月3日、AsylonとAgility Roboticsという会社は、アメリカのジョージア州にある空軍の整備施設（せいびしせつ）で、新しいロボットを点検の仲間に加える計画を発表した。",
-      "technical_novelty": "それぞれのロボットが得意な作業を担当できるようにする。",
-      "engineering_impact": "一人の担当者が複数のロボットの仕事を見守り、指示できるようにする。",
-      "limitations": "一人で5台以上のロボットを見守ることは目標である。",
-      "evidence_status": "2社が結んだ契約（けいやく）についての発表。",
+      "id": "agentic-data-curation-teacher-student",
+      "title": "ロボットに動きを教える見本をコンピューターが直す",
+      "summary": "米国の大学とNVIDIAの研究者が、ロボットの学習に使う見本を自動で改善する方法を発表した。11種類の課題で平均成功率が34.5％から98％に上がった。",
+      "details": "12月3日、米国のカリフォルニア大学バークレー校とNVIDIAの研究者が、ロボットに動きを教える方法を発表した。コンピューターの中の世界で、あるプログラムが見本となる動きを作り、別のプログラムがその動きを学ぶ。ところが、見本ではうまくできても、学習したプログラムでロボットを動かすと失敗することがあった。",
+      "technical_novelty": "コンピューターが失敗の原因を調べ、見本を作るプログラムを直す。",
+      "engineering_impact": "ロボットは、より学びやすい動きの見本を使えるようになる可能性がある。",
+      "limitations": "選ばれた課題での研究で、一部は本物のロボットにも移せた。",
+      "evidence_status": "12月3日に公開されたほかの研究者による内容の審査（しんさ）を受ける前の研究。",
       "published_at": "2026-12-03",
-      "organization": "Asylon Robotics and Agility Robotics",
+      "organization": "UC Berkeley and NVIDIA",
       "source_ids": [
-        "asylon-joint-release",
-        "agility-press-list"
+        "adc-preprint"
+      ],
+      "time_window": "72h",
+      "body": "12月3日、米国のカリフォルニア大学バークレー校とNVIDIAの研究者が、ロボットに動きを教える方法を発表した。コンピューターの中の世界で、あるプログラムが見本となる動きを作り、別のプログラムがその動きを学ぶ。ところが、見本ではうまくできても、学習したプログラムでロボットを動かすと失敗することがあった。\n\n例えば、見本の動きに必要のない長い停止が入っていたら、学習するプログラムも途中で止まる動きを覚えてしまうかもしれない。そこで研究者は、ロボットが失敗した原因を調べて、見本を作るプログラムを書き直せる仕組みを作った。新しい見本で学習して、また試験するという流れをくり返す。\n\n研究チームはいろいろな場面の25種類の課題を調べた。そのうち11種類の単独の課題では、平均成功率が34.5％から98％に上がった。コンピューターの中で学習した一部のプログラムは、本物のロボットでも追加の学習をせずに使えた。研究では決められた作業を使って結果を確かめている。",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec4-quarterly-filing-delay",
+      "title": "コンピューターの部品を作る会社が、仕事のルールを再点検",
+      "summary": "米国のNVIDIAは、3か月分の報告書を期限までに出せないと発表した。社内で重要な情報を伝える仕組みや、一部の製品の輸出（ゆしゅつ）に関わるルールを調べ直している。",
+      "details": "米国のNVIDIAという会社は、コンピューターが多くの情報を速く処理するための半導体（はんどうたい）を設計（せっけい）している。こうした部品は、ロボットを動かすプログラムの学習にも使われている。12月4日、会社は3か月分の報告書をまとめるために、もう少し時間が必要だと米国の役所に伝えた。",
+      "technical_novelty": "お金に関する報告を確かめる会社の仕組みに問題が見つかった。",
+      "engineering_impact": "ロボットの学習に使う計算機の部品を買う会社にも、輸出のルールは関係する。",
+      "limitations": "調査（ちょうさ）は続いており、今後の出荷への影響は分かっていない。",
+      "evidence_status": "12月4日に米国の役所へ出された書類とAP通信の報道。",
+      "published_at": "2026-12-04",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nvidia-nt10q",
+        "nvidia-ap"
       ],
       "time_window": "24h",
-      "body": "大きな飛行機を点検するには、いろいろな部分の様子を調べる必要がある。地面から高い場所もあれば、地上を歩いた方が見やすい部分もある。12月3日、AsylonとAgility Roboticsという会社は、アメリカのジョージア州にある空軍の整備施設（せいびしせつ）で、新しいロボットを点検の仲間に加える計画を発表した。\n\nここではすでに、空を飛ぶロボットと四本足のロボットを使って、飛行機を見て調べる作業が行われている。今度は二本足で歩き、2本のうでを持つロボットも使う予定だ。物に直接ふれて動かす仕事ができるからだ。Asylonは、一人の担当者がいろいろなロボットの仕事を選び、進み具合を見守るためのプログラムを開発する。\n\n計画は18か月間だ。一人で5台以上のロボットを見守り、点検の中の作業にかかる時間を最大で半分に短くすることを目標にしている。これらを確かめるための試験はこれから行われる。二本足のロボットが飛行機のどの部分を点検するかは、会社の発表にはまだ書かれていない。",
+      "body": "米国のNVIDIAという会社は、コンピューターが多くの情報を速く処理するための半導体（はんどうたい）を設計（せっけい）している。こうした部品は、ロボットを動かすプログラムの学習にも使われている。12月4日、会社は3か月分の報告書をまとめるために、もう少し時間が必要だと米国の役所に伝えた。\n\n報告書には会社のお金に関する大切な情報をのせる。まちがいを見落とさないように、社員は情報を確かめ、その報告をまとめる人に知らせる必要がある。今回、会社はこのような社内の仕組みに問題があったことを認めた。前に発表した仕組みの評価の一部も信頼できなくなったと説明している。\n\nまた、会社は台湾での一部の製品の出荷（しゅっか）についても調べ直している。大量の計算ができる半導体の中には、外国に送るときに特別なルールがあるものもある。ロボットの学習に使うコンピューターを買う人にも関係する話だ。調査の結果がどうなるか、今後の出荷に影響（えいきょう）が出るかはまだ分かっていない。",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "一台のロボットでいろいろな料理を作る",
-    "summary": "ローソンは3店舗で調理ロボットを使ったラーメンを売り出すと発表した。",
-    "implications": "料理ごとに温度や時間を変え、注文の後に店で温かい食事を作る。"
+    "title": "形を工夫して、さわられた場所を知る",
+    "summary": "クモの巣に似た網のおかげで、コンピューターは網のどこが押されたかを当てやすくなった。",
+    "implications": "研究者はロボットのいろいろな部分に合う網の形を、これから調べる。"
   },
   "sources": [
     {
-      "id": "lawson-ramen-release",
-      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
-      "domain": "www.lawson.co.jp",
-      "organization": "Lawson",
-      "published_at": "2026-12-02",
-      "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売"
+      "id": "epfl-web",
+      "url": "https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2/",
+      "domain": "actu.epfl.ch",
+      "organization": "EPFL",
+      "published_at": "2026-12-04",
+      "title": "Spider webs inspire smarter sensors"
     },
     {
-      "id": "lawson-tv-asahi",
-      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552491.html",
-      "domain": "news.tv-asahi.co.jp",
-      "organization": "TV Asahi / ABEMA NEWS",
+      "id": "kit-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000018583.html",
+      "domain": "prtimes.jp",
+      "organization": "Asratec",
+      "published_at": "2026-12-01",
+      "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発"
+    },
+    {
+      "id": "flexion-fuse",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+      "domain": "flexion.ai",
+      "organization": "Flexion",
       "published_at": "2026-12-03",
-      "title": "熱々のラーメンをロボットが調理　ローソンで399円から　一部店舗で"
+      "title": "FUSE: A New Post-Training Paradigm for Robot Learning"
     },
     {
-      "id": "stretch-milestone",
-      "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics",
-      "published_at": "2026-12-02",
-      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
-    },
-    {
-      "id": "stretch-field-report",
-      "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics",
-      "published_at": "2026-12-02",
-      "title": "50 Million Boxes Unloaded and Counting"
-    },
-    {
-      "id": "suga-preprint",
-      "url": "https://arxiv.org/html/2612.06289v1",
+      "id": "adc-preprint",
+      "url": "https://arxiv.org/abs/2612.06252",
       "domain": "arxiv.org",
-      "organization": "Maven Robotics and University of Southern California",
+      "organization": "UC Berkeley and NVIDIA",
       "published_at": "2026-12-03",
-      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
     },
     {
-      "id": "praxis-report",
-      "url": "https://arxiv.org/html/2612.04352v1",
-      "domain": "arxiv.org",
-      "organization": "Runway",
-      "published_at": "2026-12-02",
-      "title": "Praxis-1: From Video Pretraining to Robot Control"
+      "id": "nvidia-nt10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-12-04",
+      "title": "Form NT 10-Q"
     },
     {
-      "id": "asylon-joint-release",
-      "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
-      "domain": "www.prnewswire.com",
-      "organization": "Asylon Robotics and Agility Robotics",
-      "published_at": "2026-12-03",
-      "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections"
-    },
-    {
-      "id": "agility-press-list",
-      "url": "https://www.agilityrobotics.com/latest-press",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-12-03",
-      "title": "Latest press: Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract"
+      "id": "nvidia-ap",
+      "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-04",
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs"
     }
   ]
 }
