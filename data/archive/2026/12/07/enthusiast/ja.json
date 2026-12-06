@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-07",
+  "issue_id": "daily-2026-12-07",
+  "edition": "enthusiast",
+  "language": "ja",
+  "generated_at": "2026-12-06T21:08:35Z",
+  "title": "人がいる場所を移動するロボット",
+  "lead": "仮想空間で移動中のロボットが話し手に向く研究と、サービスロボットを建物の設備につなぐ日本企業の取り組みを紹介する。",
+  "news": [
+    {
+      "id": "roboline-speaker-aware-navigation",
+      "title": "行き先とは別に、話し手に向きを変えるロボット",
+      "summary": "NVIDIAとワシントン大学の研究者が人の会話を考慮して移動するロボットのモデルを開発した。コンピューターでの試験では、目的地へ移動しながら適切な時刻に話し手に向く性能が向上した。",
+      "details": "ロボットがドアへ向かう途中で横にいる人が話し始めたら、その人を見る必要が生じるかもしれない。NVIDIAとワシントン大学の研究者は12月3日、目的地を維持しながら話し手へ向きを変える手法RoboLINEを公開した。話す人に向ける方向と移動先を分けて、周囲の人に反応しながら移動できるかを調べた。",
+      "technical_novelty": "目的地とは別に注意を向ける方向と時刻を指定し、映像と空間的な音の情報を利用する。",
+      "engineering_impact": "移動の目的を維持しながら周囲の人に反応するロボットの開発につながる。",
+      "limitations": "移動の試験や人型ロボットUnitree G1の動作の実演は仮想空間で実施し、追加学習の音声は記録を再生して用いた。",
+      "evidence_status": "NVIDIAとワシントン大学の12月3日公開の査読前論文。",
+      "published_at": "2026-12-03",
+      "organization": "NVIDIA and University of Washington",
+      "source_ids": [
+        "roboline-paper"
+      ],
+      "time_window": "7d",
+      "body": "ロボットがドアへ向かう途中で横にいる人が話し始めたら、その人を見る必要が生じるかもしれない。NVIDIAとワシントン大学の研究者は12月3日、目的地を維持しながら話し手へ向きを変える手法RoboLINEを公開した。話す人に向ける方向と移動先を分けて、周囲の人に反応しながら移動できるかを調べた。\n\n学習には、人が身に着けたカメラなどで記録した一人称視点の映像と音声を使った。周囲の人や物の位置を三次元で推定し、音が聞こえる方向から話し手を特定して、いつどの方向へ注意を向けるかを予測する。動作を生成する処理では、その予測と移動先の両方を考慮する。人の頭や胴体の動きとして予測された結果は、ロボットの動作範囲などの制約に合わせて制御命令に変換する。\n\n研究者は映像から再構成した仮想空間で追加学習を行い、移動の制約や物体との衝突も考慮した。著者らによれば、衝突を避けて目的地へ到達する性能と話し手に適切な時刻に向きを変える性能が向上した。1台のGPU（画像処理や並列計算に用いる装置）で画像処理を毎秒10フレーム、視線方向の予測を100ミリ秒未満で行い、2秒間の動作の生成に0.45秒を要したと報告している。\n\n移動先が変わらなくても、話し始めた人に向く方向は変わることがある。話し手のいる場所が移動先と異なる場面も評価の対象に含まれる。今回の研究では、話し手の方向へ適切な時刻に向けるかどうかと、最終的に目的地に着けるかどうかを分けて調べられるようにした。",
+      "image": null
+    },
+    {
+      "id": "multiverse-ash-local-robot-model",
+      "title": "小さくした制御モデルをロボットの中で動かす",
+      "summary": "Multiverse Computingは画像と作業指示からロボットの動作を求めるAshを2種類開発した。どちらもメモリー8GBの小型計算機で動作するという。",
+      "details": "ロボット自身の計算機で動作を求めるには、制御モデルを小さくする必要がある場合がある。Multiverse Computingは12月4日、画像と作業指示の言葉から動作を求めるAshを2種類発表した。この種のモデルを視覚・言語・行動モデル（VLA）と呼ぶ。Physical Intelligenceのpi0.5を基に、36億2000万個のパラメーターをAsh-Liberoでは14億6000万個、Ash-Droidでは15億1000万個に減らした。",
+      "technical_novelty": "ニューラルネットワークの各部分を最適化し、元のモデルを教師とする再学習と追加学習を組み合わせる。",
+      "engineering_impact": "試験に使われた小型計算機上で制御モデルを実行できる。",
+      "limitations": "成功率は同社による仮想環境での比較であり、処理時間はモデルが一回の動作指令を生成する時間を測ったもの。",
+      "evidence_status": "Multiverse Computingの12月4日付技術発表。",
+      "published_at": "2026-12-04",
+      "organization": "Multiverse Computing",
+      "source_ids": [
+        "ash-release"
+      ],
+      "time_window": "72h",
+      "body": "ロボット自身の計算機で動作を求めるには、制御モデルを小さくする必要がある場合がある。Multiverse Computingは12月4日、画像と作業指示の言葉から動作を求めるAshを2種類発表した。この種のモデルを視覚・言語・行動モデル（VLA）と呼ぶ。Physical Intelligenceのpi0.5を基に、36億2000万個のパラメーターをAsh-Liberoでは14億6000万個、Ash-Droidでは15億1000万個に減らした。\n\nCompactifAIと呼ばれる手法では、ニューラルネットワークの各部分を分析して適切な最適化処理を施す。さらに元のモデルを教師として再学習し、元のモデルが苦手な作業に対応するデータで追加学習を行う。住宅を模した仮想環境で物をつかむなどの作業を評価するMolmoSpacesでは、9課題におけるAsh-Droidの平均成功率は30.8％で、元のpi0.5の20.5％を上回った。環境の変化に対する頑健性を調べるLIBERO-PROでは、20種類の評価用課題群の平均成功率がAsh-Liberoで58.1％、元のモデルで53.7％だった。\n\n8GBのメモリーを備える小型計算機NVIDIA Jetson Orin Nano Superでは、両モデルを外部サーバーと通信することなく動かした。モデルが一回の動作指令を生成する時間はAsh-Liberoで221ミリ秒、Ash-Droidで230ミリ秒、メモリー使用量は約2.9GBだった。元のモデルは標準のソフトウェアを用いた通常の計算精度ではこの計算機のメモリーに収まらなかった。\n\nパラメーターの数を減らした後で再学習したため、今回の比較では小さいモデルが元のモデルより高い成功率を記録した課題もある。仮想環境での作業の比較と小型計算機上での速度測定は、異なる性質を調べる試験である。",
+      "image": null
+    },
+    {
+      "id": "nsf-mikros-microscopic-robot-research",
+      "title": "砂粒よりも小さな機械が協力するには",
+      "summary": "米国科学財団はコーネル大学を中心とする研究に1500万ドルを助成する。砂粒より小さな機械に計算機を搭載し、複数の機体が協力できるようにする計画だ。",
+      "details": "コーネル大学と共同研究機関は、砂粒よりも小さなロボットをプログラムで動かし、複数の機体で協力できるようにする研究を進める。米国科学財団（NSF）は12月4日、プロジェクトMikrosに1500万ドルを助成すると発表した。計算技術の長期研究を支援するExpeditions in Computingの一環で、新たに採択した3件の5年間の研究に合計4500万ドルを配分する。",
+      "technical_novelty": "低消費電力の計算回路、センサー、メモリー、駆動装置、プログラミング環境、複数機体の協調制御を一体的に研究する。",
+      "engineering_impact": "微小ロボットやマイクロエレクトロニクスの長期研究を支える。",
+      "limitations": "今回示されたのは研究目標であり、自律的に働くロボット群の完成報告ではない。",
+      "evidence_status": "12月4日の米国科学財団とコーネル大学の発表。",
+      "published_at": "2026-12-04",
+      "organization": "National Science Foundation and Cornell University",
+      "source_ids": [
+        "nsf-awards",
+        "cornell-mikros"
+      ],
+      "time_window": "72h",
+      "body": "コーネル大学と共同研究機関は、砂粒よりも小さなロボットをプログラムで動かし、複数の機体で協力できるようにする研究を進める。米国科学財団（NSF）は12月4日、プロジェクトMikrosに1500万ドルを助成すると発表した。計算技術の長期研究を支援するExpeditions in Computingの一環で、新たに採択した3件の5年間の研究に合計4500万ドルを配分する。\n\nプロジェクトにはメリーランド大学、カリフォルニア大学バークレー校、バージニア大学も参加する。研究は4つの分野を中心に進める。第1は超低消費電力のプロセッサーやセンサー、メモリー、駆動装置の開発、第2はプログラミング言語やコンパイラー、ソフトウェア環境の開発である。第3は多数のロボットが互いに協調する仕組み、第4は設計や動作を検証するための実験環境を整えることだ。ごく小さな機械では、エネルギーの供給、信号処理、運動の生成を限られた空間で成り立たせる必要がある。\n\nコーネル大学によると、同大学ではこれまでに半導体部品を組み込んだ長さ40〜70マイクロメートルのロボットを開発している。歩行や遊泳、はう動きができる微小ロボットも作られたが、任意の動作を完全にプログラム可能な段階には至っていない。新しい研究では、農作物の真菌感染の検知や、腫瘍細胞を対象とする生物学的な実験環境での検証を目標とする。技術者の育成や倫理的課題の検討も含まれる。\n\n砂粒という大きさは研究目標の目安である。その小さな機械には動くための部品だけでなく、情報を処理する機能も収めなくてはならない。多数の小さな機械が協力すればどんな作業ができるかを研究する。",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-building-robot-overseas-service",
+      "title": "ロボットがエレベーターを利用するために必要な仕組み",
+      "summary": "三菱電機ビルソリューションズは、ロボットとエレベーター、入退室管理設備、案内画面をつなぐサービスを発表した。2027年4月からアジア4地域で販売する予定だ。",
+      "details": "配送ロボットが別の階に荷物を運ぶには、エレベーターを利用できる仕組みが必要になる。三菱電機ビルソリューションズは12月3日、ロボットとエレベーター、入退室管理システム、案内表示などの設備をつなぐサービスを発表した。ホテルやオフィス、病院などが対象となる。2027年4月からマレーシア、シンガポール、タイ、台湾で販売する計画だ。",
+      "technical_novelty": "事前に検証したロボットとビル設備の連携構成を標準化する。",
+      "engineering_impact": "複数階や入退室管理のある区域をまたいでロボットが移動できるようにする。",
+      "limitations": "価格は個別見積もりで、対応機種や提供範囲は建物の条件によって異なる。",
+      "evidence_status": "12月3日の同社公式発表。",
+      "published_at": "2026-12-03",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "source_ids": [
+        "mebs-release"
+      ],
+      "time_window": "7d",
+      "body": "配送ロボットが別の階に荷物を運ぶには、エレベーターを利用できる仕組みが必要になる。三菱電機ビルソリューションズは12月3日、ロボットとエレベーター、入退室管理システム、案内表示などの設備をつなぐサービスを発表した。ホテルやオフィス、病院などが対象となる。2027年4月からマレーシア、シンガポール、タイ、台湾で販売する計画だ。\n\nBuilding-Robot Integration Serviceと名付けたサービスは、複数メーカーのサービスロボットとエレベーター、入退室管理システム、サイネージと呼ばれる案内用の表示装置を組み合わせる。ロボットはエレベーターを自動で呼び出して目的階へ移動できる。入退室管理システムと連携すれば、許可された区域間を移動できるようになる。案内画面にはロボットがエレベーターに乗り降りする状況を表示し、周囲の人が動きを把握しやすくする。連携構成は事前に検証して標準化し、建物内にシステムを設置する方式とクラウドを利用する方式を選択できる。\n\n先行事例としてマレーシアの不動産会社Chin Hin Group Property Berhadの本社ビルMenara Chin Hinで、2026年9月にサービスロボットとエレベーターを連携させるシステムが稼働した。今回のサービスはその実績を踏まえて対象を広げる。新築でも既存の建物でも、同社の制御インターフェースユニットOBU（One Beat Unit）が設置済みか、新たに設置できれば導入可能とする。料金は個別見積もりとなる。\n\n建物内の地図があっても、それだけで別の階へ移動できるわけではない。エレベーターとロボットの動きを連携させ、必要に応じて入退室の許可も確認しなければならない。今回の製品はこうした建物の設備との接続を担う。",
+      "image": null
+    },
+    {
+      "id": "agibot-macao-hengqin-agreements",
+      "title": "テーマパークから博物館やホテルへ、ロボットの用途を探る",
+      "summary": "AGIBOTはマカオと横琴の行政機関と協力文書を交わした。中国の同社はテーマパークで約500台が稼働していると説明し、今後の用途を検討する。",
+      "details": "中国のロボット企業AGIBOTは12月4日、マカオで二つの行政機関とロボット分野の協力文書を交わした。相手はマカオ政府の経済・技術開発局と、広東・マカオの協力区である横琴の産業発展局である。テーマパークでのロボット導入の経験を生かし、周囲に人がいる公共施設などでどのような用途があるかを探る計画だ。",
+      "technical_novelty": "現地でのロボット導入、技術支援、保守、研究に関する体制づくりを目指す。",
+      "engineering_impact": "人材育成や現地向けの機能開発を通じて、別の施設への展開を支える可能性がある。",
+      "limitations": "稼働台数は同社の発表であり、新たな受注台数や経済性は明らかにされていない。",
+      "evidence_status": "AGIBOTの12月4日付公式発表。",
+      "published_at": "2026-12-04",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-agreements"
+      ],
+      "time_window": "72h",
+      "body": "中国のロボット企業AGIBOTは12月4日、マカオで二つの行政機関とロボット分野の協力文書を交わした。相手はマカオ政府の経済・技術開発局と、広東・マカオの協力区である横琴の産業発展局である。テーマパークでのロボット導入の経験を生かし、周囲に人がいる公共施設などでどのような用途があるかを探る計画だ。\n\n同社によると、横琴のテーマパークChimelong Spaceshipでは2026年9月からロボットを順次導入しており、現在約500台が稼働している。娯楽や参加型の科学教育、来園者へのサービス、ホテルの業務などで利用しているという。マカオでは導入やシステムの構築、アプリケーション開発、保守、顧客支援を担当する現地組織を設ける計画だ。横琴での事業拡大については市場の需要や個別案件の進捗に応じて進める方針である。\n\n今後は博物館やホテル、公共施設などでの実証の可能性を探る。大学などとの共同研究施設、人材育成、中国語、ポルトガル語、英語を使う人とロボットとのやり取りも検討対象となる。マカオを拠点にポルトガルやブラジルなどのポルトガル語圏における企業や機関とのつながりを築く計画もある。\n\n展開を検討する分野には、来場者への案内やホテルの業務支援も含まれる。複数の言語を話す人とのやり取りは、両者が協力して検討する研究分野の一つである。観光施設では来場する人や必要なサービスが場所によって異なるため、こうした環境で使いやすい機能を考えることも大切になる。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "進む先と注意を向ける方向を分ける",
+    "summary": "NVIDIAとワシントン大学の研究者は、ロボットの目的地とは別に注意を向ける方向を指定する仕組みを提案した。",
+    "implications": "話し手に向くまでの時間と、衝突せずに目的地へ着く性能をそれぞれ評価できる。"
+  },
+  "sources": [
+    {
+      "id": "roboline-paper",
+      "url": "https://arxiv.org/abs/2612.06297",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA and University of Washington",
+      "published_at": "2026-12-03",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
+    },
+    {
+      "id": "ash-release",
+      "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+      "domain": "multiversecomputing.com",
+      "organization": "Multiverse Computing",
+      "published_at": "2026-12-04",
+      "title": "Multiverse Computing launches Ash, its first optimized model for physical AI and robotics"
+    },
+    {
+      "id": "nsf-awards",
+      "url": "https://www.nsf.gov/cise/updates/nsf-invests-45m-bold-computing-research-shape-next",
+      "domain": "www.nsf.gov",
+      "organization": "National Science Foundation",
+      "published_at": "2026-12-04",
+      "title": "NSF invests $45M in bold computing research to shape the next generation of American innovation"
+    },
+    {
+      "id": "cornell-mikros",
+      "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots",
+      "domain": "news.cornell.edu",
+      "organization": "Cornell University",
+      "published_at": "2026-12-04",
+      "title": "Pioneering infinitesimal computing for microscopic robots"
+    },
+    {
+      "id": "mebs-release",
+      "url": "https://www.mebs.co.jp/press/261203.html",
+      "domain": "www.mebs.co.jp",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "published_at": "2026-12-03",
+      "title": "海外向けビル-ロボット連携サービス「Building-Robot Integration Service」を発売"
+    },
+    {
+      "id": "agibot-agreements",
+      "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-04",
+      "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities to Expand Real-World Robotics Applications"
+    }
+  ]
+}

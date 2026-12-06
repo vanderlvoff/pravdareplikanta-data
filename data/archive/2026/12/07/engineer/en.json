@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-07",
+  "issue_id": "daily-2026-12-07",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-06T21:08:35Z",
+  "title": "Smaller controllers and new ways to generate motion",
+  "lead": "Two reports examine reducing the computing requirements of a robot controller and training language models to issue robot commands directly.",
+  "news": [
+    {
+      "id": "multiverse-ash-local-robot-model",
+      "title": "Ash fits a robot's 8 GB onboard computer",
+      "summary": "Multiverse Computing introduced two smaller robot-control models derived from Physical Intelligence's pi0.5. Both reportedly run on the 8 GB NVIDIA Jetson Orin Nano Super without contacting a remote server.",
+      "details": "Multiverse Computing introduced the Ash model family on December 4 for controlling robots from images and textual task instructions. These are vision-language-action models, or VLAs. The developer optimized two variants of Physical Intelligence's pi0.5 to reduce their hardware requirements. Ash-Libero has 1.46 billion parameters and Ash-Droid has 1.51 billion, compared with 3.62 billion in the original model.",
+      "technical_novelty": "Component-specific optimization is followed by teacher-guided training and fine-tuning on selected data.",
+      "engineering_impact": "The compact model makes onboard action calculation viable on the tested hardware.",
+      "limitations": "Quality comparisons are company-run simulations; timing measures one model decision.",
+      "evidence_status": "Multiverse Computing technical announcement dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "Multiverse Computing",
+      "source_ids": [
+        "ash-release"
+      ],
+      "time_window": "72h",
+      "body": "Multiverse Computing introduced the Ash model family on December 4 for controlling robots from images and textual task instructions. These are vision-language-action models, or VLAs. The developer optimized two variants of Physical Intelligence's pi0.5 to reduce their hardware requirements. Ash-Libero has 1.46 billion parameters and Ash-Droid has 1.51 billion, compared with 3.62 billion in the original model.\n\nThe company's CompactifAI process analyzes components of the neural network, applies suitable optimization techniques, retrains the reduced network using its full-size counterpart as a teacher and then fine-tunes it. In the MolmoSpaces benchmark of simulated domestic environments, the company obtained an average success rate of 30.8 percent for Ash-Droid over nine tasks versus 20.5 percent for the original pi0.5 variant. On LIBERO-PRO, Ash-Libero reached 58.1 percent across twenty test suites against 53.7 percent for the original.\n\nBoth compact models ran without a cloud connection on NVIDIA's Jetson Orin Nano Super, a small onboard computer with 8 GB of memory. Ash-Libero took 221 milliseconds per model decision and Ash-Droid 230 milliseconds, using about 2.9 GB of memory. The original variants did not fit on the board at full precision with stock software.\n\nTiming includes ten denoising steps during action generation, two camera images and a 64-token instruction, where tokens are the units of encoded text. It describes model decision latency rather than the frequency of the low-level motor control loop.",
+      "image": null
+    },
+    {
+      "id": "neso-reinforcement-learning-robot-agent",
+      "title": "MolinX trains language models to control a robot directly",
+      "summary": "The MolinX Team introduced Neso models that issue end-effector commands from instructions, images and robot-state information. After simulated training, the 27-billion-parameter version succeeded in 12 of 40 physical trials across four unseen tasks.",
+      "details": "The MolinX research team introduced its Neso family on December 1, showing how large language models can be further trained to control robots. Neso receives a textual task instruction, images and robot-state information and issues commands to the robot's end effector, such as a gripper. Rather than merely selecting a skill from an external library, the model directly produces commands and receives new observations for subsequent decisions.",
+      "technical_novelty": "Training uses direct interaction with simulation and verifiable progress through a task.",
+      "engineering_impact": "The experiments demonstrate a way to adapt language models to closed-loop robot control.",
+      "limitations": "Physical transfer was tested on a limited number of tasks; simulated results do not establish physical reliability.",
+      "evidence_status": "MolinX Team preprint posted December 1.",
+      "published_at": "2026-12-01",
+      "organization": "MolinX Team",
+      "source_ids": [
+        "neso-paper"
+      ],
+      "time_window": "7d",
+      "body": "The MolinX research team introduced its Neso family on December 1, showing how large language models can be further trained to control robots. Neso receives a textual task instruction, images and robot-state information and issues commands to the robot's end effector, such as a gripper. Rather than merely selecting a skill from an external library, the model directly produces commands and receives new observations for subsequent decisions.\n\nThe 27-billion-parameter variant was trained through reinforcement learning in the LIBERO-Spatial simulated task environment. It learns from feedback on its own attempts without expert demonstrations or a separate action policy. To make successful sequences easier to discover, the researchers organized the curriculum into a tree structure, measured verifiable intermediate progress and adjusted context length during different training stages. Successful training trajectories were then used to prepare the smaller four-billion-parameter model, which was refined with further reinforcement learning.\n\nOn the simulated LIBERO-Spatial benchmark, the larger model's reported success rose from 0.2 to 70.6 percent, while the smaller model reached 71.6 percent. Without additional training on the physical OpenARM robot, the larger model succeeded in 12 of 40 trials across four unfamiliar physical tasks. The authors also tested transfer to a two-armed ARX-X5 system in the RoboDojo simulator.\n\nLIBERO-Spatial evaluates tasks within the type of environment used for training, while the hardware evaluation explores another setting. The 30 percent physical success rate must therefore be considered separately from simulated performance when choosing an approach for real manipulation.",
+      "image": null
+    },
+    {
+      "id": "roboline-speaker-aware-navigation",
+      "title": "RoboLINE coordinates a robot's route with turns toward speakers",
+      "summary": "Researchers from NVIDIA and the University of Washington presented a navigation model that accounts for people speaking near a robot. They report improved collision-free goal arrival and timely turns toward speakers in simulated rooms.",
+      "details": "Researchers at NVIDIA and the University of Washington published RoboLINE on December 3, a study of robot navigation among people engaged in conversation. A robot must reach a designated point while occasionally orienting toward someone who starts speaking. Ordinary movement demonstrations can conflate that kind of turn with a change in heading toward the destination. The researchers developed separate controls for the direction of attention and the navigation goal.",
+      "technical_novelty": "Timed attention commands are separated from the navigation goal, using video and spatial audio.",
+      "engineering_impact": "The approach could help robots coordinate destination-directed movement with responses to nearby people.",
+      "limitations": "Navigation experiments and the Unitree G1 humanoid demonstration are simulated; post-training uses replayed audio.",
+      "evidence_status": "NVIDIA and University of Washington preprint dated December 3.",
+      "published_at": "2026-12-03",
+      "organization": "NVIDIA and University of Washington",
+      "source_ids": [
+        "roboline-paper"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at NVIDIA and the University of Washington published RoboLINE on December 3, a study of robot navigation among people engaged in conversation. A robot must reach a designated point while occasionally orienting toward someone who starts speaking. Ordinary movement demonstrations can conflate that kind of turn with a change in heading toward the destination. The researchers developed separate controls for the direction of attention and the navigation goal.\n\nTraining uses first-person video and sound recordings, such as those obtained from wearable cameras. The system estimates the three-dimensional positions of people and objects, localizes the source of sound and forecasts where the robot should face at a specified time. Its motion generation module considers the navigation destination and the predicted attention direction together. A controller then converts predicted human body and head movements into actions that respect robot constraints.\n\nThe authors further train the model in simulated rooms reconstructed from recordings, incorporating movement limits and collision checks. They report improved collision-free arrival and timely orientation toward speakers. On one graphics processor, the perception module operated at ten frames per second, gaze forecasting took less than 100 milliseconds and generation of a two-second motion segment took 0.45 seconds.\n\nThe authors identify limitations in replayed spatial audio and visual reconstruction. These currently constrain post-training to short scenarios and do not establish the controller's reliability during extended conversation in physical rooms.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-building-robot-overseas-service",
+      "title": "Mitsubishi prepares building-robot integration for four Asian markets",
+      "summary": "Japan's Mitsubishi Electric Building Solutions announced a service connecting service robots with elevators, access-control systems and information displays. Sales in Malaysia, Singapore, Thailand and Taiwan are scheduled for April 2027.",
+      "details": "Mitsubishi Electric Building Solutions announced plans on December 3 to sell a service connecting robots with building equipment outside Japan. It is scheduled to become available in Malaysia, Singapore, Thailand and Taiwan in April 2027. The service targets facilities such as hotels, offices and hospitals, where delivery and cleaning robots may need to travel between floors and through controlled entrances.",
+      "technical_novelty": "Previously tested combinations of robots and building equipment are packaged into standard configurations.",
+      "engineering_impact": "Integration extends robot service routes across floors and controlled areas.",
+      "limitations": "Pricing is quotation-based and compatibility depends on the building's equipment and operating conditions.",
+      "evidence_status": "Official company announcement dated December 3.",
+      "published_at": "2026-12-03",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "source_ids": [
+        "mebs-release"
+      ],
+      "time_window": "7d",
+      "body": "Mitsubishi Electric Building Solutions announced plans on December 3 to sell a service connecting robots with building equipment outside Japan. It is scheduled to become available in Malaysia, Singapore, Thailand and Taiwan in April 2027. The service targets facilities such as hotels, offices and hospitals, where delivery and cleaning robots may need to travel between floors and through controlled entrances.\n\nBuilding-Robot Integration Service connects robots from different makers with elevators, access-control systems and information displays. A robot can automatically call an elevator and travel to its destination floor; access-control integration allows movement between permitted areas. Displays can inform people about robots entering and leaving elevators so that passengers can anticipate their movements. The company offers previously tested connection configurations and a choice of on-premises or cloud deployment.\n\nThe company has an earlier installation at Menara Chin Hin, the headquarters of Malaysian property developer Chin Hin Group Property Berhad. A system linking service robots and elevators began operating there in September 2026. The new package can be installed in new or existing buildings equipped with Mitsubishi's OBU, or One Beat Unit, control interface, including buildings where the unit will be newly installed. Pricing is by individual quotation.\n\nThe company intends to add robot monitoring through the building management system during fiscal 2027. Fleet management remains a subsequent goal, so the interfaces and failure handling for elevator journeys and controlled doors still need validation at each deployment site.",
+      "image": null
+    },
+    {
+      "id": "nsf-mikros-microscopic-robot-research",
+      "title": "NSF awards $15 million for microscopic robot computing research",
+      "summary": "The US National Science Foundation announced funding for the Cornell-led Mikros project. Researchers intend to develop programmable microscopic robots capable of coordinated team behavior.",
+      "details": "The US National Science Foundation (NSF) announced a $15 million award on December 4 for Mikros, a project led by Cornell University. Researchers intend to develop computing hardware and software for robots smaller than a grain of sand, ultimately enabling teams of microscopic machines to coordinate in complex environments. The award is one of three new five-year Expeditions in Computing awards, together worth $45 million.",
+      "technical_novelty": "The project combines low-power processors, sensors, memory, actuation, programming tools and multi-robot coordination.",
+      "engineering_impact": "The award supports long-term research in microrobotics and microelectronics.",
+      "limitations": "The announcement describes research objectives rather than completed autonomous robot teams.",
+      "evidence_status": "Official NSF and Cornell University announcements dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "National Science Foundation and Cornell University",
+      "source_ids": [
+        "nsf-awards",
+        "cornell-mikros"
+      ],
+      "time_window": "72h",
+      "body": "The US National Science Foundation (NSF) announced a $15 million award on December 4 for Mikros, a project led by Cornell University. Researchers intend to develop computing hardware and software for robots smaller than a grain of sand, ultimately enabling teams of microscopic machines to coordinate in complex environments. The award is one of three new five-year Expeditions in Computing awards, together worth $45 million.\n\nMikros also involves the University of Maryland, the University of California, Berkeley, and the University of Virginia. Research is organized around four connected themes: developing ultra-low-power processors, sensors, memories and actuators; creating programming languages, compilers and software frameworks; coordinating large numbers of machines; and building experimental test environments. At microscopic scales, supplying energy, processing information and producing motion must be addressed together.\n\nCornell reports that earlier work produced robots 40 to 70 micrometers long incorporating semiconductor components. Some of its existing microscopic robots can crawl, swim or walk but are not yet fully programmable. Two intended research applications will guide the new work: detecting crop fungal infections and targeting tumor cells in biological test environments. The project includes education and an examination of ethical questions surrounding autonomous microscopic devices.\n\nEarlier work establishes individual capabilities of microscopic devices. The central integration challenge in Mikros is combining computing, sensing and actuation within a programmable, power-constrained platform and evaluating coordination among many tiny robots.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Robot action models on onboard hardware",
+    "summary": "Multiverse Computing reports that both reduced Ash models run on an 8 GB board where the original variants did not fit under the tested standard configuration.",
+    "implications": "Architecture decisions should distinguish model latency, task success and motor-control requirements."
+  },
+  "sources": [
+    {
+      "id": "ash-release",
+      "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+      "domain": "multiversecomputing.com",
+      "organization": "Multiverse Computing",
+      "published_at": "2026-12-04",
+      "title": "Multiverse Computing launches Ash, its first optimized model for physical AI and robotics"
+    },
+    {
+      "id": "neso-paper",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "domain": "arxiv.org",
+      "organization": "MolinX Team",
+      "published_at": "2026-12-01",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning"
+    },
+    {
+      "id": "roboline-paper",
+      "url": "https://arxiv.org/abs/2612.06297",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA and University of Washington",
+      "published_at": "2026-12-03",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
+    },
+    {
+      "id": "mebs-release",
+      "url": "https://www.mebs.co.jp/press/261203.html",
+      "domain": "www.mebs.co.jp",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "published_at": "2026-12-03",
+      "title": "海外向けビル-ロボット連携サービス「Building-Robot Integration Service」を発売"
+    },
+    {
+      "id": "nsf-awards",
+      "url": "https://www.nsf.gov/cise/updates/nsf-invests-45m-bold-computing-research-shape-next",
+      "domain": "www.nsf.gov",
+      "organization": "National Science Foundation",
+      "published_at": "2026-12-04",
+      "title": "NSF invests $45M in bold computing research to shape the next generation of American innovation"
+    },
+    {
+      "id": "cornell-mikros",
+      "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots",
+      "domain": "news.cornell.edu",
+      "organization": "Cornell University",
+      "published_at": "2026-12-04",
+      "title": "Pioneering infinitesimal computing for microscopic robots"
+    }
+  ]
+}
