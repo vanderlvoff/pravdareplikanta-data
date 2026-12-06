@@ -2,159 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-06",
-  "issue_id": "daily-2026-12-06",
+  "issue_date": "2026-12-07",
+  "issue_id": "daily-2026-12-07",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-05T21:13:24Z",
-  "title": "What robots learn from shape and practice",
-  "lead": "Researchers are discovering how the shape of a soft sensor helps locate touches, while developers test movements learned in virtual environments.",
+  "generated_at": "2026-12-06T21:08:35Z",
+  "title": "Robots moving among people",
+  "lead": "Researchers teach a simulated robot to face speakers, while a Japanese company prepares to connect service robots to building equipment.",
   "news": [
     {
-      "id": "epfl-spider-web-touch-sensors",
-      "title": "An irregular web helps a robot locate a touch",
-      "summary": "Researchers at the Swiss university EPFL and their collaborators compared four flexible conductive networks. Two spider-web-inspired designs identified pressed areas correctly more than 92 percent of the time.",
-      "details": "Why might the shape of a web matter to designers of sensitive robotic hands? On December 4, an international team led by the Swiss university EPFL described sensors that change their electrical response when pressed. Two designs followed actual orb webs, and the other two formed a regular grid and a symmetric radial structure. The team investigated how accurately each design could reveal the location of a touch.",
-      "technical_novelty": "Asymmetric conductive geometry produces more distinguishable deformation signals.",
-      "engineering_impact": "The shape of a tactile layer can improve the information available to a robot.",
-      "limitations": "Four geometries were investigated; the university report does not establish service lifetime.",
-      "evidence_status": "Research published in Advanced Science; EPFL announcement on December 4.",
-      "published_at": "2026-12-04",
-      "organization": "EPFL and international collaborators",
-      "source_ids": [
-        "epfl-web"
-      ],
-      "time_window": "72h",
-      "body": "Why might the shape of a web matter to designers of sensitive robotic hands? On December 4, an international team led by the Swiss university EPFL described sensors that change their electrical response when pressed. Two designs followed actual orb webs, and the other two formed a regular grid and a symmetric radial structure. The team investigated how accurately each design could reveal the location of a touch.\n\nThe researchers printed all four designs in a flexible conductive polymer and applied pressure at different positions. A neural network interpreted the sensor signals to classify the location of the deformation. The web-inspired designs identified the correct region in more than 92 percent of the tests. Computer simulations also examined how disturbances propagated through the different geometries. Moving the central hub away from the center made the patterns produced by touches in different regions easier to distinguish.\n\nThe team constructed prototypes for a gripper contact surface, a robotic fingertip and a larger tactile covering for a robot arm. Collaborators at the Max Planck Institute for Intelligent Systems made a sensor using conductive hydrogel, a water-rich material. The advantage of the irregular network persisted even when some connections were cut.\n\nThe striking point is that the shape of the conductive material helps encode where a touch occurred. The researchers intend to extend their simulations to search for better geometries, potentially making a tactile covering more informative before changing its recognition algorithm.",
-      "image": null
-    },
-    {
-      "id": "flexion-fuse-reflect-v15",
-      "title": "Robots practise movements under changing virtual conditions",
-      "summary": "Flexion introduced a computer-based skill-development system on December 3. Physical robots achieved an aggregate 98 percent success rate across 800 tests of eight selected skills.",
-      "details": "To teach robots to open doors with different handles and hinges, Flexion trains robots to practise movements in simulated environments with variable physical conditions. On December 3 it introduced the Flexion Unified Skill Engine, FUSE, alongside its Reflect v1.5 robot intelligence model. The company tested eight selected skills, including walking over uneven ground and manipulating objects, one hundred times each on physical robots. It reported success in 98 percent of those trials.",
-      "technical_novelty": "The system integrates scene construction, reinforcement learning, real-world transfer and evaluation.",
-      "engineering_impact": "Reusing environments and objectives may reduce the work required to adapt a skill to another robot.",
-      "limitations": "The figures come from company-selected tests and do not characterize the entire skill library.",
-      "evidence_status": "Flexion technical report dated December 3.",
+      "id": "roboline-speaker-aware-navigation",
+      "title": "Why a robot needs to look somewhere other than its destination",
+      "summary": "NVIDIA and University of Washington researchers developed a model for robot movement among people talking. Simulated tests showed improvements in combining goal-directed movement and timely orientation toward speakers.",
+      "details": "Suppose a robot is heading toward a door when someone beside it starts speaking. NVIDIA and University of Washington researchers proposed teaching the robot to face that speaker while keeping its original destination. Their study, RoboLINE, was published on December 3. They investigated how to separate attention direction from the navigation goal so that both can be coordinated while moving among people.",
+      "technical_novelty": "Timed attention commands are separated from the navigation goal, using video and spatial audio.",
+      "engineering_impact": "The approach could help robots coordinate destination-directed movement with responses to nearby people.",
+      "limitations": "Navigation experiments and the Unitree G1 humanoid demonstration are simulated; post-training uses replayed audio.",
+      "evidence_status": "NVIDIA and University of Washington preprint dated December 3.",
       "published_at": "2026-12-03",
-      "organization": "Flexion",
+      "organization": "NVIDIA and University of Washington",
       "source_ids": [
-        "flexion-fuse"
-      ],
-      "time_window": "72h",
-      "body": "To teach robots to open doors with different handles and hinges, Flexion trains robots to practise movements in simulated environments with variable physical conditions. On December 3 it introduced the Flexion Unified Skill Engine, FUSE, alongside its Reflect v1.5 robot intelligence model. The company tested eight selected skills, including walking over uneven ground and manipulating objects, one hundred times each on physical robots. It reported success in 98 percent of those trials.\n\nThe system integrates reconstruction of real scenes in simulated environments, variation of object parameters, specification of objectives, reinforcement learning and transfer onto physical equipment. Reinforcement learning improves behavior using feedback from repeated attempts. For example, in learning to open a door, the virtual environment can vary its weight, hinge stiffness, handle and approach direction. Flexion modified the Newton physics engine and developed a faster policy-update algorithm to handle this workload. It reports training speeds between 1.7 and 4.8 times those of the Isaac Lab robot-learning framework using the PhysX physics engine, depending on the skill.\n\nAn experiment involving tube insertion illustrates why physical calibration matters. A basic simulator predicted 98 percent success, yet the policy learned in it failed every physical trial. After refining the company's more advanced simulation, the physical robot's success rate increased from 85 to 96 percent.\n\nA physical door can resist the robot differently when its hinges are stiff. A simulator makes it possible to practice with different hinges repeatedly without wearing out the hardware. The tube experiment shows why realistic physical settings are important before a learned movement is transferred.",
-      "image": null
-    },
-    {
-      "id": "agentic-data-curation-teacher-student",
-      "title": "Why successful examples can still teach a robot badly",
-      "summary": "Researchers at UC Berkeley and NVIDIA proposed a system that repairs training examples after testing the learned controller. Across eleven individual tasks, average success rose from 34.5 to 98 percent.",
-      "details": "A program that successfully performs a movement in a computer environment can generate examples for training a robot. On December 3, researchers from the University of California, Berkeley, and NVIDIA described Agentic Data Curation, a way to improve those examples. The generating program may have precise information about objects and contacts that is not available to the learner. As a result, the program that learns to control the robot may perform worse than the original examples suggest.",
-      "technical_novelty": "A coding agent examines failures, revises the demonstration generator and repeats training.",
-      "engineering_impact": "The approach diagnoses data problems by testing the resulting learned controller.",
-      "limitations": "The preprint evaluates particular benchmark tasks; physical transfer is demonstrated for some policies.",
-      "evidence_status": "Preprint posted December 3; experiments reported by its authors.",
-      "published_at": "2026-12-03",
-      "organization": "UC Berkeley and NVIDIA",
-      "source_ids": [
-        "adc-preprint"
-      ],
-      "time_window": "72h",
-      "body": "A program that successfully performs a movement in a computer environment can generate examples for training a robot. On December 3, researchers from the University of California, Berkeley, and NVIDIA described Agentic Data Curation, a way to improve those examples. The generating program may have precise information about objects and contacts that is not available to the learner. As a result, the program that learns to control the robot may perform worse than the original examples suggest.\n\nThe authors put a coding agent, a program that can write and revise software, in charge of iteratively improving the data pipeline. It generates or modifies the demonstration code, trains a robot controller, evaluates its performance and investigates unsuccessful attempts. It then changes the demonstration generator and repeats the cycle. During the experiments the agents discovered excessively long pauses, ambiguous ways of performing tasks and motions that were difficult for the learned controller to reproduce.\n\nThe study covers 25 tasks across nine benchmarks. Across eleven individual tasks, average success rose from 34.5 percent with the original published data and training recipes to 98 percent using the proposed method. The authors tested several types of controller, including SmolVLA and pi0.5, models that turn visual observations and language instructions into robot actions. Some policies trained in simulation transferred to physical robots without additional training on that hardware.\n\nImagine a recorded demonstration containing a lengthy pause that contributes nothing to the intended operation. A learning system can copy the pause along with useful motion. This is one of the kinds of problems the researchers want to uncover by testing the resulting controller.",
-      "image": null
-    },
-    {
-      "id": "asratec-topodualarm-bilateral-kit",
-      "title": "An operator can feel resistance while moving two robot arms",
-      "summary": "Asratec and Toukairin Fuzzy Robot Laboratory introduced a Japanese research kit for training two-armed robots. Its small leader arms communicate forces acting on the working arms; shipments are planned from mid-December.",
-      "details": "Japanese developers Asratec and Toukairin Fuzzy Robot Laboratory presented a kit on December 1 to help people demonstrate coordinated two-handed movements to robots. A small pair of ToPoDualArm-Mini leader arms is linked to the larger ToPoDualArm-Max robot through V-Sido Bilateral software. The system communicates forces acting on the working robot to its operator. Preorders opened on December 1, with shipping planned from mid-month.",
-      "technical_novelty": "Bilateral control synchronizes the leader and follower arms and provides force feedback.",
-      "engineering_impact": "Bundled hardware and control software reduce the equipment assembly needed for a research setup.",
-      "limitations": "Preorders are open; the announcement does not measure trained-policy performance.",
-      "evidence_status": "Joint announcement dated December 1.",
-      "published_at": "2026-12-01",
-      "organization": "Asratec and Toukairin Fuzzy Robot Laboratory",
-      "source_ids": [
-        "kit-release"
+        "roboline-paper"
       ],
       "time_window": "7d",
-      "body": "Japanese developers Asratec and Toukairin Fuzzy Robot Laboratory presented a kit on December 1 to help people demonstrate coordinated two-handed movements to robots. A small pair of ToPoDualArm-Mini leader arms is linked to the larger ToPoDualArm-Max robot through V-Sido Bilateral software. The system communicates forces acting on the working robot to its operator. Preorders opened on December 1, with shipping planned from mid-month.\n\nEach working arm has seven degrees of freedom, meaning seven independently variable movements, and comes with a gripper for handling objects. The hardware uses DYNAMIXEL actuators from ROBOTIS. Bilateral control synchronizes movements in both directions: the robot follows the operator's controller, while forces acting on the robot are reflected back to the operator. During manual operation this makes it possible to respond to resistance from an object rather than relying only on its apparent position.\n\nThe kit targets imitation learning, in which a controller is trained from records of demonstrated actions. Two-handed operations, such as transferring an object between grippers or assembling parts, require coordination between both arms. This is the companies' second kit in the series, following a single-arm system announced in September 2025. The announced price of the new bundle is 880,000 yen before tax.\n\nThe leader arms resemble smaller versions of the robot's working arms. When a gripper pushes against an object, its operator can feel the effect through the controller. Such feedback can reveal a contact that is difficult to judge from an image alone.",
+      "body": "Suppose a robot is heading toward a door when someone beside it starts speaking. NVIDIA and University of Washington researchers proposed teaching the robot to face that speaker while keeping its original destination. Their study, RoboLINE, was published on December 3. They investigated how to separate attention direction from the navigation goal so that both can be coordinated while moving among people.\n\nTraining uses first-person video and sound recordings, such as those obtained from wearable cameras. The system estimates the three-dimensional positions of people and objects, localizes the source of sound and forecasts where the robot should face at a specified time. Its motion generation module considers the navigation destination and the predicted attention direction together. A controller then converts predicted human body and head movements into actions that respect robot constraints.\n\nThe authors further train the model in simulated rooms reconstructed from recordings, incorporating movement limits and collision checks. They report improved collision-free arrival and timely orientation toward speakers. On one graphics processor, the perception module operated at ten frames per second, gaze forecasting took less than 100 milliseconds and generation of a two-second motion segment took 0.45 seconds.\n\nThe direction of attention can change even when the eventual destination remains fixed. In the experiments that distinction lets researchers measure the ability to face a speaker separately from the ability to reach a destination.",
       "image": null
     },
     {
-      "id": "nvidia-dec4-quarterly-filing-delay",
-      "title": "NVIDIA notifies regulator of delayed quarterly filing",
-      "summary": "NVIDIA filed a notice with the US Securities and Exchange Commission on December 4 that its report for the quarter ended October 25 would be late. It identified material weaknesses in financial reporting controls and is reviewing certain shipments in Taiwan.",
-      "details": "US computing company NVIDIA notified the Securities and Exchange Commission, or SEC, on December 4 that it needed additional time to complete the quarterly report for the period ending October 25. It identified material weaknesses in its internal controls over financial reporting. The announcement adds a new development to the scrutiny of company governance following congressional hearings.",
-      "technical_novelty": "The company is reviewing financial reporting controls and export-rule compliance.",
-      "engineering_impact": "Computing customers should distinguish hardware availability from uncertainty surrounding the supplier's investigations.",
-      "limitations": "The investigations are ongoing and their consequences for shipments are not established.",
-      "evidence_status": "NVIDIA SEC filing dated December 4 and independent Associated Press reporting.",
+      "id": "multiverse-ash-local-robot-model",
+      "title": "A smaller model can run inside the robot",
+      "summary": "Multiverse Computing developed two Ash robot-control programs that use images and text instructions. The company says both fit on a small board with 8 GB of memory.",
+      "details": "To perform computation on a robot itself, developers sometimes need to reduce the size of its controlling neural network. Multiverse Computing announced two such Ash models on December 4. They turn images and words into actions, a class of model known as vision-language-action (VLA). The developers adapted Physical Intelligence's pi0.5, reducing its 3.62 billion parameters to 1.46 billion in Ash-Libero and 1.51 billion in Ash-Droid.",
+      "technical_novelty": "Component-specific optimization is followed by teacher-guided training and fine-tuning on selected data.",
+      "engineering_impact": "The compact model makes onboard action calculation viable on the tested hardware.",
+      "limitations": "Quality comparisons are company-run simulations; timing measures one model decision.",
+      "evidence_status": "Multiverse Computing technical announcement dated December 4.",
       "published_at": "2026-12-04",
-      "organization": "NVIDIA",
+      "organization": "Multiverse Computing",
       "source_ids": [
-        "nvidia-nt10q",
-        "nvidia-ap"
+        "ash-release"
       ],
-      "time_window": "24h",
-      "body": "US computing company NVIDIA notified the Securities and Exchange Commission, or SEC, on December 4 that it needed additional time to complete the quarterly report for the period ending October 25. It identified material weaknesses in its internal controls over financial reporting. The announcement adds a new development to the scrutiny of company governance following congressional hearings.\n\nThe company said senior managers had failed to disclose relationships covered by its internal conflict-of-interest rules. It also identified weaknesses in communicating relevant information to financial reporting staff and escalating reports received through its internal reporting channel. NVIDIA said the weaknesses had not caused a misstatement in its previously issued consolidated financial statements, but could prevent important errors from being detected promptly. It concluded that some earlier assessments of the effectiveness of its controls could no longer be relied upon.\n\nNVIDIA is separately reviewing certain shipments of controlled products in Taiwan for compliance with US regulations and reconsidering its disclosures following congressional hearings. Associated Press reported that independent board members were overseeing investigations involving outside legal counsel. Jensen Huang remains the company's chief executive; the investigation's final findings about compliance with the law have not been published.\n\nNVIDIA's graphics processors are used to train neural networks that control robots as well as for other computing tasks. The rules governing sales of such processors therefore matter beyond the company's shareholders. The notice does not establish which future shipments, if any, will be affected.",
+      "time_window": "72h",
+      "body": "To perform computation on a robot itself, developers sometimes need to reduce the size of its controlling neural network. Multiverse Computing announced two such Ash models on December 4. They turn images and words into actions, a class of model known as vision-language-action (VLA). The developers adapted Physical Intelligence's pi0.5, reducing its 3.62 billion parameters to 1.46 billion in Ash-Libero and 1.51 billion in Ash-Droid.\n\nThe company's CompactifAI process analyzes components of the neural network, applies suitable optimization techniques, retrains the reduced network using its full-size counterpart as a teacher and then fine-tunes it. In the MolmoSpaces benchmark of simulated domestic environments, the company obtained an average success rate of 30.8 percent for Ash-Droid over nine tasks versus 20.5 percent for the original pi0.5 variant. On LIBERO-PRO, Ash-Libero reached 58.1 percent across twenty test suites against 53.7 percent for the original.\n\nBoth compact models ran without a cloud connection on NVIDIA's Jetson Orin Nano Super, a small onboard computer with 8 GB of memory. Ash-Libero took 221 milliseconds per model decision and Ash-Droid 230 milliseconds, using about 2.9 GB of memory. The original variants did not fit on the board at full precision with stock software.\n\nA smaller neural network does not automatically produce a worse answer: the developer trained it again after reducing its parameter count. The experiments establish improvements in selected simulated tasks and separately measure speed on the small board.",
+      "image": null
+    },
+    {
+      "id": "nsf-mikros-microscopic-robot-research",
+      "title": "How microscopic machines might become a working team",
+      "summary": "The US National Science Foundation awarded $15 million to a Cornell University-led project. Researchers plan computing systems for robots smaller than a grain of sand that can work together.",
+      "details": "Cornell University and its partners want to learn how to make robots smaller than a grain of sand programmable and capable of acting in teams. On December 4, the US National Science Foundation (NSF) announced a $15 million award for Mikros. The project is part of Expeditions in Computing, a long-term computing research program. Its three new five-year projects together receive $45 million.",
+      "technical_novelty": "The project combines low-power processors, sensors, memory, actuation, programming tools and multi-robot coordination.",
+      "engineering_impact": "The award supports long-term research in microrobotics and microelectronics.",
+      "limitations": "The announcement describes research objectives rather than completed autonomous robot teams.",
+      "evidence_status": "Official NSF and Cornell University announcements dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "National Science Foundation and Cornell University",
+      "source_ids": [
+        "nsf-awards",
+        "cornell-mikros"
+      ],
+      "time_window": "72h",
+      "body": "Cornell University and its partners want to learn how to make robots smaller than a grain of sand programmable and capable of acting in teams. On December 4, the US National Science Foundation (NSF) announced a $15 million award for Mikros. The project is part of Expeditions in Computing, a long-term computing research program. Its three new five-year projects together receive $45 million.\n\nMikros also involves the University of Maryland, the University of California, Berkeley, and the University of Virginia. Research is organized around four connected themes: developing ultra-low-power processors, sensors, memories and actuators; creating programming languages, compilers and software frameworks; coordinating large numbers of machines; and building experimental test environments. At microscopic scales, supplying energy, processing information and producing motion must be addressed together.\n\nCornell reports that earlier work produced robots 40 to 70 micrometers long incorporating semiconductor components. Some of its existing microscopic robots can crawl, swim or walk but are not yet fully programmable. Two intended research applications will guide the new work: detecting crop fungal infections and targeting tumor cells in biological test environments. The project includes education and an examination of ethical questions surrounding autonomous microscopic devices.\n\nA grain of sand is a useful reference for the intended scale: each machine must contain not only parts that produce motion but also ways to process information. The researchers want to discover which operations many such tiny devices can perform together.",
+      "image": null
+    },
+    {
+      "id": "mitsubishi-building-robot-overseas-service",
+      "title": "What a robot needs to use an elevator",
+      "summary": "Mitsubishi Electric Building Solutions is preparing a system linking robots with elevators, doors and displays. The Japanese company plans to begin sales across four Asian markets in April 2027.",
+      "details": "When a delivery robot needs to take something to another floor, its software must communicate with the elevator. On December 3, Mitsubishi Electric Building Solutions announced a new service linking robots with building equipment including elevators, access-control systems and displays. It is intended for hotels, offices, hospitals and other buildings. Sales in Malaysia, Singapore, Thailand and Taiwan are scheduled for April 2027.",
+      "technical_novelty": "Previously tested combinations of robots and building equipment are packaged into standard configurations.",
+      "engineering_impact": "Integration extends robot service routes across floors and controlled areas.",
+      "limitations": "Pricing is quotation-based and compatibility depends on the building's equipment and operating conditions.",
+      "evidence_status": "Official company announcement dated December 3.",
+      "published_at": "2026-12-03",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "source_ids": [
+        "mebs-release"
+      ],
+      "time_window": "7d",
+      "body": "When a delivery robot needs to take something to another floor, its software must communicate with the elevator. On December 3, Mitsubishi Electric Building Solutions announced a new service linking robots with building equipment including elevators, access-control systems and displays. It is intended for hotels, offices, hospitals and other buildings. Sales in Malaysia, Singapore, Thailand and Taiwan are scheduled for April 2027.\n\nBuilding-Robot Integration Service connects robots from different makers with elevators, access-control systems and information displays. A robot can automatically call an elevator and travel to its destination floor; access-control integration allows movement between permitted areas. Displays can inform people about robots entering and leaving elevators so that passengers can anticipate their movements. The company offers previously tested connection configurations and a choice of on-premises or cloud deployment.\n\nThe company has an earlier installation at Menara Chin Hin, the headquarters of Malaysian property developer Chin Hin Group Property Berhad. A system linking service robots and elevators began operating there in September 2026. The new package can be installed in new or existing buildings equipped with Mitsubishi's OBU, or One Beat Unit, control interface, including buildings where the unit will be newly installed. Pricing is by individual quotation.\n\nA map alone cannot take a robot to another floor. The elevator and robot must coordinate, and a controlled door may also require permission to pass. The new service is intended to provide those connections within a building.",
+      "image": null
+    },
+    {
+      "id": "agibot-macao-hengqin-agreements",
+      "title": "From a theme park to museums and hotels",
+      "summary": "AGIBOT signed cooperation agreements with authorities in Macao and Hengqin. The Chinese manufacturer reports around 500 robots operating in a theme park and plans to explore additional applications.",
+      "details": "Chinese robotics company AGIBOT signed agreements in Macao on December 4 with two local authorities: Macao's Economic and Technological Development Bureau and the Industrial Development Bureau of the Guangdong-Macao cooperation zone in Hengqin. The company and its partners want to explore new roles for robots in public spaces, building on its existing experience of deployment at a theme park.",
+      "technical_novelty": "The partners plan to develop local deployment, maintenance and research infrastructure.",
+      "engineering_impact": "Local maintenance, staff training and adaptation of software could support adoption in additional facilities.",
+      "limitations": "The operating fleet figure is company-reported; neither financial metrics nor binding new purchase volumes are disclosed.",
+      "evidence_status": "AGIBOT announcement dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-agreements"
+      ],
+      "time_window": "72h",
+      "body": "Chinese robotics company AGIBOT signed agreements in Macao on December 4 with two local authorities: Macao's Economic and Technological Development Bureau and the Industrial Development Bureau of the Guangdong-Macao cooperation zone in Hengqin. The company and its partners want to explore new roles for robots in public spaces, building on its existing experience of deployment at a theme park.\n\nAGIBOT reports that it has been deploying machines at Chimelong Spaceship Park in Hengqin since September 2026, with approximately 500 robots now operating there. They support entertainment, interactive science education, visitor services and hotel operations. The company plans to establish a local entity in Macao responsible for deployment, software and hardware integration, maintenance and customer support. Expansion in Hengqin will depend on market demand and project progress.\n\nThe partners intend to explore potential pilots in settings such as museums, hotels and public institutions. They also plan to discuss joint research laboratories with universities, professional training and robot interactions with people speaking Chinese, Portuguese and English. Macao is viewed as a possible route to business contacts in Portuguese-speaking markets, including Portugal and Brazil.\n\nOne proposed research direction is interaction with people speaking different languages. This is particularly relevant in tourist facilities, where useful robot behavior must be adapted to the tasks and visitors at a particular site.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Sensor geometry helps distinguish touches",
-    "summary": "EPFL researchers showed that web-like networks produce more distinguishable signals from different areas.",
-    "implications": "Designing sensitive robotic hands involves choosing the shape and material of a sensor as well as programming it."
+    "title": "A destination and a direction of attention",
+    "summary": "NVIDIA and University of Washington researchers proposed controlling the robot's attention independently of its destination.",
+    "implications": "The method lets researchers assess timely orientation toward people and collision-free arrival separately."
   },
   "sources": [
     {
-      "id": "epfl-web",
-      "url": "https://actu.epfl.ch/news/spider-webs-inspire-smarter-sensors-2/",
-      "domain": "actu.epfl.ch",
-      "organization": "EPFL",
-      "published_at": "2026-12-04",
-      "title": "Spider webs inspire smarter sensors"
-    },
-    {
-      "id": "flexion-fuse",
-      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
-      "domain": "flexion.ai",
-      "organization": "Flexion",
-      "published_at": "2026-12-03",
-      "title": "FUSE: A New Post-Training Paradigm for Robot Learning"
-    },
-    {
-      "id": "adc-preprint",
-      "url": "https://arxiv.org/abs/2612.06252",
+      "id": "roboline-paper",
+      "url": "https://arxiv.org/abs/2612.06297",
       "domain": "arxiv.org",
-      "organization": "UC Berkeley and NVIDIA",
+      "organization": "NVIDIA and University of Washington",
       "published_at": "2026-12-03",
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
     },
     {
-      "id": "kit-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000025.000018583.html",
-      "domain": "prtimes.jp",
-      "organization": "Asratec",
-      "published_at": "2026-12-01",
-      "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発"
-    },
-    {
-      "id": "nvidia-nt10q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA",
+      "id": "ash-release",
+      "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+      "domain": "multiversecomputing.com",
+      "organization": "Multiverse Computing",
       "published_at": "2026-12-04",
-      "title": "Form NT 10-Q"
+      "title": "Multiverse Computing launches Ash, its first optimized model for physical AI and robotics"
     },
     {
-      "id": "nvidia-ap",
-      "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
+      "id": "nsf-awards",
+      "url": "https://www.nsf.gov/cise/updates/nsf-invests-45m-bold-computing-research-shape-next",
+      "domain": "www.nsf.gov",
+      "organization": "National Science Foundation",
       "published_at": "2026-12-04",
-      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs"
+      "title": "NSF invests $45M in bold computing research to shape the next generation of American innovation"
+    },
+    {
+      "id": "cornell-mikros",
+      "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots",
+      "domain": "news.cornell.edu",
+      "organization": "Cornell University",
+      "published_at": "2026-12-04",
+      "title": "Pioneering infinitesimal computing for microscopic robots"
+    },
+    {
+      "id": "mebs-release",
+      "url": "https://www.mebs.co.jp/press/261203.html",
+      "domain": "www.mebs.co.jp",
+      "organization": "Mitsubishi Electric Building Solutions",
+      "published_at": "2026-12-03",
+      "title": "海外向けビル-ロボット連携サービス「Building-Robot Integration Service」を発売"
+    },
+    {
+      "id": "agibot-agreements",
+      "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-04",
+      "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities to Expand Real-World Robotics Applications"
     }
   ]
 }
