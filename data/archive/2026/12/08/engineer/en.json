@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-08",
+  "issue_id": "daily-2026-12-08",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-07T21:07:26Z",
+  "title": "Controllers learn from failed attempts",
+  "lead": "Two studies examine different layers of robot control: Cléo generates training motions in simulation, while TempoLAM retains information about the current stage of a physical task.",
+  "news": [
+    {
+      "id": "cleo-robot-development-agent",
+      "title": "Cléo develops fast robot controllers outside the control loop",
+      "summary": "Researchers at UC Berkeley, Carnegie Mellon University and Magenta Labs proposed separating robot controller development from its execution on hardware. Their technical report demonstrates automatically generated training motions in simulation and the subsequent deployment of learned controllers on physical robot arms.",
+      "details": "On December 4, researchers from UC Berkeley, Carnegie Mellon University and Magenta Labs described Cléo, a software agent that develops controllers for robots instead of directly choosing every action on physical hardware. The distinction matters when a robot has to react to its surroundings in less time than a large reasoning model requires to reconsider its instructions and generate a new program.",
+      "technical_novelty": "An agent builds the simulation, generates teaching examples, trains a student controller and revises its training data after failures.",
+      "engineering_impact": "Deliberative computation moves outside the time-critical movement loop.",
+      "limitations": "Complex objects remain hard to simulate, and difficult unfamiliar tasks remain challenging without additional examples.",
+      "evidence_status": "Authors’ technical report dated December 4; research demonstrations and experiments.",
+      "published_at": "2026-12-04",
+      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
+      "source_ids": [
+        "cleo-report"
+      ],
+      "time_window": "7d",
+      "body": "On December 4, researchers from UC Berkeley, Carnegie Mellon University and Magenta Labs described Cléo, a software agent that develops controllers for robots instead of directly choosing every action on physical hardware. The distinction matters when a robot has to react to its surroundings in less time than a large reasoning model requires to reconsider its instructions and generate a new program.\n\nThe agent reconstructs a virtual environment from an observation of the actual scene. In simulation it can access exact object states, write controllers or use reinforcement learning, a process in which software improves through feedback on its attempts. The resulting motions become examples for a student controller that learns to imitate the examples. The authors fine-tune pi0.5, a model that translates images and robot-state observations into joint commands. When the student fails, the teaching controller generates corrections from the problematic states; observations of physical trials also help refine the simulation.\n\nPhysical demonstrations include robot arms playing air hockey, installing a battery in a flashlight and sorting cups with six arms around one table. In simulated object pickup, a directly controlling agent succeeded in 65.7 percent of trials, rising to 100 percent when it could read exact object states available only in simulation. The authors separately compared total model computation time per successful simulated pickup: approximately 0.3 seconds for the learned controller and an average of 74 seconds for the agent. These figures exclude the time required for mechanical movement.\n\nThe development architecture has two feedback loops, one for correcting student failures in simulation and another for refining simulation with physical observations. Objects that are difficult to model remain a bottleneck.",
+      "image": null
+    },
+    {
+      "id": "tempolam-event-tempo-manipulation",
+      "title": "TempoLAM retains the current task stage as execution speed changes",
+      "summary": "Researchers at South China University of Technology developed an extension to a robot controller that retains information about the active stage of a task while accounting for recent motion. On a physical AgileX Piper arm, the reported mean completion rate rose from 38.3 to 55 percent.",
+      "details": "On December 4, researchers at South China University of Technology described TempoLAM, a manipulation framework for robots carrying out multi-stage tasks. Opening a cabinet and putting a cup inside, for example, requires several distinct operations, each of which can span multiple batches of movement commands. The robot must adapt to the actual pace of movement while retaining the purpose of the current operation even if execution slows down.",
+      "technical_novelty": "Separate modules retain event content and update the description of execution tempo; both condition the next action sequence.",
+      "engineering_impact": "Keeping task intent distinct from recent movement allows commands to adapt without inferring the task stage anew at every step.",
+      "limitations": "Physical evaluation covers three tasks, with 20 trials per task for each method.",
+      "evidence_status": "Authors’ research preprint dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "South China University of Technology",
+      "source_ids": [
+        "tempo-report"
+      ],
+      "time_window": "7d",
+      "body": "On December 4, researchers at South China University of Technology described TempoLAM, a manipulation framework for robots carrying out multi-stage tasks. Opening a cabinet and putting a cup inside, for example, requires several distinct operations, each of which can span multiple batches of movement commands. The robot must adapt to the actual pace of movement while retaining the purpose of the current operation even if execution slows down.\n\nThe Event Content Encoder, or ECE, uses observations, the instruction and memory of earlier events to represent the current operation until a transition is detected. A second module, the Adaptive Temporal Mapper, analyses time-stamped visual changes and recent commands to describe the pace of execution. Small additive transformations feed those two signals into a vision-language-action model, which converts visual observations and instructions into movements. On the simulated RoboCasa365 benchmark, the authors report an overall success rate of 62.3 percent compared with 57.4 percent for the original Xiaomi-Robotics-1 model.\n\nFor physical experiments the team used an AgileX Piper arm. Three tasks involved arranging objects in a specified sequence: stacking them on a tray, clearing a plate and replacing its contents, and stacking two pairs of blocks. Twenty demonstrations per task were captured with three cameras. Both comparison models were fine-tuned on the recordings and evaluated for 20 trials per task. Success required completing every instructed operation. Overall completion increased from 38.3 to 55 percent.\n\nBoth models underwent full fine-tuning for the physical evaluation, unlike the frozen backbone used in the simulation comparison. There were 60 physical trials per method.",
+      "image": null
+    },
+    {
+      "id": "asist-nanoparticle-autonomous-lab",
+      "title": "a.s.ist integrates nanoparticle synthesis with automated analysis",
+      "summary": "Japanese startup a.s.ist announced a laboratory system for producing nanoparticles with a specified particle-size distribution, meaning the proportions of particles of different sizes. It connects experimental condition selection, automated synthesis, measurement and data analysis.",
+      "details": "Japanese startup a.s.ist, founded on research originating at the University of Tokyo, announced an automated nanoparticle development system on December 7. Nanoparticles have dimensions on the scale of billionths of a metre, and the distribution of particle sizes can influence a material's properties. The system accepts a target size distribution and uses software to select experimental conditions before synthesizing the material. This brings the search for a recipe together with the physical process of producing samples.",
+      "technical_novelty": "Mathematical optimization, an AI software agent and a three-dimensional robot simulation environment are integrated.",
+      "engineering_impact": "The system connects experimental planning with physical laboratory operations.",
+      "limitations": "Quantitative throughput, target accuracy and trial counts have not been disclosed.",
+      "evidence_status": "Developer announcement dated December 7; internal testing.",
+      "published_at": "2026-12-07",
+      "organization": "a.s.ist",
+      "source_ids": [
+        "lab-release"
+      ],
+      "time_window": "24h",
+      "body": "Japanese startup a.s.ist, founded on research originating at the University of Tokyo, announced an automated nanoparticle development system on December 7. Nanoparticles have dimensions on the scale of billionths of a metre, and the distribution of particle sizes can influence a material's properties. The system accepts a target size distribution and uses software to select experimental conditions before synthesizing the material. This brings the search for a recipe together with the physical process of producing samples.\n\nThe company combines mathematical optimization and data analysis with an AI software agent and a three-dimensional environment for simulating robots. It reports that synthesis, measurement and analysis can be executed automatically, and that its accompanying software provides an overview of equipment status and material development progress. In such a workflow, measurement results must be associated with their particular experimental conditions if the next search for parameters is to benefit from earlier experiments.\n\nDuring internal tests, the company evaluated materials using scanning electron microscopy, an instrument technique for examining tiny structures, and energy-dispersive X-ray spectroscopy, which helps identify elemental composition. It lists catalysts, sensors, optical products and electronic devices among potential uses for nanoparticles. Planned commercial offerings include customized system installations, remotely accessible laboratory services and sales of materials. The company says it has also built a system for polymers and intends to announce results after internal verification.\n\nThe announcement supplies no numerical results for particle-size deviation, iteration counts or synthesis duration, leaving the accuracy and speed of the complete experimental loop unquantified.",
+      "image": null
+    },
+    {
+      "id": "kawasaki-home-leo-care-facility-pilot",
+      "title": "Kawasaki begins testing a social robot inside a care home",
+      "summary": "Kawasaki Heavy Industries began a Home LEO trial at an elderly care facility in Kobe. Until December 11 it will examine conversation, accompanying residents as they move and automated recording of daily life.",
+      "details": "On December 7, Kawasaki Heavy Industries began testing its Home LEO social robot at Diage Kobe, a residential care facility in Kobe's Tarumi district. A social robot is designed to interact with people in everyday settings. Kawasaki introduced the prototype in October. The current trial, scheduled through December 11, is intended to examine its functions in an operating care home and collect feedback from both residents and workers.",
+      "technical_novelty": "Conversational AI, sensor-based accompaniment and autonomous record collection are being examined in a care setting.",
+      "engineering_impact": "The trial provides an opportunity to refine requirements based on the needs of residents and workers.",
+      "limitations": "Trial outcomes and measured labour savings have not been published.",
+      "evidence_status": "Kawasaki Heavy Industries announcement dated December 7; trial commencement.",
+      "published_at": "2026-12-07",
+      "organization": "Kawasaki Heavy Industries",
+      "source_ids": [
+        "khi-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 7, Kawasaki Heavy Industries began testing its Home LEO social robot at Diage Kobe, a residential care facility in Kobe's Tarumi district. A social robot is designed to interact with people in everyday settings. Kawasaki introduced the prototype in October. The current trial, scheduled through December 11, is intended to examine its functions in an operating care home and collect feedback from both residents and workers.\n\nThe company identifies three main areas of evaluation. Conversation uses generative artificial intelligence, software that creates responses, alongside processing on local or edge devices. The team intends to adjust conversation topics and speaking speed. The robot uses sensors and AI software to accompany residents during movement. Its third function involves recording aspects of daily life automatically. Such information is intended to support care staff in monitoring residents, although no technical description of data storage or measured recording accuracy has been published.\n\nThe motivation is Japan's shortage of care workers. Kawasaki envisages reducing time spent observing residents and preparing records, leaving staff with more time for direct personal assistance. Future conversational improvements include adjusting topics to suit circumstances, recognizing the person speaking and using information from previous conversations. The ability to monitor residents in real time and issue appropriate notifications also remains part of the development plan. Market introduction is targeted for Japan's fiscal year 2028.\n\nThe release does not specify behaviour during connectivity failures, event detection accuracy or movement constraints near residents. Those measurements matter separately for accompaniment and monitoring.",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec7-export-controls-congress",
+      "title": "Washington continues scrutiny of NVIDIA chip export controls",
+      "summary": "US Vice-President JD Vance said on December 7 that NVIDIA chief executive Jensen Huang is not under federal investigation. Reuters and Associated Press report that Huang is expected to return to Congress on December 10 for another closed-door national security briefing.",
+      "details": "On December 7, US Vice-President JD Vance told reporters that NVIDIA chief executive Jensen Huang is not under federal investigation. Reuters and Associated Press also report that Huang is expected to appear before the House Intelligence Committee on December 10 for a closed-door briefing. Lawmakers continue to examine the circumstances surrounding exports of advanced chips and the adequacy of existing restrictions. Vance encouraged stronger export controls. His statement about Huang's status is distinct from the continuing congressional scrutiny of the company.",
+      "technical_novelty": "The issue concerns regulation of access to advanced computing accelerators rather than new product specifications.",
+      "engineering_impact": "Changes to supply rules could affect hardware choices for robot model training and deployment.",
+      "limitations": "The December 7 statements have not established new export restrictions.",
+      "evidence_status": "Reuters and Associated Press reports dated December 7, and NVIDIA filings with the SEC.",
+      "published_at": "2026-12-07",
+      "organization": "NVIDIA and US government",
+      "source_ids": [
+        "nv-reuters",
+        "nv-ap",
+        "nv-board",
+        "nv-filing"
+      ],
+      "time_window": "24h",
+      "body": "On December 7, US Vice-President JD Vance told reporters that NVIDIA chief executive Jensen Huang is not under federal investigation. Reuters and Associated Press also report that Huang is expected to appear before the House Intelligence Committee on December 10 for a closed-door briefing. Lawmakers continue to examine the circumstances surrounding exports of advanced chips and the adequacy of existing restrictions. Vance encouraged stronger export controls. His statement about Huang's status is distinct from the continuing congressional scrutiny of the company.\n\nNVIDIA formally announced Huang's reinstatement as chief executive on November 23. In a December 4 regulatory filing, the company notified the US Securities and Exchange Commission of a delayed quarterly report and material weaknesses in its internal controls over financial reporting. NVIDIA says those weaknesses did not cause inaccuracies in previously issued historical financial statements but could prevent significant future errors from being detected promptly. The new developments on December 7 are Vance's public clarification and reports of the planned briefing.\n\nFor robotics, the relevance lies in access to computing resources. Training models that turn images and instructions into robot movements often uses graphics processors; those processors can also run virtual robot experiments. Export controls govern whether specified products or technologies may be shipped to other countries. A change to those rules could require developers using affected accelerators to reassess procurement arrangements or adapt their software to hardware that remains available.\n\nThe December 7 statements do not themselves set new technical thresholds for exported chips or announce alterations to NVIDIA's software tools.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Controller development outside the motion loop",
+    "summary": "Cléo generates training examples in a virtual environment before a learned controller drives the physical robot.",
+    "implications": "Evaluate the computation time of each command separately from the resources needed to develop a new controller."
+  },
+  "sources": [
+    {
+      "id": "cleo-report",
+      "url": "https://arxiv.org/html/2612.07934v1",
+      "domain": "arxiv.org",
+      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
+      "published_at": "2026-12-04",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents"
+    },
+    {
+      "id": "tempo-report",
+      "url": "https://arxiv.org/html/2612.07906v1",
+      "domain": "arxiv.org",
+      "organization": "South China University of Technology",
+      "published_at": "2026-12-04",
+      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation"
+    },
+    {
+      "id": "lab-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000151204.html",
+      "domain": "prtimes.jp",
+      "organization": "a.s.ist",
+      "published_at": "2026-12-07",
+      "title": "〖全自動ラボ〗ナノ粒子の自動開発システムの構築に成功 - 他種の材料への展開を加速"
+    },
+    {
+      "id": "khi-release",
+      "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html",
+      "domain": "www.khi.co.jp",
+      "organization": "Kawasaki Heavy Industries",
+      "published_at": "2026-12-07",
+      "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始"
+    },
+    {
+      "id": "nv-reuters",
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-07",
+      "title": "Vance: US told Nvidia’s Jensen Huang he is not under investigation"
+    },
+    {
+      "id": "nv-ap",
+      "url": "https://apnews.com/article/61bd6158b61db4a93d3865bf7333578f",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-07",
+      "title": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns"
+    },
+    {
+      "id": "nv-board",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director"
+    },
+    {
+      "id": "nv-filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-12-04",
+      "title": "Form NT 10-Q"
+    }
+  ]
+}

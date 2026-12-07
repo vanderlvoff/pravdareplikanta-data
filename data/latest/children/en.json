@@ -2,159 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-07",
-  "issue_id": "daily-2026-12-07",
+  "issue_date": "2026-12-08",
+  "issue_id": "daily-2026-12-08",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-06T21:08:35Z",
-  "title": "From a grain of sand to a hotel elevator",
-  "lead": "Scientists want tiny robots to work together, while engineers prepare systems that let service robots use elevators.",
+  "generated_at": "2026-12-07T21:07:26Z",
+  "title": "Six arms and many little steps",
+  "lead": "Scientists showed robots arranging cups with six arms. In Kobe, a trial has begun of a robot designed to help older people in everyday life.",
   "news": [
     {
-      "id": "nsf-mikros-microscopic-robot-research",
-      "title": "Scientists want robots smaller than sand grains to work together",
-      "summary": "The US National Science Foundation awarded $15 million to a Cornell University-led project. Researchers want to make very small robots that can run programs and coordinate with one another.",
-      "details": "On December 4, the US National Science Foundation announced a new research project led by Cornell University. Scientists want to find out how to make robots smaller than a grain of sand that can run programs, sense their surroundings and coordinate their actions. The project received fifteen million dollars.",
-      "technical_novelty": "Researchers will develop tiny computing devices and methods for coordinating robots.",
-      "engineering_impact": "Teams of microscopic robots could become tools for scientific experiments.",
-      "limitations": "Teams of these robots still need to be developed and tested in experimental settings.",
-      "evidence_status": "US National Science Foundation and Cornell University announcements on December 4.",
-      "published_at": "2026-12-04",
-      "organization": "National Science Foundation and Cornell University",
+      "id": "kawasaki-home-leo-care-facility-pilot",
+      "title": "A robot visits an elderly care home",
+      "summary": "Kawasaki has started a robot trial at a care home in Kobe. The team will examine how it talks with residents, accompanies them and records information about their day.",
+      "details": "On December 7, Japan's Kawasaki began testing a robot at an elderly care home in Kobe. People who live there may need help with everyday activities. The engineers want to learn how their machine can be useful to residents and the people who care for them.",
+      "technical_novelty": "The robot combines conversation software, sensors and automatic recording.",
+      "engineering_impact": "Care workers can tell the developers what kinds of assistance would be useful.",
+      "limitations": "The trial is still under way; results have not been announced.",
+      "evidence_status": "Kawasaki's December 7 announcement of the trial.",
+      "published_at": "2026-12-07",
+      "organization": "Kawasaki Heavy Industries",
       "source_ids": [
-        "nsf-awards",
-        "cornell-mikros"
+        "khi-release"
       ],
-      "time_window": "72h",
-      "body": "On December 4, the US National Science Foundation announced a new research project led by Cornell University. Scientists want to find out how to make robots smaller than a grain of sand that can run programs, sense their surroundings and coordinate their actions. The project received fifteen million dollars.\n\nCornell researchers have already made robots measuring 40 to 70 micrometers in length. There are a thousand micrometers in one millimeter, so it is easier to see these machines through a microscope. Some microscopic machines can crawl, swim or walk, but they cannot yet be fully programmed.\n\nSeveral universities will now work together on tiny computers, sensors and ways of programming them. They want to find out how teams of these robots could work together, for instance to detect fungal infections in crops. The researchers plan to test their inventions in agricultural and biological research environments. The foundation is funding a five-year research program.",
+      "time_window": "24h",
+      "body": "On December 7, Japan's Kawasaki began testing a robot at an elderly care home in Kobe. People who live there may need help with everyday activities. The engineers want to learn how their machine can be useful to residents and the people who care for them.\n\nDuring the test the robot will have conversations, adjusting the topic and speed of speech. It will also accompany people as they move around the care home. Sensors help the machine collect information about its surroundings. Another job is to record information about daily life automatically.\n\nThe trial runs until December 11. The developers will ask residents and workers about their needs so they can improve the robot. Later they hope to make it recognize the person speaking and notify staff when important events happen. Kawasaki aims to sell the device in fiscal year 2028. Its official name is Home LEO.",
       "image": null
     },
     {
-      "id": "roboline-speaker-aware-navigation",
-      "title": "A robot follows its route and turns toward a voice",
-      "summary": "Researchers from NVIDIA and the University of Washington developed a way for a robot to move among people talking. In computer experiments it could reach a destination and turn toward a speaker at the right time.",
-      "details": "On December 3, NVIDIA and University of Washington researchers described a way to teach robots to move among people. Imagine that a robot is walking toward a table when someone starts talking on its left. It can turn toward that person without changing its destination. The researchers built software that treats where to go and where to face as two separate decisions.",
-      "technical_novelty": "The program handles the direction of the voice separately from the direction of travel.",
-      "engineering_impact": "A robot can learn to respond to nearby people from video recordings.",
-      "limitations": "Movement tests took place in a computer simulation.",
-      "evidence_status": "Research paper published December 3, before peer review.",
-      "published_at": "2026-12-03",
-      "organization": "NVIDIA and University of Washington",
+      "id": "cleo-robot-development-agent",
+      "title": "Six robot arms learn to sort cups",
+      "summary": "Researchers at UC Berkeley and partner organizations presented software that creates training movements for robots. They demonstrated real robot arms playing air hockey and six arms sorting cups.",
+      "details": "On December 4, researchers at UC Berkeley and their colleagues explained a way to train robot arms without asking people to demonstrate every new task. Their software first builds a computer model of the workspace and tries to work with virtual objects. Failed attempts can help it change its approach.",
+      "technical_novelty": "The software tries movements in a computer model and trains a separate robot controller.",
+      "engineering_impact": "A robot can execute learned movements quickly.",
+      "limitations": "Some physical objects are difficult to reproduce in a computer model.",
+      "evidence_status": "Technical report from the researchers, December 4.",
+      "published_at": "2026-12-04",
+      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
       "source_ids": [
-        "roboline-paper"
+        "cleo-report"
       ],
       "time_window": "7d",
-      "body": "On December 3, NVIDIA and University of Washington researchers described a way to teach robots to move among people. Imagine that a robot is walking toward a table when someone starts talking on its left. It can turn toward that person without changing its destination. The researchers built software that treats where to go and where to face as two separate decisions.\n\nThey used videos and sound recorded from a person's point of view. The program learned to find the positions of people and objects and the direction a voice was coming from. Then it calculated the robot's movements in a computer model of the room.\n\nDuring the experiments, the researchers checked whether the robot turned toward the speaker in time and reached its destination without collisions. They reported improvements over earlier methods. Computer experiments are useful for testing different situations safely; separate physical tests would be needed to establish how a robot behaves among actual people.",
+      "body": "On December 4, researchers at UC Berkeley and their colleagues explained a way to train robot arms without asking people to demonstrate every new task. Their software first builds a computer model of the workspace and tries to work with virtual objects. Failed attempts can help it change its approach.\n\nSuccessful movements in the computer become training examples for another program. Learning from examples is a little like watching someone show you a new action. With enough examples, the program can learn to issue commands to a real robot arm. When it fails in the computer model, new examples can address the troublesome situations.\n\nThe team showed physical robot arms playing air hockey and putting a battery into a flashlight. Six arms even sorted and stacked cups around a shared table. Some complicated objects are hard to reproduce accurately in a computer model, however. That affects how well the trained movements will work with real objects. The development program is called Cléo.",
       "image": null
     },
     {
-      "id": "mitsubishi-building-robot-overseas-service",
-      "title": "How a robot calls an elevator to reach another floor",
-      "summary": "Japan's Mitsubishi Electric Building Solutions plans a service connecting robots to building equipment. It will help robots use elevators and pass through authorized entrances.",
-      "details": "On December 3, Japan's Mitsubishi Electric Building Solutions announced a service that could help robots deliver things around hotels. To carry something from the lobby to a room on another floor, a robot needs more than a map. It must call an elevator, enter it and select the right floor.",
-      "technical_novelty": "A robot can automatically call an elevator and communicate with access systems.",
-      "engineering_impact": "Robots could provide services across several floors of a building.",
-      "limitations": "The new service is scheduled to launch in four regions in April 2027.",
-      "evidence_status": "Company announcement dated December 3.",
-      "published_at": "2026-12-03",
-      "organization": "Mitsubishi Electric Building Solutions",
+      "id": "asist-nanoparticle-autonomous-lab",
+      "title": "A laboratory makes incredibly small particles",
+      "summary": "Japanese company a.s.ist built a system that searches for conditions to produce tiny particles and performs experiments. It has examined some of the resulting samples using special instruments during internal tests.",
+      "details": "On December 7, Japanese company a.s.ist described an automated laboratory for making nanoparticles. These particles are so small that their sizes are conveniently measured in nanometres. One nanometre is a billionth of a metre. Scientists can specify the desired range of particle sizes, and the laboratory software searches for suitable experimental conditions.",
+      "technical_novelty": "Computer calculations are connected to material production and measurement.",
+      "engineering_impact": "Several related laboratory operations can run automatically.",
+      "limitations": "The company has not reported how many experiments were needed to reach a target.",
+      "evidence_status": "Company announcement, December 7.",
+      "published_at": "2026-12-07",
+      "organization": "a.s.ist",
       "source_ids": [
-        "mebs-release"
+        "lab-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 7, Japanese company a.s.ist described an automated laboratory for making nanoparticles. These particles are so small that their sizes are conveniently measured in nanometres. One nanometre is a billionth of a metre. Scientists can specify the desired range of particle sizes, and the laboratory software searches for suitable experimental conditions.\n\nFinding a recipe for a material normally means trying different conditions. In this system, a computer helps choose the conditions, and laboratory equipment makes the material, measures it and analyses the results automatically. Staff can follow the progress through the accompanying software.\n\nDuring internal tests, the company used an electron microscope to examine tiny details and another instrument to identify chemical elements in the sample. Nanoparticles can be useful in sensors and optical devices, for example. The company has not yet said how long the experiments took or how closely the resulting sizes matched the target.",
+      "image": null
+    },
+    {
+      "id": "tempolam-event-tempo-manipulation",
+      "title": "A robot learns to keep track of a multi-step task",
+      "summary": "South China University of Technology researchers designed a way for robots to remember the current stage of a task. On a robot arm, the share of fully completed tasks rose from 38.3 to 55 percent.",
+      "details": "On December 4, researchers at South China University of Technology described software that helps robot arms carry out tasks with several stages. Imagine opening a cabinet, picking up a cup and placing it on a shelf. If the door moves more slowly than expected, the robot should not reach for the cup too early.",
+      "technical_novelty": "Software keeps the current goal separate from information about recent movement.",
+      "engineering_impact": "The program can adjust movement commands while keeping the same goal.",
+      "limitations": "Three tasks were tested on a physical robot arm.",
+      "evidence_status": "Research paper dated December 4.",
+      "published_at": "2026-12-04",
+      "organization": "South China University of Technology",
+      "source_ids": [
+        "tempo-report"
       ],
       "time_window": "7d",
-      "body": "On December 3, Japan's Mitsubishi Electric Building Solutions announced a service that could help robots deliver things around hotels. To carry something from the lobby to a room on another floor, a robot needs more than a map. It must call an elevator, enter it and select the right floor.\n\nThe company proposes connecting the robot's programs with the building's equipment. A robot can use an elevator automatically and, with the access system connected, pass through permitted doors. A special display can show people when a robot is entering or leaving an elevator. That helps passengers anticipate its movements.\n\nIn September 2026 an elevator connection was installed in an office building in Malaysia. The company plans to start selling the new service in April next year in Malaysia, Singapore, Thailand and Taiwan. The robot's capabilities will depend on the equipment installed in each building.",
+      "body": "On December 4, researchers at South China University of Technology described software that helps robot arms carry out tasks with several stages. Imagine opening a cabinet, picking up a cup and placing it on a shelf. If the door moves more slowly than expected, the robot should not reach for the cup too early.\n\nThe new software keeps a description of the stage it is working on. Another part looks at recent changes in camera pictures and at the commands the robot has received. These pieces of information help the program work out the next movements while the current stage is still in progress.\n\nThe scientists tested their method on a real robot arm. It had to arrange blocks in a specified order and clear objects from a plate. Each of two programs had 20 attempts at each of three tasks. The older program completed all the steps in 38.3 percent of attempts, and the new one in 55 percent. The new method is called TempoLAM.",
       "image": null
     },
     {
-      "id": "agibot-macao-hengqin-agreements",
-      "title": "Robots at a theme park and plans for new work",
-      "summary": "Chinese company AGIBOT signed cooperation agreements with authorities in Macao and Hengqin. It reports about 500 robots already operating in one theme park and hopes to find more places for robots to work.",
-      "details": "On December 4, Chinese company AGIBOT agreed to cooperate with local authorities in Macao and the Hengqin area. It wants to find new places where robots could help people. A museum, for instance, might use a robot to assist visitors, and a hotel might use machines for everyday services.",
-      "technical_novelty": "Local organizations plan to support robot deployment, maintenance and research.",
-      "engineering_impact": "Possible new places for robots include museums, hotels and public facilities.",
-      "limitations": "The fleet figure comes from the company and new projects are being planned.",
-      "evidence_status": "AGIBOT announcement dated December 4.",
-      "published_at": "2026-12-04",
-      "organization": "AGIBOT",
+      "id": "nvidia-dec7-export-controls-congress",
+      "title": "Why chip export rules matter to robots",
+      "summary": "US Vice-President JD Vance called for stronger rules on exports of advanced chips on December 7. He also said NVIDIA chief executive Jensen Huang is not under federal investigation.",
+      "details": "On December 7, US Vice-President JD Vance called for stronger rules about selling advanced computer chips to other countries. He also said that NVIDIA's chief executive, Jensen Huang, is not under federal investigation. According to two news agencies, Huang is expected to meet members of the US Congress on December 10 in a closed-door session. Lawmakers are asking questions about advanced chips reaching other countries and the rules for exporting them.",
+      "technical_novelty": "The discussion concerns access to powerful computing chips.",
+      "engineering_impact": "Rules can affect the computers available to robot developers.",
+      "limitations": "The statement did not introduce new export rules.",
+      "evidence_status": "December 7 Reuters and Associated Press reports; NVIDIA filings confirm the leadership status.",
+      "published_at": "2026-12-07",
+      "organization": "NVIDIA and US government",
       "source_ids": [
-        "agibot-agreements"
+        "nv-reuters",
+        "nv-ap",
+        "nv-board",
+        "nv-filing"
       ],
-      "time_window": "72h",
-      "body": "On December 4, Chinese company AGIBOT agreed to cooperate with local authorities in Macao and the Hengqin area. It wants to find new places where robots could help people. A museum, for instance, might use a robot to assist visitors, and a hotel might use machines for everyday services.\n\nAccording to the maker, it has been introducing robots to Chimelong Spaceship Park in Hengqin since September. Approximately 500 machines are now operating there. The company says they support entertainment, science education, visitor services and hotel operations. To keep robots working regularly, people must be able to adjust programs and repair equipment.\n\nThe company wants to organize that support in Macao and explore further uses for the machines. It also intends to work with universities and train specialists. Plans include studying how robots interact with people speaking Chinese, Portuguese and English. The number of machines that might be required at additional sites has not been announced.",
-      "image": null
-    },
-    {
-      "id": "multiverse-ash-local-robot-model",
-      "title": "A small computer on the robot can calculate its movements",
-      "summary": "Multiverse Computing introduced two smaller robot-control programs. The company says they can run on a small onboard computer with 8 gigabytes of memory.",
-      "details": "On December 4, Multiverse Computing described two new robot-control programs. A program receives pictures from a camera and a task in words, then calculates what the robot should do. A complex program usually needs a lot of memory. The developers reduced its size so it could run on a small computer inside a robot.",
-      "technical_novelty": "The developers reduced the number of adjustable values in the program and trained it again.",
-      "engineering_impact": "The model can calculate robot actions without a connection to a remote server.",
-      "limitations": "The reported success comparisons were conducted in virtual tasks.",
-      "evidence_status": "Multiverse Computing announcement dated December 4.",
-      "published_at": "2026-12-04",
-      "organization": "Multiverse Computing",
-      "source_ids": [
-        "ash-release"
-      ],
-      "time_window": "72h",
-      "body": "On December 4, Multiverse Computing described two new robot-control programs. A program receives pictures from a camera and a task in words, then calculates what the robot should do. A complex program usually needs a lot of memory. The developers reduced its size so it could run on a small computer inside a robot.\n\nThe new programs operate on a board with 8 gigabytes of memory, according to the company. When run in the ordinary way, the earlier version did not fit on that board. The new versions calculate movements about four times per second without an internet connection. This may help in places where connections to distant computers are unreliable.\n\nTo check their quality, the company tested the programs in simulated rooms containing objects to pick up or open. In some comparisons the smaller programs performed better than the original ones. These comparisons did not measure the success of an actual robot moving real objects.",
+      "time_window": "24h",
+      "body": "On December 7, US Vice-President JD Vance called for stronger rules about selling advanced computer chips to other countries. He also said that NVIDIA's chief executive, Jensen Huang, is not under federal investigation. According to two news agencies, Huang is expected to meet members of the US Congress on December 10 in a closed-door session. Lawmakers are asking questions about advanced chips reaching other countries and the rules for exporting them.\n\nNVIDIA makes chips that can perform many calculations at the same time. Engineers can use them to teach programs that control robots. For instance, a computer might test movements in a virtual room before engineers try the program on a real machine.\n\nGovernments set rules for sending certain technologies abroad. If those rules change, robot developers in some countries might have to check which computers they can buy or find other equipment. Vance was calling for stronger controls. No specific new rules were introduced in his statement, and the meeting with Congress has not yet taken place.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Small robots working together",
-    "summary": "Cornell University researchers received funding to develop computers and programs for robots smaller than a grain of sand.",
-    "implications": "They plan to test whether teams of tiny robots can cooperate in agricultural and biological experiments."
+    "title": "Computer examples for real robot arms",
+    "summary": "Scientists built software that tries movements in a computer model and uses them to teach real robots.",
+    "implications": "This can help train several robot arms to work around one table."
   },
   "sources": [
     {
-      "id": "nsf-awards",
-      "url": "https://www.nsf.gov/cise/updates/nsf-invests-45m-bold-computing-research-shape-next",
-      "domain": "www.nsf.gov",
-      "organization": "National Science Foundation",
-      "published_at": "2026-12-04",
-      "title": "NSF invests $45M in bold computing research to shape the next generation of American innovation"
+      "id": "khi-release",
+      "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html",
+      "domain": "www.khi.co.jp",
+      "organization": "Kawasaki Heavy Industries",
+      "published_at": "2026-12-07",
+      "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始"
     },
     {
-      "id": "cornell-mikros",
-      "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots",
-      "domain": "news.cornell.edu",
-      "organization": "Cornell University",
-      "published_at": "2026-12-04",
-      "title": "Pioneering infinitesimal computing for microscopic robots"
-    },
-    {
-      "id": "roboline-paper",
-      "url": "https://arxiv.org/abs/2612.06297",
+      "id": "cleo-report",
+      "url": "https://arxiv.org/html/2612.07934v1",
       "domain": "arxiv.org",
-      "organization": "NVIDIA and University of Washington",
-      "published_at": "2026-12-03",
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
-    },
-    {
-      "id": "mebs-release",
-      "url": "https://www.mebs.co.jp/press/261203.html",
-      "domain": "www.mebs.co.jp",
-      "organization": "Mitsubishi Electric Building Solutions",
-      "published_at": "2026-12-03",
-      "title": "海外向けビル-ロボット連携サービス「Building-Robot Integration Service」を発売"
-    },
-    {
-      "id": "agibot-agreements",
-      "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
-      "domain": "www.agibot.com",
-      "organization": "AGIBOT",
+      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
       "published_at": "2026-12-04",
-      "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities to Expand Real-World Robotics Applications"
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents"
     },
     {
-      "id": "ash-release",
-      "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
-      "domain": "multiversecomputing.com",
-      "organization": "Multiverse Computing",
+      "id": "lab-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000151204.html",
+      "domain": "prtimes.jp",
+      "organization": "a.s.ist",
+      "published_at": "2026-12-07",
+      "title": "〖全自動ラボ〗ナノ粒子の自動開発システムの構築に成功 - 他種の材料への展開を加速"
+    },
+    {
+      "id": "tempo-report",
+      "url": "https://arxiv.org/html/2612.07906v1",
+      "domain": "arxiv.org",
+      "organization": "South China University of Technology",
       "published_at": "2026-12-04",
-      "title": "Multiverse Computing launches Ash, its first optimized model for physical AI and robotics"
+      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation"
+    },
+    {
+      "id": "nv-reuters",
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-07",
+      "title": "Vance: US told Nvidia’s Jensen Huang he is not under investigation"
+    },
+    {
+      "id": "nv-ap",
+      "url": "https://apnews.com/article/61bd6158b61db4a93d3865bf7333578f",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-07",
+      "title": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns"
+    },
+    {
+      "id": "nv-board",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director"
+    },
+    {
+      "id": "nv-filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-12-04",
+      "title": "Form NT 10-Q"
     }
   ]
 }
