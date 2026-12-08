@@ -2,177 +2,195 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-08",
-  "issue_id": "daily-2026-12-08",
+  "issue_date": "2026-12-09",
+  "issue_id": "daily-2026-12-09",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-07T21:07:26Z",
-  "title": "Six arms and many little steps",
-  "lead": "Scientists showed robots arranging cups with six arms. In Kobe, a trial has begun of a robot designed to help older people in everyday life.",
+  "generated_at": "2026-12-08T21:09:22Z",
+  "title": "Robots in greenhouses and on the road",
+  "lead": "Japan is preparing a test of ten vegetable-picking robots. Researchers in the United States tested how a robot could work for eight hours without overheating its motors.",
   "news": [
     {
-      "id": "kawasaki-home-leo-care-facility-pilot",
-      "title": "A robot visits an elderly care home",
-      "summary": "Kawasaki has started a robot trial at a care home in Kobe. The team will examine how it talks with residents, accompanies them and records information about their day.",
-      "details": "On December 7, Japan's Kawasaki began testing a robot at an elderly care home in Kobe. People who live there may need help with everyday activities. The engineers want to learn how their machine can be useful to residents and the people who care for them.",
-      "technical_novelty": "The robot combines conversation software, sensors and automatic recording.",
-      "engineering_impact": "Care workers can tell the developers what kinds of assistance would be useful.",
-      "limitations": "The trial is still under way; results have not been announced.",
-      "evidence_status": "Kawasaki's December 7 announcement of the trial.",
-      "published_at": "2026-12-07",
-      "organization": "Kawasaki Heavy Industries",
+      "id": "agrist-joso-ten-harvest-robots",
+      "title": "Ten vegetable-picking robots planned for greenhouse trial",
+      "summary": "Japan's AGRIST plans to bring ten harvesting robots to its demonstration farm in Joso from spring 2027. The machines will pick cucumbers and peppers and help researchers study growing conditions.",
+      "details": "On December 8, Japanese company AGRIST announced plans to install ten vegetable-picking robots at an experimental farm in Joso. Cucumbers and green peppers grow in the farm's greenhouses. The machines are due to arrive gradually, beginning in spring 2027.",
+      "technical_novelty": "The robots collect information about fruit as they travel through the greenhouse.",
+      "engineering_impact": "Their observations may help improve the conditions in which plants grow.",
+      "limitations": "Operation of the ten machines still needs to be tested.",
+      "evidence_status": "AGRIST announcement dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "AGRIST",
       "source_ids": [
-        "khi-release"
+        "agrist-release",
+        "agrist-huroc",
+        "agrist-data"
       ],
       "time_window": "24h",
-      "body": "On December 7, Japan's Kawasaki began testing a robot at an elderly care home in Kobe. People who live there may need help with everyday activities. The engineers want to learn how their machine can be useful to residents and the people who care for them.\n\nDuring the test the robot will have conversations, adjusting the topic and speed of speech. It will also accompany people as they move around the care home. Sensors help the machine collect information about its surroundings. Another job is to record information about daily life automatically.\n\nThe trial runs until December 11. The developers will ask residents and workers about their needs so they can improve the robot. Later they hope to make it recognize the person speaking and notify staff when important events happen. Kawasaki aims to sell the device in fiscal year 2028. Its official name is Home LEO.",
+      "body": "On December 8, Japanese company AGRIST announced plans to install ten vegetable-picking robots at an experimental farm in Joso. Cucumbers and green peppers grow in the farm's greenhouses. The machines are due to arrive gradually, beginning in spring 2027.\n\nAs a robot travels along a row of plants, it can gather information about fruit and plant growth. For example, it can help researchers find out whether plants develop differently in one part of the greenhouse than in another. The company wants to use the information in software that controls growing conditions.\n\nThere is more to greenhouse work than picking vegetables. People also look after shoots and stems as plants grow. The developers want to see how several robots can work alongside people and how different jobs can be divided. They have not yet announced how many vegetables the ten machines will be able to pick in a day. That is one question the trial can help explore.",
       "image": null
     },
     {
-      "id": "cleo-robot-development-agent",
-      "title": "Six robot arms learn to sort cups",
-      "summary": "Researchers at UC Berkeley and partner organizations presented software that creates training movements for robots. They demonstrated real robot arms playing air hockey and six arms sorting cups.",
-      "details": "On December 4, researchers at UC Berkeley and their colleagues explained a way to train robot arms without asking people to demonstrate every new task. Their software first builds a computer model of the workspace and tries to work with virtual objects. Failed attempts can help it change its approach.",
-      "technical_novelty": "The software tries movements in a computer model and trains a separate robot controller.",
-      "engineering_impact": "A robot can execute learned movements quickly.",
-      "limitations": "Some physical objects are difficult to reproduce in a computer model.",
-      "evidence_status": "Technical report from the researchers, December 4.",
-      "published_at": "2026-12-04",
-      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
+      "id": "jhu-beat-it-full-shift-humanoid",
+      "title": "A robot runs for eight hours without overheating its motors",
+      "summary": "Johns Hopkins University researchers developed a way to check both movement and motor temperature. In their test the robot performed 17 tasks during eight hours without a fall or overheated motor.",
+      "details": "On December 6, researchers at Johns Hopkins University described a way to control a humanoid robot during long periods of work. If a machine moves its arms or legs repeatedly, its electric motors can become hot. The scientists want to account for that heat while also helping the robot stay balanced.",
+      "technical_novelty": "Software checks whether a movement is safe, accounting for motor temperature.",
+      "engineering_impact": "The controller can manage the strain placed on motors.",
+      "limitations": "The result concerns the reported long-duration experiment.",
+      "evidence_status": "Researchers' project announcement dated December 6.",
+      "published_at": "2026-12-06",
+      "organization": "Johns Hopkins University Alliance AI Lab",
       "source_ids": [
-        "cleo-report"
+        "beat-project"
+      ],
+      "time_window": "72h",
+      "body": "On December 6, researchers at Johns Hopkins University described a way to control a humanoid robot during long periods of work. If a machine moves its arms or legs repeatedly, its electric motors can become hot. The scientists want to account for that heat while also helping the robot stay balanced.\n\nThey developed software that checks whether a proposed movement is safe before the robot performs it. In a computer model, they can explore how the robot's body might move and how the temperature of its motors might change. Another program was trained to control the whole body while taking the heat into account.\n\nThe scientists tested their approach on a physical robot. They report that the experiment lasted eight hours, during which it performed 17 tasks without falling or overheating a motor. To use this approach on another robot, engineers would need to consider how its own motors heat up. The methods are called BEAT-IT and CoolMimic.",
+      "image": null
+    },
+    {
+      "id": "tensor-robocar-vinfast-production",
+      "title": "A factory begins building a car designed to drive itself",
+      "summary": "Tensor announced that production of its car had begun at a VinFast factory in Vietnam. It is designed to drive automatically in permitted conditions and allow a person to drive outside them.",
+      "details": "On December 7, American company Tensor announced that production of its new cars had begun on November 28 at a VinFast factory in Vietnam. The cars are designed to drive themselves in certain permitted conditions. Outside those conditions, a person can unfold the steering wheel and pedals to drive normally.",
+      "technical_novelty": "The vehicle combines sensors, onboard computers and fold-away driving controls.",
+      "engineering_impact": "Each vehicle undergoes sensor adjustment at the factory.",
+      "limitations": "Deliveries are planned for early 2027; permission to operate depends on the market.",
+      "evidence_status": "Tensor announcement dated December 7.",
+      "published_at": "2026-12-07",
+      "organization": "Tensor and VinFast",
+      "source_ids": [
+        "tensor-release",
+        "tensor-vietnam"
+      ],
+      "time_window": "72h",
+      "body": "On December 7, American company Tensor announced that production of its new cars had begun on November 28 at a VinFast factory in Vietnam. The cars are designed to drive themselves in certain permitted conditions. Outside those conditions, a person can unfold the steering wheel and pedals to drive normally.\n\nThe car has 17 exterior cameras, five laser distance sensors and six radars that use radio waves to gather information about the road. After assembly, workers calibrate the sensors, meaning they adjust them so their measurements are accurate. This happens first in a special room and then at an outdoor site.\n\nTensor designed the car and its software, while VinFast makes the vehicles. The company plans to deliver the first customer cars in the United Arab Emirates in early 2027. They will be able to drive themselves only in locations and conditions where automated operation is permitted. The model is called Robocar.",
+      "image": null
+    },
+    {
+      "id": "amd-robotec-ai-acquisition",
+      "title": "A chip maker buys a company that creates virtual robot tests",
+      "summary": "AMD has acquired Polish company Robotec.ai, which makes software for testing robots in computers. The tools can help engineers try different processors before building a physical machine.",
+      "details": "On December 7, AMD, a company that makes computer processors, announced that it had acquired Polish company Robotec.ai. It develops computer programs for simulating robots and self-driving cars. On December 8, the lawyers who helped with the transaction explained that another company in the AMD group, Xilinx, bought all the shares.",
+      "technical_novelty": "A virtual robot can be connected to a real control computer.",
+      "engineering_impact": "This helps examine how control software reacts to different conditions.",
+      "limitations": "The schedule for new combined tools is unknown.",
+      "evidence_status": "AMD statement dated December 7 and legal advisers' announcement dated December 8.",
+      "published_at": "2026-12-07",
+      "organization": "AMD and Robotec.ai",
+      "source_ids": [
+        "amd-release",
+        "pinsent-sale"
+      ],
+      "time_window": "72h",
+      "body": "On December 7, AMD, a company that makes computer processors, announced that it had acquired Polish company Robotec.ai. It develops computer programs for simulating robots and self-driving cars. On December 8, the lawyers who helped with the transaction explained that another company in the AMD group, Xilinx, bought all the shares.\n\nImagine that engineers want to test a robot travelling through a warehouse. They can build a virtual warehouse and robot on a computer, then connect a real control computer to the simulated machine. That lets them examine how quickly the program reacts to changes in its surroundings.\n\nAMD wants developers to compare computers and work out which calculations should happen close to sensors and motors and which should happen in the main computer. This can affect how quickly the robot responds and how much electricity it uses. AMD has not yet announced when the combined tools will be available or which machines will work with them.",
+      "image": null
+    },
+    {
+      "id": "amazon-far-1-robotics-native-model",
+      "title": "A computer learns to distinguish objects and estimate distances",
+      "summary": "Researchers at Amazon presented software that handles pictures, words and information about distance. They also tested whether it could create images of how a scene might change.",
+      "details": "On December 4, Amazon researchers described a computer program intended for future robots. A camera might give a machine a picture of a table covered with objects. To pick up a cup, though, a robot needs to work out which parts of the picture belong to the cup and how far away it is.",
+      "technical_novelty": "One model handles several types of information.",
+      "engineering_impact": "It may help developers build robot-control programs.",
+      "limitations": "Access for developers outside Amazon has not been decided.",
+      "evidence_status": "Amazon technical report dated December 4 and recap dated December 8.",
+      "published_at": "2026-12-04",
+      "organization": "Amazon Frontier AI & Robotics",
+      "source_ids": [
+        "far-report",
+        "aws-recap"
       ],
       "time_window": "7d",
-      "body": "On December 4, researchers at UC Berkeley and their colleagues explained a way to train robot arms without asking people to demonstrate every new task. Their software first builds a computer model of the workspace and tries to work with virtual objects. Failed attempts can help it change its approach.\n\nSuccessful movements in the computer become training examples for another program. Learning from examples is a little like watching someone show you a new action. With enough examples, the program can learn to issue commands to a real robot arm. When it fails in the computer model, new examples can address the troublesome situations.\n\nThe team showed physical robot arms playing air hockey and putting a battery into a flashlight. Six arms even sorted and stacked cups around a shared table. Some complicated objects are hard to reproduce accurately in a computer model, however. That affects how well the trained movements will work with real objects. The development program is called Cléo.",
-      "image": null
-    },
-    {
-      "id": "asist-nanoparticle-autonomous-lab",
-      "title": "A laboratory makes incredibly small particles",
-      "summary": "Japanese company a.s.ist built a system that searches for conditions to produce tiny particles and performs experiments. It has examined some of the resulting samples using special instruments during internal tests.",
-      "details": "On December 7, Japanese company a.s.ist described an automated laboratory for making nanoparticles. These particles are so small that their sizes are conveniently measured in nanometres. One nanometre is a billionth of a metre. Scientists can specify the desired range of particle sizes, and the laboratory software searches for suitable experimental conditions.",
-      "technical_novelty": "Computer calculations are connected to material production and measurement.",
-      "engineering_impact": "Several related laboratory operations can run automatically.",
-      "limitations": "The company has not reported how many experiments were needed to reach a target.",
-      "evidence_status": "Company announcement, December 7.",
-      "published_at": "2026-12-07",
-      "organization": "a.s.ist",
-      "source_ids": [
-        "lab-release"
-      ],
-      "time_window": "24h",
-      "body": "On December 7, Japanese company a.s.ist described an automated laboratory for making nanoparticles. These particles are so small that their sizes are conveniently measured in nanometres. One nanometre is a billionth of a metre. Scientists can specify the desired range of particle sizes, and the laboratory software searches for suitable experimental conditions.\n\nFinding a recipe for a material normally means trying different conditions. In this system, a computer helps choose the conditions, and laboratory equipment makes the material, measures it and analyses the results automatically. Staff can follow the progress through the accompanying software.\n\nDuring internal tests, the company used an electron microscope to examine tiny details and another instrument to identify chemical elements in the sample. Nanoparticles can be useful in sensors and optical devices, for example. The company has not yet said how long the experiments took or how closely the resulting sizes matched the target.",
-      "image": null
-    },
-    {
-      "id": "tempolam-event-tempo-manipulation",
-      "title": "A robot learns to keep track of a multi-step task",
-      "summary": "South China University of Technology researchers designed a way for robots to remember the current stage of a task. On a robot arm, the share of fully completed tasks rose from 38.3 to 55 percent.",
-      "details": "On December 4, researchers at South China University of Technology described software that helps robot arms carry out tasks with several stages. Imagine opening a cabinet, picking up a cup and placing it on a shelf. If the door moves more slowly than expected, the robot should not reach for the cup too early.",
-      "technical_novelty": "Software keeps the current goal separate from information about recent movement.",
-      "engineering_impact": "The program can adjust movement commands while keeping the same goal.",
-      "limitations": "Three tasks were tested on a physical robot arm.",
-      "evidence_status": "Research paper dated December 4.",
-      "published_at": "2026-12-04",
-      "organization": "South China University of Technology",
-      "source_ids": [
-        "tempo-report"
-      ],
-      "time_window": "7d",
-      "body": "On December 4, researchers at South China University of Technology described software that helps robot arms carry out tasks with several stages. Imagine opening a cabinet, picking up a cup and placing it on a shelf. If the door moves more slowly than expected, the robot should not reach for the cup too early.\n\nThe new software keeps a description of the stage it is working on. Another part looks at recent changes in camera pictures and at the commands the robot has received. These pieces of information help the program work out the next movements while the current stage is still in progress.\n\nThe scientists tested their method on a real robot arm. It had to arrange blocks in a specified order and clear objects from a plate. Each of two programs had 20 attempts at each of three tasks. The older program completed all the steps in 38.3 percent of attempts, and the new one in 55 percent. The new method is called TempoLAM.",
-      "image": null
-    },
-    {
-      "id": "nvidia-dec7-export-controls-congress",
-      "title": "Why chip export rules matter to robots",
-      "summary": "US Vice-President JD Vance called for stronger rules on exports of advanced chips on December 7. He also said NVIDIA chief executive Jensen Huang is not under federal investigation.",
-      "details": "On December 7, US Vice-President JD Vance called for stronger rules about selling advanced computer chips to other countries. He also said that NVIDIA's chief executive, Jensen Huang, is not under federal investigation. According to two news agencies, Huang is expected to meet members of the US Congress on December 10 in a closed-door session. Lawmakers are asking questions about advanced chips reaching other countries and the rules for exporting them.",
-      "technical_novelty": "The discussion concerns access to powerful computing chips.",
-      "engineering_impact": "Rules can affect the computers available to robot developers.",
-      "limitations": "The statement did not introduce new export rules.",
-      "evidence_status": "December 7 Reuters and Associated Press reports; NVIDIA filings confirm the leadership status.",
-      "published_at": "2026-12-07",
-      "organization": "NVIDIA and US government",
-      "source_ids": [
-        "nv-reuters",
-        "nv-ap",
-        "nv-board",
-        "nv-filing"
-      ],
-      "time_window": "24h",
-      "body": "On December 7, US Vice-President JD Vance called for stronger rules about selling advanced computer chips to other countries. He also said that NVIDIA's chief executive, Jensen Huang, is not under federal investigation. According to two news agencies, Huang is expected to meet members of the US Congress on December 10 in a closed-door session. Lawmakers are asking questions about advanced chips reaching other countries and the rules for exporting them.\n\nNVIDIA makes chips that can perform many calculations at the same time. Engineers can use them to teach programs that control robots. For instance, a computer might test movements in a virtual room before engineers try the program on a real machine.\n\nGovernments set rules for sending certain technologies abroad. If those rules change, robot developers in some countries might have to check which computers they can buy or find other equipment. Vance was calling for stronger controls. No specific new rules were introduced in his statement, and the meeting with Congress has not yet taken place.",
+      "body": "On December 4, Amazon researchers described a computer program intended for future robots. A camera might give a machine a picture of a table covered with objects. To pick up a cup, though, a robot needs to work out which parts of the picture belong to the cup and how far away it is.\n\nThe new software can process several kinds of information. It can identify the region of a picture that belongs to an object and estimate how far away visible surfaces are. This information can help a developer prepare a robot's movement.\n\nIn another experiment, researchers gave the program a starting picture and a written instruction. It generated sequences of images from an overhead camera and two robot wrist cameras, illustrating how a scene might change during a task. These were computer-generated images. Amazon has not decided whether to make the program available to other developers. It is called FAR-1.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Computer examples for real robot arms",
-    "summary": "Scientists built software that tries movements in a computer model and uses them to teach real robots.",
-    "implications": "This can help train several robot arms to work around one table."
+    "title": "Keeping an eye on heat",
+    "summary": "Scientists developed software that checks robot movements while taking motor temperature into account.",
+    "implications": "Repeated movements can heat motors, so long experiments are important."
   },
   "sources": [
     {
-      "id": "khi-release",
-      "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html",
-      "domain": "www.khi.co.jp",
-      "organization": "Kawasaki Heavy Industries",
-      "published_at": "2026-12-07",
-      "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始"
-    },
-    {
-      "id": "cleo-report",
-      "url": "https://arxiv.org/html/2612.07934v1",
-      "domain": "arxiv.org",
-      "organization": "UC Berkeley, Carnegie Mellon University and Magenta Labs, Impossible Inc.",
-      "published_at": "2026-12-04",
-      "title": "Cléo: From Robot-Use To Robot-Dev Agents"
-    },
-    {
-      "id": "lab-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000009.000151204.html",
+      "id": "agrist-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000201.000050444.html",
       "domain": "prtimes.jp",
-      "organization": "a.s.ist",
-      "published_at": "2026-12-07",
-      "title": "〖全自動ラボ〗ナノ粒子の自動開発システムの構築に成功 - 他種の材料への展開を加速"
+      "organization": "AGRIST",
+      "published_at": "2026-12-08",
+      "title": "AGRIST、農林水産省SBIRフェーズ3実証農場に収穫ロボット計10台を2027年春に本格導入予定"
     },
     {
-      "id": "tempo-report",
-      "url": "https://arxiv.org/html/2612.07906v1",
-      "domain": "arxiv.org",
-      "organization": "South China University of Technology",
+      "id": "agrist-huroc",
+      "url": "https://media.huroc.org/articles/agrist-joso-farm-10-harvest-robots-2027/",
+      "domain": "media.huroc.org",
+      "organization": "HuRoC",
+      "published_at": "2026-12-08",
+      "title": "収穫ロボット10台と人が同じ温室で働く段取りをつくる。AGRIST、常総の実証農場に2027年春から順次導入"
+    },
+    {
+      "id": "agrist-data",
+      "url": "https://agrist.com/archives/16144",
+      "domain": "agrist.com",
+      "organization": "AGRIST",
+      "published_at": "2026-11-26",
+      "title": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築"
+    },
+    {
+      "id": "beat-project",
+      "url": "https://alliance-ai.cs.jhu.edu/beat-it/",
+      "domain": "alliance-ai.cs.jhu.edu",
+      "organization": "Johns Hopkins University Alliance AI Lab",
+      "published_at": "2026-12-06",
+      "title": "BEAT-IT: A Full-Stack Safety Filter for Full-Shift Humanoids"
+    },
+    {
+      "id": "tensor-release",
+      "url": "https://www.tensor.auto/press/tensor-robocar-sop",
+      "domain": "www.tensor.auto",
+      "organization": "Tensor",
+      "published_at": "2026-12-07",
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory"
+    },
+    {
+      "id": "tensor-vietnam",
+      "url": "https://bizhub.vietnamnews.vn/vinfast-begins-production-of-us-developed-level-4-autonomous-vehicle-in-hai-phong-post420698.html",
+      "domain": "bizhub.vietnamnews.vn",
+      "organization": "Việt Nam News",
+      "published_at": "2026-12-08",
+      "title": "VinFast begins production of US-developed Level 4 autonomous vehicle in Hải Phòng"
+    },
+    {
+      "id": "amd-release",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "domain": "newsroom.amd.com",
+      "organization": "AMD",
+      "published_at": "2026-12-07",
+      "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation"
+    },
+    {
+      "id": "pinsent-sale",
+      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-on-sale-of-robotec",
+      "domain": "www.pinsentmasons.com",
+      "organization": "Pinsent Masons",
+      "published_at": "2026-12-08",
+      "title": "Pinsent Masons advises on sale of Robotec.AI to Xilinx, part of the AMD group"
+    },
+    {
+      "id": "far-report",
+      "url": "https://far.amazon/FAR_1_tech_report.pdf",
+      "domain": "far.amazon",
+      "organization": "Amazon Frontier AI & Robotics",
       "published_at": "2026-12-04",
-      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation"
+      "title": "FAR-1: a robotics-native omni-model"
     },
     {
-      "id": "nv-reuters",
-      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-07",
-      "title": "Vance: US told Nvidia’s Jensen Huang he is not under investigation"
-    },
-    {
-      "id": "nv-ap",
-      "url": "https://apnews.com/article/61bd6158b61db4a93d3865bf7333578f",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-07",
-      "title": "Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns"
-    },
-    {
-      "id": "nv-board",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA",
-      "published_at": "2026-11-23",
-      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director"
-    },
-    {
-      "id": "nv-filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA",
-      "published_at": "2026-12-04",
-      "title": "Form NT 10-Q"
+      "id": "aws-recap",
+      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+      "domain": "aws.amazon.com",
+      "organization": "Amazon Web Services",
+      "published_at": "2026-12-08",
+      "title": "Physical AI at AWS re:Invent 2026: the recap"
     }
   ]
 }

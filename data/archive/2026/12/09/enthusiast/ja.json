@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-09",
+  "issue_id": "daily-2026-12-09",
+  "edition": "enthusiast",
+  "language": "ja",
+  "generated_at": "2026-12-08T21:09:22Z",
+  "title": "ロボットが長時間働くための条件",
+  "lead": "ジョンズ・ホプキンズ大学の研究者は、モーターの熱を考慮した制御を研究した。AGRISTは別の課題として、人と複数の機械が同じ温室で作業する方法を調べる。",
+  "news": [
+    {
+      "id": "jhu-beat-it-full-shift-humanoid",
+      "title": "ロボットの動作にモーター温度が関わる理由",
+      "summary": "ジョンズ・ホプキンズ大学の研究者は、動作の安定性とモーターの熱を考慮する制御方式を公開した。実機試験で8時間に17の課題を行い、転倒も過熱もなかったという。",
+      "details": "ジョンズ・ホプキンズ大学の研究者は12月6日、人型ロボットを長時間動かすための制御方式BEAT-ITを公開した。コンピューターで処理を続けると熱が生じるように、ロボットでも動作を繰り返すことでモーターが熱くなる。研究者はバランスを保つことに加え、候補となる動作で温度がどう変化するかも検討する仕組みを提案した。",
+      "technical_novelty": "身体の動きを予測するモデルとモーターの温度を物理法則から求めるモデルを組み合わせ、動作を監視する。別の制御モデルでは温度管理を考慮した学習を行う。",
+      "engineering_impact": "個々の動作の精度だけでなく、長時間の運転を制御の評価対象にできる。",
+      "limitations": "報告された実機試験と校正条件の範囲を超えた安全性は確認されていない。",
+      "evidence_status": "12月6日付の研究プロジェクトページ。著者らの報告による結果。",
+      "published_at": "2026-12-06",
+      "organization": "Johns Hopkins University Alliance AI Lab",
+      "source_ids": [
+        "beat-project"
+      ],
+      "time_window": "72h",
+      "body": "ジョンズ・ホプキンズ大学の研究者は12月6日、人型ロボットを長時間動かすための制御方式BEAT-ITを公開した。コンピューターで処理を続けると熱が生じるように、ロボットでも動作を繰り返すことでモーターが熱くなる。研究者はバランスを保つことに加え、候補となる動作で温度がどう変化するかも検討する仕組みを提案した。\n\n提案方式では、代わりの動作を出す制御モデルを、ハミルトン・ヤコビ法に基づく強化学習で訓練する。学習には、ロボットの身体の動きを学んだモデルと、物理法則に基づくモーターの温度モデルを合わせた環境モデルを用いる。予測の不確実性をデータから評価するコンフォーマル予測という統計的手法で、安全性の予測を校正する。実行時には監視機構が作業用モデルの候補動作を調べ、安全と予測した場合に実行を許す。別の制御モデルCoolMimicは、この安全性を考慮した仮想環境内で温度管理を学習する。\n\n仮想環境の試験では、失敗確率のしきい値を1％とした場合、提案方式で作業に関係する状態の85％を安全と判定できたという。比較方式では最大64％だった。実機ではBEAT-ITとCoolMimicを組み合わせ、8時間にわたり17の課題を行い、転倒もモーターの過熱も発生しなかったと報告された。\n\n長時間動くロボットではモーターの力の強さだけでなく、動作を繰り返したときに蓄積する熱も問題になる。動作一つ一つが可能であっても、温度の変化に応じて負荷を調整する必要がある。",
+      "image": null
+    },
+    {
+      "id": "tensor-robocar-vinfast-production",
+      "title": "折り畳めるハンドルを備えた自動運転車が生産段階へ",
+      "summary": "TensorはベトナムのVinFastの工場で自動運転車の生産を始めたと発表した。許可された条件内ではシステムが運転し、その範囲外では人が運転できる設計である。",
+      "details": "Tensorは12月7日、ベトナムのハイフォンにあるVinFastの工場で11月28日にRobocarの生産を始めたと発表した。自動運転システムのほか、折り畳めるハンドルとペダルを備える車だ。2025年8月の発表から15か月余りで量産品質の車両が完成したという。Tensorは車両設計とソフトウェアを担当し、VinFastは車体加工や組み立てを行う。",
+      "technical_novelty": "NVIDIA DRIVE AGX Thorを使う主計算機に予備の計算機を組み合わせ、工場でセンサーの校正を行う。",
+      "engineering_impact": "製造工程では車両ごとにソフトウェアを組み込み、センサーの測定精度を確保する必要がある。",
+      "limitations": "生産台数は公表されておらず、顧客への納入や市場ごとの運行許可は今後の段階である。",
+      "evidence_status": "Tensorの12月7日付発表とVietnam Newsの12月8日付報道。",
+      "published_at": "2026-12-07",
+      "organization": "Tensor and VinFast",
+      "source_ids": [
+        "tensor-release",
+        "tensor-vietnam"
+      ],
+      "time_window": "72h",
+      "body": "Tensorは12月7日、ベトナムのハイフォンにあるVinFastの工場で11月28日にRobocarの生産を始めたと発表した。自動運転システムのほか、折り畳めるハンドルとペダルを備える車だ。2025年8月の発表から15か月余りで量産品質の車両が完成したという。Tensorは車両設計とソフトウェアを担当し、VinFastは車体加工や組み立てを行う。\n\n発表によると、主な計算機はNVIDIA DRIVE AGX Thorの8個のシステム・オン・チップで構成される。Texas Instruments、NXP、Renesasの部品を使った予備および緊急時の計算機も備える。車外のカメラ17台、レーザー光で距離を測るライダー5台、電波で周囲を調べるレーダー6台が自動運転システムにデータを送る。組み立て後にはセンサーの校正、つまり測定結果が適切になるように調整する作業を2段階で行う。工場内の専用の部屋での校正に加え、屋外でも遠距離を測るセンサーを校正する。\n\n同社はこの車を、定められた運行条件の範囲内で運転操作をシステムが担うレベル4の自動運転車として位置付ける。その範囲外では、折り畳んだハンドルとペダルを展開し、手動運転または運転者が監視するレベル2の運転支援を使える。顧客への納入は2027年初めにアラブ首長国連邦で始め、その後米国と欧州連合へ広げる計画だ。Tensorによれば、予約や購入意向を示す書面は8000台分を超えている。\n\n一台の車に折り畳めるハンドルやペダルと自動運転システムを備える構成だ。運転者なしで走行できるかどうかは、システムの使用が認められた場所や運行条件によって変わる。",
+      "image": null
+    },
+    {
+      "id": "agrist-joso-ten-harvest-robots",
+      "title": "収穫ロボットが温室の生育状況も調べる",
+      "summary": "AGRISTは2027年春から実証農場に収穫ロボット10台を順次導入する計画を発表した。果実を取りながら作物の育ち方を調べ、栽培環境の制御に生かす。",
+      "details": "AGRISTは12月8日、茨城県常総市の温室で自動収穫ロボットを2027年春から順次導入し、計10台を使う計画を発表した。対象はキュウリとピーマンだが、ロボットが植物の間を移動することで生育状況も調べられる。農場は農林水産省の中小企業イノベーション創出推進事業（SBIR）の第3段階における大規模実証拠点である。",
+      "technical_novelty": "収穫ロボットが移動しながら果実や生育状況を調べ、環境制御や作業計画のためのデータを集める。",
+      "engineering_impact": "単体の動作だけでなく、複数台の機体と職員の作業を組み合わせた運用を調べる。",
+      "limitations": "10台の本格導入は今後の計画であり、作物別の配備台数や目標収穫量、費用は公表されていない。",
+      "evidence_status": "AGRISTの12月8日付発表と業界メディアHuRoCの報道。",
+      "published_at": "2026-12-08",
+      "organization": "AGRIST",
+      "source_ids": [
+        "agrist-release",
+        "agrist-huroc",
+        "agrist-data"
+      ],
+      "time_window": "24h",
+      "body": "AGRISTは12月8日、茨城県常総市の温室で自動収穫ロボットを2027年春から順次導入し、計10台を使う計画を発表した。対象はキュウリとピーマンだが、ロボットが植物の間を移動することで生育状況も調べられる。農場は農林水産省の中小企業イノベーション創出推進事業（SBIR）の第3段階における大規模実証拠点である。\n\n今回の計画では、広い温室の中で複数台の収穫ロボットを運用する体制を整えると同時に、ロボットを移動しながらデータを集める装置として活用する。通路や場所ごとに果実と作物の生育に関する情報を取得し、温室内の栽培環境を制御するAIシステムACFの改善に役立てる考えだ。また、作業計画や勤務シフト、収穫実績を管理するアプリAFPにも果実データを連携する。AGRISTは11月26日に収穫ロボットからアプリにデータを送る基盤を構築したと発表している。\n\n温室の作業は野菜の収穫だけではない。人がわき芽を取り除いたり、枝やつるの形を整えたりする作業もある。同社は人の作業とロボットの収穫を連携させ、収穫作業のどの部分をロボットで代替できるかを調べながら、標準的な作業手順を確立する方針だ。今回の実証を踏まえて2028年度以降の社会実装を進め、農場向けの総合的なサービスも展開する考えである。\n\nロボットが温室の通路を移動すると、野菜を収穫するだけでなく、場所による生育の違いを調べることもできる。こうして集めた情報を今後の栽培環境の調整に生かすことが狙いだ。",
+      "image": null
+    },
+    {
+      "id": "amazon-far-1-robotics-native-model",
+      "title": "物の領域と奥行き、未来の画像を一つのモデルで扱う",
+      "summary": "Amazonの研究チームは画像や文章、奥行き、動作を扱うFAR-1を公開した。物体の認識に加えて、将来の場面を画像として生成する実験も行った。",
+      "details": "Amazon Frontier AI & Roboticsは12月4日、ロボットに必要なさまざまな情報を扱うFAR-1について技術報告を公開した。一枚の画像だけでは、物体の境目や距離が分かりにくい場合がある。画像や文章、奥行き、物体が占める領域、カメラの位置や向き、動作に関する情報を一つのモデルで扱うことを目指した研究である。",
+      "technical_novelty": "共通の情報処理モデルと、画像を内部表現に変換したり画像情報を生成したりする専用の機構を組み合わせる。",
+      "engineering_impact": "異なる認識課題を共通の基盤モデルで扱うための研究が進む。",
+      "limitations": "外部の開発者に提供するかどうかは決まっておらず、実機での自律作業の性能は報告されていない。",
+      "evidence_status": "Amazonの12月4日付技術報告とAWSの12月8日付記事。",
+      "published_at": "2026-12-04",
+      "organization": "Amazon Frontier AI & Robotics",
+      "source_ids": [
+        "far-report",
+        "aws-recap"
+      ],
+      "time_window": "7d",
+      "body": "Amazon Frontier AI & Roboticsは12月4日、ロボットに必要なさまざまな情報を扱うFAR-1について技術報告を公開した。一枚の画像だけでは、物体の境目や距離が分かりにくい場合がある。画像や文章、奥行き、物体が占める領域、カメラの位置や向き、動作に関する情報を一つのモデルで扱うことを目指した研究である。\n\n12月8日に公開されたAWSの記事によれば、モデルのパラメーター数は620億である。画像を内部の特徴表現に変換する視覚エンコーダーと、複数の専門処理部分から適したものを選んで計算する混合エキスパート方式のトランスフォーマーを組み合わせている。さらに、さまざまな種類の視覚情報を出力する機構も持つ。例えば、言葉による指示で示された対象が画像のどの位置にあるかを判断したり、複数のカメラ画像から物体の形や位置を推定したりする研究に使える構成である。\n\n技術報告では将来の場面を連続する画像として生成する実験も取り上げた。最初の画像と作業指示を与えると、上方から見た画像と、左右のロボットアームの手首にあるカメラから見た画像を時系列に沿って生成する。作業中に周囲の様子がどう変化するかを表現する研究である。AWSはFAR-1をAmazonの社内向け基盤モデルと説明しており、社外の開発者にどのように提供するかについてはまだ決まっていない。\n\n物体の領域を表すマスクを使うと、例えば画像中のカップと周囲の机を区別できる。奥行きの情報を組み合わせると、見えている面がどのくらい離れているかも推定できる。",
+      "image": null
+    },
+    {
+      "id": "amd-robotec-ai-acquisition",
+      "title": "半導体メーカーがロボットの仮想試験を手掛ける理由",
+      "summary": "AMDはロボットや自動運転車の仮想試験用ソフトウェアを開発するRobotec.aiを買収した。実機を作る前に、異なる計算機での動作を比較できるようにする狙いだ。",
+      "details": "AMDは12月7日、ロボットや自動運転車の仮想試験用ソフトウェアを作るポーランドのRobotec.aiを買収したと発表した。実際の機体を組み立てる前に、どの計算機を選ぶとよいかを調べる技術は、半導体メーカーにも関係する。8日には売り手側の法律事務所Pinsent Masonsが、AMDグループのXilinxによる全株式の取得を明らかにした。",
+      "technical_novelty": "デジタルツインや物理シミュレーション、実際の制御機器を仮想環境と接続する試験技術が加わる。",
+      "engineering_impact": "設計段階で計算機の選択や処理の分担を検討できるようにする。",
+      "limitations": "買収額や具体的な製品統合の時期、対応機器は公表されていない。",
+      "evidence_status": "AMDの12月7日付発表と売り手側の法律事務所による12月8日付発表。",
+      "published_at": "2026-12-07",
+      "organization": "AMD and Robotec.ai",
+      "source_ids": [
+        "amd-release",
+        "pinsent-sale"
+      ],
+      "time_window": "72h",
+      "body": "AMDは12月7日、ロボットや自動運転車の仮想試験用ソフトウェアを作るポーランドのRobotec.aiを買収したと発表した。実際の機体を組み立てる前に、どの計算機を選ぶとよいかを調べる技術は、半導体メーカーにも関係する。8日には売り手側の法律事務所Pinsent Masonsが、AMDグループのXilinxによる全株式の取得を明らかにした。\n\nRobotec.aiはオープンソースと商用のシミュレーションツールを組み合わせており、RoSiやAIKROSといった開発基盤を提供している。デジタルツインは実際の装置や作業場所をコンピューターの中に再現する技術で、物理シミュレーションは物体の動きや接触を計算する。ハードウェア・イン・ザ・ループ試験では、実際の制御用計算機をコンピューター内のロボットモデルにつなぎ、制御ソフトウェアの応答を調べることができる。物理的な機体に同じ試験条件を与える必要がない。\n\nAMDは、センサーやモーターの近くで行う情報処理と、複数の情報をまとめて判断する処理をどのように分担させるか、顧客が設計段階で検討できるようにする方針だ。処理の分担は動作の応答時間や消費電力に関わる。仮想環境で異なる計算機を評価する機会を設け、機体の設計が決まる前に比較できるようにしたい考えである。同社はロボットやシミュレーションの開発環境について、引き続き幅広い選択肢を提供する姿勢も示した。\n\n高価なロボットを組み立てる前に、制御プログラムが異なる計算機でどのように動くかを調べられる。Robotec.aiの仮想試験技術とAMDの半導体事業は、この開発段階でつながる。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "モーター温度に応じた動作制御",
+    "summary": "モーターの温度とバランスを考慮する制御方式を試し、ロボットは8時間に17の課題を行ったという。",
+    "implications": "何度も動作を繰り返すと、バランスと同じようにモーターの熱も動き方を制限する条件になる。"
+  },
+  "sources": [
+    {
+      "id": "beat-project",
+      "url": "https://alliance-ai.cs.jhu.edu/beat-it/",
+      "domain": "alliance-ai.cs.jhu.edu",
+      "organization": "Johns Hopkins University Alliance AI Lab",
+      "published_at": "2026-12-06",
+      "title": "BEAT-IT: A Full-Stack Safety Filter for Full-Shift Humanoids"
+    },
+    {
+      "id": "tensor-release",
+      "url": "https://www.tensor.auto/press/tensor-robocar-sop",
+      "domain": "www.tensor.auto",
+      "organization": "Tensor",
+      "published_at": "2026-12-07",
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory"
+    },
+    {
+      "id": "tensor-vietnam",
+      "url": "https://bizhub.vietnamnews.vn/vinfast-begins-production-of-us-developed-level-4-autonomous-vehicle-in-hai-phong-post420698.html",
+      "domain": "bizhub.vietnamnews.vn",
+      "organization": "Việt Nam News",
+      "published_at": "2026-12-08",
+      "title": "VinFast begins production of US-developed Level 4 autonomous vehicle in Hải Phòng"
+    },
+    {
+      "id": "agrist-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000201.000050444.html",
+      "domain": "prtimes.jp",
+      "organization": "AGRIST",
+      "published_at": "2026-12-08",
+      "title": "AGRIST、農林水産省SBIRフェーズ3実証農場に収穫ロボット計10台を2027年春に本格導入予定"
+    },
+    {
+      "id": "agrist-huroc",
+      "url": "https://media.huroc.org/articles/agrist-joso-farm-10-harvest-robots-2027/",
+      "domain": "media.huroc.org",
+      "organization": "HuRoC",
+      "published_at": "2026-12-08",
+      "title": "収穫ロボット10台と人が同じ温室で働く段取りをつくる。AGRIST、常総の実証農場に2027年春から順次導入"
+    },
+    {
+      "id": "agrist-data",
+      "url": "https://agrist.com/archives/16144",
+      "domain": "agrist.com",
+      "organization": "AGRIST",
+      "published_at": "2026-11-26",
+      "title": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築"
+    },
+    {
+      "id": "far-report",
+      "url": "https://far.amazon/FAR_1_tech_report.pdf",
+      "domain": "far.amazon",
+      "organization": "Amazon Frontier AI & Robotics",
+      "published_at": "2026-12-04",
+      "title": "FAR-1: a robotics-native omni-model"
+    },
+    {
+      "id": "aws-recap",
+      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+      "domain": "aws.amazon.com",
+      "organization": "Amazon Web Services",
+      "published_at": "2026-12-08",
+      "title": "Physical AI at AWS re:Invent 2026: the recap"
+    },
+    {
+      "id": "amd-release",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "domain": "newsroom.amd.com",
+      "organization": "AMD",
+      "published_at": "2026-12-07",
+      "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation"
+    },
+    {
+      "id": "pinsent-sale",
+      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-on-sale-of-robotec",
+      "domain": "www.pinsentmasons.com",
+      "organization": "Pinsent Masons",
+      "published_at": "2026-12-08",
+      "title": "Pinsent Masons advises on sale of Robotec.AI to Xilinx, part of the AMD group"
+    }
+  ]
+}
