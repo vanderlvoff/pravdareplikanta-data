@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-09",
+  "issue_id": "daily-2026-12-09",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-08T21:09:22Z",
+  "title": "Robot endurance requires load management",
+  "lead": "Johns Hopkins researchers tested humanoid control with attention to stability and motor temperature. AMD is expanding its robotics simulation capabilities.",
+  "news": [
+    {
+      "id": "jhu-beat-it-full-shift-humanoid",
+      "title": "A humanoid completes an eight-hour test with motor-temperature control",
+      "summary": "Johns Hopkins University's Alliance AI Lab presented a method for checking both movement stability and actuator temperature in a humanoid robot. The researchers report 17 tasks during an eight-hour physical test without a fall or overheated motor.",
+      "details": "On December 6, researchers at Johns Hopkins University's Alliance AI Lab published a description of BEAT-IT, a system designed to help humanoid robots operate for extended periods. They address two risks: loss of balance during movement and accumulation of heat in electric motors. A robot may execute an individual movement correctly, yet repeated demands can raise actuator temperature enough to limit continued operation. The approach therefore evaluates both kinds of risk when choosing movement commands.",
+      "technical_novelty": "The safety filter predicts consequences of commands using learned body dynamics and a physical motor-temperature model; a separate controller is trained with thermal constraints.",
+      "engineering_impact": "Long-duration operation can be evaluated alongside the ability to execute individual movements.",
+      "limitations": "The evidence concerns the reported test conditions; safety beyond the calibrated conditions is not established.",
+      "evidence_status": "Research project page dated December 6; author-reported results.",
+      "published_at": "2026-12-06",
+      "organization": "Johns Hopkins University Alliance AI Lab",
+      "source_ids": [
+        "beat-project"
+      ],
+      "time_window": "72h",
+      "body": "On December 6, researchers at Johns Hopkins University's Alliance AI Lab published a description of BEAT-IT, a system designed to help humanoid robots operate for extended periods. They address two risks: loss of balance during movement and accumulation of heat in electric motors. A robot may execute an individual movement correctly, yet repeated demands can raise actuator temperature enough to limit continued operation. The approach therefore evaluates both kinds of risk when choosing movement commands.\n\nThe system includes a fallback policy, a controller that generates actions, trained using model-based Hamilton–Jacobi reinforcement learning. The hybrid world model used for training combines learned body dynamics with a physics-based description of motor temperature. A statistical technique called conformal prediction calibrates the safety forecasts against examples. During execution, a monitoring component accepts a proposed task action when it is predicted to be safe. A second component, CoolMimic, is a whole-body controller trained to actively manage temperature within a simulated environment protected by the filter.\n\nIn simulation, the authors say BEAT-IT certified 85 percent of mission-relevant states at a 1 percent failure threshold, compared with at most 64 percent for baseline filters. In a physical experiment, the combination of BEAT-IT and CoolMimic enabled a humanoid to perform 17 tasks during eight hours without a single fall or overheated motor.\n\nActuator state thus becomes part of the control problem: action admissibility depends on predicted thermal conditions as well as the mechanics of the current pose. Replication would require motor-specific parameters and calibration conditions.",
+      "image": null
+    },
+    {
+      "id": "amazon-far-1-robotics-native-model",
+      "title": "Amazon describes a multimodal foundation model for robotics",
+      "summary": "Amazon Frontier AI & Robotics presented FAR-1, a neural model that handles text, images, depth, object boundaries and robot actions. Its report focuses primarily on perception, spatial understanding and the generation of future scene images.",
+      "details": "On December 4, Amazon Frontier AI & Robotics published its technical report on FAR-1, a foundation model intended for robotics. The researchers aim to combine images and language with depth information, camera poses, segmentation masks that identify which image regions belong to objects, and representations of robot actions. Most of the reported experiments concern perception and understanding of a scene, capacities that a robot needs before it can select appropriate movements.",
+      "technical_novelty": "The architecture combines a common sequence-processing mechanism with specialized visual encoding and decoding components.",
+      "engineering_impact": "Combining perceptual tasks may provide a common foundation for different robot controllers.",
+      "limitations": "External availability has not been determined; the report does not establish physical autonomous-task performance.",
+      "evidence_status": "Amazon technical report dated December 4; AWS recap dated December 8.",
+      "published_at": "2026-12-04",
+      "organization": "Amazon Frontier AI & Robotics",
+      "source_ids": [
+        "far-report",
+        "aws-recap"
+      ],
+      "time_window": "7d",
+      "body": "On December 4, Amazon Frontier AI & Robotics published its technical report on FAR-1, a foundation model intended for robotics. The researchers aim to combine images and language with depth information, camera poses, segmentation masks that identify which image regions belong to objects, and representations of robot actions. Most of the reported experiments concern perception and understanding of a scene, capacities that a robot needs before it can select appropriate movements.\n\nThe AWS recap published December 8 describes the model as having 62 billion parameters. Its architecture includes a visual encoder that transforms an image into an internal representation and a mixture-of-experts transformer, a network that selects suitable specialist computational blocks for processing portions of its input. Output modules generate several kinds of visual information. This structure provides a way to explore tasks where a system must connect verbal instructions with object positions or reconstruct scene geometry from multiple camera views.\n\nThe technical report also examines the generation of sequences of future images. Given an initial frame and textual instruction, the model generates successive views from an overhead camera and two cameras mounted on robot wrists. Such experiments explore predicted visual changes as an operation progresses. AWS describes FAR-1 as an internal Amazon foundation model and says a decision on making it available to external developers has not been made.\n\nThe ability to perform segmentation, depth estimation and visual generation within one model does not establish the accuracy of its eventual movement commands. Particular control models need separate evaluation on hardware.",
+      "image": null
+    },
+    {
+      "id": "amd-robotec-ai-acquisition",
+      "title": "AMD acquires robot simulation developer Robotec.ai",
+      "summary": "AMD announced the acquisition of Warsaw-based Robotec.ai, which develops simulation software for robots and autonomous vehicles. AMD intends to combine these tools with its computing portfolio.",
+      "details": "On December 7, AMD announced that it had acquired Robotec.ai, a Warsaw company specializing in simulation for robotics and autonomous vehicles. The processor designer is expanding into software that engineers use while designing and testing machines. Pinsent Masons, the legal firm advising the sellers, clarified the transaction structure on December 8: Xilinx, a company within the AMD group, purchased 100 percent of Robotec.ai's shares.",
+      "technical_novelty": "The acquired technology includes digital twins, physics-based simulation and hardware-in-the-loop testing.",
+      "engineering_impact": "Developers can investigate computing-platform selection and the distribution of processing during the design stage.",
+      "limitations": "Transaction value, integration timeline and supported product configurations were not disclosed.",
+      "evidence_status": "AMD announcement dated December 7 and sellers' legal adviser statement dated December 8.",
+      "published_at": "2026-12-07",
+      "organization": "AMD and Robotec.ai",
+      "source_ids": [
+        "amd-release",
+        "pinsent-sale"
+      ],
+      "time_window": "72h",
+      "body": "On December 7, AMD announced that it had acquired Robotec.ai, a Warsaw company specializing in simulation for robotics and autonomous vehicles. The processor designer is expanding into software that engineers use while designing and testing machines. Pinsent Masons, the legal firm advising the sellers, clarified the transaction structure on December 8: Xilinx, a company within the AMD group, purchased 100 percent of Robotec.ai's shares.\n\nRobotec.ai connects open-source and commercial simulation tools. Its products include RoSi and AIKROS. A digital twin represents physical equipment and its surroundings in a computer model, while physics-based simulation calculates the movement and interaction of objects. Hardware-in-the-loop testing connects real computing equipment to a simulated robot, allowing developers to examine how control software responds without exposing the physical machine to the same experimental conditions.\n\nAMD intends to help customers explore how to distribute processing between devices near sensors or motors and a central system that combines information. That distribution affects response time and energy consumption. The aim is to allow engineers to evaluate prospective computing configurations before committing to a design. AMD also stated that it remains committed to an open robotics and simulation ecosystem, working with partners to preserve customers' choice of development tools.\n\nPractical integration depends on communication interfaces with physical controllers and the accuracy of simulated timing and power behaviour. The announcement does not identify which hardware and tools will be supported by the combined products.",
+      "image": null
+    },
+    {
+      "id": "agrist-joso-ten-harvest-robots",
+      "title": "AGRIST plans coordinated operation of ten harvesting robots",
+      "summary": "Japanese company AGRIST announced plans to introduce ten automated harvesting robots gradually from spring 2027 at its demonstration farm in Joso. It will examine multi-robot operation, crop data collection and coordination with greenhouse workers.",
+      "details": "On December 8, Japanese company AGRIST announced that it plans to introduce ten of its automated harvesting robots gradually at a demonstration farm in Joso, Ibaraki Prefecture, from spring 2027. The site is part of the third phase of Japan's agriculture ministry's SBIR programme for large-scale demonstration of technologies developed by small businesses. The machines are intended for greenhouses growing cucumbers and green peppers.",
+      "technical_novelty": "Mobile harvesters will collect crop and fruit observations for environmental control and farm planning software.",
+      "engineering_impact": "The trial extends the challenge from controlling a single robot to coordinating people and multiple machines.",
+      "limitations": "The deployment remains planned; target throughput, allocation by crop and costs have not been disclosed.",
+      "evidence_status": "AGRIST announcement dated December 8 and HuRoC industry coverage.",
+      "published_at": "2026-12-08",
+      "organization": "AGRIST",
+      "source_ids": [
+        "agrist-release",
+        "agrist-huroc",
+        "agrist-data"
+      ],
+      "time_window": "24h",
+      "body": "On December 8, Japanese company AGRIST announced that it plans to introduce ten of its automated harvesting robots gradually at a demonstration farm in Joso, Ibaraki Prefecture, from spring 2027. The site is part of the third phase of Japan's agriculture ministry's SBIR programme for large-scale demonstration of technologies developed by small businesses. The machines are intended for greenhouses growing cucumbers and green peppers.\n\nOne objective is to establish coordinated operation of multiple robots in a large greenhouse and use them as mobile sources of information. The harvesters will travel among crops and collect information about fruit and plant growth at different locations. These observations are intended to improve ACF, software that controls growing conditions. Fruit data are also connected to AFP, an application for planning work, managing shifts and recording harvest results; the company announced the creation of infrastructure for transferring these data on November 26.\n\nHarvesting vegetables is only one of the jobs in a greenhouse. Workers also undertake tasks such as pruning side shoots and training plants. AGRIST plans to establish a coordinated procedure for people and machines, examining how much harvesting work the robots can take over. It aims to extend practical application from fiscal year 2028 and develop integrated offerings for farms.\n\nTesting multiple machines requires attention to route allocation, timing of passages and association of observations with greenhouse locations. No results from the planned ten-robot operation or measurements of the quality of its collected data have yet been reported.",
+      "image": null
+    },
+    {
+      "id": "tensor-robocar-vinfast-production",
+      "title": "Tensor discloses the start of series production for its autonomous car",
+      "summary": "Tensor announced on December 7 that its first series-production-quality vehicles rolled off VinFast's Vietnamese assembly line on November 28. The vehicle is designed for Level 4 automated driving where permitted, with manual driving outside those conditions.",
+      "details": "On December 7, Tensor announced that production of its Robocar started on November 28 at the VinFast factory in Hai Phong, Vietnam. The first series-production-quality cars appeared just over 15 months after the project was unveiled in August 2025. Tensor develops the automated-driving system, software and vehicle design; VinFast handles manufacturing operations including body fabrication, painting and assembly.",
+      "technical_novelty": "The NVIDIA DRIVE AGX Thor main computer is complemented by backup computing layers; sensors are calibrated at the plant.",
+      "engineering_impact": "Manufacturing requires repeatable sensor calibration and software integration on each vehicle.",
+      "limitations": "The number produced has not been disclosed; customer deliveries and operating approvals remain ahead.",
+      "evidence_status": "Tensor statement dated December 7 and Vietnam News report dated December 8.",
+      "published_at": "2026-12-07",
+      "organization": "Tensor and VinFast",
+      "source_ids": [
+        "tensor-release",
+        "tensor-vietnam"
+      ],
+      "time_window": "72h",
+      "body": "On December 7, Tensor announced that production of its Robocar started on November 28 at the VinFast factory in Hai Phong, Vietnam. The first series-production-quality cars appeared just over 15 months after the project was unveiled in August 2025. Tensor develops the automated-driving system, software and vehicle design; VinFast handles manufacturing operations including body fabrication, painting and assembly.\n\nThe announced computing system combines eight NVIDIA DRIVE AGX Thor systems on chips. Secondary and emergency computing layers use components from Texas Instruments, NXP and Renesas. Tensor says five lidars, 17 exterior cameras and six radars provide the driving system with observations of its surroundings. Lidar measures distances using laser light, while radar uses radio waves. Once assembled, each vehicle undergoes two-stage sensor calibration: first inside a purpose-built facility and then outdoors at a site for calibrating long-range sensors.\n\nTensor describes the vehicle as designed for Level 4 driving, meaning the automated system handles the complete driving task within specified permitted operating conditions. Outside those conditions, the driver can unfold the steering wheel and pedals for manual driving or use Level 2 assistance. Deliveries to customers are planned in the United Arab Emirates in early 2027, followed by the United States and European Union. The company reports more than eight thousand reservations or letters of intent.\n\nFactory calibration is especially important for combining measurements from different sensor types. The release does not specify calibration tolerances, validation results or comparative reliability figures for the backup computing layers.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Actuator temperature in the control loop",
+    "summary": "BEAT-IT checks movement commands through models of body dynamics and motor temperature.",
+    "implications": "Long-duration evaluation needs to account for accumulated heat alongside the success of individual movements."
+  },
+  "sources": [
+    {
+      "id": "beat-project",
+      "url": "https://alliance-ai.cs.jhu.edu/beat-it/",
+      "domain": "alliance-ai.cs.jhu.edu",
+      "organization": "Johns Hopkins University Alliance AI Lab",
+      "published_at": "2026-12-06",
+      "title": "BEAT-IT: A Full-Stack Safety Filter for Full-Shift Humanoids"
+    },
+    {
+      "id": "far-report",
+      "url": "https://far.amazon/FAR_1_tech_report.pdf",
+      "domain": "far.amazon",
+      "organization": "Amazon Frontier AI & Robotics",
+      "published_at": "2026-12-04",
+      "title": "FAR-1: a robotics-native omni-model"
+    },
+    {
+      "id": "aws-recap",
+      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+      "domain": "aws.amazon.com",
+      "organization": "Amazon Web Services",
+      "published_at": "2026-12-08",
+      "title": "Physical AI at AWS re:Invent 2026: the recap"
+    },
+    {
+      "id": "amd-release",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "domain": "newsroom.amd.com",
+      "organization": "AMD",
+      "published_at": "2026-12-07",
+      "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation"
+    },
+    {
+      "id": "pinsent-sale",
+      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-on-sale-of-robotec",
+      "domain": "www.pinsentmasons.com",
+      "organization": "Pinsent Masons",
+      "published_at": "2026-12-08",
+      "title": "Pinsent Masons advises on sale of Robotec.AI to Xilinx, part of the AMD group"
+    },
+    {
+      "id": "agrist-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000201.000050444.html",
+      "domain": "prtimes.jp",
+      "organization": "AGRIST",
+      "published_at": "2026-12-08",
+      "title": "AGRIST、農林水産省SBIRフェーズ3実証農場に収穫ロボット計10台を2027年春に本格導入予定"
+    },
+    {
+      "id": "agrist-huroc",
+      "url": "https://media.huroc.org/articles/agrist-joso-farm-10-harvest-robots-2027/",
+      "domain": "media.huroc.org",
+      "organization": "HuRoC",
+      "published_at": "2026-12-08",
+      "title": "収穫ロボット10台と人が同じ温室で働く段取りをつくる。AGRIST、常総の実証農場に2027年春から順次導入"
+    },
+    {
+      "id": "agrist-data",
+      "url": "https://agrist.com/archives/16144",
+      "domain": "agrist.com",
+      "organization": "AGRIST",
+      "published_at": "2026-11-26",
+      "title": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築"
+    },
+    {
+      "id": "tensor-release",
+      "url": "https://www.tensor.auto/press/tensor-robocar-sop",
+      "domain": "www.tensor.auto",
+      "organization": "Tensor",
+      "published_at": "2026-12-07",
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory"
+    },
+    {
+      "id": "tensor-vietnam",
+      "url": "https://bizhub.vietnamnews.vn/vinfast-begins-production-of-us-developed-level-4-autonomous-vehicle-in-hai-phong-post420698.html",
+      "domain": "bizhub.vietnamnews.vn",
+      "organization": "Việt Nam News",
+      "published_at": "2026-12-08",
+      "title": "VinFast begins production of US-developed Level 4 autonomous vehicle in Hải Phòng"
+    }
+  ]
+}
