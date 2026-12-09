@@ -2,195 +2,150 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-09",
-  "issue_id": "daily-2026-12-09",
+  "issue_date": "2026-12-10",
+  "issue_id": "daily-2026-12-10",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-08T21:09:22Z",
-  "title": "Robot endurance requires load management",
-  "lead": "Johns Hopkins researchers tested humanoid control with attention to stability and motor temperature. AMD is expanding its robotics simulation capabilities.",
+  "generated_at": "2026-12-09T21:06:24Z",
+  "title": "From virtual data to coordinated motion",
+  "lead": "Fujitsu developed a multi-robot platform. OneExo researchers investigate learning humanoid movements from virtual demonstrations.",
   "news": [
     {
-      "id": "jhu-beat-it-full-shift-humanoid",
-      "title": "A humanoid completes an eight-hour test with motor-temperature control",
-      "summary": "Johns Hopkins University's Alliance AI Lab presented a method for checking both movement stability and actuator temperature in a humanoid robot. The researchers report 17 tasks during an eight-hour physical test without a fall or overheated motor.",
-      "details": "On December 6, researchers at Johns Hopkins University's Alliance AI Lab published a description of BEAT-IT, a system designed to help humanoid robots operate for extended periods. They address two risks: loss of balance during movement and accumulation of heat in electric motors. A robot may execute an individual movement correctly, yet repeated demands can raise actuator temperature enough to limit continued operation. The approach therefore evaluates both kinds of risk when choosing movement commands.",
-      "technical_novelty": "The safety filter predicts consequences of commands using learned body dynamics and a physical motor-temperature model; a separate controller is trained with thermal constraints.",
-      "engineering_impact": "Long-duration operation can be evaluated alongside the ability to execute individual movements.",
-      "limitations": "The evidence concerns the reported test conditions; safety beyond the calibrated conditions is not established.",
-      "evidence_status": "Research project page dated December 6; author-reported results.",
-      "published_at": "2026-12-06",
-      "organization": "Johns Hopkins University Alliance AI Lab",
+      "id": "fujitsu-kozuchi-physical-os-v1",
+      "title": "Fujitsu develops a platform to coordinate robot teams",
+      "summary": "Fujitsu introduced Kozuchi Physical OS V1.0 for coordinating robots alongside people. It combines motion management, workspace modelling, task allocation and cybersecurity evaluation.",
+      "details": "On December 9, Fujitsu announced the development of Kozuchi Physical OS V1.0, a platform for coordinating robots working alongside people. Its aim is to connect individual robot controllers with information about the workspace, equipment and work assigned by business systems. It also includes cybersecurity technology intended to address attacks that could cause hazardous physical movements.",
+      "technical_novelty": "A shared spatial model and robot capability records inform task assignments.",
+      "engineering_impact": "The platform addresses the complete workflow rather than only individual controllers.",
+      "limitations": "The results come from the developer; real-world partner trials are planned.",
+      "evidence_status": "Fujitsu announcement dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Fujitsu",
       "source_ids": [
-        "beat-project"
-      ],
-      "time_window": "72h",
-      "body": "On December 6, researchers at Johns Hopkins University's Alliance AI Lab published a description of BEAT-IT, a system designed to help humanoid robots operate for extended periods. They address two risks: loss of balance during movement and accumulation of heat in electric motors. A robot may execute an individual movement correctly, yet repeated demands can raise actuator temperature enough to limit continued operation. The approach therefore evaluates both kinds of risk when choosing movement commands.\n\nThe system includes a fallback policy, a controller that generates actions, trained using model-based Hamilton–Jacobi reinforcement learning. The hybrid world model used for training combines learned body dynamics with a physics-based description of motor temperature. A statistical technique called conformal prediction calibrates the safety forecasts against examples. During execution, a monitoring component accepts a proposed task action when it is predicted to be safe. A second component, CoolMimic, is a whole-body controller trained to actively manage temperature within a simulated environment protected by the filter.\n\nIn simulation, the authors say BEAT-IT certified 85 percent of mission-relevant states at a 1 percent failure threshold, compared with at most 64 percent for baseline filters. In a physical experiment, the combination of BEAT-IT and CoolMimic enabled a humanoid to perform 17 tasks during eight hours without a single fall or overheated motor.\n\nActuator state thus becomes part of the control problem: action admissibility depends on predicted thermal conditions as well as the mechanics of the current pose. Replication would require motor-specific parameters and calibration conditions.",
-      "image": null
-    },
-    {
-      "id": "amazon-far-1-robotics-native-model",
-      "title": "Amazon describes a multimodal foundation model for robotics",
-      "summary": "Amazon Frontier AI & Robotics presented FAR-1, a neural model that handles text, images, depth, object boundaries and robot actions. Its report focuses primarily on perception, spatial understanding and the generation of future scene images.",
-      "details": "On December 4, Amazon Frontier AI & Robotics published its technical report on FAR-1, a foundation model intended for robotics. The researchers aim to combine images and language with depth information, camera poses, segmentation masks that identify which image regions belong to objects, and representations of robot actions. Most of the reported experiments concern perception and understanding of a scene, capacities that a robot needs before it can select appropriate movements.",
-      "technical_novelty": "The architecture combines a common sequence-processing mechanism with specialized visual encoding and decoding components.",
-      "engineering_impact": "Combining perceptual tasks may provide a common foundation for different robot controllers.",
-      "limitations": "External availability has not been determined; the report does not establish physical autonomous-task performance.",
-      "evidence_status": "Amazon technical report dated December 4; AWS recap dated December 8.",
-      "published_at": "2026-12-04",
-      "organization": "Amazon Frontier AI & Robotics",
-      "source_ids": [
-        "far-report",
-        "aws-recap"
-      ],
-      "time_window": "7d",
-      "body": "On December 4, Amazon Frontier AI & Robotics published its technical report on FAR-1, a foundation model intended for robotics. The researchers aim to combine images and language with depth information, camera poses, segmentation masks that identify which image regions belong to objects, and representations of robot actions. Most of the reported experiments concern perception and understanding of a scene, capacities that a robot needs before it can select appropriate movements.\n\nThe AWS recap published December 8 describes the model as having 62 billion parameters. Its architecture includes a visual encoder that transforms an image into an internal representation and a mixture-of-experts transformer, a network that selects suitable specialist computational blocks for processing portions of its input. Output modules generate several kinds of visual information. This structure provides a way to explore tasks where a system must connect verbal instructions with object positions or reconstruct scene geometry from multiple camera views.\n\nThe technical report also examines the generation of sequences of future images. Given an initial frame and textual instruction, the model generates successive views from an overhead camera and two cameras mounted on robot wrists. Such experiments explore predicted visual changes as an operation progresses. AWS describes FAR-1 as an internal Amazon foundation model and says a decision on making it available to external developers has not been made.\n\nThe ability to perform segmentation, depth estimation and visual generation within one model does not establish the accuracy of its eventual movement commands. Particular control models need separate evaluation on hardware.",
-      "image": null
-    },
-    {
-      "id": "amd-robotec-ai-acquisition",
-      "title": "AMD acquires robot simulation developer Robotec.ai",
-      "summary": "AMD announced the acquisition of Warsaw-based Robotec.ai, which develops simulation software for robots and autonomous vehicles. AMD intends to combine these tools with its computing portfolio.",
-      "details": "On December 7, AMD announced that it had acquired Robotec.ai, a Warsaw company specializing in simulation for robotics and autonomous vehicles. The processor designer is expanding into software that engineers use while designing and testing machines. Pinsent Masons, the legal firm advising the sellers, clarified the transaction structure on December 8: Xilinx, a company within the AMD group, purchased 100 percent of Robotec.ai's shares.",
-      "technical_novelty": "The acquired technology includes digital twins, physics-based simulation and hardware-in-the-loop testing.",
-      "engineering_impact": "Developers can investigate computing-platform selection and the distribution of processing during the design stage.",
-      "limitations": "Transaction value, integration timeline and supported product configurations were not disclosed.",
-      "evidence_status": "AMD announcement dated December 7 and sellers' legal adviser statement dated December 8.",
-      "published_at": "2026-12-07",
-      "organization": "AMD and Robotec.ai",
-      "source_ids": [
-        "amd-release",
-        "pinsent-sale"
-      ],
-      "time_window": "72h",
-      "body": "On December 7, AMD announced that it had acquired Robotec.ai, a Warsaw company specializing in simulation for robotics and autonomous vehicles. The processor designer is expanding into software that engineers use while designing and testing machines. Pinsent Masons, the legal firm advising the sellers, clarified the transaction structure on December 8: Xilinx, a company within the AMD group, purchased 100 percent of Robotec.ai's shares.\n\nRobotec.ai connects open-source and commercial simulation tools. Its products include RoSi and AIKROS. A digital twin represents physical equipment and its surroundings in a computer model, while physics-based simulation calculates the movement and interaction of objects. Hardware-in-the-loop testing connects real computing equipment to a simulated robot, allowing developers to examine how control software responds without exposing the physical machine to the same experimental conditions.\n\nAMD intends to help customers explore how to distribute processing between devices near sensors or motors and a central system that combines information. That distribution affects response time and energy consumption. The aim is to allow engineers to evaluate prospective computing configurations before committing to a design. AMD also stated that it remains committed to an open robotics and simulation ecosystem, working with partners to preserve customers' choice of development tools.\n\nPractical integration depends on communication interfaces with physical controllers and the accuracy of simulated timing and power behaviour. The announcement does not identify which hardware and tools will be supported by the combined products.",
-      "image": null
-    },
-    {
-      "id": "agrist-joso-ten-harvest-robots",
-      "title": "AGRIST plans coordinated operation of ten harvesting robots",
-      "summary": "Japanese company AGRIST announced plans to introduce ten automated harvesting robots gradually from spring 2027 at its demonstration farm in Joso. It will examine multi-robot operation, crop data collection and coordination with greenhouse workers.",
-      "details": "On December 8, Japanese company AGRIST announced that it plans to introduce ten of its automated harvesting robots gradually at a demonstration farm in Joso, Ibaraki Prefecture, from spring 2027. The site is part of the third phase of Japan's agriculture ministry's SBIR programme for large-scale demonstration of technologies developed by small businesses. The machines are intended for greenhouses growing cucumbers and green peppers.",
-      "technical_novelty": "Mobile harvesters will collect crop and fruit observations for environmental control and farm planning software.",
-      "engineering_impact": "The trial extends the challenge from controlling a single robot to coordinating people and multiple machines.",
-      "limitations": "The deployment remains planned; target throughput, allocation by crop and costs have not been disclosed.",
-      "evidence_status": "AGRIST announcement dated December 8 and HuRoC industry coverage.",
-      "published_at": "2026-12-08",
-      "organization": "AGRIST",
-      "source_ids": [
-        "agrist-release",
-        "agrist-huroc",
-        "agrist-data"
+        "fuj-release"
       ],
       "time_window": "24h",
-      "body": "On December 8, Japanese company AGRIST announced that it plans to introduce ten of its automated harvesting robots gradually at a demonstration farm in Joso, Ibaraki Prefecture, from spring 2027. The site is part of the third phase of Japan's agriculture ministry's SBIR programme for large-scale demonstration of technologies developed by small businesses. The machines are intended for greenhouses growing cucumbers and green peppers.\n\nOne objective is to establish coordinated operation of multiple robots in a large greenhouse and use them as mobile sources of information. The harvesters will travel among crops and collect information about fruit and plant growth at different locations. These observations are intended to improve ACF, software that controls growing conditions. Fruit data are also connected to AFP, an application for planning work, managing shifts and recording harvest results; the company announced the creation of infrastructure for transferring these data on November 26.\n\nHarvesting vegetables is only one of the jobs in a greenhouse. Workers also undertake tasks such as pruning side shoots and training plants. AGRIST plans to establish a coordinated procedure for people and machines, examining how much harvesting work the robots can take over. It aims to extend practical application from fiscal year 2028 and develop integrated offerings for farms.\n\nTesting multiple machines requires attention to route allocation, timing of passages and association of observations with greenhouse locations. No results from the planned ten-robot operation or measurements of the quality of its collected data have yet been reported.",
+      "body": "On December 9, Fujitsu announced the development of Kozuchi Physical OS V1.0, a platform for coordinating robots working alongside people. Its aim is to connect individual robot controllers with information about the workspace, equipment and work assigned by business systems. It also includes cybersecurity technology intended to address attacks that could cause hazardous physical movements.\n\nOne component lets a robot continue its current motion while an AI model calculates the next action. Information such as arm-joint positions and motion commands can be used to estimate whether the robot is holding an object, without relying on cameras or tactile sensors for that particular estimate. A second component combines observations from cameras, robots and equipment into a three-dimensional digital twin, an updating computer representation of the workspace. The planner separates natural-language instructions into tasks for particular robots and optimizes their sequence according to machine availability, shared equipment and task dependencies.\n\nFujitsu also proposes using the virtual environment to examine possible cyberattacks. In company evaluations, the share of tasks completed safely under unexpected conditions was approximately three times that of conventional methods. The security technology detected 97 percent of attacks targeting models that connect visual information and language with robot actions. These measurements concern different experiments and must be interpreted separately.\n\nMaintaining consistency between the digital twin and the physical site is particularly important because assignment decisions depend on current equipment positions and robot capabilities. Fujitsu plans partner evaluations to refine requirements and extend connectivity with different brands of equipment.",
       "image": null
     },
     {
-      "id": "tensor-robocar-vinfast-production",
-      "title": "Tensor discloses the start of series production for its autonomous car",
-      "summary": "Tensor announced on December 7 that its first series-production-quality vehicles rolled off VinFast's Vietnamese assembly line on November 28. The vehicle is designed for Level 4 automated driving where permitted, with manual driving outside those conditions.",
-      "details": "On December 7, Tensor announced that production of its Robocar started on November 28 at the VinFast factory in Hai Phong, Vietnam. The first series-production-quality cars appeared just over 15 months after the project was unveiled in August 2025. Tensor develops the automated-driving system, software and vehicle design; VinFast handles manufacturing operations including body fabrication, painting and assembly.",
-      "technical_novelty": "The NVIDIA DRIVE AGX Thor main computer is complemented by backup computing layers; sensors are calibrated at the plant.",
-      "engineering_impact": "Manufacturing requires repeatable sensor calibration and software integration on each vehicle.",
-      "limitations": "The number produced has not been disclosed; customer deliveries and operating approvals remain ahead.",
-      "evidence_status": "Tensor statement dated December 7 and Vietnam News report dated December 8.",
+      "id": "oneexo-humanoid-synthetic-demonstrations",
+      "title": "One demonstration per task becomes thousands of training examples",
+      "summary": "Xuhang Chen and colleagues presented OneExo, a method for producing virtual training motions for humanoid robots. They synthesized more than 3,200 demonstrations across four tasks and tested the trained model on physical Unitree G1 robots.",
+      "details": "On December 7, Xuhang Chen and colleagues presented OneExo, a method for preparing training data for humanoid robots that must move around while manipulating objects. Collecting real demonstrations normally requires operators to guide a robot through particular tasks in physical workspaces. Their approach starts with only one physical manipulation demonstration per task and creates additional examples in a computer model.",
+      "technical_novelty": "Coarse whole-body travel and detailed object interactions are synthesized separately.",
+      "engineering_impact": "Synthetic examples expand the spatial coverage of training with limited physical demonstrations.",
+      "limitations": "Evidence concerns four tasks and the authors' experimental conditions.",
+      "evidence_status": "Preprint dated December 7; author-reported experiments.",
       "published_at": "2026-12-07",
-      "organization": "Tensor and VinFast",
+      "organization": "Xuhang Chen et al.",
       "source_ids": [
-        "tensor-release",
-        "tensor-vietnam"
+        "exo-paper"
       ],
       "time_window": "72h",
-      "body": "On December 7, Tensor announced that production of its Robocar started on November 28 at the VinFast factory in Hai Phong, Vietnam. The first series-production-quality cars appeared just over 15 months after the project was unveiled in August 2025. Tensor develops the automated-driving system, software and vehicle design; VinFast handles manufacturing operations including body fabrication, painting and assembly.\n\nThe announced computing system combines eight NVIDIA DRIVE AGX Thor systems on chips. Secondary and emergency computing layers use components from Texas Instruments, NXP and Renesas. Tensor says five lidars, 17 exterior cameras and six radars provide the driving system with observations of its surroundings. Lidar measures distances using laser light, while radar uses radio waves. Once assembled, each vehicle undergoes two-stage sensor calibration: first inside a purpose-built facility and then outdoors at a site for calibrating long-range sensors.\n\nTensor describes the vehicle as designed for Level 4 driving, meaning the automated system handles the complete driving task within specified permitted operating conditions. Outside those conditions, the driver can unfold the steering wheel and pedals for manual driving or use Level 2 assistance. Deliveries to customers are planned in the United Arab Emirates in early 2027, followed by the United States and European Union. The company reports more than eight thousand reservations or letters of intent.\n\nFactory calibration is especially important for combining measurements from different sensor types. The release does not specify calibration tolerances, validation results or comparative reliability figures for the backup computing layers.",
+      "body": "On December 7, Xuhang Chen and colleagues presented OneExo, a method for preparing training data for humanoid robots that must move around while manipulating objects. Collecting real demonstrations normally requires operators to guide a robot through particular tasks in physical workspaces. Their approach starts with only one physical manipulation demonstration per task and creates additional examples in a computer model.\n\nThe initial demonstration is combined with a digital twin of the workspace. Its appearance is reconstructed using three-dimensional Gaussian splatting, a technique that represents a scene through spatially distributed elements with colour and opacity. Collision geometry supports physics simulation. The framework generates travel trajectories and variants of local object interactions, using whole-body tracking and visibility constraints to preserve the execution of movements and observation of relevant objects. A second mechanism teaches the model to reason about the relationship between its own body and nearby objects using externally rendered observations during training.\n\nAcross four tasks, the authors synthesized more than 3,200 demonstrations. They fine-tuned the GR00T-N1.7 robot foundation model exclusively on synthetic data. On physical Unitree G1 humanoids, the model trained with 800 synthetic examples per task achieved an average success rate of 56.25 percent, 17.5 percentage points above the result from 100 real examples per task.\n\nIn a separate water-pouring test with unseen tablecloth colours, the synthetic model succeeded eight times out of fifteen, versus six for the real-data model. The reconstruction conditions and camera configuration are relevant to replication.",
+      "image": null
+    },
+    {
+      "id": "thinker-rechain-hand-si2026",
+      "title": "Thinker prepares modular robot hand with ball-chain transmission",
+      "summary": "Japan's Thinker announced a display of its configurable ReChain Hand concept at SI2026 in Osaka. Its researchers plan to present a ball-chain drive mechanism and applications in object manipulation.",
+      "details": "On December 8, Japanese company Thinker announced plans to display its experimental ReChain Hand at the SI2026 systems integration conference held in Osaka from December 8 to 10. The developers want to change the mechanical configuration of a robot hand according to its task. A simple object transfer and a dexterous operation involving several fingers call for different mechanical structures and functions.",
+      "technical_novelty": "A ball-chain transmission and replaceable modules are intended to support different hand configurations.",
+      "engineering_impact": "The design explores compactness, grasp strength and the ease of exchanging modules.",
+      "limitations": "The concept is scheduled for static display; measured performance has not been published in the announcement.",
+      "evidence_status": "Thinker announcement dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "Thinker",
+      "source_ids": [
+        "thinker-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 8, Japanese company Thinker announced plans to display its experimental ReChain Hand at the SI2026 systems integration conference held in Osaka from December 8 to 10. The developers want to change the mechanical configuration of a robot hand according to its task. A simple object transfer and a dexterous operation involving several fingers call for different mechanical structures and functions.\n\nThe project uses a ball-chain transmission, a mechanism in which a chain of linked balls transfers force to moving parts of the hand. Thinker aims to combine a compact drive, quick motion, strong grasping and reduced friction. A modular design is intended to make it possible to alter the hand configuration and replace individual parts more easily. The company identifies several target applications, including gentle handling of delicate items, manipulation in confined spaces and holding objects by conforming to their shapes. The announcement does not provide quantitative measurements of grasp force, operating speed or module lifetime.\n\nA conference presentation scheduled for December 10 by Osaka University researcher Keisuke Koyama will discuss the drive mechanism and modular structure, as well as applications using a model that converts visual input and language instructions into robot actions. Separately, the company plans to demonstrate connector fitting using another type of hand that searches for the correct position through physical contact.\n\nEvaluating the transmission will require measurements of force, speed, backlash and repeatability after module exchange. The announcement does not report those results, so the new structure remains an experimental concept.",
+      "image": null
+    },
+    {
+      "id": "enactic-nichii-care-assistant-partnership",
+      "title": "Enactic and Nichii Gakkan agree to develop a care assistant",
+      "summary": "Enactic announced an agreement with Japanese care-services operator Nichii Gakkan. The partners will examine support work at elderly-care facilities and use staff feedback to inform the development of a humanoid robot.",
+      "details": "On December 9, Japanese robotics company Enactic announced an agreement with care-services operator Nichii Gakkan to develop Ena, a humanoid assistant. The partners aim to automate some supporting tasks at elderly-care facilities so employees can devote more time to direct care. They conducted an initial survey at Nichii Care Center Chiba Chuo in Chiba City on November 11.",
+      "technical_novelty": "The project incorporates workplace observations and learning from teleoperated demonstration records.",
+      "engineering_impact": "Site research can inform functional requirements before robot trials.",
+      "limitations": "A site survey took place in Chiba; a robot trial at that facility was not announced.",
+      "evidence_status": "Enactic release dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Enactic and Nichii Gakkan",
+      "source_ids": [
+        "ena-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 9, Japanese robotics company Enactic announced an agreement with care-services operator Nichii Gakkan to develop Ena, a humanoid assistant. The partners aim to automate some supporting tasks at elderly-care facilities so employees can devote more time to direct care. They conducted an initial survey at Nichii Care Center Chiba Chuo in Chiba City on November 11.\n\nNichii Gakkan provides home-based and residential care at approximately 1,900 locations across Japan. In April 2025 it created a working group called GENBA SMILE Lab, bringing together frontline employees and headquarters staff to investigate and test new technology. Potential robot tasks identified by the operator include carrying objects, tidying rooms and cleaning bathrooms after use. Enactic also identifies laundry, replenishing supplies and meal-related tasks as possible applications.\n\nEnactic develops its robot using OpenArm, an open-source platform with two seven-axis arms. It collects physical interaction data through teleoperation for imitation learning, in which a control model learns from recorded examples of the movements used to perform a task. The company says it began conducting trials in actual care facilities in June 2026 and has partnerships with more than 150 care-service organizations.\n\nThe new partnership will examine additional sites and define tasks appropriate for the physical robot. Tests of a preliminary robot version are being considered for a later stage; safety parameters for work in wet environments have not been disclosed.",
+      "image": null
+    },
+    {
+      "id": "panasonic-noble-machines-investment",
+      "title": "Panasonic invests in industrial humanoid developer Noble Machines",
+      "summary": "Japan's Panasonic announced an investment in California-based Noble Machines through a venture fund managed jointly with SBI Investment. Noble develops humanoid robots intended for demanding physical work.",
+      "details": "On December 9, Panasonic announced an investment in American humanoid developer Noble Machines. The money came through the Panasonic Kurashi Visionary Fund, a corporate venture capital fund operated jointly with SBI Investment. Panasonic describes the investment as a way to understand technology developments and the market for robots intended to assist with demanding and potentially hazardous physical work.",
+      "technical_novelty": "Noble Machines combines mechanical, electronic, control and cloud-infrastructure development.",
+      "engineering_impact": "The investment connects a Japanese manufacturer with industrial humanoid development.",
+      "limitations": "The amount invested and any Panasonic procurement commitments were not disclosed.",
+      "evidence_status": "Panasonic statement dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Panasonic and Noble Machines",
+      "source_ids": [
+        "pan-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 9, Panasonic announced an investment in American humanoid developer Noble Machines. The money came through the Panasonic Kurashi Visionary Fund, a corporate venture capital fund operated jointly with SBI Investment. Panasonic describes the investment as a way to understand technology developments and the market for robots intended to assist with demanding and potentially hazardous physical work.\n\nFounded in California in May 2024, Noble Machines develops the Moby humanoid series. Panasonic describes a company that develops mechanical systems, electronic circuits, artificial intelligence, control software and cloud infrastructure. The robots use whole-body control, coordinating movements of different parts of the machine to support physical work. The announcement identifies uneven ground, stairs and outdoor environments as intended operating conditions, and highlights the handling of heavy loads. It provides no quantitative test results from those environments.\n\nIn the same announcement Noble Machines chief executive Wei Ding confirmed the introduction of the next generation of Moby. He said the company intends to use the new funding to expand production of its first commercially available robot and increase deployments in the United States and internationally. Panasonic links its interest to labour shortages in areas including construction, manufacturing, logistics and energy.\n\nTests of load handling would need measurements of permissible forces, stability on stairs and motion constraints on changing terrain. The investment announcement contains neither such measurements nor details of the robot's control interfaces.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Actuator temperature in the control loop",
-    "summary": "BEAT-IT checks movement commands through models of body dynamics and motor temperature.",
-    "implications": "Long-duration evaluation needs to account for accumulated heat alongside the success of individual movements."
+    "title": "A shared representation of the workspace",
+    "summary": "Fujitsu combines workspace information with task and robot capability data.",
+    "implications": "Work assignments depend on up-to-date observations of the physical site."
   },
   "sources": [
     {
-      "id": "beat-project",
-      "url": "https://alliance-ai.cs.jhu.edu/beat-it/",
-      "domain": "alliance-ai.cs.jhu.edu",
-      "organization": "Johns Hopkins University Alliance AI Lab",
-      "published_at": "2026-12-06",
-      "title": "BEAT-IT: A Full-Stack Safety Filter for Full-Shift Humanoids"
+      "id": "fuj-release",
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/09-01",
+      "domain": "global.fujitsu",
+      "organization": "Fujitsu",
+      "published_at": "2026-12-09",
+      "title": "Fujitsu develops Fujitsu Kozuchi Physical OS V1.0"
     },
     {
-      "id": "far-report",
-      "url": "https://far.amazon/FAR_1_tech_report.pdf",
-      "domain": "far.amazon",
-      "organization": "Amazon Frontier AI & Robotics",
-      "published_at": "2026-12-04",
-      "title": "FAR-1: a robotics-native omni-model"
-    },
-    {
-      "id": "aws-recap",
-      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
-      "domain": "aws.amazon.com",
-      "organization": "Amazon Web Services",
-      "published_at": "2026-12-08",
-      "title": "Physical AI at AWS re:Invent 2026: the recap"
-    },
-    {
-      "id": "amd-release",
-      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-      "domain": "newsroom.amd.com",
-      "organization": "AMD",
+      "id": "exo-paper",
+      "url": "https://arxiv.org/abs/2612.10940",
+      "domain": "arxiv.org",
+      "organization": "Xuhang Chen et al.",
       "published_at": "2026-12-07",
-      "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation"
+      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination"
     },
     {
-      "id": "pinsent-sale",
-      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-on-sale-of-robotec",
-      "domain": "www.pinsentmasons.com",
-      "organization": "Pinsent Masons",
-      "published_at": "2026-12-08",
-      "title": "Pinsent Masons advises on sale of Robotec.AI to Xilinx, part of the AMD group"
-    },
-    {
-      "id": "agrist-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000201.000050444.html",
+      "id": "thinker-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
       "domain": "prtimes.jp",
-      "organization": "AGRIST",
+      "organization": "Thinker",
       "published_at": "2026-12-08",
-      "title": "AGRIST、農林水産省SBIRフェーズ3実証農場に収穫ロボット計10台を2027年春に本格導入予定"
+      "title": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表"
     },
     {
-      "id": "agrist-huroc",
-      "url": "https://media.huroc.org/articles/agrist-joso-farm-10-harvest-robots-2027/",
-      "domain": "media.huroc.org",
-      "organization": "HuRoC",
-      "published_at": "2026-12-08",
-      "title": "収穫ロボット10台と人が同じ温室で働く段取りをつくる。AGRIST、常総の実証農場に2027年春から順次導入"
+      "id": "ena-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000010.000166268.html",
+      "domain": "prtimes.jp",
+      "organization": "Enactic",
+      "published_at": "2026-12-09",
+      "title": "株式会社Enactic、ニチイ学館と人型介護助手ロボット「Ena（イーナ）」の開発へ向けたパートナーシップを締結"
     },
     {
-      "id": "agrist-data",
-      "url": "https://agrist.com/archives/16144",
-      "domain": "agrist.com",
-      "organization": "AGRIST",
-      "published_at": "2026-11-26",
-      "title": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築"
-    },
-    {
-      "id": "tensor-release",
-      "url": "https://www.tensor.auto/press/tensor-robocar-sop",
-      "domain": "www.tensor.auto",
-      "organization": "Tensor",
-      "published_at": "2026-12-07",
-      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory"
-    },
-    {
-      "id": "tensor-vietnam",
-      "url": "https://bizhub.vietnamnews.vn/vinfast-begins-production-of-us-developed-level-4-autonomous-vehicle-in-hai-phong-post420698.html",
-      "domain": "bizhub.vietnamnews.vn",
-      "organization": "Việt Nam News",
-      "published_at": "2026-12-08",
-      "title": "VinFast begins production of US-developed Level 4 autonomous vehicle in Hải Phòng"
+      "id": "pan-release",
+      "url": "https://news.panasonic.com/global/press/en261209-2",
+      "domain": "news.panasonic.com",
+      "organization": "Panasonic",
+      "published_at": "2026-12-09",
+      "title": "Panasonic invests in US-based humanoid robot developer Noble Machines through the Panasonic Kurashi Visionary Fund"
     }
   ]
 }
