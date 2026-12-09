@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-10",
+  "issue_id": "daily-2026-12-10",
+  "edition": "business",
+  "language": "en",
+  "generated_at": "2026-12-09T21:06:24Z",
+  "title": "Investment meets workplace requirements",
+  "lead": "Panasonic invests in an industrial humanoid developer, while Enactic examines duties at care facilities.",
+  "news": [
+    {
+      "id": "panasonic-noble-machines-investment",
+      "title": "Panasonic explores the industrial humanoid market through investment",
+      "summary": "Panasonic invested in Noble Machines through a fund managed with SBI Investment. The investment is intended to help Panasonic understand technologies and markets for demanding physical work.",
+      "details": "On December 9, Panasonic announced an investment in California-based industrial robot developer Noble Machines. Funding was provided through the Panasonic Kurashi Visionary Fund, jointly managed with SBI Investment. The investment is intended to deepen Panasonic's understanding of humanoid technology and the potential demand for machines that handle demanding physical work.",
+      "technical_novelty": "Noble Machines combines mechanical, electronic, control and cloud-infrastructure development.",
+      "engineering_impact": "The investment connects a Japanese manufacturer with industrial humanoid development.",
+      "limitations": "The amount invested and any Panasonic procurement commitments were not disclosed.",
+      "evidence_status": "Panasonic statement dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Panasonic and Noble Machines",
+      "source_ids": [
+        "pan-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 9, Panasonic announced an investment in California-based industrial robot developer Noble Machines. Funding was provided through the Panasonic Kurashi Visionary Fund, jointly managed with SBI Investment. The investment is intended to deepen Panasonic's understanding of humanoid technology and the potential demand for machines that handle demanding physical work.\n\nFounded in California in May 2024, Noble Machines develops the Moby humanoid series. Panasonic describes a company that develops mechanical systems, electronic circuits, artificial intelligence, control software and cloud infrastructure. The robots use whole-body control, coordinating movements of different parts of the machine to support physical work. The announcement identifies uneven ground, stairs and outdoor environments as intended operating conditions, and highlights the handling of heavy loads. It provides no quantitative test results from those environments.\n\nIn the same announcement Noble Machines chief executive Wei Ding confirmed the introduction of the next generation of Moby. He said the company intends to use the new funding to expand production of its first commercially available robot and increase deployments in the United States and internationally. Panasonic links its interest to labour shortages in areas including construction, manufacturing, logistics and energy.\n\nThe investment gives Panasonic a means to investigate the market through cooperation with a developer. The announcement does not specify the investment amount, Panasonic's stake or purchase obligations. Noble's production plans have not been quantified.",
+      "image": null
+    },
+    {
+      "id": "fujitsu-kozuchi-physical-os-v1",
+      "title": "Fujitsu brings robot coordination into business workflows",
+      "summary": "Fujitsu developed a platform to allocate jobs among robots. It draws on business systems and information about the workspace.",
+      "details": "On December 9, Fujitsu announced Kozuchi Physical OS V1.0, a platform for managing multiple robots at one site. A customer needs to coordinate machines with each other and with existing workflows. Fujitsu connects workspace, equipment and task information with robot control and protection against malicious computer commands.",
+      "technical_novelty": "A shared spatial model and robot capability records inform task assignments.",
+      "engineering_impact": "The platform addresses the complete workflow rather than only individual controllers.",
+      "limitations": "The results come from the developer; real-world partner trials are planned.",
+      "evidence_status": "Fujitsu announcement dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Fujitsu",
+      "source_ids": [
+        "fuj-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 9, Fujitsu announced Kozuchi Physical OS V1.0, a platform for managing multiple robots at one site. A customer needs to coordinate machines with each other and with existing workflows. Fujitsu connects workspace, equipment and task information with robot control and protection against malicious computer commands.\n\nOne component lets a robot continue its current motion while an AI model calculates the next action. Information such as arm-joint positions and motion commands can be used to estimate whether the robot is holding an object, without relying on cameras or tactile sensors for that particular estimate. A second component combines observations from cameras, robots and equipment into a three-dimensional digital twin, an updating computer representation of the workspace. The planner separates natural-language instructions into tasks for particular robots and optimizes their sequence according to machine availability, shared equipment and task dependencies.\n\nFujitsu also proposes using the virtual environment to examine possible cyberattacks. In company evaluations, the share of tasks completed safely under unexpected conditions was approximately three times that of conventional methods. The security technology detected 97 percent of attacks targeting models that connect visual information and language with robot actions. These measurements concern different experiments and must be interpreted separately.\n\nThe planner needs up-to-date data from business systems and machines, so its operational value depends partly on the integration work at each customer site. Fujitsu plans trials with customers in Japan and overseas to refine the necessary features and operating requirements.",
+      "image": null
+    },
+    {
+      "id": "enactic-nichii-care-assistant-partnership",
+      "title": "Care operator helps define requirements for a robot assistant",
+      "summary": "Enactic announced a partnership with Nichii Gakkan to develop a robot for supporting care staff. They surveyed a Chiba facility before considering robot tests there.",
+      "details": "On December 9, Enactic announced an agreement with Japanese care-services provider Nichii Gakkan to develop its Ena robot. For the operator, identifying which duties can be delegated to a machine is an important part of the project. The partners surveyed Nichii Care Center Chiba Chuo in Chiba City on November 11 to incorporate actual workflows into the design.",
+      "technical_novelty": "The project incorporates workplace observations and learning from teleoperated demonstration records.",
+      "engineering_impact": "Site research can inform functional requirements before robot trials.",
+      "limitations": "A site survey took place in Chiba; a robot trial at that facility was not announced.",
+      "evidence_status": "Enactic release dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Enactic and Nichii Gakkan",
+      "source_ids": [
+        "ena-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 9, Enactic announced an agreement with Japanese care-services provider Nichii Gakkan to develop its Ena robot. For the operator, identifying which duties can be delegated to a machine is an important part of the project. The partners surveyed Nichii Care Center Chiba Chuo in Chiba City on November 11 to incorporate actual workflows into the design.\n\nNichii Gakkan provides home-based and residential care at approximately 1,900 locations across Japan. In April 2025 it created a working group called GENBA SMILE Lab, bringing together frontline employees and headquarters staff to investigate and test new technology. Potential robot tasks identified by the operator include carrying objects, tidying rooms and cleaning bathrooms after use. Enactic also identifies laundry, replenishing supplies and meal-related tasks as possible applications.\n\nEnactic develops its robot using OpenArm, an open-source platform with two seven-axis arms. It collects physical interaction data through teleoperation for imitation learning, in which a control model learns from recorded examples of the movements used to perform a task. The company says it began conducting trials in actual care facilities in June 2026 and has partnerships with more than 150 care-service organizations.\n\nThe agreement allows the developer to study employees' duties before negotiating an equipment delivery contract. It does not disclose procurement timing, maintenance costs or the expected reduction in staff workload.",
+      "image": null
+    },
+    {
+      "id": "thinker-rechain-hand-si2026",
+      "title": "Thinker explores configurable hands for changing production tasks",
+      "summary": "Thinker plans to display a hand concept that can be reconfigured for different jobs at a conference in Osaka. The announcement does not report force or lifetime measurements.",
+      "details": "On December 8, Japan's Thinker announced a static display of its ReChain Hand concept at SI2026 in Osaka. When a production line changes products, the shape of the gripper sometimes needs to change as well. Thinker is investigating a modular design that can be configured to suit a particular application.",
+      "technical_novelty": "A ball-chain transmission and replaceable modules are intended to support different hand configurations.",
+      "engineering_impact": "The design explores compactness, grasp strength and the ease of exchanging modules.",
+      "limitations": "The concept is scheduled for static display; measured performance has not been published in the announcement.",
+      "evidence_status": "Thinker announcement dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "Thinker",
+      "source_ids": [
+        "thinker-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 8, Japan's Thinker announced a static display of its ReChain Hand concept at SI2026 in Osaka. When a production line changes products, the shape of the gripper sometimes needs to change as well. Thinker is investigating a modular design that can be configured to suit a particular application.\n\nThe project uses a ball-chain transmission, a mechanism in which a chain of linked balls transfers force to moving parts of the hand. Thinker aims to combine a compact drive, quick motion, strong grasping and reduced friction. A modular design is intended to make it possible to alter the hand configuration and replace individual parts more easily. The company identifies several target applications, including gentle handling of delicate items, manipulation in confined spaces and holding objects by conforming to their shapes. The announcement does not provide quantitative measurements of grasp force, operating speed or module lifetime.\n\nA conference presentation scheduled for December 10 by Osaka University researcher Keisuke Koyama will discuss the drive mechanism and modular structure, as well as applications using a model that converts visual input and language instructions into robot actions. Separately, the company plans to demonstrate connector fitting using another type of hand that searches for the correct position through physical contact.\n\nIn a production setting, the cost and duration of changing a gripper can be important. Thinker has not announced module prices or commercial availability; the current announcement concerns a mechanical concept.",
+      "image": null
+    },
+    {
+      "id": "oneexo-humanoid-synthetic-demonstrations",
+      "title": "Virtual demonstrations could reduce robot training costs",
+      "summary": "Xuhang Chen and colleagues presented a method for generating humanoid training records. It expands one physical demonstration per task into many virtual examples and tests the learned controller on hardware.",
+      "details": "On December 7, Xuhang Chen and colleagues published a preprint about OneExo, a method for generating humanoid training data for walking and handling objects. Collecting physical examples requires operator time and access to equipment. The researchers explored whether virtual records could expand the training set from one physical manipulation demonstration for each of four tasks.",
+      "technical_novelty": "Coarse whole-body travel and detailed object interactions are synthesized separately.",
+      "engineering_impact": "Synthetic examples expand the spatial coverage of training with limited physical demonstrations.",
+      "limitations": "Evidence concerns four tasks and the authors' experimental conditions.",
+      "evidence_status": "Preprint dated December 7; author-reported experiments.",
+      "published_at": "2026-12-07",
+      "organization": "Xuhang Chen et al.",
+      "source_ids": [
+        "exo-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 7, Xuhang Chen and colleagues published a preprint about OneExo, a method for generating humanoid training data for walking and handling objects. Collecting physical examples requires operator time and access to equipment. The researchers explored whether virtual records could expand the training set from one physical manipulation demonstration for each of four tasks.\n\nThe initial demonstration is combined with a digital twin of the workspace. Its appearance is reconstructed using three-dimensional Gaussian splatting, a technique that represents a scene through spatially distributed elements with colour and opacity. Collision geometry supports physics simulation. The framework generates travel trajectories and variants of local object interactions, using whole-body tracking and visibility constraints to preserve the execution of movements and observation of relevant objects. A second mechanism teaches the model to reason about the relationship between its own body and nearby objects using externally rendered observations during training.\n\nAcross four tasks, the authors synthesized more than 3,200 demonstrations. They fine-tuned the GR00T-N1.7 robot foundation model exclusively on synthetic data. On physical Unitree G1 humanoids, the model trained with 800 synthetic examples per task achieved an average success rate of 56.25 percent, 17.5 percentage points above the result from 100 real examples per task.\n\nReducing the number of physical demonstrations could lower data-collection expenses, although creating an accurate virtual scene also requires resources. The paper does not report the total cost of development and operations.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Partnership before procurement",
+    "summary": "Enactic and Nichii Gakkan agreed to study supporting tasks at care facilities.",
+    "implications": "Understanding the work helps define requirements before robot procurement."
+  },
+  "sources": [
+    {
+      "id": "pan-release",
+      "url": "https://news.panasonic.com/global/press/en261209-2",
+      "domain": "news.panasonic.com",
+      "organization": "Panasonic",
+      "published_at": "2026-12-09",
+      "title": "Panasonic invests in US-based humanoid robot developer Noble Machines through the Panasonic Kurashi Visionary Fund"
+    },
+    {
+      "id": "fuj-release",
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/09-01",
+      "domain": "global.fujitsu",
+      "organization": "Fujitsu",
+      "published_at": "2026-12-09",
+      "title": "Fujitsu develops Fujitsu Kozuchi Physical OS V1.0"
+    },
+    {
+      "id": "ena-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000010.000166268.html",
+      "domain": "prtimes.jp",
+      "organization": "Enactic",
+      "published_at": "2026-12-09",
+      "title": "株式会社Enactic、ニチイ学館と人型介護助手ロボット「Ena（イーナ）」の開発へ向けたパートナーシップを締結"
+    },
+    {
+      "id": "thinker-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
+      "domain": "prtimes.jp",
+      "organization": "Thinker",
+      "published_at": "2026-12-08",
+      "title": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表"
+    },
+    {
+      "id": "exo-paper",
+      "url": "https://arxiv.org/abs/2612.10940",
+      "domain": "arxiv.org",
+      "organization": "Xuhang Chen et al.",
+      "published_at": "2026-12-07",
+      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination"
+    }
+  ]
+}
