@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-11",
+  "issue_id": "daily-2026-12-11",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-10T21:11:07Z",
+  "title": "Learning from physical attempts and past observations",
+  "lead": "Skild AI improves robot-arm control using real attempts, while TU Darmstadt and Amazon researchers investigate humanoid visual memory.",
+  "news": [
+    {
+      "id": "skild-flowdpg-real-world-improvement",
+      "title": "Skild AI improves manipulation controllers using physical attempts",
+      "summary": "Skild AI presented reinforcement learning for two robot arms assembling earbud cases. The company reported an uninterrupted hour-long test with 25 cases and separately measured how training affected assembly success.",
+      "details": "On December 9, Skild AI published an account of robots learning from their own attempts to perform physical tasks. The team used two Franka robot arms handling AirPods earbuds and cases. The objective was to improve the reliability of a controller after its initial training without requiring a human to record a corrective demonstration whenever the robot made an unsuccessful movement.",
+      "technical_novelty": "FlowDPG uses execution experience to adjust a motion-generating control model.",
+      "engineering_impact": "Training on physical attempts can improve recovery from changes in the workspace.",
+      "limitations": "The experiments were conducted by the developer; long-term industrial operation was not described.",
+      "evidence_status": "Skild AI technical publication dated December 9.",
+      "published_at": "2026-12-09",
+      "organization": "Skild AI",
+      "source_ids": [
+        "skild-blog"
+      ],
+      "time_window": "72h",
+      "body": "On December 9, Skild AI published an account of robots learning from their own attempts to perform physical tasks. The team used two Franka robot arms handling AirPods earbuds and cases. The objective was to improve the reliability of a controller after its initial training without requiring a human to record a corrective demonstration whenever the robot made an unsuccessful movement.\n\nThe method, called FlowDPG, is a reinforcement learning algorithm for flow-matching policies, which generate actions by progressively transforming random initial values into motion sequences. Reinforcement learning uses feedback on the outcomes of actions to adjust the controller in favour of successful behaviour. In a reported continuous one-hour demonstration, two arms handled 25 cases and 50 earbuds without human intervention. The model was trained without recordings of human corrections collected while the controller was operating.\n\nA separate assembly evaluation compared three approaches. Learning directly from demonstrations achieved 64 percent success, reinforcement learning on previously collected data reached 88 percent, and reinforcement learning incorporating new attempts reached 92 percent. Each method was evaluated on 25 cases; success required both earbuds to be correctly seated. In a separate disturbance test, recovery after an object was moved on a tray rose from 70 to 88 percent; recovery after a picked-up object was returned to the tray rose from 78 to 92 percent. Each disturbance was tested 50 times per condition.\n\nThe continuous hour-long demonstration and the comparison trials are distinct experiments. The recovery measurements concern specific imposed disturbances and do not establish recovery from arbitrary mechanical failures.",
+      "image": null
+    },
+    {
+      "id": "forget-me-not-humanoid-visual-memory",
+      "title": "A humanoid uses remembered views when obstacles leave its field of vision",
+      "summary": "Researchers at TU Darmstadt and Amazon FAR presented Forget-Me-Not, a visual memory system. A Unitree G1 used information about previously observed stepping stones when its current view was blocked.",
+      "details": "On December 8, researchers at TU Darmstadt and Amazon FAR introduced Forget-Me-Not, an architecture for controlling humanoid robots when their view of the surroundings is limited. They examined whether a Unitree G1 could use information captured seconds or minutes before its current movement. This capability becomes useful when a carried object blocks the onboard camera or when an obstacle has moved outside its current field of view.",
+      "technical_novelty": "Memory entries are retained according to their estimated relevance rather than arrival order alone.",
+      "engineering_impact": "The controller combines past visual observations with estimated body poses.",
+      "limitations": "Results concern particular locomotion and object-carrying scenarios.",
+      "evidence_status": "Preprint dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "TU Darmstadt and Amazon FAR",
+      "source_ids": [
+        "memory-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 8, researchers at TU Darmstadt and Amazon FAR introduced Forget-Me-Not, an architecture for controlling humanoid robots when their view of the surroundings is limited. They examined whether a Unitree G1 could use information captured seconds or minutes before its current movement. This capability becomes useful when a carried object blocks the onboard camera or when an obstacle has moved outside its current field of view.\n\nThe system builds on Transformer-XL, a neural-network architecture that can access stored representations of earlier observations. When memory capacity is limited, entries are retained according to attention scores rather than discarded strictly in order of arrival. An odometry network, which estimates changes in the robot's pose as it moves, associates each entry with a pose estimate. Additional prediction tasks, including estimating terrain heights, help make the stored representations useful for controlling movement.\n\nIn one physical experiment, a G1 with a forward-facing depth camera crossed stepping stones, waited for a specified interval and returned across stones no longer visible to the camera. Another variant involved carrying a box that obscured its view. In a cluttered room, the researchers evaluated chains of reference movements lasting up to ten minutes while avoiding obstacles both in front of and behind the robot. The authors report substantially reduced accumulated horizontal tracking error.\n\nThe architecture associates stored observations with an estimated body pose, making odometry accuracy and memory selection important dependencies. The duration of a reference sequence is not the retention time of every observation.",
+      "image": null
+    },
+    {
+      "id": "humansx-wuji-third-batch-mita-demo",
+      "title": "HumansX opens a Tokyo demonstration of two-arm data collection",
+      "summary": "Japan's HumansX began demonstrations of a dual-arm robot system in Mita, Tokyo. It also opened its third reservation round for Wuji Hand 2, a robotic hand with twenty degrees of freedom.",
+      "details": "On December 10, Tokyo-based HumansX announced demonstrations of a two-arm robot data-collection system at its office in Mita. Visitors can reserve a session to examine how hand movements are transferred from gloves to Wuji Hand 2 robotic hands and how the actions are recorded. The company also reported that its second preorder allocation had sold out and the third round had opened.",
+      "technical_novelty": "Arm movements are controlled remotely and finger motions are transferred from sensor gloves.",
+      "engineering_impact": "Synchronized video, joint and tactile recordings support the creation of training datasets.",
+      "limitations": "Order quantities and independent control-accuracy measurements were not disclosed.",
+      "evidence_status": "HumansX announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "HumansX",
+      "source_ids": [
+        "wuji-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 10, Tokyo-based HumansX announced demonstrations of a two-arm robot data-collection system at its office in Mita. Visitors can reserve a session to examine how hand movements are transferred from gloves to Wuji Hand 2 robotic hands and how the actions are recorded. The company also reported that its second preorder allocation had sold out and the third round had opened.\n\nThe system comprises two Marvin Pro arms, replaceable hands or simpler grippers, gloves and virtual-reality equipment for remote arm operation. Cameras at several viewpoints record activity in synchronization with joint-angle and tactile data. These records are intended for imitation learning, where a controller learns from examples of demonstrated actions, and for models that connect images and language instructions to robot actions.\n\nAccording to the supplier, each five-fingered hand has twenty actively driven degrees of freedom, four per finger. A degree of freedom here represents an independently controllable direction of motion. Specifications include a 1,000 Hz control rate across twenty axes, backlash of less than one degree and support for ROS 2, a software framework for integrating robot components. The data-collection system operates from Japan's standard 100-volt AC supply. Deliveries for the third reservation round are due from the end of March 2027 onwards.\n\nFor dataset construction, timing differences between video frames, joint angles and tactile signals need to be measured. The supplier has not published quantitative motion-transfer latency or synchronization accuracy.",
+      "image": null
+    },
+    {
+      "id": "aeon-telexistence-logistics-partnership",
+      "title": "AEON and Telexistence plan automation for existing warehouses",
+      "summary": "Japan's AEON Global SCM and Telexistence disclosed an agreement on warehouse automation. The partners plan to deploy a robot for unloading pallets and develop a dual-arm robot for stacking cases.",
+      "details": "On December 10, Japanese companies AEON Global SCM and Telexistence announced a logistics automation partnership signed on September 30, 2026. The logistics operator selected the developer partly because its robots can be introduced at existing facilities, not just purpose-built centers. The project includes deploying Phantom, a robot for unloading pallets, and jointly developing a dual-arm machine for stacking incoming cases.",
+      "technical_novelty": "Portable robots are designed to operate without permanent floor anchors.",
+      "engineering_impact": "Joint development combines robotics technology with operational logistics data.",
+      "limitations": "The agreement describes planned work; quantities, schedules and results remain undisclosed.",
+      "evidence_status": "Joint announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "AEON Global SCM and Telexistence",
+      "source_ids": [
+        "aeon-release"
+      ],
+      "time_window": "24h",
+      "body": "On December 10, Japanese companies AEON Global SCM and Telexistence announced a logistics automation partnership signed on September 30, 2026. The logistics operator selected the developer partly because its robots can be introduced at existing facilities, not just purpose-built centers. The project includes deploying Phantom, a robot for unloading pallets, and jointly developing a dual-arm machine for stacking incoming cases.\n\nTelexistence proposes an approach in which robots do not require permanent floor anchors and can be moved to other sites when workloads change. According to the developer, the machines are offered by subscription, with minor stoppages handled through remote monitoring and recovery. Software and control models are intended to be updated using operational data. The approach is designed to help warehouse operators automate individual processes gradually within existing facilities.\n\nThe second development task concerns sorting lines, where cases of different dimensions and weights arrive from chutes and must be stacked securely. The partners plan to develop a multipurpose dual-arm robot and a robot foundation model through Japan's GENIAC programme, supported by the Ministry of Economy, Trade and Industry and NEDO, Japan’s industrial technology development organization. Telexistence's research uses a Japanese-made humanoid, while the logistics operator will contribute operational knowledge and data collected at its sites.\n\nEvaluating stacking requires attention to package geometry, mass and stability of the resulting stack. The partners plan to assess results using operational data before expanding deployments; detailed gripping parameters and load limits have not been disclosed.",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec10-cloud-system-ownership-plan",
+      "title": "NVIDIA proposes retaining ownership of systems supplied to cloud partners",
+      "summary": "NVIDIA chief executive Jensen Huang outlined a revised distribution-control approach at a closed US House committee hearing on December 10. The company intends to verify equipment locations and end users while retaining ownership of systems supplied to certain cloud partners.",
+      "details": "On December 10, NVIDIA chief executive Jensen Huang appeared at a closed hearing of the US House Intelligence Committee. Reuters and Associated Press report that lawmakers are examining how advanced American AI processors reached China. Huang presented a plan to strengthen oversight of equipment supplied through regional cloud-computing providers.",
+      "technical_novelty": "The proposed delivery model includes location verification and customer checks.",
+      "engineering_impact": "Developers may need to account for new conditions governing access to computing infrastructure.",
+      "limitations": "This is an announced plan; contract terms and implementation timelines have not been published.",
+      "evidence_status": "Reuters, Associated Press and MarketWatch reports dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nv-reuters",
+        "nv-ap",
+        "nv-mw"
+      ],
+      "time_window": "24h",
+      "body": "On December 10, NVIDIA chief executive Jensen Huang appeared at a closed hearing of the US House Intelligence Committee. Reuters and Associated Press report that lawmakers are examining how advanced American AI processors reached China. Huang presented a plan to strengthen oversight of equipment supplied through regional cloud-computing providers.\n\nAccording to accounts of his prepared remarks, NVIDIA intends to provide regional cloud operators, which rent computing capacity to customers remotely, with integrated computing systems and retain title to them for their working lives. The aim is to improve visibility into where the machines are located and prevent unauthorized resale. The company also plans physical inspections, software-based location verification and requirements for cloud providers to identify their end customers. Providers would have to obtain US Commerce Department licences where applicable.\n\nThe proposals follow investigations into possible violations of export controls involving Megaspeed, a former NVIDIA customer. Reuters reports investigations in the United States and Singapore; Beijing denies allegations concerning a former Megaspeed executive's intelligence ties. Associated Press confirms that Huang acknowledged errors of judgment in his personal conduct and outlined a security framework for the Vera Rubin generation of processors. He appeared in his capacity as the company's current chief executive.\n\nRobot-learning engineers should distinguish the physical location of computing accelerators from permission to access them remotely. The announcement does not specify technical verification interfaces or the access conditions for particular projects.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Control informed by experience",
+    "summary": "Skild AI compared three approaches to earbud-case assembly, reporting an increase in success from 64 to 92 percent.",
+    "implications": "Physical attempts provide additional data for updating controllers."
+  },
+  "sources": [
+    {
+      "id": "skild-blog",
+      "url": "https://skild.ai/blogs/self-improvement-physical-world",
+      "domain": "skild.ai",
+      "organization": "Skild AI",
+      "published_at": "2026-12-09",
+      "title": "Self-Improvement in the Physical World"
+    },
+    {
+      "id": "memory-paper",
+      "url": "https://arxiv.org/abs/2612.12774",
+      "domain": "arxiv.org",
+      "organization": "Nico Bohlinger, Jan Peters, Carmelo Sferrazza",
+      "published_at": "2026-12-08",
+      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning"
+    },
+    {
+      "id": "wuji-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000192177.html",
+      "domain": "prtimes.jp",
+      "organization": "HumansX",
+      "published_at": "2026-12-10",
+      "title": "第3期予約受付を開始 ― 東京・三田のオフィスで双腕データ収集システムの実機デモを開始"
+    },
+    {
+      "id": "aeon-release",
+      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
+      "domain": "tx-inc.com",
+      "organization": "Telexistence",
+      "published_at": "2026-12-10",
+      "title": "AEON Global SCM and Telexistence Sign Partnership Agreement to Advance Logistics Transformation"
+    },
+    {
+      "id": "nv-reuters",
+      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-10",
+      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips"
+    },
+    {
+      "id": "nv-ap",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-10",
+      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
+    },
+    {
+      "id": "nv-mw",
+      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4",
+      "domain": "www.marketwatch.com",
+      "organization": "MarketWatch",
+      "published_at": "2026-12-10",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
+    }
+  ]
+}

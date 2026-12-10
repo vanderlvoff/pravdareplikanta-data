@@ -2,150 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-10",
-  "issue_id": "daily-2026-12-10",
+  "issue_date": "2026-12-11",
+  "issue_id": "daily-2026-12-11",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-09T21:06:24Z",
-  "title": "Learning to act in unfamiliar spaces",
-  "lead": "Researchers generated virtual movement examples for humanoids. Thinker is exploring a robot hand with interchangeable parts.",
+  "generated_at": "2026-12-10T21:11:07Z",
+  "title": "When a robot loses sight of an object",
+  "lead": "Researchers investigated using past images to guide walking. Skild AI tested recovery after objects changed position.",
   "news": [
     {
-      "id": "oneexo-humanoid-synthetic-demonstrations",
-      "title": "Teaching robots to approach objects from unfamiliar positions",
-      "summary": "Xuhang Chen and colleagues presented a method that expands one recorded manipulation per task into many virtual examples. They tested a trained controller on a real humanoid.",
-      "details": "On December 7, Xuhang Chen and colleagues described OneExo, a method for training a humanoid to move around and handle objects. A robot that can reach an object from one side of a table may need a different movement to approach it from another. The researchers explored how to create those examples in a computer, starting with one physical manipulation demonstration for each of four tasks.",
-      "technical_novelty": "Coarse whole-body travel and detailed object interactions are synthesized separately.",
-      "engineering_impact": "Synthetic examples expand the spatial coverage of training with limited physical demonstrations.",
-      "limitations": "Evidence concerns four tasks and the authors' experimental conditions.",
-      "evidence_status": "Preprint dated December 7; author-reported experiments.",
-      "published_at": "2026-12-07",
-      "organization": "Xuhang Chen et al.",
-      "source_ids": [
-        "exo-paper"
-      ],
-      "time_window": "72h",
-      "body": "On December 7, Xuhang Chen and colleagues described OneExo, a method for training a humanoid to move around and handle objects. A robot that can reach an object from one side of a table may need a different movement to approach it from another. The researchers explored how to create those examples in a computer, starting with one physical manipulation demonstration for each of four tasks.\n\nThe initial demonstration is combined with a digital twin of the workspace. Its appearance is reconstructed using three-dimensional Gaussian splatting, a technique that represents a scene through spatially distributed elements with colour and opacity. Collision geometry supports physics simulation. The framework generates travel trajectories and variants of local object interactions, using whole-body tracking and visibility constraints to preserve the execution of movements and observation of relevant objects. A second mechanism teaches the model to reason about the relationship between its own body and nearby objects using externally rendered observations during training.\n\nAcross four tasks, the authors synthesized more than 3,200 demonstrations. They fine-tuned the GR00T-N1.7 robot foundation model exclusively on synthetic data. On physical Unitree G1 humanoids, the model trained with 800 synthetic examples per task achieved an average success rate of 56.25 percent, 17.5 percentage points above the result from 100 real examples per task.\n\nIn the water-pouring trial the researchers changed the colour of the tablecloth. The model trained on virtual examples succeeded eight times out of fifteen, compared with six for the real-data model. Changes in the appearance of familiar surroundings were thus included in the experiment.",
-      "image": null
-    },
-    {
-      "id": "thinker-rechain-hand-si2026",
-      "title": "Why a robot might need a reconfigurable hand",
-      "summary": "Thinker plans to show a hand with interchangeable parts in Osaka. A chain of linked balls transfers force to its moving components.",
-      "details": "On December 8, Japan’s Thinker announced a display of its experimental ReChain Hand at the SI2026 conference in Osaka. Two relatively simple fingers can be appropriate for carrying boxes, but more complicated objects may require different grips. The company is studying a mechanical arrangement that can be changed to suit different jobs.",
-      "technical_novelty": "A ball-chain transmission and replaceable modules are intended to support different hand configurations.",
-      "engineering_impact": "The design explores compactness, grasp strength and the ease of exchanging modules.",
-      "limitations": "The concept is scheduled for static display; measured performance has not been published in the announcement.",
-      "evidence_status": "Thinker announcement dated December 8.",
+      "id": "forget-me-not-humanoid-visual-memory",
+      "title": "How a robot uses information about objects behind it",
+      "summary": "TU Darmstadt and Amazon researchers presented a system that retains earlier observations. A humanoid returned across stepping stones that were no longer visible.",
+      "details": "On December 8, researchers at TU Darmstadt and Amazon FAR described Forget-Me-Not, a controller for the Unitree G1 humanoid. If a robot turns its body or raises a box, part of its surroundings may disappear from the camera image. The researchers examined whether information from earlier observations could help it continue moving.",
+      "technical_novelty": "Memory entries are retained according to their estimated relevance rather than arrival order alone.",
+      "engineering_impact": "The controller combines past visual observations with estimated body poses.",
+      "limitations": "Results concern particular locomotion and object-carrying scenarios.",
+      "evidence_status": "Preprint dated December 8.",
       "published_at": "2026-12-08",
-      "organization": "Thinker",
+      "organization": "TU Darmstadt and Amazon FAR",
       "source_ids": [
-        "thinker-release"
+        "memory-paper"
       ],
       "time_window": "72h",
-      "body": "On December 8, Japan’s Thinker announced a display of its experimental ReChain Hand at the SI2026 conference in Osaka. Two relatively simple fingers can be appropriate for carrying boxes, but more complicated objects may require different grips. The company is studying a mechanical arrangement that can be changed to suit different jobs.\n\nThe project uses a ball-chain transmission, a mechanism in which a chain of linked balls transfers force to moving parts of the hand. Thinker aims to combine a compact drive, quick motion, strong grasping and reduced friction. A modular design is intended to make it possible to alter the hand configuration and replace individual parts more easily. The company identifies several target applications, including gentle handling of delicate items, manipulation in confined spaces and holding objects by conforming to their shapes. The announcement does not provide quantitative measurements of grasp force, operating speed or module lifetime.\n\nA conference presentation scheduled for December 10 by Osaka University researcher Keisuke Koyama will discuss the drive mechanism and modular structure, as well as applications using a model that converts visual input and language instructions into robot actions. Separately, the company plans to demonstrate connector fitting using another type of hand that searches for the correct position through physical contact.\n\nFitting a plug into a socket requires precise movement, whereas carrying a box often calls for a simpler grasp. A configurable hand could help developers choose different mechanical arrangements for those different jobs.",
+      "body": "On December 8, researchers at TU Darmstadt and Amazon FAR described Forget-Me-Not, a controller for the Unitree G1 humanoid. If a robot turns its body or raises a box, part of its surroundings may disappear from the camera image. The researchers examined whether information from earlier observations could help it continue moving.\n\nThe system builds on Transformer-XL, a neural-network architecture that can access stored representations of earlier observations. When memory capacity is limited, entries are retained according to attention scores rather than discarded strictly in order of arrival. An odometry network, which estimates changes in the robot's pose as it moves, associates each entry with a pose estimate. Additional prediction tasks, including estimating terrain heights, help make the stored representations useful for controlling movement.\n\nIn one physical experiment, a G1 with a forward-facing depth camera crossed stepping stones, waited for a specified interval and returned across stones no longer visible to the camera. Another variant involved carrying a box that obscured its view. In a cluttered room, the researchers evaluated chains of reference movements lasting up to ten minutes while avoiding obstacles both in front of and behind the robot. The authors report substantially reduced accumulated horizontal tracking error.\n\nWhen a robot saw a stepping stone several seconds ago, it needs information about both the stone and how far its body has since moved. This is why the system associates its visual memories with estimates of its own position.",
       "image": null
     },
     {
-      "id": "fujitsu-kozuchi-physical-os-v1",
-      "title": "How software assigns jobs to robot teams",
-      "summary": "Fujitsu developed a system that assigns jobs among robots. It uses information about their workspace, equipment and nearby people.",
-      "details": "On December 9, Fujitsu announced Kozuchi Physical OS V1.0, a system for workplaces shared by several robots. When machines need the same tool, they must account for its availability and the jobs already completed by others. The developers connect information about the workspace with motion control and technology for protecting robots against harmful computer commands.",
-      "technical_novelty": "A shared spatial model and robot capability records inform task assignments.",
-      "engineering_impact": "The platform addresses the complete workflow rather than only individual controllers.",
-      "limitations": "The results come from the developer; real-world partner trials are planned.",
-      "evidence_status": "Fujitsu announcement dated December 9.",
+      "id": "skild-flowdpg-real-world-improvement",
+      "title": "How robots learn to recover from unsuccessful movements",
+      "summary": "Skild AI demonstrated two arms learning from the results of their own attempts. In a separate series, success at seating both earbuds correctly reached 92 percent.",
+      "details": "On December 9, Skild AI described experiments with two Franka arms placing AirPods earbuds into cases. Even when a program can perform an operation, an object may end up in an unexpected position or a movement may fail. The researchers investigated whether such attempts could supply useful examples for improving the controller.",
+      "technical_novelty": "FlowDPG uses execution experience to adjust a motion-generating control model.",
+      "engineering_impact": "Training on physical attempts can improve recovery from changes in the workspace.",
+      "limitations": "The experiments were conducted by the developer; long-term industrial operation was not described.",
+      "evidence_status": "Skild AI technical publication dated December 9.",
       "published_at": "2026-12-09",
-      "organization": "Fujitsu",
+      "organization": "Skild AI",
       "source_ids": [
-        "fuj-release"
+        "skild-blog"
       ],
-      "time_window": "24h",
-      "body": "On December 9, Fujitsu announced Kozuchi Physical OS V1.0, a system for workplaces shared by several robots. When machines need the same tool, they must account for its availability and the jobs already completed by others. The developers connect information about the workspace with motion control and technology for protecting robots against harmful computer commands.\n\nOne component lets a robot continue its current motion while an AI model calculates the next action. Information such as arm-joint positions and motion commands can be used to estimate whether the robot is holding an object, without relying on cameras or tactile sensors for that particular estimate. A second component combines observations from cameras, robots and equipment into a three-dimensional digital twin, an updating computer representation of the workspace. The planner separates natural-language instructions into tasks for particular robots and optimizes their sequence according to machine availability, shared equipment and task dependencies.\n\nFujitsu also proposes using the virtual environment to examine possible cyberattacks. In company evaluations, the share of tasks completed safely under unexpected conditions was approximately three times that of conventional methods. The security technology detected 97 percent of attacks targeting models that connect visual information and language with robot actions. These measurements concern different experiments and must be interpreted separately.\n\nWhen multiple robots need to use the same equipment, they must take turns or coordinate their movements. The company intends to explore those scheduling problems in real workplaces with partners, where conditions change and people also need access to the equipment.",
+      "time_window": "72h",
+      "body": "On December 9, Skild AI described experiments with two Franka arms placing AirPods earbuds into cases. Even when a program can perform an operation, an object may end up in an unexpected position or a movement may fail. The researchers investigated whether such attempts could supply useful examples for improving the controller.\n\nThe method, called FlowDPG, is a reinforcement learning algorithm for flow-matching policies, which generate actions by progressively transforming random initial values into motion sequences. Reinforcement learning uses feedback on the outcomes of actions to adjust the controller in favour of successful behaviour. In a reported continuous one-hour demonstration, two arms handled 25 cases and 50 earbuds without human intervention. The model was trained without recordings of human corrections collected while the controller was operating.\n\nA separate assembly evaluation compared three approaches. Learning directly from demonstrations achieved 64 percent success, reinforcement learning on previously collected data reached 88 percent, and reinforcement learning incorporating new attempts reached 92 percent. Each method was evaluated on 25 cases; success required both earbuds to be correctly seated. In a separate disturbance test, recovery after an object was moved on a tray rose from 70 to 88 percent; recovery after a picked-up object was returned to the tray rose from 78 to 92 percent. Each disturbance was tested 50 times per condition.\n\nThe tray experiment asks whether the robot can locate an object again after its position changes unexpectedly. The reported improvement concerns two specific types of disturbance, rather than every possible change in a workspace.",
       "image": null
     },
     {
-      "id": "enactic-nichii-care-assistant-partnership",
-      "title": "Which routine chores could a care robot undertake?",
-      "summary": "Enactic and Nichii Gakkan agreed to develop a robot to assist care-home employees. They began with a survey at a facility in Chiba.",
-      "details": "On December 9, Enactic announced an agreement with Japanese care operator Nichii Gakkan to develop the Ena robot. Care-home employees spend time on laundry, cleaning and moving supplies as well as direct care for residents. On November 11, the partners surveyed a Chiba facility to understand which activities the machine might eventually undertake.",
-      "technical_novelty": "The project incorporates workplace observations and learning from teleoperated demonstration records.",
-      "engineering_impact": "Site research can inform functional requirements before robot trials.",
-      "limitations": "A site survey took place in Chiba; a robot trial at that facility was not announced.",
-      "evidence_status": "Enactic release dated December 9.",
-      "published_at": "2026-12-09",
-      "organization": "Enactic and Nichii Gakkan",
+      "id": "aeon-telexistence-logistics-partnership",
+      "title": "Why stacking boxes requires more than lifting them",
+      "summary": "AEON Global SCM and Telexistence announced a warehouse automation partnership. In addition to pallet unloading, they intend to develop a robot for stacking cases securely.",
+      "details": "On December 10, Japanese companies AEON Global SCM and Telexistence disclosed a warehouse automation agreement signed on September 30, 2026. Removing boxes from a pallet and stacking cases after sorting require different movements. The partners intend to use Phantom for the first job and jointly develop a dual-arm robot for the second.",
+      "technical_novelty": "Portable robots are designed to operate without permanent floor anchors.",
+      "engineering_impact": "Joint development combines robotics technology with operational logistics data.",
+      "limitations": "The agreement describes planned work; quantities, schedules and results remain undisclosed.",
+      "evidence_status": "Joint announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "AEON Global SCM and Telexistence",
       "source_ids": [
-        "ena-release"
+        "aeon-release"
       ],
       "time_window": "24h",
-      "body": "On December 9, Enactic announced an agreement with Japanese care operator Nichii Gakkan to develop the Ena robot. Care-home employees spend time on laundry, cleaning and moving supplies as well as direct care for residents. On November 11, the partners surveyed a Chiba facility to understand which activities the machine might eventually undertake.\n\nNichii Gakkan provides home-based and residential care at approximately 1,900 locations across Japan. In April 2025 it created a working group called GENBA SMILE Lab, bringing together frontline employees and headquarters staff to investigate and test new technology. Potential robot tasks identified by the operator include carrying objects, tidying rooms and cleaning bathrooms after use. Enactic also identifies laundry, replenishing supplies and meal-related tasks as possible applications.\n\nEnactic develops its robot using OpenArm, an open-source platform with two seven-axis arms. It collects physical interaction data through teleoperation for imitation learning, in which a control model learns from recorded examples of the movements used to perform a task. The company says it began conducting trials in actual care facilities in June 2026 and has partnerships with more than 150 care-service organizations.\n\nEven familiar tasks such as cleaning a bathroom involve moving tools, changing the orientation of a hand and making contact with surfaces. The first activity at the new partner site was a survey to learn which actions a robot might need to perform.",
+      "body": "On December 10, Japanese companies AEON Global SCM and Telexistence disclosed a warehouse automation agreement signed on September 30, 2026. Removing boxes from a pallet and stacking cases after sorting require different movements. The partners intend to use Phantom for the first job and jointly develop a dual-arm robot for the second.\n\nTelexistence proposes an approach in which robots do not require permanent floor anchors and can be moved to other sites when workloads change. According to the developer, the machines are offered by subscription, with minor stoppages handled through remote monitoring and recovery. Software and control models are intended to be updated using operational data. The approach is designed to help warehouse operators automate individual processes gradually within existing facilities.\n\nThe second development task concerns sorting lines, where cases of different dimensions and weights arrive from chutes and must be stacked securely. The partners plan to develop a multipurpose dual-arm robot and a robot foundation model through Japan's GENIAC programme, supported by the Ministry of Economy, Trade and Industry and NEDO, Japan’s industrial technology development organization. Telexistence's research uses a Japanese-made humanoid, while the logistics operator will contribute operational knowledge and data collected at its sites.\n\nOne machine is intended to unload cases from pallets, while another will be developed for stacking cases arriving from sorting equipment. The second job requires more than lifting a case: its placement must also keep the stack stable.",
       "image": null
     },
     {
-      "id": "panasonic-noble-machines-investment",
-      "title": "Robots for uneven terrain attract Panasonic investment",
-      "summary": "Panasonic invested in Noble Machines, an American industrial humanoid developer. Its robots are intended to handle loads in environments including uneven ground.",
-      "details": "On December 9, Panasonic announced an investment in American humanoid developer Noble Machines through a fund managed jointly with SBI Investment. Noble designs robots for physically demanding tasks, including operation on uneven surfaces. Panasonic wants to learn more about the technology and market for machines designed to work in different environments.",
-      "technical_novelty": "Noble Machines combines mechanical, electronic, control and cloud-infrastructure development.",
-      "engineering_impact": "The investment connects a Japanese manufacturer with industrial humanoid development.",
-      "limitations": "The amount invested and any Panasonic procurement commitments were not disclosed.",
-      "evidence_status": "Panasonic statement dated December 9.",
-      "published_at": "2026-12-09",
-      "organization": "Panasonic and Noble Machines",
+      "id": "humansx-wuji-third-batch-mita-demo",
+      "title": "How to record the movements of two robot arms",
+      "summary": "HumansX began demonstrating equipment in Tokyo for controlling a robot’s arms and fingers. Cameras and sensors record different kinds of movement data at the same time.",
+      "details": "On December 10, HumansX opened demonstrations in Mita, Tokyo. To create a training example, an operator can guide two mechanical arms using virtual-reality equipment and gloves. The company offers an integrated system for making such recordings and opened its third reservation round for the Wuji Hand 2 robotic hand.",
+      "technical_novelty": "Arm movements are controlled remotely and finger motions are transferred from sensor gloves.",
+      "engineering_impact": "Synchronized video, joint and tactile recordings support the creation of training datasets.",
+      "limitations": "Order quantities and independent control-accuracy measurements were not disclosed.",
+      "evidence_status": "HumansX announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "HumansX",
       "source_ids": [
-        "pan-release"
+        "wuji-release"
       ],
       "time_window": "24h",
-      "body": "On December 9, Panasonic announced an investment in American humanoid developer Noble Machines through a fund managed jointly with SBI Investment. Noble designs robots for physically demanding tasks, including operation on uneven surfaces. Panasonic wants to learn more about the technology and market for machines designed to work in different environments.\n\nFounded in California in May 2024, Noble Machines develops the Moby humanoid series. Panasonic describes a company that develops mechanical systems, electronic circuits, artificial intelligence, control software and cloud infrastructure. The robots use whole-body control, coordinating movements of different parts of the machine to support physical work. The announcement identifies uneven ground, stairs and outdoor environments as intended operating conditions, and highlights the handling of heavy loads. It provides no quantitative test results from those environments.\n\nIn the same announcement Noble Machines chief executive Wei Ding confirmed the introduction of the next generation of Moby. He said the company intends to use the new funding to expand production of its first commercially available robot and increase deployments in the United States and internationally. Panasonic links its interest to labour shortages in areas including construction, manufacturing, logistics and energy.\n\nCarrying a load on stairs requires coordinated movement of arms and legs; the shape of the robot alone cannot determine how well it performs. Panasonic emphasizes the potential for physical work, but the announcement provides no results from specific performance tests.",
+      "body": "On December 10, HumansX opened demonstrations in Mita, Tokyo. To create a training example, an operator can guide two mechanical arms using virtual-reality equipment and gloves. The company offers an integrated system for making such recordings and opened its third reservation round for the Wuji Hand 2 robotic hand.\n\nThe system comprises two Marvin Pro arms, replaceable hands or simpler grippers, gloves and virtual-reality equipment for remote arm operation. Cameras at several viewpoints record activity in synchronization with joint-angle and tactile data. These records are intended for imitation learning, where a controller learns from examples of demonstrated actions, and for models that connect images and language instructions to robot actions.\n\nAccording to the supplier, each five-fingered hand has twenty actively driven degrees of freedom, four per finger. A degree of freedom here represents an independently controllable direction of motion. Specifications include a 1,000 Hz control rate across twenty axes, backlash of less than one degree and support for ROS 2, a software framework for integrating robot components. The data-collection system operates from Japan's standard 100-volt AC supply. Deliveries for the third reservation round are due from the end of March 2027 onwards.\n\nTeaching a robot to open a drawer or handle a soft object requires more than images of the scene. Recordings of finger movements during contact provide another kind of information, and visitors in Mita can now see how it is collected.",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec10-cloud-system-ownership-plan",
+      "title": "Why a chip maker wants to know where its computers are",
+      "summary": "NVIDIA chief executive Jensen Huang presented US lawmakers with a plan for stronger distribution controls. Under the proposal, some cloud operators would receive machines that remain the property of the chip maker.",
+      "details": "On December 10, NVIDIA chief executive Jensen Huang attended a closed hearing in the US House of Representatives. Reuters and Associated Press report that lawmakers are examining how advanced AI processors reached China. Huang proposed stronger controls on equipment the company supplies through regional providers of computing services.",
+      "technical_novelty": "The proposed delivery model includes location verification and customer checks.",
+      "engineering_impact": "Developers may need to account for new conditions governing access to computing infrastructure.",
+      "limitations": "This is an announced plan; contract terms and implementation timelines have not been published.",
+      "evidence_status": "Reuters, Associated Press and MarketWatch reports dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nv-reuters",
+        "nv-ap",
+        "nv-mw"
+      ],
+      "time_window": "24h",
+      "body": "On December 10, NVIDIA chief executive Jensen Huang attended a closed hearing in the US House of Representatives. Reuters and Associated Press report that lawmakers are examining how advanced AI processors reached China. Huang proposed stronger controls on equipment the company supplies through regional providers of computing services.\n\nAccording to accounts of his prepared remarks, NVIDIA intends to provide regional cloud operators, which rent computing capacity to customers remotely, with integrated computing systems and retain title to them for their working lives. The aim is to improve visibility into where the machines are located and prevent unauthorized resale. The company also plans physical inspections, software-based location verification and requirements for cloud providers to identify their end customers. Providers would have to obtain US Commerce Department licences where applicable.\n\nThe proposals follow investigations into possible violations of export controls involving Megaspeed, a former NVIDIA customer. Reuters reports investigations in the United States and Singapore; Beijing denies allegations concerning a former Megaspeed executive's intelligence ties. Associated Press confirms that Huang acknowledged errors of judgment in his personal conduct and outlined a security framework for the Vera Rubin generation of processors. He appeared in his capacity as the company's current chief executive.\n\nA company that owns computing equipment may be able to move or resell it subject to contract and law. NVIDIA's proposal would keep ownership with the manufacturer, giving it greater visibility into where its advanced systems are used.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Training examples from a virtual scene",
-    "summary": "OneExo researchers synthesized more than 3,200 demonstrations across four tasks.",
-    "implications": "Different object positions can be represented in virtual training data."
+    "title": "Visual memory for movement",
+    "summary": "TU Darmstadt and Amazon researchers linked earlier observations to body-position estimates.",
+    "implications": "The approach helps use information about objects no longer visible to the camera."
   },
   "sources": [
     {
-      "id": "exo-paper",
-      "url": "https://arxiv.org/abs/2612.10940",
+      "id": "memory-paper",
+      "url": "https://arxiv.org/abs/2612.12774",
       "domain": "arxiv.org",
-      "organization": "Xuhang Chen et al.",
-      "published_at": "2026-12-07",
-      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination"
-    },
-    {
-      "id": "thinker-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
-      "domain": "prtimes.jp",
-      "organization": "Thinker",
+      "organization": "Nico Bohlinger, Jan Peters, Carmelo Sferrazza",
       "published_at": "2026-12-08",
-      "title": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表"
+      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning"
     },
     {
-      "id": "fuj-release",
-      "url": "https://global.fujitsu/en-global/pr/news/2026/12/09-01",
-      "domain": "global.fujitsu",
-      "organization": "Fujitsu",
+      "id": "skild-blog",
+      "url": "https://skild.ai/blogs/self-improvement-physical-world",
+      "domain": "skild.ai",
+      "organization": "Skild AI",
       "published_at": "2026-12-09",
-      "title": "Fujitsu develops Fujitsu Kozuchi Physical OS V1.0"
+      "title": "Self-Improvement in the Physical World"
     },
     {
-      "id": "ena-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000010.000166268.html",
+      "id": "aeon-release",
+      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
+      "domain": "tx-inc.com",
+      "organization": "Telexistence",
+      "published_at": "2026-12-10",
+      "title": "AEON Global SCM and Telexistence Sign Partnership Agreement to Advance Logistics Transformation"
+    },
+    {
+      "id": "wuji-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000192177.html",
       "domain": "prtimes.jp",
-      "organization": "Enactic",
-      "published_at": "2026-12-09",
-      "title": "株式会社Enactic、ニチイ学館と人型介護助手ロボット「Ena（イーナ）」の開発へ向けたパートナーシップを締結"
+      "organization": "HumansX",
+      "published_at": "2026-12-10",
+      "title": "第3期予約受付を開始 ― 東京・三田のオフィスで双腕データ収集システムの実機デモを開始"
     },
     {
-      "id": "pan-release",
-      "url": "https://news.panasonic.com/global/press/en261209-2",
-      "domain": "news.panasonic.com",
-      "organization": "Panasonic",
-      "published_at": "2026-12-09",
-      "title": "Panasonic invests in US-based humanoid robot developer Noble Machines through the Panasonic Kurashi Visionary Fund"
+      "id": "nv-reuters",
+      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-10",
+      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips"
+    },
+    {
+      "id": "nv-ap",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-10",
+      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
+    },
+    {
+      "id": "nv-mw",
+      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4",
+      "domain": "www.marketwatch.com",
+      "organization": "MarketWatch",
+      "published_at": "2026-12-10",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
     }
   ]
 }

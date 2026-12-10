@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-11",
+  "issue_id": "daily-2026-12-11",
+  "edition": "enthusiast",
+  "language": "ja",
+  "generated_at": "2026-12-10T21:11:07Z",
+  "title": "物が見えなくなったときのロボットの動き",
+  "lead": "研究者は過去に見た情報を歩行に活用する方法を調べた。Skild AIは物の位置が変わったときの作業復帰を試した。",
+  "news": [
+    {
+      "id": "forget-me-not-humanoid-visual-memory",
+      "title": "カメラから見えなくなった物の情報を動作に生かす",
+      "summary": "ダルムシュタット工科大学とAmazonの研究者は以前に見た情報を保存する方式を発表した。人型ロボットは視界から外れた足場を使って戻った。",
+      "details": "ダルムシュタット工科大学とAmazon FARの研究者は12月8日、人型ロボットUnitree G1を動かす方式Forget-Me-Notについて発表した。機体が向きを変えたり箱を持ち上げたりすると、それまで見えていた場所の一部がカメラの画像から消える。以前に見たものの情報があれば動作を続けられるかどうかを、実機で調べた。",
+      "technical_novelty": "観測記録を保存する際に、時刻だけでなく観測内容の重要度の推定値も使う。",
+      "engineering_impact": "過去の視覚情報と機体の姿勢の推定結果を制御に活用する。",
+      "limitations": "特定の移動や運搬の課題についての実験結果である。",
+      "evidence_status": "12月8日付のプレプリント。",
+      "published_at": "2026-12-08",
+      "organization": "TU Darmstadt and Amazon FAR",
+      "source_ids": [
+        "memory-paper"
+      ],
+      "time_window": "72h",
+      "body": "ダルムシュタット工科大学とAmazon FARの研究者は12月8日、人型ロボットUnitree G1を動かす方式Forget-Me-Notについて発表した。機体が向きを変えたり箱を持ち上げたりすると、それまで見えていた場所の一部がカメラの画像から消える。以前に見たものの情報があれば動作を続けられるかどうかを、実機で調べた。\n\n制御モデルは、過去の観測を内部表現として保存して利用できるニューラルネットワークの構造Transformer-XLを基にしている。記憶できる量には限りがあるため、古い順に記録を消すのではなく、モデルが計算した注意の強さを使って残す記録を選ぶ。また、移動に伴う機体の姿勢や位置の変化を推定するオドメトリー用のネットワークを学習させ、各記録に機体の姿勢の推定値を対応付ける。地面の高さなどを予測する補助的な課題も学習に用いることで、移動に有用な情報を表現できるようにした。\n\n前方に深度カメラを備えたG1が飛び石状の足場を渡って指定時間だけ待ち、視界から外れた足場を使って戻る実験を行った。箱を持ってカメラの視界を遮る条件も試した。また、物が置かれた部屋で、前後の障害物を避けながら最長10分間の一連の目標動作に追従する実験を行った。著者らは水平方向の位置のずれを大きく抑えられたと報告している。\n\n数秒前に見た足場の形を記録しても、その後に機体がどの方向に進んだかが分からなければ使いにくい。そのため、過去の観測に機体の姿勢や位置を推定した情報を結び付ける設計になっている。",
+      "image": null
+    },
+    {
+      "id": "skild-flowdpg-real-world-improvement",
+      "title": "ロボットはうまくいかなかった動作からどう学ぶのか",
+      "summary": "Skild AIは双腕ロボットが自ら行った試行の結果を使う学習を公開した。別の比較実験で、両方のイヤホンを正しく入れる成功率が92％に達した。",
+      "details": "Skild AIは12月9日、Frankaのアーム2台でAirPodsのイヤホンをケースに入れる実験について発表した。プログラムが一度作業を覚えても、物の位置が変わったり、動きが意図した結果につながらなかったりする場合がある。同社はそうした試行から得られる情報を、動作を改善するために使う方法を調べた。",
+      "technical_novelty": "実際に動いた経験から動作生成モデルを調整するFlowDPGを用いた。",
+      "engineering_impact": "実環境で起きた物体の位置変化への復帰能力を調べられる。",
+      "limitations": "開発企業による実験であり、長期の工場運用の結果は示されていない。",
+      "evidence_status": "12月9日付のSkild AIの技術記事。",
+      "published_at": "2026-12-09",
+      "organization": "Skild AI",
+      "source_ids": [
+        "skild-blog"
+      ],
+      "time_window": "72h",
+      "body": "Skild AIは12月9日、Frankaのアーム2台でAirPodsのイヤホンをケースに入れる実験について発表した。プログラムが一度作業を覚えても、物の位置が変わったり、動きが意図した結果につながらなかったりする場合がある。同社はそうした試行から得られる情報を、動作を改善するために使う方法を調べた。\n\n学習にはFlowDPGという手法を使った。これはランダムな初期値を段階的に変換して動作列を生成する制御モデルに対し、実際に行った動作の結果を評価して制御を改善する強化学習を適用する方法である。同社は1時間の連続実験で2台のアームが人の介入なしにケース25個、イヤホン50個を扱ったと報告した。この実験で使った制御モデルの学習には、動作中に人が修正した操作の記録を使用していない。\n\nこれとは別の組み立て評価では、動作例から直接学ぶ方式の成功率が64％、既に集めたデータを使う強化学習が88％、新たな試行も使う強化学習が92％だった。各方式につき25個のケースを使い、両方のイヤホンが正しく入った場合を成功とした。さらに作業中にトレー上の物を動かす試験では復帰率が70％から88％に、既につかんだ物をトレーに戻す試験では78％から92％に上がったという。各条件でそれぞれの妨害を50回試した。\n\nトレー上の物を動かす実験では、動作の途中で物の位置が変わっても再びつかめるかを調べた。今回の復帰率の改善は具体的な二種類の変化に対する結果として示されている。",
+      "image": null
+    },
+    {
+      "id": "aeon-telexistence-logistics-partnership",
+      "title": "箱を持ち上げるだけではできない物流の積み付け作業",
+      "summary": "イオングローバルSCMとTelexistenceは物流拠点の自動化に向けて連携すると発表した。荷物を降ろす機体の導入に加え、箱を安定して積むためのロボットも開発する。",
+      "details": "イオングローバルSCMとTelexistenceは12月10日、2026年9月30日に締結した物流拠点の自動化に向けた契約を発表した。パレットから箱を降ろす仕事と、仕分けの後で箱を積む仕事では、必要な動きが異なる。両社は前者にPhantomを導入し、後者に向けて双腕ロボットを共同開発する。",
+      "technical_novelty": "床に固定する必要がなく、拠点間を移設できるロボットを活用する。",
+      "engineering_impact": "物流現場の作業経験と実際のデータをロボットの開発に結び付ける。",
+      "limitations": "契約と導入計画の発表であり、台数や実績は示されていない。",
+      "evidence_status": "12月10日付の両社の発表。",
+      "published_at": "2026-12-10",
+      "organization": "AEON Global SCM and Telexistence",
+      "source_ids": [
+        "aeon-release"
+      ],
+      "time_window": "24h",
+      "body": "イオングローバルSCMとTelexistenceは12月10日、2026年9月30日に締結した物流拠点の自動化に向けた契約を発表した。パレットから箱を降ろす仕事と、仕分けの後で箱を積む仕事では、必要な動きが異なる。両社は前者にPhantomを導入し、後者に向けて双腕ロボットを共同開発する。\n\nTelexistenceが提案しているのは、床に固定せずに設置でき、作業量が変わった場合に別の拠点に移せるロボットの運用方式である。同社によれば機体はサブスクリプション方式で提供し、小規模な停止は遠隔監視や遠隔または自律的な復旧で対応する。稼働データを用いた制御ソフトウェアや人工知能モデルの更新も続ける考えだ。既設の倉庫でも一部の作業から段階的に自動化できるようにする狙いがある。\n\nもう一つの開発対象は仕分け設備のシュートから到着する箱の積み付けである。形や重さの異なる箱を、荷崩れしないように積む必要がある。両社は経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する生成AI開発支援事業GENIACの成果を活用し、多用途双腕ロボットとロボット用基盤モデルを共同開発する方針だ。Telexistenceは日本製の人型ロボットを使った研究を進めており、イオングローバルSCMは現場の知見や実際の作業データを提供する。\n\n一方のロボットはパレットから箱を降ろすために使い、もう一方は仕分け設備から届く箱を積み上げるために開発する。後者では箱を持ち上げるだけでなく、積んだ荷物が崩れない置き方を選ぶことが重要になる。",
+      "image": null
+    },
+    {
+      "id": "humansx-wuji-third-batch-mita-demo",
+      "title": "ロボットの両手の動きを記録する仕組み",
+      "summary": "HumansXは東京でロボットの指や腕を遠隔操作する設備の実演を始めた。カメラとセンサーで異なる種類の情報を同時に記録する。",
+      "details": "HumansXは12月10日、東京都港区の三田でロボットの動作を記録するシステムの実演を始めたと発表した。人が動作例を作るとき、仮想現実の機器とグローブを使って機械の両腕を操作できる。同社はこうした記録を集める装置を一式で提供し、ロボットハンドWuji Hand 2の第3期予約も開始した。",
+      "technical_novelty": "腕を遠隔操作し、指の動きをセンサー付きグローブからロボットに伝える。",
+      "engineering_impact": "映像、関節角度、触覚情報を同期して学習用のデータを作れる。",
+      "limitations": "具体的な注文数や独立した制御精度の測定値は公表されていない。",
+      "evidence_status": "12月10日付のHumansXの発表。",
+      "published_at": "2026-12-10",
+      "organization": "HumansX",
+      "source_ids": [
+        "wuji-release"
+      ],
+      "time_window": "24h",
+      "body": "HumansXは12月10日、東京都港区の三田でロボットの動作を記録するシステムの実演を始めたと発表した。人が動作例を作るとき、仮想現実の機器とグローブを使って機械の両腕を操作できる。同社はこうした記録を集める装置を一式で提供し、ロボットハンドWuji Hand 2の第3期予約も開始した。\n\nシステムはMarvin Proのアーム2台、交換可能なハンドまたはグリッパー、グローブ、仮想現実の機器を用いる腕の遠隔操作環境などで構成する。複数の方向から撮影した映像と関節角度、触覚情報を時間的に対応させて記録する。これらは、人が示した動作の例を使って制御モデルを学習させる模倣学習や、画像と文章による指示からロボットの動作を生成するモデルの学習に利用できるという。\n\n同社の仕様によると、5本指のハンドは各指4自由度、合計20自由度を能動的に駆動する。自由度とは機構が独立して動ける方向を数えたものだ。制御周波数は20軸で1000Hz、機構の遊びは1度未満とされ、ロボットの機能を連携させるソフトウェア基盤ROS 2にも対応する。システムは日本の一般的な交流100V電源で動作する。第3期予約分は2027年3月末以降、注文順に納品する予定である。\n\n引き出しを開けたり柔らかい物を扱ったりする動作をロボットに教えるには、映像に加えて指の動きや物に触れたときの情報も役立つ。三田ではこうした記録の取り方を実機で見られるようになった。",
+      "image": null
+    },
+    {
+      "id": "nvidia-dec10-cloud-system-ownership-plan",
+      "title": "半導体メーカーが計算機の設置場所を把握する理由",
+      "summary": "NVIDIAのジェンスン・フアン氏は米国の議員に流通管理の強化策を説明した。計画では一部のクラウド事業者に提供する機器の所有権をメーカーが維持する。",
+      "details": "NVIDIAのジェンスン・フアン最高経営責任者は12月10日、米下院の非公開聴取に出席した。ReutersとAssociated Pressによると、先端人工知能向けの半導体が中国に流入した経緯が調査されている。フアン氏は、地域の計算サービス事業者を通じて供給する機器の管理を強化する方針を示した。",
+      "technical_novelty": "供給する計算機の設置場所と利用者を確認する方式を提案した。",
+      "engineering_impact": "計算資源を利用する企業は提供条件の変更に注意を払う必要がある。",
+      "limitations": "会社が表明した方針であり、契約条件や実施時期は未公表。",
+      "evidence_status": "12月10日付のReuters、Associated Press、MarketWatchの報道。",
+      "published_at": "2026-12-10",
+      "organization": "NVIDIA",
+      "source_ids": [
+        "nv-reuters",
+        "nv-ap",
+        "nv-mw"
+      ],
+      "time_window": "24h",
+      "body": "NVIDIAのジェンスン・フアン最高経営責任者は12月10日、米下院の非公開聴取に出席した。ReutersとAssociated Pressによると、先端人工知能向けの半導体が中国に流入した経緯が調査されている。フアン氏は、地域の計算サービス事業者を通じて供給する機器の管理を強化する方針を示した。\n\n報道された事前の説明資料によれば、NVIDIAは顧客に遠隔で計算能力を提供する地域のクラウド事業者に組み立て済みの計算機を供給し、使用期間を通じて所有権を維持する方針だ。機器がどこに置かれているかを把握し、無断で転売されることを防ぐ狙いがある。また、現地での確認やソフトウェアによる設置場所の検証、クラウド事業者への最終利用者の開示要求も予定している。該当する場合は米商務省の許可を得る必要がある。\n\nこの方針は、NVIDIAの元顧客であるMegaspeedをめぐる輸出規制違反の疑いに関する調査が続く中で示された。Reutersは米国とシンガポールの当局が調査を行っていると報じており、Megaspeedの元幹部と中国の情報機関との関係に関する疑惑については中国側が否定している。Associated Pressはフアン氏が自身の判断の誤りを認め、Vera Rubin世代の半導体に関する新たな安全管理の枠組みを示したと報じた。フアン氏は現職の最高経営責任者として出席した。\n\n計算機を所有する企業は、契約や法律に従って機器を移動したり売却したりできる場合がある。NVIDIAが所有権を維持する方式では供給元が設置場所や利用状況を直接把握しやすくなることが狙いである。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "ロボットの動作に使う視覚記憶",
+    "summary": "ダルムシュタット工科大学とAmazonの研究者は観測記録と機体の位置の推定値を結び付けた。",
+    "implications": "カメラから見えなくなった物の情報を動作に使える。"
+  },
+  "sources": [
+    {
+      "id": "memory-paper",
+      "url": "https://arxiv.org/abs/2612.12774",
+      "domain": "arxiv.org",
+      "organization": "Nico Bohlinger, Jan Peters, Carmelo Sferrazza",
+      "published_at": "2026-12-08",
+      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning"
+    },
+    {
+      "id": "skild-blog",
+      "url": "https://skild.ai/blogs/self-improvement-physical-world",
+      "domain": "skild.ai",
+      "organization": "Skild AI",
+      "published_at": "2026-12-09",
+      "title": "Self-Improvement in the Physical World"
+    },
+    {
+      "id": "aeon-release",
+      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
+      "domain": "tx-inc.com",
+      "organization": "Telexistence",
+      "published_at": "2026-12-10",
+      "title": "AEON Global SCM and Telexistence Sign Partnership Agreement to Advance Logistics Transformation"
+    },
+    {
+      "id": "wuji-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000192177.html",
+      "domain": "prtimes.jp",
+      "organization": "HumansX",
+      "published_at": "2026-12-10",
+      "title": "第3期予約受付を開始 ― 東京・三田のオフィスで双腕データ収集システムの実機デモを開始"
+    },
+    {
+      "id": "nv-reuters",
+      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-10",
+      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips"
+    },
+    {
+      "id": "nv-ap",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-10",
+      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
+    },
+    {
+      "id": "nv-mw",
+      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4",
+      "domain": "www.marketwatch.com",
+      "organization": "MarketWatch",
+      "published_at": "2026-12-10",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
+    }
+  ]
+}
