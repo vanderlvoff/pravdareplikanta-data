@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-12",
+  "issue_id": "daily-2026-12-12",
+  "edition": "business",
+  "language": "en",
+  "generated_at": "2026-12-11T21:07:07Z",
+  "title": "Infrastructure for expanding robot fleets",
+  "lead": "Serve Robotics plans to connect 1,700 machines to T-Mobile, while Burro has raised money for manufacturing and navigation-model development.",
+  "news": [
+    {
+      "id": "serve-tmobile-robot-connectivity",
+      "title": "Connectivity becomes an infrastructure decision for delivery fleets",
+      "summary": "Serve Robotics and T-Mobile announced a multi-year robot-connectivity agreement. It initially covers 1,700 machines and includes joint development of remote operations.",
+      "details": "On December 11, US companies Serve Robotics and T-Mobile announced a multi-year partnership initially covering mobile connectivity for 1,700 delivery robots. For a fleet operator, connectivity is part of running the service, including monitoring machines on their routes. Serve works with DoorDash, Uber Eats and Grubhub.",
+      "technical_novelty": "The partners plan to combine 5G Advanced mobile connectivity with distributed computing and account for network conditions in navigation.",
+      "engineering_impact": "The agreement links delivery expansion to network coverage and remote supervision.",
+      "limitations": "The connection completion date and financial impact have not been disclosed.",
+      "evidence_status": "December 11 company announcement corroborated by trade reporting.",
+      "published_at": "2026-12-11",
+      "organization": "Serve Robotics and T-Mobile",
+      "source_ids": [
+        "serve-release",
+        "serve-rtt"
+      ],
+      "time_window": "24h",
+      "body": "On December 11, US companies Serve Robotics and T-Mobile announced a multi-year partnership initially covering mobile connectivity for 1,700 delivery robots. For a fleet operator, connectivity is part of running the service, including monitoring machines on their routes. Serve works with DoorDash, Uber Eats and Grubhub.\n\nThe partners link technical development to 5G Advanced, an evolution of fifth-generation mobile connectivity. Transmission from a robot to the network matters for these machines: sending camera video, for example, requires capacity in the direction from the device to a remote operator. Distributed computing is another part of the effort, allowing some processing to take place on network computers closer to a mobile device rather than in a distant data center. The companies plan to jointly develop and validate capabilities including remote operation, AI-assisted supervision intended to reduce human intervention, and navigation that takes network conditions into account.\n\nThe agreement therefore covers both connectivity and future engineering work on the robots and network. As delivery service expands geographically, network coverage becomes a factor to consider alongside sidewalk accessibility and customer locations. The partners also see potential to apply the resulting technology to other autonomous systems in the future.\n\nDelivery economics depend on how many robots a supervisor can assist and the connectivity cost per order. The partners have not published the commercial terms of the agreement.",
+      "image": null
+    },
+    {
+      "id": "burro-series-c-outdoor-autonomy",
+      "title": "Burro funds manufacturing and commercial expansion",
+      "summary": "Burro announced a $30 million funding round. The mobile-robot developer plans to expand manufacturing and international sales while using operational data.",
+      "details": "On December 8, US developer Burro announced $30 million in Series C funding. It builds mobile machines that carry loads at farms and industrial sites. Capri Ventures and Catalyst Investors co-led the round, bringing total capital raised to $63 million according to Burro. The funds are intended to expand manufacturing, sales coverage and development.",
+      "technical_novelty": "Burro intends to develop its Large Ground Model-140 using operational fleet data.",
+      "engineering_impact": "Data collected in agriculture and industrial environments can support updates to shared robot-control software.",
+      "limitations": "Fleet figures, runtime and equipment capabilities are company-reported.",
+      "evidence_status": "Burro announcement dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "Burro",
+      "source_ids": [
+        "burro-release"
+      ],
+      "time_window": "7d",
+      "body": "On December 8, US developer Burro announced $30 million in Series C funding. It builds mobile machines that carry loads at farms and industrial sites. Capri Ventures and Catalyst Investors co-led the round, bringing total capital raised to $63 million according to Burro. The funds are intended to expand manufacturing, sales coverage and development.\n\nThe developer plans to expand manufacturing and sales while training later versions of Large Ground Model-140, its foundation model for outdoor navigation. Unlike following a fixed path across a smooth floor, navigating outdoor work sites involves changing ground and surrounding conditions. The company reports more than 800 robots deployed across 17 countries and over one million autonomous operating hours in aggregate. Operational data from this fleet are used to develop the common navigation model. In this arrangement, observations recorded at one location can contribute examples for subsequent training of the shared controller.\n\nBurro says its robots can be deployed without requiring satellite positioning, Wi-Fi or alterations to existing facility layouts. It also highlights the Grande 44, which began shipping in the third quarter and is rated by the company to tow up to 6,000 pounds (about 2.7 metric tonnes). Proceeds from the new round will help increase manufacturing capacity and expand the international network of dealers and system integrators.\n\nThe investment is intended to expand production and commercial reach. The announcement does not disclose revenue attributable to operating the fleet or maintenance costs per robot.",
+      "image": null
+    },
+    {
+      "id": "kddi-technology-phaise-controller",
+      "title": "KDDI Technology explores a different computing setup for robot adoption",
+      "summary": "KDDI Technology will demonstrate its robot-control software in Tokyo on December 16–17. It combines remote models and local processing to reduce individual motion teaching.",
+      "details": "On December 10, KDDI Technology announced a demonstration of robot-control software at PHAISE, Tokyo Big Sight, on December 16–17. For a company introducing industrial equipment, both operation-specific teaching and on-site computing can be significant costs. The Japanese developer proposes combining artificial intelligence models running on remote computers with local control software.",
+      "technical_novelty": "The controller combines remote model output and local processing to generate paths and assess task completion.",
+      "engineering_impact": "Separating computation allows different configurations of on-site equipment to be considered.",
+      "limitations": "Measurements of the new demonstration and communication latency are not yet available.",
+      "evidence_status": "KDDI Technology announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "KDDI Technology",
+      "source_ids": [
+        "kddi-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, KDDI Technology announced a demonstration of robot-control software at PHAISE, Tokyo Big Sight, on December 16–17. For a company introducing industrial equipment, both operation-specific teaching and on-site computing can be significant costs. The Japanese developer proposes combining artificial intelligence models running on remote computers with local control software.\n\nAt September's Smart Factory Expo, the company previously demonstrated an industrial robot following an instruction without having been explicitly taught that particular movement beforehand. At the upcoming event it plans to show a connection to Google's Gemini Robotics ER model, developed by Google DeepMind for robotics. The software can also use other models according to the response speed and task complexity required. The company's controller combines the remote model's output with its own local processing to generate robot movement paths. It also combines the model's results with information from the equipment to assess whether an operation succeeded.\n\nThe developer says this division of processing can avoid the need for an expensive graphics processor on site. Planned demonstrations also include applying the system to a simulated humanoid robot and to verification work previously undertaken by people. Some of the technology is patent pending. The new exhibits have been announced, but performance measurements from the upcoming event are not yet available.\n\nReplacing expensive on-site computing potentially changes the cost structure of an installation. The announcement provides neither the cost of remote inference nor the network availability requirements.",
+      "image": null
+    },
+    {
+      "id": "gas-dexterous-action-synthesis",
+      "title": "Glove recordings could reduce time spent on robot teaching stations",
+      "summary": "Elvis Hsieh and colleagues studied training multi-fingered robot hands from glove recordings. They use robot teleoperation data to estimate missing finger commands.",
+      "details": "On December 10, Elvis Hsieh and colleagues published an arXiv study of training data for dexterous robot hands. Recording every movement by directly operating a robot remotely occupies physical equipment. A glove can capture human movements separately, but recording finger positions alone does not tell the program how the motors should maintain contact with an object.",
+      "technical_novelty": "A generative model estimates the difference between commanded and observed joint positions.",
+      "engineering_impact": "Movement recordings made without operating the robot can supplement training data for dexterous manipulation.",
+      "limitations": "The additional commands are generated estimates; results concern the tested tasks and equipment.",
+      "evidence_status": "Authors' preprint dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Elvis Hsieh et al.",
+      "source_ids": [
+        "gas-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Elvis Hsieh and colleagues published an arXiv study of training data for dexterous robot hands. Recording every movement by directly operating a robot remotely occupies physical equipment. A glove can capture human movements separately, but recording finger positions alone does not tell the program how the motors should maintain contact with an object.\n\nDuring teleoperation, where a person remotely controls the robot, both the intended joint targets and the actual positions measured by sensors can be recorded. The difference carries information useful for reproducing contact. The researchers train a conditional generative model on these robot data to estimate plausible differences from images and sequences of joint positions. The method is called Generative Action Synthesis, or GAS. Because the action labels are generated after recording, the model can use observations both before and after the particular instant. The resulting commands are added to glove-based recordings so that a robot controller can subsequently learn from the labeled examples through imitation.\n\nThe authors evaluated replay without feedback across seven tasks and subsequent controller training across five tasks. Tested activities included grasping a mug, inserting a test tube, twisting a cap and folding a towel. The generated commands improved performance relative to directly using the observed positions or applying a simple constant offset. When collection effort was matched, gloves yielded more examples. Across five tasks with 20 trials each, mean success was 86 percent for the controllers trained on supplemented glove recordings versus 55 percent for those trained on teleoperation data. In a separate four-task test using equal numbers of demonstrations, controllers trained on teleoperation data succeeded more often.\n\nGlove-based capture may free an expensive robot station from some demonstration recording. Physical teleoperation recordings are still needed to train the model that supplies the missing commands.",
+      "image": null
+    },
+    {
+      "id": "wm4vla-execution-time-forecast",
+      "title": "Forecasting images for conveyor automation",
+      "summary": "Kangye Ji and colleagues evaluated a method for predicting moving objects to control robot motion. Image forecasting was accelerated from 4.18 seconds to 31.3 milliseconds.",
+      "details": "On December 10, Kangye Ji and colleagues published a study of robot control for moving conveyors. For a production line, throughput depends on whether a robot can pick objects whose positions change while commands are being computed. A vision-language-action model, or VLA, connects visual observations and instructions to robot movements, but its input may become stale while calculations are in progress.",
+      "technical_novelty": "The model predicts a future image for a scheduled instant using actions already committed for execution.",
+      "engineering_impact": "Matching observation time to execution time can reduce the effects of computation delays.",
+      "limitations": "The reported speedup concerns image forecasting rather than the complete physical operation.",
+      "evidence_status": "Authors' experimental results in a December 10 preprint.",
+      "published_at": "2026-12-10",
+      "organization": "Kangye Ji et al.",
+      "source_ids": [
+        "wm-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Kangye Ji and colleagues published a study of robot control for moving conveyors. For a production line, throughput depends on whether a robot can pick objects whose positions change while commands are being computed. A vision-language-action model, or VLA, connects visual observations and instructions to robot movements, but its input may become stale while calculations are in progress.\n\nAsynchronous control lets a robot execute previously calculated commands while the computer plans the next sequence. That overlap alone does not make the old image match the scene at execution time. The proposed approach first forecasts the observation at the scheduled start of the next sequence, then lets the VLA plan from that prediction. The forecast accounts for actions already committed but not yet executed. A world model, a program that predicts how the observed scene changes, generates the required future frame directly rather than calculating every intervening image.\n\nThe researchers report reducing the image-to-image processing latency from 4.18 seconds to 31.3 milliseconds on one NVIDIA RTX 4090 graphics processor. A variant called WM4VLA+ additionally adapts the controller using predicted images paired with robot states and expert actions at the target time. Evaluations covered the Kinetix and Meta-World simulation environments as well as a physical conveyor-picking setup with a Franka Research 3 arm. In the physical test, straightforward asynchronous control succeeded in 20 of 50 trials (40 percent), versus 31 of 50 (62 percent) for WM4VLA. Mean completion time among successful trials fell from 25.36 to 18.04 seconds.\n\nA conveyor operator would need to measure completed picks at the required belt speed, including missed objects and recovery time. The research measures a computational improvement rather than the financial return of an installation.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Connectivity becomes part of delivery planning",
+    "summary": "Serve and T-Mobile plan to develop remote supervision and network-aware navigation.",
+    "implications": "Cost evaluation should include connectivity per order and intervention frequency."
+  },
+  "sources": [
+    {
+      "id": "serve-release",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
+    },
+    {
+      "id": "serve-rtt",
+      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
+      "domain": "www.rttnews.com",
+      "organization": "RTTNews",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
+    },
+    {
+      "id": "burro-release",
+      "url": "https://burro.ai/burro-raises-30-million-series-c/",
+      "domain": "burro.ai",
+      "organization": "Burro",
+      "published_at": "2026-12-08",
+      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
+    },
+    {
+      "id": "kddi-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
+      "domain": "prtimes.jp",
+      "organization": "KDDI Technology",
+      "published_at": "2026-12-10",
+      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
+    },
+    {
+      "id": "gas-paper",
+      "url": "https://arxiv.org/abs/2612.17334",
+      "domain": "arxiv.org",
+      "organization": "Elvis Hsieh et al.",
+      "published_at": "2026-12-10",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
+    },
+    {
+      "id": "wm-paper",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "domain": "arxiv.org",
+      "organization": "Kangye Ji et al.",
+      "published_at": "2026-12-10",
+      "title": "Real-Time VLAs with World Model Foresight"
+    }
+  ]
+}

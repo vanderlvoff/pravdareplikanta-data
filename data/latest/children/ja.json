@@ -2,168 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-11",
-  "issue_id": "daily-2026-12-11",
+  "issue_date": "2026-12-12",
+  "issue_id": "daily-2026-12-12",
   "edition": "children",
   "language": "ja",
-  "generated_at": "2026-12-10T21:11:07Z",
-  "title": "足場を覚えるロボットと動く指",
-  "lead": "研究者は見えなくなった足場を使って戻るロボットを試した。東京では手ぶくろでロボットの指を動かす様子を見られる。",
+  "generated_at": "2026-12-11T21:07:07Z",
+  "title": "物を持つロボットと動きを予想するロボット",
+  "lead": "コップを持つには指の形をまねするだけでは足りない。動くベルトの上の品物を取るには、品物がどこへ進むかも考える。",
   "news": [
     {
-      "id": "forget-me-not-humanoid-visual-memory",
-      "title": "もう見えない足場を使って歩くロボット",
-      "summary": "ダルムシュタット工科大学とAmazonの研究者は、前に見たものの情報を使って動くプログラムを作った。実験では、カメラから見えなくなった足場を使ってロボットが戻った。",
-      "details": "12月8日、ドイツのダルムシュタット工科大学とAmazonの研究者は、人の形をしたロボットが前に見たものの情報を使って動くためのプログラムを発表した。大きな箱を持つとカメラの前がふさがれ、足元が見えなくなることがある。前に見た情報があれば、次に足を置く場所を考えるのに役立つ。",
-      "technical_novelty": "前に見たものの情報を記録する。",
-      "engineering_impact": "カメラから見えない場所の動きに役立てる。",
-      "limitations": "今回調べたのは決められた動作や道順である。",
-      "evidence_status": "12月8日付の研究報告。",
+      "id": "burro-series-c-outdoor-autonomy",
+      "title": "農場を走るロボットの記録を集めて学ぶ",
+      "summary": "米国のBurroという会社はロボットの生産や学習を進めるために新しく資金を集めた。同社によると17か国で機械を使っている。",
+      "details": "12月8日、米国のBurroという会社は、ロボットの開発などを進めるために3000万ドルの資金を集めたと発表した。果物を育てる農場などでは、人が重い荷物を運ぶこともある。この会社は、そうした仕事を助けるため、自分で移動できる機械を作っている。これからもっと多くのロボットを生産し、機械を動かすプログラムも改良する計画だ。",
+      "technical_novelty": "走ったときの記録を共通のプログラムの学習に使う。",
+      "engineering_impact": "農場で荷物を運ぶ仕事を助ける。",
+      "limitations": "台数や動いた時間は会社が発表した値だ。",
+      "evidence_status": "12月8日のBurroの発表。",
       "published_at": "2026-12-08",
-      "organization": "TU Darmstadt and Amazon FAR",
+      "organization": "Burro",
       "source_ids": [
-        "memory-paper"
+        "burro-release"
+      ],
+      "time_window": "7d",
+      "body": "12月8日、米国のBurroという会社は、ロボットの開発などを進めるために3000万ドルの資金を集めたと発表した。果物を育てる農場などでは、人が重い荷物を運ぶこともある。この会社は、そうした仕事を助けるため、自分で移動できる機械を作っている。これからもっと多くのロボットを生産し、機械を動かすプログラムも改良する計画だ。\n\n建物の中と違って、外では雨が降ると地面がぬかるむことがある。道にでこぼこがあることもある。ロボットがそのような場所を走ったときに集めた情報を記録しておく。複数のロボットから集めた情報を利用すれば、共通の走行プログラムを学習させるための材料を増やせる。\n\n会社によると、これまでに17か国で800台を超えるロボットを導入した。人が直接動かさずに走るなどして仕事をした時間を、機械ごとに足し合わせると100万時間を超えたという。今後、集めた記録を使って外を移動するためのプログラムの新しい版を作り、機械を生産する力も増やしていく予定だ。",
+      "image": null
+    },
+    {
+      "id": "gas-dexterous-action-synthesis",
+      "title": "ロボットの指でコップをしっかり持つには",
+      "summary": "Elvis Hsieh氏らは、人の手の動きを使ってロボットに物の持ち方を教える方法を調べた。手ぶくろの記録に、機械に必要な命令を計算して加える。",
+      "details": "12月10日、Elvis Hsieh氏らは、ロボットの手に物の持ち方を教える研究を発表した。手でコップを持つとき、指はコップに当たるので、それ以上内側に動かない。でも、手から落ちないように指で押さえ続けている。ロボットが人の指の形だけをまねすると、コップをしっかり持てないことがある。",
+      "technical_novelty": "動きの記録に不足していた指令（しれい）を補う。",
+      "engineering_impact": "手ぶくろで多くの動きの例を集められる。",
+      "limitations": "命令は前に集めたロボットの記録を使って計算する。",
+      "evidence_status": "12月10日に公開された研究。",
+      "published_at": "2026-12-10",
+      "organization": "Elvis Hsieh et al.",
+      "source_ids": [
+        "gas-paper"
       ],
       "time_window": "72h",
-      "body": "12月8日、ドイツのダルムシュタット工科大学とAmazonの研究者は、人の形をしたロボットが前に見たものの情報を使って動くためのプログラムを発表した。大きな箱を持つとカメラの前がふさがれ、足元が見えなくなることがある。前に見た情報があれば、次に足を置く場所を考えるのに役立つ。\n\nこの仕組みでは、写真だけを残すわけではない。物を見たときにロボットの体がどこにあったかについても、計算した情報を記録する。そこから数歩進むと、体に対して物がある位置も変わるので、前に見たものの情報と今の体の位置を合わせて使う。\n\n実験でロボットは飛び石のような足場を渡り、しばらく待った後、カメラで見えなくなった足場を使って戻った。箱を持って前が見えない条件でも試したという。物が置いてある部屋では、最長10分続く一連の動きを使って調べた。前に見た物が体の後ろに回っても、その情報を動きに使った。この仕組みにはForget-Me-Notという名前を付けた。",
+      "body": "12月10日、Elvis Hsieh氏らは、ロボットの手に物の持ち方を教える研究を発表した。手でコップを持つとき、指はコップに当たるので、それ以上内側に動かない。でも、手から落ちないように指で押さえ続けている。ロボットが人の指の形だけをまねすると、コップをしっかり持てないことがある。\n\n特別な手ぶくろを使うと、一つ一つの指の動きを記録できる。ところが、物に指を当てて押さえ続けるために、モーターにどんな命令を送ればよいかは、その記録だけでは分からない。研究者は初めに、本物のロボットの指の位置と、それを動かす命令の両方を記録した資料を利用した。\n\n次に、その資料から学んだコンピューターに、手ぶくろで集めた新しい動きの記録に不足している命令を計算させた。コップを持つ、試験管（しけんかん）を差しこむ、タオルを折るなどの作業を調べた。研究者によると、指の位置だけをまねする方法よりも成績が良くなった。動きを集めるための作業の負担を同じにすると、手ぶくろの方が多くの例を集められた。五つの作業を20回ずつ試したときの成功した割合の平均は、手ぶくろの記録に命令を加えた方法で86％、人がロボットを遠くから操作した記録で学んだ方法では55％だった。",
       "image": null
     },
     {
-      "id": "humansx-wuji-third-batch-mita-demo",
-      "title": "手ぶくろでロボットの指を動かす",
-      "summary": "HumansXという会社は東京都の三田で、2本の腕を持つロボットの実演を始めた。人が特別な手ぶくろを使ってロボットを動かし、コンピューターでその動きを記録する。",
-      "details": "12月10日、日本のHumansXという会社は、東京都の三田（みた）でロボットの動きを記録する仕組みの実演を始めたと発表した。予約をした人は、特別な手ぶくろをはめた人が指を動かすと、ロボットの手も動く様子を見ることができる。手をにぎったり、指を一本だけ動かしたりする例もある。",
-      "technical_novelty": "手ぶくろを使って指の動きを伝える。",
-      "engineering_impact": "カメラの映像と指の動きを同時に記録する。",
-      "limitations": "学習後のロボットが自分で作業した結果は発表されていない。",
-      "evidence_status": "HumansXの12月10日付発表。",
-      "published_at": "2026-12-10",
-      "organization": "HumansX",
+      "id": "serve-tmobile-robot-connectivity",
+      "title": "配送ロボット1700台を携帯電話の通信網へ",
+      "summary": "米国のServe RoboticsとT-Mobileという会社は協力すると発表した。まず1700台の配送（はいそう）ロボットを携帯電話などが利用する通信網につなぐ計画だ。",
+      "details": "12月11日、米国で荷物を運ぶロボットを開発するServe Roboticsと、携帯電話の通信サービスを提供するT-Mobileが協力すると発表した。まず、注文された品物を届けるロボット1700台を通信網につなぐ予定だ。ロボットが道路を移動しているときに、離れた場所で仕事をしている人が機械の様子を調べることができる。",
+      "technical_novelty": "通信の状態も考えて移動する道を決める方法を開発する。",
+      "engineering_impact": "離れた場所から機械の仕事を確認するために役立つ。",
+      "limitations": "接続が終わる時期は発表されていない。",
+      "evidence_status": "12月11日の会社の発表。",
+      "published_at": "2026-12-11",
+      "organization": "Serve Robotics and T-Mobile",
       "source_ids": [
-        "wuji-release"
+        "serve-release",
+        "serve-rtt"
       ],
       "time_window": "24h",
-      "body": "12月10日、日本のHumansXという会社は、東京都の三田（みた）でロボットの動きを記録する仕組みの実演を始めたと発表した。予約をした人は、特別な手ぶくろをはめた人が指を動かすと、ロボットの手も動く様子を見ることができる。手をにぎったり、指を一本だけ動かしたりする例もある。\n\nこの仕組みには2本のロボットの腕がある。人は仮想現実（かそうげんじつ）の機器で自分の腕の動きを伝え、手ぶくろで指を動かす。カメラでいくつかの方向から作業を写し、それと同時に関節の位置や物にさわったときの情報もコンピューターに記録する。\n\n引き出しを開けたり、やわらかい物を両手で扱ったりする動きを記録できる。その記録はロボットを動かすプログラムに作業を教えるときに役立つ。会社は20の独立した動きを持つロボットの手の新しい注文受付も始めた。2027年3月末以降に順番に届ける予定だ。指がどんなふうに動いたかを調べる道具の一つだ。手の名前はWuji Hand 2という。",
+      "body": "12月11日、米国で荷物を運ぶロボットを開発するServe Roboticsと、携帯電話の通信サービスを提供するT-Mobileが協力すると発表した。まず、注文された品物を届けるロボット1700台を通信網につなぐ予定だ。ロボットが道路を移動しているときに、離れた場所で仕事をしている人が機械の様子を調べることができる。\n\nロボットに付いているカメラの映像を離れた場所へ送るには通信が必要だ。電波が届きにくい場所に機械が入ると、映像をすぐに送れなくなることもある。二つの会社は、通信がどのような状態にあるかも考えてロボットが通る道を決める仕組みを開発する予定だ。\n\nまた、担当者が複数のロボットの仕事を確認するためのプログラムも調べる。遠い場所の大きな計算設備だけではなく、通信網の中でロボットに近い場所のコンピューターを使うことも考えている。情報を送って計算した結果を受け取るまでの時間を短くできる可能性がある。予定している機械がすべてつながる時期や、仕事がどのくらい改善するかはまだ発表されていない。",
       "image": null
     },
     {
-      "id": "skild-flowdpg-real-world-improvement",
-      "title": "イヤホンをケースに入れる動きが上達",
-      "summary": "Skild AIという会社は、2本のロボットの腕を使った実験を発表した。新しい動きの結果を使って学んだプログラムでは、イヤホンを正しくケースに入れる成功率が上がった。",
-      "details": "12月9日、Skild AIという会社は、2本のロボットの腕でイヤホンをケースに入れる動きを学ぶ実験を発表した。最初は人が必要な動きを教える。その後、ロボットが実際に動いてみた結果を使ってプログラムを学ばせる。うまくいかなかった動きの記録も役に立つ。",
-      "technical_novelty": "動いた結果を使ってプログラムを学習させる。",
-      "engineering_impact": "物が動いた場合にも対応しやすくなる。",
-      "limitations": "今回の結果は実験に使った物についてのもの。",
-      "evidence_status": "Skild AIの12月9日付発表。",
-      "published_at": "2026-12-09",
-      "organization": "Skild AI",
+      "id": "wm4vla-execution-time-forecast",
+      "title": "動く品物の未来の位置を予想するロボット",
+      "summary": "Kangye Ji氏らは、未来のカメラ画像を予測（よそく）するプログラムを調べた。動くベルトの上の品物を取るロボットに使った。",
+      "details": "12月10日、Kangye Ji氏らは、動くベルトの上から品物を取るロボットの研究を発表した。コンピューターが腕をどこへ動かすか考えている間にも、品物は先へ進んでしまう。腕が動き始めるころには、計算に使ったカメラの画像と実際の位置が合わなくなっていることがある。",
+      "technical_novelty": "作業する場所の未来の画像を計算する。",
+      "engineering_impact": "品物が動いた後に手を伸ばす場所を考えられる。",
+      "limitations": "予測が外れる場合もある。",
+      "evidence_status": "12月10日に公開された研究。",
+      "published_at": "2026-12-10",
+      "organization": "Kangye Ji et al.",
       "source_ids": [
-        "skild-blog"
+        "wm-paper"
       ],
       "time_window": "72h",
-      "body": "12月9日、Skild AIという会社は、2本のロボットの腕でイヤホンをケースに入れる動きを学ぶ実験を発表した。最初は人が必要な動きを教える。その後、ロボットが実際に動いてみた結果を使ってプログラムを学ばせる。うまくいかなかった動きの記録も役に立つ。\n\n学習方法を比べるため、それぞれのプログラムで25個のケースを扱った。最初に教わった例だけで学んだプログラムは64％成功した。新しい動きの結果も使って学んだプログラムは92％成功した。二つのイヤホンが正しく入ったときに成功と数えた。\n\n研究者はまた、人が手を出さずに2本の腕が1時間続けて動き、25個のケースと50個のイヤホンを扱った様子を公開した。別の実験では、作業の途中でトレーの上の物をわざと動かした。ロボットがもう一度物の位置を調べて作業を続けられるかを確かめるためだ。ロボットがすでにつかんだ物をトレーに戻す実験も行った。それぞれの条件で50回ずつ試した。",
+      "body": "12月10日、Kangye Ji氏らは、動くベルトの上から品物を取るロボットの研究を発表した。コンピューターが腕をどこへ動かすか考えている間にも、品物は先へ進んでしまう。腕が動き始めるころには、計算に使ったカメラの画像と実際の位置が合わなくなっていることがある。\n\nそこで研究者は、次の動きが始まる時点でカメラに何が写るかを、あらかじめ計算することにした。その前にロボットが行う予定の動きも使って、作業場所の未来の様子を予測する。そして別のプログラムが、その画像を基に次の腕の動きを決める。品物の今の位置だけでなく、手を動かすときの位置を考えるためだ。\n\n研究者は特別な計算装置を使い、予測した画像を得る時間を4.18秒から31.3ミリ秒に短くした。1ミリ秒は1秒の千分の一だ。コンピューターの中の実験と、本物のロボットの腕でベルト上の品物を取る実験を行った。本物のロボットでの実験では、予測を使わない一つの方法で50回中20回成功し、新しい方法では50回中31回成功した。品物が急に予想とは違う方向に動くと、予測した画像が正しくなくなる可能性は残る。",
       "image": null
     },
     {
-      "id": "aeon-telexistence-logistics-partnership",
-      "title": "倉庫で箱を降ろすロボットと積むロボット",
-      "summary": "イオングローバルSCMとTelexistenceは、倉庫（そうこ）の仕事を自動化するために協力すると発表した。箱を降ろすロボットを使い、別に箱を積み上げるロボットを開発する。",
-      "details": "12月10日、日本のイオングローバルSCMとTelexistenceという会社は、2026年9月30日に結んだ協力の約束について発表した。店に送る商品が集まる倉庫の仕事の一部を自動化することを目指す。荷物をのせる台から箱を降ろすロボットを使い、箱を積むための別のロボットも開発する予定だ。",
-      "technical_novelty": "二つの仕事に別々のロボットを使う。",
-      "engineering_impact": "今ある倉庫でもロボットを使うことを目指す。",
-      "limitations": "今回の計画による作業の結果はまだ発表されていない。",
-      "evidence_status": "12月10日付の両社の発表。",
+      "id": "kddi-technology-phaise-controller",
+      "title": "遠くのコンピューターと協力して動くロボット",
+      "summary": "KDDIテクノロジーという日本の会社は、東京の展示会でロボットの動かし方を紹介する予定だ。遠くのコンピューターとロボットの近くにあるコンピューターが仕事を分けて計算する。",
+      "details": "12月10日、KDDIテクノロジーという日本の会社は、12月16日と17日に東京で開かれる展示会にロボットを動かす仕組みを紹介すると発表した。ロボットが作業をするとき、離れた場所にあるコンピューターの計算能力も利用できる仕組みだ。このように遠くのコンピューターを通信で利用することをクラウドと呼ぶ。",
+      "technical_novelty": "別々の場所のプログラムを組み合わせる。",
+      "engineering_impact": "動く経路を計算し、仕事が成功したかどうかも調べる。",
+      "limitations": "新しい実演は12月16日と17日の予定だ。",
+      "evidence_status": "12月10日の会社の発表。",
       "published_at": "2026-12-10",
-      "organization": "AEON Global SCM and Telexistence",
+      "organization": "KDDI Technology",
       "source_ids": [
-        "aeon-release"
+        "kddi-release"
       ],
-      "time_window": "24h",
-      "body": "12月10日、日本のイオングローバルSCMとTelexistenceという会社は、2026年9月30日に結んだ協力の約束について発表した。店に送る商品が集まる倉庫の仕事の一部を自動化することを目指す。荷物をのせる台から箱を降ろすロボットを使い、箱を積むための別のロボットも開発する予定だ。\n\nたとえば、仕分けの機械からいろいろな箱がすべり台のような出口に流れてくるとしよう。箱を積むときには、大きさや重さに合わせて、積んだものがくずれないように置く必要がある。ロボットを動かすプログラムにも、箱を持ち上げるだけでなく、どこに置くかを決める仕組みが必要になる。\n\n二つの会社は今すでに使われている倉庫でも機械を使いたいと考えている。開発する会社は、床に固定（こてい）せず、別の場所へ運べる機械を提案している。実際の作業の結果を記録して調べたうえで、ほかの倉庫にも広げるかを考える予定だ。どのくらい箱を運べるか、今後の結果が待たれる。",
-      "image": null
-    },
-    {
-      "id": "nvidia-dec10-cloud-system-ownership-plan",
-      "title": "コンピューターがどこで使われるかを調べる計画",
-      "summary": "米国のNVIDIAの代表は、議会（ぎかい）で新しい計算機の提供方法を説明した。機械がある場所や使っている人を確認しやすくすることを目指す。",
-      "details": "12月10日、米国のNVIDIAという会社の代表ジェンスン・フアン氏は、米国の議会で行われた非公開（ひこうかい）の聞き取りに出席した。議会では、人工知能（じんこうちのう）に使う性能の高い米国の半導体（はんどうたい）がどのように中国へ流れたのかを調べている。フアン氏は、一部の会社に計算機を提供する方法を変える計画を説明した。",
-      "technical_novelty": "一部の計算機の持ち主はメーカーのままにする計画。",
-      "engineering_impact": "計算機を使う人を調べる。",
-      "limitations": "新しい方法を始める日はまだ発表されていない。",
-      "evidence_status": "12月10日付のReutersとAssociated Pressの報道。",
-      "published_at": "2026-12-10",
-      "organization": "NVIDIA",
-      "source_ids": [
-        "nv-reuters",
-        "nv-ap",
-        "nv-mw"
-      ],
-      "time_window": "24h",
-      "body": "12月10日、米国のNVIDIAという会社の代表ジェンスン・フアン氏は、米国の議会で行われた非公開（ひこうかい）の聞き取りに出席した。議会では、人工知能（じんこうちのう）に使う性能の高い米国の半導体（はんどうたい）がどのように中国へ流れたのかを調べている。フアン氏は、一部の会社に計算機を提供する方法を変える計画を説明した。\n\n性能の高いコンピューターは、たとえばロボットを動かすプログラムを学習させるときにも使われる。開発者は、別の場所に置いてあるコンピューターをインターネットで利用することもある。こうしたサービスを提供する会社には、さまざまな利用者がいる。\n\nNVIDIAは一部のサービス会社に完成した計算機を渡し、機械の持ち主は自社のままにしておくことを考えている。そうすれば機械がどこにあるか、だれが使っているかを調べやすくなるという。実際に機械がある場所を確認したり、サービスを使う人を調べたりすることも計画している。いつ新しい方法を始めるかはまだ示されていない。",
+      "time_window": "72h",
+      "body": "12月10日、KDDIテクノロジーという日本の会社は、12月16日と17日に東京で開かれる展示会にロボットを動かす仕組みを紹介すると発表した。ロボットが作業をするとき、離れた場所にあるコンピューターの計算能力も利用できる仕組みだ。このように遠くのコンピューターを通信で利用することをクラウドと呼ぶ。\n\nロボットに指示が出されたとき、離れた場所のプログラムで計算した結果を利用できる。ロボットの近くで働くプログラムと組み合わせて、腕をどんな経路（けいろ）で動かせばよいかを計算する。機械から得られる情報などを使って、作業がうまくいったかどうかを調べる仕組みもある。\n\n9月には、会社は工場用ロボットが前もって教えられていない動作を指示に合わせて行う様子を展示していた。12月の展示では、新しい組み合わせを紹介するほか、本物の機械の代わりにコンピューターの中で動く人型ロボットにもこの仕組みを使う予定だ。これまで人が行っていた確認作業への利用も紹介する。今回の実演はまだ行われていない。",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "前に見たものの情報を使う",
-    "summary": "研究者はカメラで見えなくなった足場を使ってロボットが歩く実験をした。",
-    "implications": "前に見たものの情報と体の位置の情報を合わせて使う。"
+    "title": "コップを落とさずに持つために",
+    "summary": "研究者は人の指の動きの記録に、物を押さえ続けるための機械への命令を計算して加える方法を調べた。",
+    "implications": "コップを持つ作業や試験管を差しこむ作業で試した。"
   },
   "sources": [
     {
-      "id": "memory-paper",
-      "url": "https://arxiv.org/abs/2612.12774",
-      "domain": "arxiv.org",
-      "organization": "Nico Bohlinger, Jan Peters, Carmelo Sferrazza",
+      "id": "burro-release",
+      "url": "https://burro.ai/burro-raises-30-million-series-c/",
+      "domain": "burro.ai",
+      "organization": "Burro",
       "published_at": "2026-12-08",
-      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning"
+      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
     },
     {
-      "id": "wuji-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000003.000192177.html",
+      "id": "gas-paper",
+      "url": "https://arxiv.org/abs/2612.17334",
+      "domain": "arxiv.org",
+      "organization": "Elvis Hsieh et al.",
+      "published_at": "2026-12-10",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
+    },
+    {
+      "id": "serve-release",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
+    },
+    {
+      "id": "serve-rtt",
+      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
+      "domain": "www.rttnews.com",
+      "organization": "RTTNews",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
+    },
+    {
+      "id": "wm-paper",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "domain": "arxiv.org",
+      "organization": "Kangye Ji et al.",
+      "published_at": "2026-12-10",
+      "title": "Real-Time VLAs with World Model Foresight"
+    },
+    {
+      "id": "kddi-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
       "domain": "prtimes.jp",
-      "organization": "HumansX",
+      "organization": "KDDI Technology",
       "published_at": "2026-12-10",
-      "title": "第3期予約受付を開始 ― 東京・三田のオフィスで双腕データ収集システムの実機デモを開始"
-    },
-    {
-      "id": "skild-blog",
-      "url": "https://skild.ai/blogs/self-improvement-physical-world",
-      "domain": "skild.ai",
-      "organization": "Skild AI",
-      "published_at": "2026-12-09",
-      "title": "Self-Improvement in the Physical World"
-    },
-    {
-      "id": "aeon-release",
-      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
-      "domain": "tx-inc.com",
-      "organization": "Telexistence",
-      "published_at": "2026-12-10",
-      "title": "AEON Global SCM and Telexistence Sign Partnership Agreement to Advance Logistics Transformation"
-    },
-    {
-      "id": "nv-reuters",
-      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-10",
-      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips"
-    },
-    {
-      "id": "nv-ap",
-      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-10",
-      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
-    },
-    {
-      "id": "nv-mw",
-      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4",
-      "domain": "www.marketwatch.com",
-      "organization": "MarketWatch",
-      "published_at": "2026-12-10",
-      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
+      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
     }
   ]
 }
