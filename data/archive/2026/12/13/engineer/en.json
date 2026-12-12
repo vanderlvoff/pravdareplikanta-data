@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-13",
+  "issue_id": "daily-2026-12-13",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-12T21:15:18Z",
+  "title": "Measuring how robots handle objects",
+  "lead": "Weiyu Zhao’s team tested a video-trained controller on a Franka arm. Wandercraft showed a different kind of test, repeating box transfers onto a roller conveyor.",
+  "news": [
+    {
+      "id": "midivla-video-latent-action-pretraining",
+      "title": "A robot learns what changes in a video before handling objects",
+      "summary": "Weiyu Zhao and colleagues presented MiDiVLA, a way to prepare robot-control models using videos without action labels. On four physical Franka arm tasks, the researchers reported an average success rate of 61.7 percent.",
+      "details": "On December 10, Weiyu Zhao and colleagues released an arXiv study of MiDiVLA, a method for preparing robot-control models with video. A vision-language-action model, or VLA, uses images and language instructions to generate robot commands. The researchers asked whether it could learn useful changes between frames of videos that had no human-written action labels. They then tested whether this preparation helped a physical arm follow instructions.",
+      "technical_novelty": "Compressed representations of changes between video frames serve as training labels.",
+      "engineering_impact": "Video pretraining can broaden the sources of movement examples.",
+      "limitations": "The physical results concern four tasks on one type of arm after further training on robot data.",
+      "evidence_status": "Authors’ preprint posted to arXiv on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Weiyu Zhao et al.",
+      "source_ids": [
+        "midi-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Weiyu Zhao and colleagues released an arXiv study of MiDiVLA, a method for preparing robot-control models with video. A vision-language-action model, or VLA, uses images and language instructions to generate robot commands. The researchers asked whether it could learn useful changes between frames of videos that had no human-written action labels. They then tested whether this preparation helped a physical arm follow instructions.\n\nThe team compressed video information at several levels of detail. Its training procedure encouraged the coarsest representation to retain changes that matter for an action, such as the movement of an object. Finer layers retained more information about how the scene looked. The resulting representations of change act as approximate action labels in pretraining. Afterward, the control model still needs examples from the robot to learn how to produce commands for its actual hardware.\n\nThe researchers evaluated a Franka Research 3 arm on placing a carrot on a plate, knocking over boxes, stacking cups and picking a fruit. With the same fine-tuning budget and pretraining on the EgoDex video dataset, MiDiVLA reached 61.7 percent average success across the four tasks. The comparison methods LAPA and UniVLA reached 38.7 and 49.3 percent, respectively. Each method was evaluated in 25 trials per task for each of three runs using different random seeds.\n\nThe hardware result links pretraining to measured physical execution. The shared fine-tuning budget matters because extra task-specific training could otherwise explain some of the difference. Even the best method succeeded only 36.0 percent of the time in cup stacking, where fine alignment matters.",
+      "image": null
+    },
+    {
+      "id": "wandercraft-calvin-two-hour-cargo-test",
+      "title": "Wandercraft shows a two-hour box-handling trial",
+      "summary": "French developer Wandercraft released an edited record of a two-hour Calvin humanoid trial. The company says the robot moved a cumulative 2,000 kilograms and placed boxes with sub-centimetre accuracy.",
+      "details": "On December 10, specialist outlet Humanoids Daily covered footage released by French developer Wandercraft in which its bipedal Calvin robot carries loaded containers from a cart to a roller conveyor. The robot lifts a container, walks a short distance and sets it down on the rollers. The trial was designed to show whether the robot could repeat the sequence over two hours.",
+      "technical_novelty": "A bipedal robot repeatedly carried containers from a cart to a roller conveyor.",
+      "engineering_impact": "A sustained series is useful for evaluating repeatability of placement.",
+      "limitations": "The developer did not disclose cycle count, individual box weights or the operator’s role.",
+      "evidence_status": "Company footage covered by a specialist publication on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Wandercraft",
+      "source_ids": [
+        "calvin-video",
+        "calvin-coverage"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, specialist outlet Humanoids Daily covered footage released by French developer Wandercraft in which its bipedal Calvin robot carries loaded containers from a cart to a roller conveyor. The robot lifts a container, walks a short distance and sets it down on the rollers. The trial was designed to show whether the robot could repeat the sequence over two hours.\n\nWandercraft reports a total of 2,000 kilograms handled, placement accurate to less than one centimetre and no failed cycles. Dividing the reported mass by 120 minutes gives about 16.7 kilograms per minute on average. That measures weight moved over time. To calculate the number of containers handled per hour, a reader would need a cycle count or the weight of each container. The developer did not publish the full procedure for measuring placement error.\n\nThe edited video runs for one minute and 58 seconds and shows a clock in the test hall. The cart, the placement station and the short route between them are visible. The footage makes the sequence of operations clear, while the record of individual cycles and any operator interventions remains unavailable. Reproducing the test elsewhere would require a stated load, starting positions for the cart and container and a defined placement tolerance at handover.\n\nTrials with different loads could measure the spread of placement errors. A container that lands off centre on the rollers can affect the subsequent handling step. Square markers are visible on the side of the conveyor. Such markers can help locate equipment in an image, although the release does not explain how they were used in the trial. An operating-site test could separate runs with changes in placement station or initial box orientation.",
+      "image": null
+    },
+    {
+      "id": "astroscale-adras-j-reentry-inspection-closeout",
+      "title": "Astroscale spacecraft completes a rocket-stage inspection mission",
+      "summary": "Japan’s Astroscale said its ADRAS-J inspection spacecraft reentered Earth’s atmosphere on December 8. The company marked the end of the mission by releasing new images of a rocket stage taken at about 15 metres.",
+      "details": "On December 11, Japanese company Astroscale announced the end of the ADRAS-J mission, which inspected a large piece of space debris. The spacecraft reentered Earth’s atmosphere on December 8 after lowering its own orbit. During the mission it observed a spent rocket upper stage around 11 metres long and weighing about three tonnes. At the close of the mission, the company published more images from a November 2024 approach that brought the inspector within about 15 metres.",
+      "technical_novelty": "The spacecraft approached an uncooperative target and tested autonomous collision avoidance.",
+      "engineering_impact": "Inspection images and approach data can support preparation for a later capture attempt.",
+      "limitations": "The follow-on spacecraft intended to capture the stage is still being developed and tested.",
+      "evidence_status": "Mission operator statement dated December 11.",
+      "published_at": "2026-12-11",
+      "organization": "Astroscale Japan",
+      "source_ids": [
+        "orbit-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Japanese company Astroscale announced the end of the ADRAS-J mission, which inspected a large piece of space debris. The spacecraft reentered Earth’s atmosphere on December 8 after lowering its own orbit. During the mission it observed a spent rocket upper stage around 11 metres long and weighing about three tonnes. At the close of the mission, the company published more images from a November 2024 approach that brought the inspector within about 15 metres.\n\nThe spacecraft launched in February 2024 for the first phase of a debris-removal demonstration led by JAXA, the Japan Aerospace Exploration Agency. The target did not provide information to help with the approach. Astroscale says the inspector approached and flew around the stage, took images and tested its ability to evade collision autonomously. The newly released views include the payload attachment fitting that the follow-on spacecraft is intended to grasp.\n\nAstroscale began lowering the inspector’s orbit on March 5, 2026. Following further manoeuvres in April, the orbit continued to decay naturally and the spacecraft completed its final disposal operations on October 13. The inspector itself reached the atmosphere in December. Astroscale is developing and testing a second spacecraft, ADRAS-J2, to demonstrate the capture and removal of the same stage. The launch is scheduled for fiscal year 2027.\n\nImages of the attachment fitting are particularly relevant to the design of the capture mechanism. Viewing angle and distance determine how much detail the inspection can provide about the shape of that interface. The close-up was taken with a telephoto lens. Wider views from the fly-around give the fitting context on the stage, useful when considering an approach direction.",
+      "image": null
+    },
+    {
+      "id": "narita-cuebus-mobile-showcase-trial",
+      "title": "Narita Airport will test robotic storage and handover in a shop",
+      "summary": "Narita International Airport and Cuebus announced a trial of an automated shop display in Terminal 2 starting December 17. The equipment stores goods in a compact system and carries selected items to the handover point.",
+      "details": "On December 11, Narita International Airport and robotics company Cuebus announced that they would begin testing an automated shop display in the Terminal 2 departures lobby on December 17. The CaraCuriCube system combines a storefront display with compact storage. Its initial products will include T-shirts and other licensed Japanese character merchandise. The retail trial is scheduled to continue through January 31, 2027.",
+      "technical_novelty": "A linear motor moves individual trays inside a three-dimensional storage system.",
+      "engineering_impact": "The trial will test storage and retrieval while serving shoppers in a terminal.",
+      "limitations": "Throughput and trial results have yet to be published.",
+      "evidence_status": "December 11 announcements from the airport operator and supplier.",
+      "published_at": "2026-12-11",
+      "organization": "Narita International Airport and Cuebus",
+      "source_ids": [
+        "narita-release",
+        "cuebus-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Narita International Airport and robotics company Cuebus announced that they would begin testing an automated shop display in the Terminal 2 departures lobby on December 17. The CaraCuriCube system combines a storefront display with compact storage. Its initial products will include T-shirts and other licensed Japanese character merchandise. The retail trial is scheduled to continue through January 31, 2027.\n\nIndividual trays move within the store’s storage system. Cuebus uses a linear motor, which produces movement in a line rather than rotating a shaft. The controller selects a tray and moves it to the point where the customer can collect the item. The supplier plans to examine movement accuracy, how the mechanism holds up during continued operation, how quickly the control software responds and whether the equipment stops safely. The airport says the test will take place at the north end of the third-floor departures lobby.\n\nThe partners were involved in a November trial of related automated freight transport technology by Terminal 3. The shop will now provide a public setting in which they can assess a compact storage and handover mechanism with real goods and customers. Cuebus is also considering an application for temporarily holding bags that arrive well ahead of departure. The company intends to use the trial data to inform the design of larger equipment for terminals and other transport facilities.\n\nOne useful measure would pair observed tray delivery times with the frequency of safety stops. Trials with small products can also inform questions about the dimensions a future baggage installation would have to accommodate. Separating controller response time from travel time would help locate delays when orders arrive together.",
+      "image": null
+    },
+    {
+      "id": "hitachi-sakana-industrial-ai-governance-alliance",
+      "title": "Hitachi and Sakana AI partner on protection for industrial systems",
+      "summary": "Japan’s Hitachi and Sakana AI announced joint development aimed at protecting industrial and infrastructure systems. They plan to test the work in railway, energy and manufacturing environments, with specialists making the final decision on repairs.",
+      "details": "On December 11, Japanese companies Hitachi and Sakana AI announced a partnership aimed at protecting industrial and infrastructure systems in which software analyses equipment data and helps people make decisions. They plan to validate the technologies in railway, energy and manufacturing systems. In these settings a software change can affect physical machinery, so specialists will decide whether to apply a proposed fix.",
+      "technical_novelty": "The partners combine analysis tools with expertise in systems that control equipment.",
+      "engineering_impact": "The work addresses access rights for models and responsibility for changes to operating equipment.",
+      "limitations": "Deployment dates and measured validation results were not announced.",
+      "evidence_status": "Matching December 11 announcements by both companies.",
+      "published_at": "2026-12-11",
+      "organization": "Hitachi and Sakana AI",
+      "source_ids": [
+        "hitachi-release",
+        "sakana-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Japanese companies Hitachi and Sakana AI announced a partnership aimed at protecting industrial and infrastructure systems in which software analyses equipment data and helps people make decisions. They plan to validate the technologies in railway, energy and manufacturing systems. In these settings a software change can affect physical machinery, so specialists will decide whether to apply a proposed fix.\n\nOne area of work will provide support for people responsible for cyber defence. It combines Hitachi’s experience with industrial equipment and Sakana Fugu Cyber, a platform that uses a language model to analyse text and other security-related information. The partners intend it to help assess the possible impact of identified problems on equipment and operations. They also plan to use findings from defensive analysis to refine rules that govern what AI models and programs that use tools are allowed to access and do.\n\nThe second area concerns a platform for using models and data under governance arrangements in Japan. It will draw on models developed, adapted and maintained in the country. One of them is Sakana Sawara, which the developer is training from scratch, with a small version planned for spring 2027. Hitachi intends to apply results from the collaboration to HMAX Cyber, its service for helping industrial operators maintain continuity. The partners have announced research and validation plans, with field performance still to be measured.\n\nIndustrial integration requires deciding which equipment records a model may read and which changes need separate approval. The announced procedure assigns the final decision on applying fixes to a human specialist. Hitachi plans to involve engineers who work alongside customers, allowing access and approval requirements to be evaluated for individual installations.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Training on changes between frames",
+    "summary": "Weiyu Zhao’s team uses frame-to-frame changes as training labels for a robot controller.",
+    "implications": "The team used robot recordings after video training before evaluating the arm on physical tasks."
+  },
+  "sources": [
+    {
+      "id": "midi-paper",
+      "url": "https://arxiv.org/abs/2612.16918",
+      "domain": "arxiv.org",
+      "organization": "Weiyu Zhao et al.",
+      "published_at": "2026-12-10",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+    },
+    {
+      "id": "calvin-video",
+      "url": "https://www.youtube.com/watch?v=84A5HnABJZM",
+      "domain": "www.youtube.com",
+      "organization": "Wandercraft",
+      "published_at": "2026-12-10",
+      "title": "This Humanoid Robot Moved 2,000 kg in 2 Hours with 100% Success"
+    },
+    {
+      "id": "calvin-coverage",
+      "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-10",
+      "title": "Wandercraft’s Calvin Moves 2,000 kg Across a Two-Hour Endurance Run"
+    },
+    {
+      "id": "orbit-release",
+      "url": "https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission",
+      "domain": "www.astroscale.com",
+      "organization": "Astroscale Japan",
+      "published_at": "2026-12-11",
+      "title": "Astroscale’s ADRAS-J Reenters Earth’s Atmosphere, Completing Historic Debris Inspection Mission"
+    },
+    {
+      "id": "narita-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000001126.000004762.html",
+      "domain": "prtimes.jp",
+      "organization": "Narita International Airport",
+      "published_at": "2026-12-11",
+      "title": "成田空港に「動くショーケース」が登場 ～自動物流道路実証実験の技術をリテール分野でも検証～"
+    },
+    {
+      "id": "cuebus-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000015.000137383.html",
+      "domain": "prtimes.jp",
+      "organization": "Cuebus",
+      "published_at": "2026-12-11",
+      "title": "Cuebus、成田国際空港で「動くショーケース」による次世代リテールの実証運用を開始"
+    },
+    {
+      "id": "hitachi-release",
+      "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+      "domain": "www.hitachi.com",
+      "organization": "Hitachi",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI"
+    },
+    {
+      "id": "sakana-release",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "domain": "sakana.ai",
+      "organization": "Sakana AI",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI"
+    }
+  ]
+}
