@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-12",
+  "issue_id": "daily-2026-12-12",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-11T21:07:07Z",
+  "title": "Robots learn to hold and catch moving objects",
+  "lead": "A robot needs to do more than copy the shape of a human hand to hold a mug. And on a moving belt, objects change position while the computer calculates.",
+  "news": [
+    {
+      "id": "burro-series-c-outdoor-autonomy",
+      "title": "Farm robot journeys help improve shared software",
+      "summary": "US company Burro received new investment to make and train robots. It reports that its machines operate in 17 countries.",
+      "details": "On December 8, US company Burro announced that it had raised $30 million from investors to develop its robots. These machines are intended for places such as orchards and farms, where people need to move heavy loads. The company wants to make more robots and improve the programs that control their movement.",
+      "technical_novelty": "Records of robot journeys help develop shared navigation software.",
+      "engineering_impact": "Robots can help carry loads on farms.",
+      "limitations": "Fleet size and operating hours were reported by the company.",
+      "evidence_status": "Burro announcement dated December 8.",
+      "published_at": "2026-12-08",
+      "organization": "Burro",
+      "source_ids": [
+        "burro-release"
+      ],
+      "time_window": "7d",
+      "body": "On December 8, US company Burro announced that it had raised $30 million from investors to develop its robots. These machines are intended for places such as orchards and farms, where people need to move heavy loads. The company wants to make more robots and improve the programs that control their movement.\n\nDriving outdoors can be difficult. Rain may make the ground muddy, and a road might be uneven. The machines record information about their journeys so that developers can use the experience when training the shared program further.\n\nThe company says it has already deployed more than 800 robots across 17 countries. Together the robots have operated autonomously for more than one million hours. That is the total time across the machines. Burro plans to use the collected records to train new versions of its program for moving outdoors and increase its production capacity.",
+      "image": null
+    },
+    {
+      "id": "gas-dexterous-action-synthesis",
+      "title": "Teaching mechanical fingers to hold a mug",
+      "summary": "Elvis Hsieh and colleagues studied how a robot hand can learn from human movements. They taught a program to add estimates of missing motor commands to recordings.",
+      "details": "On December 10, Elvis Hsieh and colleagues described a way to teach a robot hand. When you hold a mug, your fingers cannot move any farther inward, but your muscles still press them against the mug. If a robot only copies the shape of your hand, the mug might slip.",
+      "technical_novelty": "Training records are supplemented with estimated commands.",
+      "engineering_impact": "A glove can capture more movement examples.",
+      "limitations": "The commands are calculated from previously collected examples.",
+      "evidence_status": "Research published on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Elvis Hsieh et al.",
+      "source_ids": [
+        "gas-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Elvis Hsieh and colleagues described a way to teach a robot hand. When you hold a mug, your fingers cannot move any farther inward, but your muscles still press them against the mug. If a robot only copies the shape of your hand, the mug might slip.\n\nA special glove can record the movement of each finger. But the recording does not tell the robot what command to send to a motor so that the finger keeps pressing against the object. The researchers first used recordings from a real robot that included both commands and finger positions.\n\nThey then taught a computer to estimate missing commands for new recordings made with the glove. Robots were tested on tasks including picking up a mug, inserting a test tube and folding a towel. The authors report better performance than simply copying finger positions. With the same effort spent collecting examples, the glove allowed more demonstrations to be recorded. Across five tasks tested 20 times each, the program learned from supplemented glove recordings succeeded 86 percent of the time on average, versus 55 percent for the program trained from remote robot control.",
+      "image": null
+    },
+    {
+      "id": "serve-tmobile-robot-connectivity",
+      "title": "Delivery robots are getting a new mobile connection",
+      "summary": "US companies Serve Robotics and T-Mobile announced a partnership. They plan to connect 1,700 delivery robots to the mobile network initially.",
+      "details": "On December 11, US delivery robot company Serve Robotics and mobile network operator T-Mobile announced a partnership. Initially, they plan to connect 1,700 robots that carry orders to customers. A machine travels along the street while a worker somewhere else can receive information about how it is doing.",
+      "technical_novelty": "The developers want route planning to include network conditions.",
+      "engineering_impact": "That can help the machines receive remote assistance.",
+      "limitations": "The connection schedule has not been disclosed.",
+      "evidence_status": "Company announcement dated December 11.",
+      "published_at": "2026-12-11",
+      "organization": "Serve Robotics and T-Mobile",
+      "source_ids": [
+        "serve-release",
+        "serve-rtt"
+      ],
+      "time_window": "24h",
+      "body": "On December 11, US delivery robot company Serve Robotics and mobile network operator T-Mobile announced a partnership. Initially, they plan to connect 1,700 robots that carry orders to customers. A machine travels along the street while a worker somewhere else can receive information about how it is doing.\n\nSending the worker an image from the robot's camera requires mobile connectivity. If the robot reaches an area where the signal is poor, getting the picture quickly may be harder. The companies intend to develop ways of choosing routes that take this into account.\n\nThey also want to test programs that help people monitor multiple robots. Some computing can take place on computers closer to the mobile network rather than far away. That could shorten the time needed to send information for processing and receive results. The companies have not yet said when all those machines will be connected or how the delivery service will improve.",
+      "image": null
+    },
+    {
+      "id": "wm4vla-execution-time-forecast",
+      "title": "A robot predicts where a moving object will be",
+      "summary": "Kangye Ji and colleagues tested a program that predicts a future camera image. The robot uses the prediction when picking an object from a moving belt.",
+      "details": "On December 10, Kangye Ji and colleagues described a study of a robot that picks objects from a moving belt. If its computer takes too long to calculate where the arm should go, the object has time to move away. By the time the arm starts moving, the camera image is already out of date.",
+      "technical_novelty": "The program calculates a future view of the workspace.",
+      "engineering_impact": "This helps plan movement after the object has changed position.",
+      "limitations": "A prediction can be inaccurate.",
+      "evidence_status": "Research published on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Kangye Ji et al.",
+      "source_ids": [
+        "wm-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Kangye Ji and colleagues described a study of a robot that picks objects from a moving belt. If its computer takes too long to calculate where the arm should go, the object has time to move away. By the time the arm starts moving, the camera image is already out of date.\n\nThe researchers proposed predicting what the camera would see when the next movement begins. To do this, the computer takes into account robot movements that have already been planned. Another program then uses the predicted picture to calculate the next movement.\n\nThe scientists reduced the time needed to produce such an image from 4.18 seconds to 31.3 thousandths of a second on a specialized computing device. They tried the method in virtual environments and with a real robot arm picking from a moving belt. In the physical test, one previous method without forecasting succeeded 20 times out of 50, while the new method succeeded 31 times out of 50. If the object suddenly changes direction, though, the prediction may not match what happens.",
+      "image": null
+    },
+    {
+      "id": "kddi-technology-phaise-controller",
+      "title": "A robot can use a computer that is far away",
+      "summary": "Japanese company KDDI Technology plans to demonstrate a robot-control system in Tokyo. Some calculations happen remotely and others close to the machine.",
+      "details": "On December 10, Japanese company KDDI Technology announced that it plans to demonstrate robots in Tokyo on December 16 and 17. It has developed a system in which a robot can get computing help from machines located far away. Using remote computers in this way is called cloud computing.",
+      "technical_novelty": "Programs on different computers work together.",
+      "engineering_impact": "The system calculates movements and can assess whether tasks succeeded.",
+      "limitations": "The new demonstration is planned for December 16–17.",
+      "evidence_status": "Company announcement dated December 10.",
+      "published_at": "2026-12-10",
+      "organization": "KDDI Technology",
+      "source_ids": [
+        "kddi-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, Japanese company KDDI Technology announced that it plans to demonstrate robots in Tokyo on December 16 and 17. It has developed a system in which a robot can get computing help from machines located far away. Using remote computers in this way is called cloud computing.\n\nWhen a robot receives an instruction, a remote program can help work out the task. Together with software running nearby, it calculates the path the robot arm should follow. The system can also use information from the equipment to check whether the operation succeeded.\n\nIn September, the company already demonstrated an industrial robot following an instruction without having been taught that particular movement in advance. At the December exhibition, it plans to show a new arrangement and its use with a humanoid inside a computer simulation. The developers want to reduce the number of individual movements that need to be taught beforehand. The upcoming demonstration has not yet taken place.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Keeping a mug from slipping",
+    "summary": "Researchers teach a computer to add commands to movement recordings so mechanical fingers can maintain contact.",
+    "implications": "They tested the idea on tasks involving mugs and test tubes."
+  },
+  "sources": [
+    {
+      "id": "burro-release",
+      "url": "https://burro.ai/burro-raises-30-million-series-c/",
+      "domain": "burro.ai",
+      "organization": "Burro",
+      "published_at": "2026-12-08",
+      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
+    },
+    {
+      "id": "gas-paper",
+      "url": "https://arxiv.org/abs/2612.17334",
+      "domain": "arxiv.org",
+      "organization": "Elvis Hsieh et al.",
+      "published_at": "2026-12-10",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
+    },
+    {
+      "id": "serve-release",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
+    },
+    {
+      "id": "serve-rtt",
+      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
+      "domain": "www.rttnews.com",
+      "organization": "RTTNews",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
+    },
+    {
+      "id": "wm-paper",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "domain": "arxiv.org",
+      "organization": "Kangye Ji et al.",
+      "published_at": "2026-12-10",
+      "title": "Real-Time VLAs with World Model Foresight"
+    },
+    {
+      "id": "kddi-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
+      "domain": "prtimes.jp",
+      "organization": "KDDI Technology",
+      "published_at": "2026-12-10",
+      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
+    }
+  ]
+}

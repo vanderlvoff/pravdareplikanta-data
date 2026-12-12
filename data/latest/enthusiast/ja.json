@@ -2,168 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-11",
-  "issue_id": "daily-2026-12-11",
+  "issue_date": "2026-12-12",
+  "issue_id": "daily-2026-12-12",
   "edition": "enthusiast",
   "language": "ja",
-  "generated_at": "2026-12-10T21:11:07Z",
-  "title": "物が見えなくなったときのロボットの動き",
-  "lead": "研究者は過去に見た情報を歩行に活用する方法を調べた。Skild AIは物の位置が変わったときの作業復帰を試した。",
+  "generated_at": "2026-12-11T21:07:07Z",
+  "title": "ロボットが動くときに必要な情報",
+  "lead": "人の指の動きから制御指令を補う研究と、コンベヤー上の物体の未来の位置を予測する研究が公開された。",
   "news": [
     {
-      "id": "forget-me-not-humanoid-visual-memory",
-      "title": "カメラから見えなくなった物の情報を動作に生かす",
-      "summary": "ダルムシュタット工科大学とAmazonの研究者は以前に見た情報を保存する方式を発表した。人型ロボットは視界から外れた足場を使って戻った。",
-      "details": "ダルムシュタット工科大学とAmazon FARの研究者は12月8日、人型ロボットUnitree G1を動かす方式Forget-Me-Notについて発表した。機体が向きを変えたり箱を持ち上げたりすると、それまで見えていた場所の一部がカメラの画像から消える。以前に見たものの情報があれば動作を続けられるかどうかを、実機で調べた。",
-      "technical_novelty": "観測記録を保存する際に、時刻だけでなく観測内容の重要度の推定値も使う。",
-      "engineering_impact": "過去の視覚情報と機体の姿勢の推定結果を制御に活用する。",
-      "limitations": "特定の移動や運搬の課題についての実験結果である。",
-      "evidence_status": "12月8日付のプレプリント。",
+      "id": "gas-dexterous-action-synthesis",
+      "title": "指の形をまねするだけではコップを持てない理由",
+      "summary": "Elvis Hsieh氏らは、人の動きを使ってロボットハンドを学習させる手法を評価した。物を押さえ続けるために必要な指令の推定値を動作の記録に加える。",
+      "details": "12月10日、Elvis Hsieh氏らはロボットハンドの学習に関する研究をarXivで公開した。コップを握った手の指は、コップに触れたところで止まる。それでも指はコップを押さえ続けている。人の手の形を機械で再現するだけでは、物を持ち続けるために必要な情報が足りない場合がある。",
+      "technical_novelty": "関節の指令値と実測値の差を生成モデルによって推定する。",
+      "engineering_impact": "ロボットを直接操作せずに記録した動作も、ハンドの制御モデルの学習に活用できる可能性がある。",
+      "limitations": "補った指令は推定値であり、性能は実験した課題と機器に基づく。",
+      "evidence_status": "12月10日公開の研究者によるプレプリント。",
+      "published_at": "2026-12-10",
+      "organization": "Elvis Hsieh et al.",
+      "source_ids": [
+        "gas-paper"
+      ],
+      "time_window": "72h",
+      "body": "12月10日、Elvis Hsieh氏らはロボットハンドの学習に関する研究をarXivで公開した。コップを握った手の指は、コップに触れたところで止まる。それでも指はコップを押さえ続けている。人の手の形を機械で再現するだけでは、物を持ち続けるために必要な情報が足りない場合がある。\n\n人がロボットを遠隔操作する場合には、関節をどこまで動かそうとしたかを示す目標値と、センサーで測った実際の位置の両方を記録できる。両者の差には、物との接触を再現する上で有用な情報が含まれている。研究者はこうしたロボットの記録を使い、画像と関節位置の時系列から、その差の候補を生成するモデルを学習させた。この手法をGenerative Action Synthesis、略してGASと名付けた。記録した後に指令値を補うため、対象の時刻より前の画像だけでなく、その後の画像も利用できる。こうしてグローブで記録した人の動作に指令値を付け、動作例からロボットの制御モデルを学習させる。\n\n研究者は、記録した動作を実行中のセンサー情報で修正せずに再現する試験を七つの課題で行い、さらに五つの課題で制御モデルの学習を評価した。コップの把持、試験管を差し込む作業、ふたを回す作業、タオルを折る作業などを試した。実測した関節位置をそのまま指令とする方法や、一定の補正値を加える方法に比べて、生成した指令を用いる方が成績が良かったという。収集の負担をそろえると、グローブを使う方法でより多くの動作例を記録できた。五つの課題で各20回試したところ、指令を補ったグローブのデータで学習した制御モデルの平均成功率は86％、遠隔操作のデータで学習した場合は55％だった。一方、動作例の数をそろえた別の四つの課題では遠隔操作の方が高い成功率だった。\n\n学習用の記録に不足していたのは指が通った道筋だけではない。物に触れた後も指で支え続けるため、どのような指令を機械に与えるかという情報も重要になる。",
+      "image": null
+    },
+    {
+      "id": "wm4vla-execution-time-forecast",
+      "title": "コンベヤー上の品物を取るために未来の画像を予測",
+      "summary": "Kangye Ji氏らはロボットの次の動作が始まる時点の画像を予測する方法を提案した。仮想環境と実機を用いて、動くコンベヤーから物を取る課題などを試した。",
+      "details": "12月10日、Kangye Ji氏らは、動く品物を取るロボットの研究を公開した。カメラが品物を写した場所と、コンピューターが腕の動かし方を決めた時点での場所が異なることがある。画像や言葉の指示を動作に変換するVLAというモデルにとって、コンベヤーのように環境が変化し続ける場所ではこの時間差が課題になる。",
+      "technical_novelty": "実行予定の動作を考慮し、指定した時点の観測画像を直接予測する。",
+      "engineering_impact": "画像を取得した時刻と動作の実行時刻のずれを小さくすることで、計算遅延の影響を抑える狙いがある。",
+      "limitations": "報告された高速化は画像予測の処理時間であり、作業全体の時間ではない。",
+      "evidence_status": "12月10日公開のプレプリント。研究者自身の実験結果。",
+      "published_at": "2026-12-10",
+      "organization": "Kangye Ji et al.",
+      "source_ids": [
+        "wm-paper"
+      ],
+      "time_window": "72h",
+      "body": "12月10日、Kangye Ji氏らは、動く品物を取るロボットの研究を公開した。カメラが品物を写した場所と、コンピューターが腕の動かし方を決めた時点での場所が異なることがある。画像や言葉の指示を動作に変換するVLAというモデルにとって、コンベヤーのように環境が変化し続ける場所ではこの時間差が課題になる。\n\n従来の非同期制御では、計算済みの動作を実行しながら次の動作を計算できる。しかし、処理を並行して行うだけでは画像を取得した時刻と新しい動作を実行する時刻のずれが残る。提案手法では、新たな動作の開始予定時刻に合わせて画像を予測してから、VLAに次の一連の動作を計算させる。既に実行が決まっている動作のうち、まだ実行されていないものも予測に利用する。世界モデルとは観測している環境がどのように変化するかを予測するモデルであり、今回は途中の画像をすべて作る代わりに、必要な時刻の画像を直接生成する設計を採用した。\n\n研究者によれば、NVIDIA RTX 4090という画像処理用の計算装置一台で、画像から予測画像を得る一連の処理時間を4.18秒から31.3ミリ秒に短縮できた。WM4VLA+という発展型では、予測画像と、その時刻に対応するロボットの状態や専門家が示した動作とを組み合わせて、制御モデルを追加学習させた。評価にはKinetixとMeta-Worldという仮想環境に加え、Franka Research 3の実機を使ってコンベヤーから物を取る装置を用いた。実機では、単純な非同期制御の成功が50回中20回（40％）だったのに対し、WM4VLAでは50回中31回（62％）だった。成功した試行に限った平均作業時間は25.36秒から18.04秒に短くなった。\n\n重要なのは、物をつかみに行く時刻に合わせて予測する点だ。物が予想と違う位置まで移動してしまえば、ロボットは実際には物がない場所に手を伸ばす可能性がある。",
+      "image": null
+    },
+    {
+      "id": "burro-series-c-outdoor-autonomy",
+      "title": "ロボットの走行記録を集めて共通のプログラムを育てる",
+      "summary": "Burroは移動ロボット事業の拡大に向け3000万ドルを調達した。17か国で機器を導入しており、実際の稼働データを屋外の走行技術の開発に活用する。",
+      "details": "12月8日、米国のBurroは移動ロボットの事業拡大のため3000万ドルを調達したと発表した。果樹園、農場、産業施設の屋外ではロボットが走る条件が異なるため、それぞれの場所での走行記録が開発に役立つ。今回の調達はCapri VenturesとCatalyst Investorsが共同で主導した。同社によると資金調達額は累計6300万ドルとなった。",
+      "technical_novelty": "実際の稼働データを活用し、屋外での自律走行用の基盤モデルLarge Ground Model-140を発展させる。",
+      "engineering_impact": "農業や産業の現場で収集したデータを共通の制御ソフトの更新に利用できる。",
+      "limitations": "導入台数、稼働時間、機器の性能は企業による公表値。",
+      "evidence_status": "12月8日のBurro公式発表。",
       "published_at": "2026-12-08",
-      "organization": "TU Darmstadt and Amazon FAR",
+      "organization": "Burro",
       "source_ids": [
-        "memory-paper"
+        "burro-release"
+      ],
+      "time_window": "7d",
+      "body": "12月8日、米国のBurroは移動ロボットの事業拡大のため3000万ドルを調達したと発表した。果樹園、農場、産業施設の屋外ではロボットが走る条件が異なるため、それぞれの場所での走行記録が開発に役立つ。今回の調達はCapri VenturesとCatalyst Investorsが共同で主導した。同社によると資金調達額は累計6300万ドルとなった。\n\n同社は生産や販売を拡大するとともに、屋外での走行の制御に利用する基盤モデルLarge Ground Model-140の新しい版を学習させる計画だ。屋内の平らな床を決められた経路で移動する場合と異なり、屋外の作業場所では地面や周囲の状況が変化する。同社によると、これまでに17か国で800台を超えるロボットを商業施設などに導入し、自律走行で稼働した時間は合計100万時間を超えた。実際に稼働した際に集めたデータを共通の移動制御モデルの開発に利用している。一つの現場で取得したデータを、次の学習のための資料に加えることができる仕組みだ。\n\nBurroは、衛星測位や無線通信のWi-Fiを必須とせず、既存の施設の配置を変えなくてもロボットを導入できると説明する。第3四半期に顧客への出荷を開始したGrande 44という機種については、最大6000ポンド（約2.7トン）の荷物をけん引できるとしている。今回調達した資金は生産能力の増強に加え、海外の販売店や顧客の施設に機器を導入する事業者との連携拡大などに充てる予定だ。\n\nある農場ではぬかるみに出会い、別の現場ではでこぼこ道を走るかもしれない。両方の記録を共通の走行プログラムの新しい版を作る際に利用できる。",
+      "image": null
+    },
+    {
+      "id": "serve-tmobile-robot-connectivity",
+      "title": "配送ロボットにとって電波の届き方が重要な理由",
+      "summary": "Serve RoboticsとT-Mobileは当初1700台のロボットを通信網につなぐ提携を発表した。通信状況を考慮して移動する技術も開発する予定だ。",
+      "details": "12月11日、米国のServe RoboticsとT-Mobileは配送ロボットを移動通信網につなぐ複数年の提携を発表した。当初の対象は1700台だ。ロボットに付いたカメラなどのセンサーが取得した情報は、離れた場所から作業を監視する際にも役立つ。ServeはDoorDash、Uber Eats、Grubhubなどと協力している。",
+      "technical_novelty": "第5世代移動通信の発展形である5G Advancedと分散型の計算処理を組み合わせ、通信状況を考慮した移動制御を開発する計画だ。",
+      "engineering_impact": "配送サービスの拡大に必要な通信と遠隔監視の技術を検討できる。",
+      "limitations": "接続が完了する時期や経済効果は示されていない。",
+      "evidence_status": "12月11日の企業発表を業界報道でも確認した。",
+      "published_at": "2026-12-11",
+      "organization": "Serve Robotics and T-Mobile",
+      "source_ids": [
+        "serve-release",
+        "serve-rtt"
+      ],
+      "time_window": "24h",
+      "body": "12月11日、米国のServe RoboticsとT-Mobileは配送ロボットを移動通信網につなぐ複数年の提携を発表した。当初の対象は1700台だ。ロボットに付いたカメラなどのセンサーが取得した情報は、離れた場所から作業を監視する際にも役立つ。ServeはDoorDash、Uber Eats、Grubhubなどと協力している。\n\n両社は第5世代移動通信をさらに発展させた5G Advancedの利用を技術開発の柱としている。移動中のロボットにとっては、機器から通信網に向けてデータを送る能力も重要だ。例えば遠くにいる担当者にカメラの映像を送るには、ロボットからの通信に十分な容量が必要となる。分散型の計算処理を利用することも検討している。すべての処理を遠くのデータセンターに任せるのではなく、移動する機器に近い通信網上の設備で一部の処理を行う考え方だ。両社は遠隔操作、人による介入を減らすためのAIを用いた監視、通信状況を考慮する移動やロボット群の管理などの機能を共同で開発し、検証する予定だ。\n\n今回の提携には、機器を通信網に接続する取り組みと、今後の技術開発の両方が含まれる。配送地域を広げる際には、道路や歩道の条件、顧客の所在地に加えて、通信網の利用可能な範囲も考える必要がある。両社は得られた技術を他の自律システムに応用することにも期待を示している。\n\nロボットが実際に荷物を運ぶのは道路上だが、離れた場所から支援できるかどうかは通信にも左右される。そこで両社は移動経路を決める際にも通信状況を考慮しようとしている。",
+      "image": null
+    },
+    {
+      "id": "kddi-technology-phaise-controller",
+      "title": "遠くの計算機はロボットの動作をどう支えるのか",
+      "summary": "KDDIテクノロジーは12月16、17日に東京で遠隔地のAIを利用するロボット制御を展示する。現場のソフトと通信網を通じて利用するモデルを組み合わせる。",
+      "details": "12月10日、KDDIテクノロジーは東京ビッグサイトで12月16日と17日に開催される展示会PHAISEでロボット制御の仕組みを紹介すると発表した。機械を動かすための計算の一部を離れた場所にあるコンピューターに任せ、残りを現場で行う仕組みだ。遠隔地の計算資源を利用するクラウドを使い、動作を個別に教える負担を減らすことを目指す。",
+      "technical_novelty": "クラウドで得た結果と現場の処理を組み合わせ、動作経路の生成や作業の成否判定を行う。",
+      "engineering_impact": "計算を分担することで、現場に置く計算設備の構成を検討できる。",
+      "limitations": "新たな展示での実測値や通信の遅延時間は発表されていない。",
+      "evidence_status": "12月10日のKDDIテクノロジーの公式発表。",
+      "published_at": "2026-12-10",
+      "organization": "KDDI Technology",
+      "source_ids": [
+        "kddi-release"
       ],
       "time_window": "72h",
-      "body": "ダルムシュタット工科大学とAmazon FARの研究者は12月8日、人型ロボットUnitree G1を動かす方式Forget-Me-Notについて発表した。機体が向きを変えたり箱を持ち上げたりすると、それまで見えていた場所の一部がカメラの画像から消える。以前に見たものの情報があれば動作を続けられるかどうかを、実機で調べた。\n\n制御モデルは、過去の観測を内部表現として保存して利用できるニューラルネットワークの構造Transformer-XLを基にしている。記憶できる量には限りがあるため、古い順に記録を消すのではなく、モデルが計算した注意の強さを使って残す記録を選ぶ。また、移動に伴う機体の姿勢や位置の変化を推定するオドメトリー用のネットワークを学習させ、各記録に機体の姿勢の推定値を対応付ける。地面の高さなどを予測する補助的な課題も学習に用いることで、移動に有用な情報を表現できるようにした。\n\n前方に深度カメラを備えたG1が飛び石状の足場を渡って指定時間だけ待ち、視界から外れた足場を使って戻る実験を行った。箱を持ってカメラの視界を遮る条件も試した。また、物が置かれた部屋で、前後の障害物を避けながら最長10分間の一連の目標動作に追従する実験を行った。著者らは水平方向の位置のずれを大きく抑えられたと報告している。\n\n数秒前に見た足場の形を記録しても、その後に機体がどの方向に進んだかが分からなければ使いにくい。そのため、過去の観測に機体の姿勢や位置を推定した情報を結び付ける設計になっている。",
-      "image": null
-    },
-    {
-      "id": "skild-flowdpg-real-world-improvement",
-      "title": "ロボットはうまくいかなかった動作からどう学ぶのか",
-      "summary": "Skild AIは双腕ロボットが自ら行った試行の結果を使う学習を公開した。別の比較実験で、両方のイヤホンを正しく入れる成功率が92％に達した。",
-      "details": "Skild AIは12月9日、Frankaのアーム2台でAirPodsのイヤホンをケースに入れる実験について発表した。プログラムが一度作業を覚えても、物の位置が変わったり、動きが意図した結果につながらなかったりする場合がある。同社はそうした試行から得られる情報を、動作を改善するために使う方法を調べた。",
-      "technical_novelty": "実際に動いた経験から動作生成モデルを調整するFlowDPGを用いた。",
-      "engineering_impact": "実環境で起きた物体の位置変化への復帰能力を調べられる。",
-      "limitations": "開発企業による実験であり、長期の工場運用の結果は示されていない。",
-      "evidence_status": "12月9日付のSkild AIの技術記事。",
-      "published_at": "2026-12-09",
-      "organization": "Skild AI",
-      "source_ids": [
-        "skild-blog"
-      ],
-      "time_window": "72h",
-      "body": "Skild AIは12月9日、Frankaのアーム2台でAirPodsのイヤホンをケースに入れる実験について発表した。プログラムが一度作業を覚えても、物の位置が変わったり、動きが意図した結果につながらなかったりする場合がある。同社はそうした試行から得られる情報を、動作を改善するために使う方法を調べた。\n\n学習にはFlowDPGという手法を使った。これはランダムな初期値を段階的に変換して動作列を生成する制御モデルに対し、実際に行った動作の結果を評価して制御を改善する強化学習を適用する方法である。同社は1時間の連続実験で2台のアームが人の介入なしにケース25個、イヤホン50個を扱ったと報告した。この実験で使った制御モデルの学習には、動作中に人が修正した操作の記録を使用していない。\n\nこれとは別の組み立て評価では、動作例から直接学ぶ方式の成功率が64％、既に集めたデータを使う強化学習が88％、新たな試行も使う強化学習が92％だった。各方式につき25個のケースを使い、両方のイヤホンが正しく入った場合を成功とした。さらに作業中にトレー上の物を動かす試験では復帰率が70％から88％に、既につかんだ物をトレーに戻す試験では78％から92％に上がったという。各条件でそれぞれの妨害を50回試した。\n\nトレー上の物を動かす実験では、動作の途中で物の位置が変わっても再びつかめるかを調べた。今回の復帰率の改善は具体的な二種類の変化に対する結果として示されている。",
-      "image": null
-    },
-    {
-      "id": "aeon-telexistence-logistics-partnership",
-      "title": "箱を持ち上げるだけではできない物流の積み付け作業",
-      "summary": "イオングローバルSCMとTelexistenceは物流拠点の自動化に向けて連携すると発表した。荷物を降ろす機体の導入に加え、箱を安定して積むためのロボットも開発する。",
-      "details": "イオングローバルSCMとTelexistenceは12月10日、2026年9月30日に締結した物流拠点の自動化に向けた契約を発表した。パレットから箱を降ろす仕事と、仕分けの後で箱を積む仕事では、必要な動きが異なる。両社は前者にPhantomを導入し、後者に向けて双腕ロボットを共同開発する。",
-      "technical_novelty": "床に固定する必要がなく、拠点間を移設できるロボットを活用する。",
-      "engineering_impact": "物流現場の作業経験と実際のデータをロボットの開発に結び付ける。",
-      "limitations": "契約と導入計画の発表であり、台数や実績は示されていない。",
-      "evidence_status": "12月10日付の両社の発表。",
-      "published_at": "2026-12-10",
-      "organization": "AEON Global SCM and Telexistence",
-      "source_ids": [
-        "aeon-release"
-      ],
-      "time_window": "24h",
-      "body": "イオングローバルSCMとTelexistenceは12月10日、2026年9月30日に締結した物流拠点の自動化に向けた契約を発表した。パレットから箱を降ろす仕事と、仕分けの後で箱を積む仕事では、必要な動きが異なる。両社は前者にPhantomを導入し、後者に向けて双腕ロボットを共同開発する。\n\nTelexistenceが提案しているのは、床に固定せずに設置でき、作業量が変わった場合に別の拠点に移せるロボットの運用方式である。同社によれば機体はサブスクリプション方式で提供し、小規模な停止は遠隔監視や遠隔または自律的な復旧で対応する。稼働データを用いた制御ソフトウェアや人工知能モデルの更新も続ける考えだ。既設の倉庫でも一部の作業から段階的に自動化できるようにする狙いがある。\n\nもう一つの開発対象は仕分け設備のシュートから到着する箱の積み付けである。形や重さの異なる箱を、荷崩れしないように積む必要がある。両社は経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する生成AI開発支援事業GENIACの成果を活用し、多用途双腕ロボットとロボット用基盤モデルを共同開発する方針だ。Telexistenceは日本製の人型ロボットを使った研究を進めており、イオングローバルSCMは現場の知見や実際の作業データを提供する。\n\n一方のロボットはパレットから箱を降ろすために使い、もう一方は仕分け設備から届く箱を積み上げるために開発する。後者では箱を持ち上げるだけでなく、積んだ荷物が崩れない置き方を選ぶことが重要になる。",
-      "image": null
-    },
-    {
-      "id": "humansx-wuji-third-batch-mita-demo",
-      "title": "ロボットの両手の動きを記録する仕組み",
-      "summary": "HumansXは東京でロボットの指や腕を遠隔操作する設備の実演を始めた。カメラとセンサーで異なる種類の情報を同時に記録する。",
-      "details": "HumansXは12月10日、東京都港区の三田でロボットの動作を記録するシステムの実演を始めたと発表した。人が動作例を作るとき、仮想現実の機器とグローブを使って機械の両腕を操作できる。同社はこうした記録を集める装置を一式で提供し、ロボットハンドWuji Hand 2の第3期予約も開始した。",
-      "technical_novelty": "腕を遠隔操作し、指の動きをセンサー付きグローブからロボットに伝える。",
-      "engineering_impact": "映像、関節角度、触覚情報を同期して学習用のデータを作れる。",
-      "limitations": "具体的な注文数や独立した制御精度の測定値は公表されていない。",
-      "evidence_status": "12月10日付のHumansXの発表。",
-      "published_at": "2026-12-10",
-      "organization": "HumansX",
-      "source_ids": [
-        "wuji-release"
-      ],
-      "time_window": "24h",
-      "body": "HumansXは12月10日、東京都港区の三田でロボットの動作を記録するシステムの実演を始めたと発表した。人が動作例を作るとき、仮想現実の機器とグローブを使って機械の両腕を操作できる。同社はこうした記録を集める装置を一式で提供し、ロボットハンドWuji Hand 2の第3期予約も開始した。\n\nシステムはMarvin Proのアーム2台、交換可能なハンドまたはグリッパー、グローブ、仮想現実の機器を用いる腕の遠隔操作環境などで構成する。複数の方向から撮影した映像と関節角度、触覚情報を時間的に対応させて記録する。これらは、人が示した動作の例を使って制御モデルを学習させる模倣学習や、画像と文章による指示からロボットの動作を生成するモデルの学習に利用できるという。\n\n同社の仕様によると、5本指のハンドは各指4自由度、合計20自由度を能動的に駆動する。自由度とは機構が独立して動ける方向を数えたものだ。制御周波数は20軸で1000Hz、機構の遊びは1度未満とされ、ロボットの機能を連携させるソフトウェア基盤ROS 2にも対応する。システムは日本の一般的な交流100V電源で動作する。第3期予約分は2027年3月末以降、注文順に納品する予定である。\n\n引き出しを開けたり柔らかい物を扱ったりする動作をロボットに教えるには、映像に加えて指の動きや物に触れたときの情報も役立つ。三田ではこうした記録の取り方を実機で見られるようになった。",
-      "image": null
-    },
-    {
-      "id": "nvidia-dec10-cloud-system-ownership-plan",
-      "title": "半導体メーカーが計算機の設置場所を把握する理由",
-      "summary": "NVIDIAのジェンスン・フアン氏は米国の議員に流通管理の強化策を説明した。計画では一部のクラウド事業者に提供する機器の所有権をメーカーが維持する。",
-      "details": "NVIDIAのジェンスン・フアン最高経営責任者は12月10日、米下院の非公開聴取に出席した。ReutersとAssociated Pressによると、先端人工知能向けの半導体が中国に流入した経緯が調査されている。フアン氏は、地域の計算サービス事業者を通じて供給する機器の管理を強化する方針を示した。",
-      "technical_novelty": "供給する計算機の設置場所と利用者を確認する方式を提案した。",
-      "engineering_impact": "計算資源を利用する企業は提供条件の変更に注意を払う必要がある。",
-      "limitations": "会社が表明した方針であり、契約条件や実施時期は未公表。",
-      "evidence_status": "12月10日付のReuters、Associated Press、MarketWatchの報道。",
-      "published_at": "2026-12-10",
-      "organization": "NVIDIA",
-      "source_ids": [
-        "nv-reuters",
-        "nv-ap",
-        "nv-mw"
-      ],
-      "time_window": "24h",
-      "body": "NVIDIAのジェンスン・フアン最高経営責任者は12月10日、米下院の非公開聴取に出席した。ReutersとAssociated Pressによると、先端人工知能向けの半導体が中国に流入した経緯が調査されている。フアン氏は、地域の計算サービス事業者を通じて供給する機器の管理を強化する方針を示した。\n\n報道された事前の説明資料によれば、NVIDIAは顧客に遠隔で計算能力を提供する地域のクラウド事業者に組み立て済みの計算機を供給し、使用期間を通じて所有権を維持する方針だ。機器がどこに置かれているかを把握し、無断で転売されることを防ぐ狙いがある。また、現地での確認やソフトウェアによる設置場所の検証、クラウド事業者への最終利用者の開示要求も予定している。該当する場合は米商務省の許可を得る必要がある。\n\nこの方針は、NVIDIAの元顧客であるMegaspeedをめぐる輸出規制違反の疑いに関する調査が続く中で示された。Reutersは米国とシンガポールの当局が調査を行っていると報じており、Megaspeedの元幹部と中国の情報機関との関係に関する疑惑については中国側が否定している。Associated Pressはフアン氏が自身の判断の誤りを認め、Vera Rubin世代の半導体に関する新たな安全管理の枠組みを示したと報じた。フアン氏は現職の最高経営責任者として出席した。\n\n計算機を所有する企業は、契約や法律に従って機器を移動したり売却したりできる場合がある。NVIDIAが所有権を維持する方式では供給元が設置場所や利用状況を直接把握しやすくなることが狙いである。",
+      "body": "12月10日、KDDIテクノロジーは東京ビッグサイトで12月16日と17日に開催される展示会PHAISEでロボット制御の仕組みを紹介すると発表した。機械を動かすための計算の一部を離れた場所にあるコンピューターに任せ、残りを現場で行う仕組みだ。遠隔地の計算資源を利用するクラウドを使い、動作を個別に教える負担を減らすことを目指す。\n\n同社は9月のスマート工場EXPOで、個別には事前に教えていない指示を産業用ロボットが実行する様子を公開していた。今回の展示ではGoogle DeepMindがロボット向けに開発したGemini Robotics ERというモデルと連携する構成を紹介する予定だ。求められる応答の速さや作業の複雑さに応じて、別のモデルを利用することもできるという。同社が開発した制御ソフトでは、遠隔地のAIによる計算結果と現場での独自の処理を組み合わせてロボットの動作経路を生成する。AIの計算結果と機器から得られる情報を組み合わせ、作業が成功したかどうかを判定する仕組みも備える。\n\n同社は処理を分担することで、高価な画像処理用の計算装置を現場に置かずに構成できることを特長として挙げている。今回の展示では、コンピューター上の仮想環境で動く人型ロボットへの適用や、これまで人が担当していた検証作業への応用も紹介する予定だ。技術の一部については特許を出願している。今回の展示内容は事前に発表されたもので、会場での動作の実測結果はまだ示されていない。\n\nロボットのそばにあるコンピューターと、離れた場所のコンピューターが計算を分担する仕組みだ。現場の様子が変わったときにどれだけ速く次の動作を計算できるかも重要になる。",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "ロボットの動作に使う視覚記憶",
-    "summary": "ダルムシュタット工科大学とAmazonの研究者は観測記録と機体の位置の推定値を結び付けた。",
-    "implications": "カメラから見えなくなった物の情報を動作に使える。"
+    "title": "指の形だけでは物を持てない",
+    "summary": "GASという手法では、動作の記録に物と接触する際に必要な制御指令の推定値を加える。",
+    "implications": "コップや試験管を扱う実験から、物を支え続けるための指令の大切さが分かる。"
   },
   "sources": [
     {
-      "id": "memory-paper",
-      "url": "https://arxiv.org/abs/2612.12774",
+      "id": "gas-paper",
+      "url": "https://arxiv.org/abs/2612.17334",
       "domain": "arxiv.org",
-      "organization": "Nico Bohlinger, Jan Peters, Carmelo Sferrazza",
+      "organization": "Elvis Hsieh et al.",
+      "published_at": "2026-12-10",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
+    },
+    {
+      "id": "wm-paper",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "domain": "arxiv.org",
+      "organization": "Kangye Ji et al.",
+      "published_at": "2026-12-10",
+      "title": "Real-Time VLAs with World Model Foresight"
+    },
+    {
+      "id": "burro-release",
+      "url": "https://burro.ai/burro-raises-30-million-series-c/",
+      "domain": "burro.ai",
+      "organization": "Burro",
       "published_at": "2026-12-08",
-      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning"
+      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
     },
     {
-      "id": "skild-blog",
-      "url": "https://skild.ai/blogs/self-improvement-physical-world",
-      "domain": "skild.ai",
-      "organization": "Skild AI",
-      "published_at": "2026-12-09",
-      "title": "Self-Improvement in the Physical World"
+      "id": "serve-release",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
+      "domain": "www.globenewswire.com",
+      "organization": "Serve Robotics",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
     },
     {
-      "id": "aeon-release",
-      "url": "https://tx-inc.com/en/blog/2026/12/10/12912/",
-      "domain": "tx-inc.com",
-      "organization": "Telexistence",
-      "published_at": "2026-12-10",
-      "title": "AEON Global SCM and Telexistence Sign Partnership Agreement to Advance Logistics Transformation"
+      "id": "serve-rtt",
+      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
+      "domain": "www.rttnews.com",
+      "organization": "RTTNews",
+      "published_at": "2026-12-11",
+      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
     },
     {
-      "id": "wuji-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000003.000192177.html",
+      "id": "kddi-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
       "domain": "prtimes.jp",
-      "organization": "HumansX",
+      "organization": "KDDI Technology",
       "published_at": "2026-12-10",
-      "title": "第3期予約受付を開始 ― 東京・三田のオフィスで双腕データ収集システムの実機デモを開始"
-    },
-    {
-      "id": "nv-reuters",
-      "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-10",
-      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips"
-    },
-    {
-      "id": "nv-ap",
-      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-10",
-      "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security"
-    },
-    {
-      "id": "nv-mw",
-      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4",
-      "domain": "www.marketwatch.com",
-      "organization": "MarketWatch",
-      "published_at": "2026-12-10",
-      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
+      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
     }
   ]
 }
