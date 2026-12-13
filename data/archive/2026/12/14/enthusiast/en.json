@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-14",
+  "issue_id": "daily-2026-12-14",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-13T21:13:23Z",
+  "title": "One robot lifts the box, another takes it away",
+  "lead": "Pudu Robotics split box handling between two machines at its Dubai display. At RoboSynChallenge, teams tackled the different problem of coordinating two arms on one robot.",
+  "news": [
+    {
+      "id": "pudu-d9-gitex-multi-robot-demonstration",
+      "title": "Why one robot has arms and the other has wheels",
+      "summary": "Pudu Robotics showed two machines sharing a box-handling job at a trade show in Dubai. One used arms to handle boxes, and another took them to their destination on wheels.",
+      "details": "Pudu Robotics took an updated full-size biped, the PUDU D9, to GITEX Global in Dubai and staged a demonstration shop with several other robots. For the box-handling exercise, it split the work between two machines. A robot with two arms, the D7, handled boxes and a wheeled delivery robot, the T300, moved them to a designated destination. Pudu gives the T300 a maximum payload of 300 kilograms, without giving the weight of the demonstration boxes.",
+      "technical_novelty": "The exhibition brought together goods handling, transport, inspection and cleaning.",
+      "engineering_impact": "Dividing the jobs shows where arms are useful and where a dedicated wheeled machine is enough.",
+      "limitations": "The company has released no measurements of speed and repeatability for the combined installation at a customer site.",
+      "evidence_status": "Trade-show demonstration described by the manufacturer and Emirates News Agency.",
+      "published_at": "2026-12-09",
+      "organization": "Pudu Robotics",
+      "source_ids": [
+        "wam-pudu",
+        "pudu-release"
+      ],
+      "time_window": "7d",
+      "body": "Pudu Robotics took an updated full-size biped, the PUDU D9, to GITEX Global in Dubai and staged a demonstration shop with several other robots. For the box-handling exercise, it split the work between two machines. A robot with two arms, the D7, handled boxes and a wheeled delivery robot, the T300, moved them to a designated destination. Pudu gives the T300 a maximum payload of 300 kilograms, without giving the weight of the demonstration boxes.\n\nOther machines dealt with the space around the goods. The four-legged D5 climbed stairs and patrolled an area. A service robot greeted people and guided them to demonstration zones. Two cleaning machines covered different parts of the floor: a larger robot cleaned designated areas, and a compact machine reached narrow spaces including the floor under tables. Taken together, these exercises show how designs can fit different work inside one building.\n\nPudu says it is developing a common technology base for several types of robot. For the bipedal D9 it names PuduFM, a foundation model for operation in the physical world, and PuduAgent, a platform for software that organises robot tasks. The Dubai display showed examples of what the machines could do. It gave no timed record of an entire shift or of boxes being passed between robots repeatedly at a customer site.\n\nThe smaller cleaner can fit under tables and the arm-equipped machine can lift boxes. When the two machines handling goods share a job, the interesting part is the moment in between: the box has been moved into place and must still reach its destination.",
+      "image": null
+    },
+    {
+      "id": "fmc3-robosynchallenge-simulation-real-final",
+      "title": "Two arms make a handover a coordination problem",
+      "summary": "FMC³ Robotics says it won a Sydney contest in which robots had to use both arms to handle objects. The organisers measured task completion in a model and on physical equipment.",
+      "details": "On December 11 FMC³ Robotics announced that its team had won RoboSynChallenge, a robot manipulation competition at the NeurIPS conference in Sydney. Competitors used two robot arms to handle objects across ten tasks. The organisers evaluated performance in simulation and ran a final on a standard physical robot platform. FMC³ says it came first in both stages, with 808 successes in 1,000 simulated attempts and 156 successes in 200 attempts on the robot.",
+      "technical_novelty": "The competition assessed two-arm skills first in simulation and then on standard hardware in the final.",
+      "engineering_impact": "A shared platform lets teams compare task completion under common test conditions.",
+      "limitations": "The team announcement reports total successes and gives no breakdown of errors by task stage.",
+      "evidence_status": "Results and development process reported by the winning team.",
+      "published_at": "2026-12-11",
+      "organization": "FMC³ Robotics",
+      "source_ids": [
+        "fmc-results"
+      ],
+      "time_window": "72h",
+      "body": "On December 11 FMC³ Robotics announced that its team had won RoboSynChallenge, a robot manipulation competition at the NeurIPS conference in Sydney. Competitors used two robot arms to handle objects across ten tasks. The organisers evaluated performance in simulation and ran a final on a standard physical robot platform. FMC³ says it came first in both stages, with 808 successes in 1,000 simulated attempts and 156 successes in 200 attempts on the robot.\n\nThe contest looked at what teams could achieve with synthetic data and a limited number of real demonstrations. Synthetic examples are records generated in a computer model. Physical testing adds the actual contact between the object and each arm’s gripper. For a handover, for instance, one arm has to present an object in a position where the other can grip it. A shift in the way the first arm holds the object can affect the rest of the sequence.\n\nThe company describes a cycle of observing what happened, changing the approach and trying again. Observations on a physical robot informed adjustments to simulation and training. The teams had to complete an entire operation, from locating an item through to finishing the task. The reported totals count completed attempts. They cannot show at which point an unsuccessful attempt failed.\n\nA handover can fail at the last moment, even when both arms came close to the intended positions. The angle at which one gripper leaves the object determines what the other will have to do. A completion total leaves those details out.",
+      "image": null
+    },
+    {
+      "id": "seoul-sangam-level-four-robotaxi-launch-plan",
+      "title": "What riders will see in Seoul’s self-driving taxi",
+      "summary": "Seoul announced free public trips in a self-driving taxi in part of Sangam from December 15. A test driver will sit in the front passenger seat at first, with another team able to monitor the car remotely.",
+      "details": "On December 13, Seoul announced that it would offer free robotaxi rides in the Sangam Digital Media City district. The first passenger runs are due to start at 2 p.m. local time on December 15. RideFlux, a South Korean driving technology company, fitted its system to a Genesis GV80. The car will steer itself with its driver’s seat vacant. A test driver will initially ride in the front passenger seat as a precaution, and the operations centre will monitor the vehicle in real time.",
+      "technical_novelty": "RideFlux has fitted a Genesis GV80 with a system that performs the driving within the trial area.",
+      "engineering_impact": "The service moves evaluation from test rides to trips requested by members of the public under remote supervision.",
+      "limitations": "A test driver will ride in the front passenger seat initially. Passenger service has yet to start.",
+      "evidence_status": "Seoul city announcement, with the operating arrangements corroborated by Yonhap.",
+      "published_at": "2026-12-13",
+      "organization": "Seoul Metropolitan Government / RideFlux",
+      "source_ids": [
+        "seoul-notice",
+        "yonhap-seoul"
+      ],
+      "time_window": "24h",
+      "body": "On December 13, Seoul announced that it would offer free robotaxi rides in the Sangam Digital Media City district. The first passenger runs are due to start at 2 p.m. local time on December 15. RideFlux, a South Korean driving technology company, fitted its system to a Genesis GV80. The car will steer itself with its driver’s seat vacant. A test driver will initially ride in the front passenger seat as a precaution, and the operations centre will monitor the vehicle in real time.\n\nThe city describes this as Level 4 automation. Within the conditions the car is designed and authorised to handle, the driving system performs the complete driving task. The trial therefore has a geographic boundary and stated operating hours. The transport ministry granted the vehicle a temporary permit for driverless operation. Seoul’s mayor rode in the vehicle on November 30 and inspected the remote monitoring arrangements before the planned opening.\n\nThe city gives regular service hours of 10 a.m. to 5 p.m. on weekdays. Riders enter origin and destination in an app and up to three can sit in the back. One car is due to go into service first, followed by a second in December. The city plans to reach three cars in the first quarter of 2027 and extend the operating area in Sangam in the second quarter.\n\nPassengers still get to specify the two ends of a trip and sit in the back. The unusual part is up front: one seat is empty and the person in the other is there to watch the system at work.",
+      "image": null
+    },
+    {
+      "id": "nichirei-cuebus-freezer-storage-trial",
+      "title": "The motor in a freezer floor can move a tray without a battery",
+      "summary": "Nichirei Logistics is trying out a Cuebus installation at its Tokyo research centre. At minus 20 degrees Celsius the operator will check how its floor-driven carriers respond to frost and condensation.",
+      "details": "Japanese cold-chain operator Nichirei Logistics has started testing a Cuebus automated warehouse system in a freezer at its research and development centre in Tokyo’s Minato ward. The equipment will run at minus 20 degrees Celsius. Nichirei announced the start of the work on December 7, its first Cuebus trial in freezing conditions. It intends to see how the equipment holds up under sustained operation and whether it can help store, transport and sort food in that environment.",
+      "technical_novelty": "Linear motors built into the floor move carriers that have no batteries of their own.",
+      "engineering_impact": "The trial will help determine what an automated storage and retrieval system needs to work in a freezer.",
+      "limitations": "The operator has released no availability or throughput figures for the trial.",
+      "evidence_status": "The operator and equipment developer both announced the trial.",
+      "published_at": "2026-12-07",
+      "organization": "Nichirei Logistics Group / Cuebus",
+      "source_ids": [
+        "nichirei-trial",
+        "cuebus-freezer",
+        "nichirei-followup"
+      ],
+      "time_window": "7d",
+      "body": "Japanese cold-chain operator Nichirei Logistics has started testing a Cuebus automated warehouse system in a freezer at its research and development centre in Tokyo’s Minato ward. The equipment will run at minus 20 degrees Celsius. Nichirei announced the start of the work on December 7, its first Cuebus trial in freezing conditions. It intends to see how the equipment holds up under sustained operation and whether it can help store, transport and sort food in that environment.\n\nThe installation uses linear motors laid into the floor. A linear motor supplies force along a path, letting a carrier move without taking its own battery along. The system is built to store goods densely in three dimensions. For collection and sorting, individual loads can travel to staff. Nichirei says it wants to make better use of limited freezer space and reduce the amount of work that people have to do under cold conditions.\n\nThe trial includes recording stops and errors as the equipment runs. The operator also wants to know what happens when moisture in the air condenses or freezes on parts of the installation. Tracking a load from storage to sorting lets the team observe how the equipment handles food and how the carriers move. Those observations will inform future operating requirements.\n\nThe important change is under the load. The floor supplies the push while the carrier moves goods through the storage system. The Tokyo team is checking a separate question about the cold air around it and where the moisture goes.",
+      "image": null
+    },
+    {
+      "id": "slip-robotics-series-c-freight-loading",
+      "title": "How a loading robot moves freight prepared before the truck arrives",
+      "summary": "US company Slip Robotics has raised $60 million to expand its loading technology. Its machine picks up a carrier that has already been loaded and moves the goods to the truck.",
+      "details": "On December 10 Slip Robotics announced that it had raised $60 million in a round led by Event Horizon Capital. The US company supplies robots and load carriers for the point where freight moves between a building and a truck. It says it will use the money to increase production, expand its field service and deployment teams, and develop ways to handle heavy and awkward loads. The round takes its total funding to $105 million, according to the announcement.",
+      "technical_novelty": "A robot collects a prepared carrier and moves the load to the vehicle.",
+      "engineering_impact": "The funding is intended to increase both manufacturing and the capacity to support installations.",
+      "limitations": "The company has not disclosed unit pricing, new delivery schedules or comparable site-level results.",
+      "evidence_status": "Funding and operating figures were reported by Slip Robotics.",
+      "published_at": "2026-12-10",
+      "organization": "Slip Robotics",
+      "source_ids": [
+        "slip-announcement"
+      ],
+      "time_window": "7d",
+      "body": "On December 10 Slip Robotics announced that it had raised $60 million in a round led by Event Horizon Capital. The US company supplies robots and load carriers for the point where freight moves between a building and a truck. It says it will use the money to increase production, expand its field service and deployment teams, and develop ways to handle heavy and awkward loads. The round takes its total funding to $105 million, according to the announcement.\n\nA robot collects a carrier that staff have prepared with goods and moves it into position. Preparing the load separately lets a site do some of the work before a truck arrives. Slip supplies different carriers for different loading jobs. An open flatbed calls for a different transfer than an enclosed trailer. The company says it wants to reach jobs that currently depend on forklifts, powered tugs or cranes for at least part of the movement.\n\nSlip reports that its robots have moved more than 1.7 billion pounds of freight in production since 2023. It says hundreds of robots and related pieces of equipment are in use. Cumulative freight weight from multiple installations gives a sense of activity. Comparing two operations would also require knowing the number and type of trailers served, how they were loaded, and how long teams spent preparing carriers outside the truck.\n\nThe robot picks up a carrier that workers have already loaded. Much of the activity can happen away from the truck itself. Timing only the movements inside the vehicle leaves out the part of the job where workers put the next load together.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Who handles the next move?",
+    "summary": "At Pudu’s Dubai display, one robot moved boxes with its arms and a second carried them across the floor.",
+    "implications": "Sharing a job requires a handover point at which the next machine can collect the load."
+  },
+  "sources": [
+    {
+      "id": "wam-pudu",
+      "url": "https://www.wam.ae/en/article/17ke8i8-pudu-robotics-debuts-upgraded-pudu-humanoid-gitex",
+      "domain": "www.wam.ae",
+      "organization": "Emirates News Agency",
+      "published_at": "2026-12-09",
+      "title": "Pudu Robotics debuts upgraded PUDU D9 humanoid at GITEX Global 2026"
+    },
+    {
+      "id": "pudu-release",
+      "url": "https://www.pudurobotics.com/en/news/pudu-robotics-gitex-global-2026-d9-smart-mall-en",
+      "domain": "www.pudurobotics.com",
+      "organization": "Pudu Robotics",
+      "published_at": "2026-12-11",
+      "title": "Pudu Robotics Debuts Upgraded PUDU D9 Humanoid, Showcases Multi-Robot Smart Mall at GITEX GLOBAL 2026"
+    },
+    {
+      "id": "fmc-results",
+      "url": "https://www.fmc3-robotics.ai/News/show?id=39",
+      "domain": "www.fmc3-robotics.ai",
+      "organization": "FMC³ Robotics",
+      "published_at": "2026-12-11",
+      "title": "Celebrating First Prize at NeurIPS 2026’s RoboSynChallenge!"
+    },
+    {
+      "id": "seoul-notice",
+      "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472072",
+      "domain": "www.seoul.go.kr",
+      "organization": "Seoul Metropolitan Government",
+      "published_at": "2026-12-13",
+      "title": "국내 최초 운전석 비운 자율주행택시, 상암서 운행"
+    },
+    {
+      "id": "yonhap-seoul",
+      "url": "https://www.yna.co.kr/view/AKR20261213003100004?section=society%2Fall",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap News Agency",
+      "published_at": "2026-12-13",
+      "title": "서울 상암서 운전석 비운 자율주행택시 달린다"
+    },
+    {
+      "id": "nichirei-trial",
+      "url": "https://www.nichirei-logi.co.jp/news/2026/20261207.html",
+      "domain": "www.nichirei-logi.co.jp",
+      "organization": "Nichirei Logistics Group",
+      "published_at": "2026-12-07",
+      "title": "「CUEBUS」初の冷凍環境下での実証実験を開始"
+    },
+    {
+      "id": "cuebus-freezer",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000137383.html",
+      "domain": "prtimes.jp",
+      "organization": "Cuebus",
+      "published_at": "2026-12-07",
+      "title": "Cuebus、-20℃冷凍環境における「CUEBUS」の実証実験をニチレイロジグループ本社のR&Dセンターで開始"
+    },
+    {
+      "id": "nichirei-followup",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195103.html",
+      "domain": "prtimes.jp",
+      "organization": "Nichirei Logistics Group",
+      "published_at": "2026-12-11",
+      "title": "マイナス20℃の冷凍倉庫業務の省力化へ。ニチレイロジグループ、ロボット倉庫「CUEBUS」の実証を開始"
+    },
+    {
+      "id": "slip-announcement",
+      "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+      "domain": "www.sliprobotics.com",
+      "organization": "Slip Robotics",
+      "published_at": "2026-12-10",
+      "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple"
+    }
+  ]
+}

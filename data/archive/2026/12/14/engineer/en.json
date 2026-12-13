@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-14",
+  "issue_id": "daily-2026-12-14",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-13T21:13:23Z",
+  "title": "From two-arm trials to a warehouse freezer",
+  "lead": "FMC³ Robotics reported how often its two-armed robot finished object-handling tasks on the organisers’ hardware. In Tokyo, Nichirei Logistics started testing warehouse carriers at minus 20 degrees Celsius.",
+  "news": [
+    {
+      "id": "fmc3-robosynchallenge-simulation-real-final",
+      "title": "Two robot arms face simulated and physical trials",
+      "summary": "FMC³ Robotics says its team won RoboSynChallenge at the NeurIPS conference in Sydney. On the organisers’ robot in the final, it completed 156 of 200 attempts across ten tasks.",
+      "details": "On December 11 FMC³ Robotics announced that its team had won RoboSynChallenge, a robot manipulation competition at the NeurIPS conference in Sydney. Competitors used two robot arms to handle objects across ten tasks. The organisers evaluated performance in simulation and ran a final on a standard physical robot platform. FMC³ says it came first in both stages, with 808 successes in 1,000 simulated attempts and 156 successes in 200 attempts on the robot.",
+      "technical_novelty": "The competition assessed two-arm skills first in simulation and then on standard hardware in the final.",
+      "engineering_impact": "A shared platform lets teams compare task completion under common test conditions.",
+      "limitations": "The team announcement reports total successes and gives no breakdown of errors by task stage.",
+      "evidence_status": "Results and development process reported by the winning team.",
+      "published_at": "2026-12-11",
+      "organization": "FMC³ Robotics",
+      "source_ids": [
+        "fmc-results"
+      ],
+      "time_window": "72h",
+      "body": "On December 11 FMC³ Robotics announced that its team had won RoboSynChallenge, a robot manipulation competition at the NeurIPS conference in Sydney. Competitors used two robot arms to handle objects across ten tasks. The organisers evaluated performance in simulation and ran a final on a standard physical robot platform. FMC³ says it came first in both stages, with 808 successes in 1,000 simulated attempts and 156 successes in 200 attempts on the robot.\n\nThe contest looked at what teams could achieve with synthetic data and a limited number of real demonstrations. Synthetic examples are records generated in a computer model. Physical testing adds the actual contact between the object and each arm’s gripper. For a handover, for instance, one arm has to present an object in a position where the other can grip it. A shift in the way the first arm holds the object can affect the rest of the sequence.\n\nThe company describes a cycle of observing what happened, changing the approach and trying again. Observations on a physical robot informed adjustments to simulation and training. The teams had to complete an entire operation, from locating an item through to finishing the task. The reported totals count completed attempts. They cannot show at which point an unsuccessful attempt failed.\n\nThe aggregate rates are 80.8 percent in simulation and 78 percent in the final. The stages used different numbers of attempts and different environments. The scores establish a ranking within each stage and do not isolate any one change to the training procedure.",
+      "image": null
+    },
+    {
+      "id": "nichirei-cuebus-freezer-storage-trial",
+      "title": "Cuebus warehouse robots face a minus 20 degree test",
+      "summary": "Nichirei Logistics has installed a Cuebus automated storage system at its Tokyo research centre for a freezer trial. The company will track faults and interruptions at minus 20 degrees Celsius and examine the effects of frost.",
+      "details": "Japanese cold-chain operator Nichirei Logistics has started testing a Cuebus automated warehouse system in a freezer at its research and development centre in Tokyo’s Minato ward. The equipment will run at minus 20 degrees Celsius. Nichirei announced the start of the work on December 7, its first Cuebus trial in freezing conditions. It intends to see how the equipment holds up under sustained operation and whether it can help store, transport and sort food in that environment.",
+      "technical_novelty": "Linear motors built into the floor move carriers that have no batteries of their own.",
+      "engineering_impact": "The trial will help determine what an automated storage and retrieval system needs to work in a freezer.",
+      "limitations": "The operator has released no availability or throughput figures for the trial.",
+      "evidence_status": "The operator and equipment developer both announced the trial.",
+      "published_at": "2026-12-07",
+      "organization": "Nichirei Logistics Group / Cuebus",
+      "source_ids": [
+        "nichirei-trial",
+        "cuebus-freezer",
+        "nichirei-followup"
+      ],
+      "time_window": "7d",
+      "body": "Japanese cold-chain operator Nichirei Logistics has started testing a Cuebus automated warehouse system in a freezer at its research and development centre in Tokyo’s Minato ward. The equipment will run at minus 20 degrees Celsius. Nichirei announced the start of the work on December 7, its first Cuebus trial in freezing conditions. It intends to see how the equipment holds up under sustained operation and whether it can help store, transport and sort food in that environment.\n\nThe installation uses linear motors laid into the floor. A linear motor supplies force along a path, letting a carrier move without taking its own battery along. The system is built to store goods densely in three dimensions. For collection and sorting, individual loads can travel to staff. Nichirei says it wants to make better use of limited freezer space and reduce the amount of work that people have to do under cold conditions.\n\nThe trial includes recording stops and errors as the equipment runs. The operator also wants to know what happens when moisture in the air condenses or freezes on parts of the installation. Tracking a load from storage to sorting lets the team observe how the equipment handles food and how the carriers move. Those observations will inform future operating requirements.\n\nPutting the drive in the floor shifts part of the engineering problem to fixed infrastructure. The trial should help identify which stops come from controls or motion equipment and which coincide with frost or condensation. Nichirei has yet to publish a breakdown.",
+      "image": null
+    },
+    {
+      "id": "micron-automotive-lpddr6-samples",
+      "title": "Micron ships samples of automotive LPDDR6 memory",
+      "summary": "US chipmaker Micron says it is supplying qualified memory samples to selected partners evaluating future vehicle platforms. It reports about 80 percent more bandwidth than a comparable configuration using the preceding generation.",
+      "details": "Micron announced on December 10 Eastern time that it was supplying selected partners with samples of its automotive LPDDR6 memory. This is a type of low-power working memory that holds data while a processor uses it. The samples give partners a chance to evaluate the component as they build future vehicle platforms. Micron envisages uses such as handling camera and sensor data on board while staying within limits on power consumption and heat dissipation.",
+      "technical_novelty": "LPDDR6 is a generation of low-power working memory. Automotive samples are going out for platform evaluation.",
+      "engineering_impact": "Higher memory bandwidth can help an on-board computer handle several streams of sensor data concurrently.",
+      "limitations": "Bandwidth comes from Micron’s system configuration. Vehicle test results and volume shipment dates were not announced.",
+      "evidence_status": "Sampling milestone and specifications reported by the manufacturer.",
+      "published_at": "2026-12-10",
+      "organization": "Micron Technology",
+      "source_ids": [
+        "micron-release"
+      ],
+      "time_window": "72h",
+      "body": "Micron announced on December 10 Eastern time that it was supplying selected partners with samples of its automotive LPDDR6 memory. This is a type of low-power working memory that holds data while a processor uses it. The samples give partners a chance to evaluate the component as they build future vehicle platforms. Micron envisages uses such as handling camera and sensor data on board while staying within limits on power consumption and heat dissipation.\n\nMemory bandwidth measures how much data can be transferred per second. Micron says its design provides about 80 percent more than a comparable configuration using LPDDR5X, the preceding generation. It reports more than two terabytes per second of system memory bandwidth. How much useful work a vehicle can do with that bandwidth depends on its processor, the way memory is connected and the design of the software.\n\nPartners can now test compatibility and see how the memory performs under their own workloads. A central computing platform in a car may serve cameras and other sensors as well as displays and features inside the cabin. Engineers can examine which streams contend for memory at the same time. Micron expects similar demands in advanced robotics, where computing also runs in tight power and thermal envelopes. The release gives no tests on robot hardware.\n\nA platform test can measure sustained bandwidth, power and latency while representative data streams run together. Peak system bandwidth alone does not determine those measures. They depend on when the software reads and writes data as much as on the memory device.",
+      "image": null
+    },
+    {
+      "id": "seoul-sangam-level-four-robotaxi-launch-plan",
+      "title": "Seoul prepares a taxi service with an empty driver’s seat",
+      "summary": "Seoul announced that free robotaxi rides would start in Sangam on December 15. A RideFlux system will drive within the trial area while a test driver initially rides in the front passenger seat.",
+      "details": "On December 13, Seoul announced that it would offer free robotaxi rides in the Sangam Digital Media City district. The first passenger runs are due to start at 2 p.m. local time on December 15. RideFlux, a South Korean driving technology company, fitted its system to a Genesis GV80. The car will steer itself with its driver’s seat vacant. A test driver will initially ride in the front passenger seat as a precaution, and the operations centre will monitor the vehicle in real time.",
+      "technical_novelty": "RideFlux has fitted a Genesis GV80 with a system that performs the driving within the trial area.",
+      "engineering_impact": "The service moves evaluation from test rides to trips requested by members of the public under remote supervision.",
+      "limitations": "A test driver will ride in the front passenger seat initially. Passenger service has yet to start.",
+      "evidence_status": "Seoul city announcement, with the operating arrangements corroborated by Yonhap.",
+      "published_at": "2026-12-13",
+      "organization": "Seoul Metropolitan Government / RideFlux",
+      "source_ids": [
+        "seoul-notice",
+        "yonhap-seoul"
+      ],
+      "time_window": "24h",
+      "body": "On December 13, Seoul announced that it would offer free robotaxi rides in the Sangam Digital Media City district. The first passenger runs are due to start at 2 p.m. local time on December 15. RideFlux, a South Korean driving technology company, fitted its system to a Genesis GV80. The car will steer itself with its driver’s seat vacant. A test driver will initially ride in the front passenger seat as a precaution, and the operations centre will monitor the vehicle in real time.\n\nThe city describes this as Level 4 automation. Within the conditions the car is designed and authorised to handle, the driving system performs the complete driving task. The trial therefore has a geographic boundary and stated operating hours. The transport ministry granted the vehicle a temporary permit for driverless operation. Seoul’s mayor rode in the vehicle on November 30 and inspected the remote monitoring arrangements before the planned opening.\n\nThe city gives regular service hours of 10 a.m. to 5 p.m. on weekdays. Riders enter origin and destination in an app and up to three can sit in the back. One car is due to go into service first, followed by a second in December. The city plans to reach three cars in the first quarter of 2027 and extend the operating area in Sangam in the second quarter.\n\nThe announced safety arrangements separate on-board driving from monitoring. The first public trips can show how often the service encounters situations that require help, a frequency the announcement does not quantify.",
+      "image": null
+    },
+    {
+      "id": "slip-robotics-series-c-freight-loading",
+      "title": "Slip raises $60 million to expand robot loading at freight docks",
+      "summary": "US company Slip Robotics announced a funding round led by Event Horizon Capital. It plans to expand production and field service and adapt its platform to more demanding loads.",
+      "details": "On December 10 Slip Robotics announced that it had raised $60 million in a round led by Event Horizon Capital. The US company supplies robots and load carriers for the point where freight moves between a building and a truck. It says it will use the money to increase production, expand its field service and deployment teams, and develop ways to handle heavy and awkward loads. The round takes its total funding to $105 million, according to the announcement.",
+      "technical_novelty": "A robot collects a prepared carrier and moves the load to the vehicle.",
+      "engineering_impact": "The funding is intended to increase both manufacturing and the capacity to support installations.",
+      "limitations": "The company has not disclosed unit pricing, new delivery schedules or comparable site-level results.",
+      "evidence_status": "Funding and operating figures were reported by Slip Robotics.",
+      "published_at": "2026-12-10",
+      "organization": "Slip Robotics",
+      "source_ids": [
+        "slip-announcement"
+      ],
+      "time_window": "7d",
+      "body": "On December 10 Slip Robotics announced that it had raised $60 million in a round led by Event Horizon Capital. The US company supplies robots and load carriers for the point where freight moves between a building and a truck. It says it will use the money to increase production, expand its field service and deployment teams, and develop ways to handle heavy and awkward loads. The round takes its total funding to $105 million, according to the announcement.\n\nA robot collects a carrier that staff have prepared with goods and moves it into position. Preparing the load separately lets a site do some of the work before a truck arrives. Slip supplies different carriers for different loading jobs. An open flatbed calls for a different transfer than an enclosed trailer. The company says it wants to reach jobs that currently depend on forklifts, powered tugs or cranes for at least part of the movement.\n\nSlip reports that its robots have moved more than 1.7 billion pounds of freight in production since 2023. It says hundreds of robots and related pieces of equipment are in use. Cumulative freight weight from multiple installations gives a sense of activity. Comparing two operations would also require knowing the number and type of trailers served, how they were loaded, and how long teams spent preparing carriers outside the truck.\n\nThe carrier defines how a load rests on the platform and where it can be deposited. Moving longer or taller freight changes the clearances, load restraint and dock geometry that engineers have to check. Detailed operating limits for the new formats were not disclosed.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Two settings for a robot manipulation test",
+    "summary": "FMC³ Robotics placed first in both the simulated and physical stages of RoboSynChallenge. Its robot finished 156 out of 200 attempts in the final.",
+    "implications": "Keeping test environments and sample sizes visible makes it possible to interpret the two success rates."
+  },
+  "sources": [
+    {
+      "id": "fmc-results",
+      "url": "https://www.fmc3-robotics.ai/News/show?id=39",
+      "domain": "www.fmc3-robotics.ai",
+      "organization": "FMC³ Robotics",
+      "published_at": "2026-12-11",
+      "title": "Celebrating First Prize at NeurIPS 2026’s RoboSynChallenge!"
+    },
+    {
+      "id": "nichirei-trial",
+      "url": "https://www.nichirei-logi.co.jp/news/2026/20261207.html",
+      "domain": "www.nichirei-logi.co.jp",
+      "organization": "Nichirei Logistics Group",
+      "published_at": "2026-12-07",
+      "title": "「CUEBUS」初の冷凍環境下での実証実験を開始"
+    },
+    {
+      "id": "cuebus-freezer",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000137383.html",
+      "domain": "prtimes.jp",
+      "organization": "Cuebus",
+      "published_at": "2026-12-07",
+      "title": "Cuebus、-20℃冷凍環境における「CUEBUS」の実証実験をニチレイロジグループ本社のR&Dセンターで開始"
+    },
+    {
+      "id": "nichirei-followup",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195103.html",
+      "domain": "prtimes.jp",
+      "organization": "Nichirei Logistics Group",
+      "published_at": "2026-12-11",
+      "title": "マイナス20℃の冷凍倉庫業務の省力化へ。ニチレイロジグループ、ロボット倉庫「CUEBUS」の実証を開始"
+    },
+    {
+      "id": "micron-release",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx",
+      "domain": "investors.micron.com",
+      "organization": "Micron Technology",
+      "published_at": "2026-12-10",
+      "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge"
+    },
+    {
+      "id": "seoul-notice",
+      "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472072",
+      "domain": "www.seoul.go.kr",
+      "organization": "Seoul Metropolitan Government",
+      "published_at": "2026-12-13",
+      "title": "국내 최초 운전석 비운 자율주행택시, 상암서 운행"
+    },
+    {
+      "id": "yonhap-seoul",
+      "url": "https://www.yna.co.kr/view/AKR20261213003100004?section=society%2Fall",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap News Agency",
+      "published_at": "2026-12-13",
+      "title": "서울 상암서 운전석 비운 자율주행택시 달린다"
+    },
+    {
+      "id": "slip-announcement",
+      "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+      "domain": "www.sliprobotics.com",
+      "organization": "Slip Robotics",
+      "published_at": "2026-12-10",
+      "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple"
+    }
+  ]
+}
