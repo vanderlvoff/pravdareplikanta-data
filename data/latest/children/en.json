@@ -2,159 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-12",
-  "issue_id": "daily-2026-12-12",
+  "issue_date": "2026-12-13",
+  "issue_id": "daily-2026-12-13",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-11T21:07:07Z",
-  "title": "Robots learn to hold and catch moving objects",
-  "lead": "A robot needs to do more than copy the shape of a human hand to hold a mug. And on a moving belt, objects change position while the computer calculates.",
+  "generated_at": "2026-12-12T21:15:18Z",
+  "title": "From a moving shop display to a camera in space",
+  "lead": "Narita Airport will test a display that brings a shopper the chosen item. A spacecraft flew close enough to photograph a discarded rocket stage.",
   "news": [
     {
-      "id": "burro-series-c-outdoor-autonomy",
-      "title": "Farm robot journeys help improve shared software",
-      "summary": "US company Burro received new investment to make and train robots. It reports that its machines operate in 17 countries.",
-      "details": "On December 8, US company Burro announced that it had raised $30 million from investors to develop its robots. These machines are intended for places such as orchards and farms, where people need to move heavy loads. The company wants to make more robots and improve the programs that control their movement.",
-      "technical_novelty": "Records of robot journeys help develop shared navigation software.",
-      "engineering_impact": "Robots can help carry loads on farms.",
-      "limitations": "Fleet size and operating hours were reported by the company.",
-      "evidence_status": "Burro announcement dated December 8.",
-      "published_at": "2026-12-08",
-      "organization": "Burro",
-      "source_ids": [
-        "burro-release"
-      ],
-      "time_window": "7d",
-      "body": "On December 8, US company Burro announced that it had raised $30 million from investors to develop its robots. These machines are intended for places such as orchards and farms, where people need to move heavy loads. The company wants to make more robots and improve the programs that control their movement.\n\nDriving outdoors can be difficult. Rain may make the ground muddy, and a road might be uneven. The machines record information about their journeys so that developers can use the experience when training the shared program further.\n\nThe company says it has already deployed more than 800 robots across 17 countries. Together the robots have operated autonomously for more than one million hours. That is the total time across the machines. Burro plans to use the collected records to train new versions of its program for moving outdoors and increase its production capacity.",
-      "image": null
-    },
-    {
-      "id": "gas-dexterous-action-synthesis",
-      "title": "Teaching mechanical fingers to hold a mug",
-      "summary": "Elvis Hsieh and colleagues studied how a robot hand can learn from human movements. They taught a program to add estimates of missing motor commands to recordings.",
-      "details": "On December 10, Elvis Hsieh and colleagues described a way to teach a robot hand. When you hold a mug, your fingers cannot move any farther inward, but your muscles still press them against the mug. If a robot only copies the shape of your hand, the mug might slip.",
-      "technical_novelty": "Training records are supplemented with estimated commands.",
-      "engineering_impact": "A glove can capture more movement examples.",
-      "limitations": "The commands are calculated from previously collected examples.",
-      "evidence_status": "Research published on December 10.",
-      "published_at": "2026-12-10",
-      "organization": "Elvis Hsieh et al.",
-      "source_ids": [
-        "gas-paper"
-      ],
-      "time_window": "72h",
-      "body": "On December 10, Elvis Hsieh and colleagues described a way to teach a robot hand. When you hold a mug, your fingers cannot move any farther inward, but your muscles still press them against the mug. If a robot only copies the shape of your hand, the mug might slip.\n\nA special glove can record the movement of each finger. But the recording does not tell the robot what command to send to a motor so that the finger keeps pressing against the object. The researchers first used recordings from a real robot that included both commands and finger positions.\n\nThey then taught a computer to estimate missing commands for new recordings made with the glove. Robots were tested on tasks including picking up a mug, inserting a test tube and folding a towel. The authors report better performance than simply copying finger positions. With the same effort spent collecting examples, the glove allowed more demonstrations to be recorded. Across five tasks tested 20 times each, the program learned from supplemented glove recordings succeeded 86 percent of the time on average, versus 55 percent for the program trained from remote robot control.",
-      "image": null
-    },
-    {
-      "id": "serve-tmobile-robot-connectivity",
-      "title": "Delivery robots are getting a new mobile connection",
-      "summary": "US companies Serve Robotics and T-Mobile announced a partnership. They plan to connect 1,700 delivery robots to the mobile network initially.",
-      "details": "On December 11, US delivery robot company Serve Robotics and mobile network operator T-Mobile announced a partnership. Initially, they plan to connect 1,700 robots that carry orders to customers. A machine travels along the street while a worker somewhere else can receive information about how it is doing.",
-      "technical_novelty": "The developers want route planning to include network conditions.",
-      "engineering_impact": "That can help the machines receive remote assistance.",
-      "limitations": "The connection schedule has not been disclosed.",
-      "evidence_status": "Company announcement dated December 11.",
+      "id": "narita-cuebus-mobile-showcase-trial",
+      "title": "A shop at Narita will bring the chosen T-shirt to the counter",
+      "summary": "Narita Airport and Cuebus announced a trial of a shop display that brings customers the goods they select. It will start in Terminal 2 on December 17.",
+      "details": "On December 11, Japan’s Narita Airport and a company called Cuebus said they would test an unusual shop display in Terminal 2. From December 17, passengers in the departures hall will be able to choose an item, such as a T-shirt with a cartoon character. A tray with the item will move to a point where the shopper can collect it.",
+      "technical_novelty": "Trays carrying goods move inside the display.",
+      "engineering_impact": "The shop will test how goods can be handed over in a small space.",
+      "limitations": "The trial is scheduled to run until the end of January.",
+      "evidence_status": "The airport and developer announced plans on December 11.",
       "published_at": "2026-12-11",
-      "organization": "Serve Robotics and T-Mobile",
+      "organization": "Narita International Airport and Cuebus",
       "source_ids": [
-        "serve-release",
-        "serve-rtt"
+        "narita-release",
+        "cuebus-release"
       ],
-      "time_window": "24h",
-      "body": "On December 11, US delivery robot company Serve Robotics and mobile network operator T-Mobile announced a partnership. Initially, they plan to connect 1,700 robots that carry orders to customers. A machine travels along the street while a worker somewhere else can receive information about how it is doing.\n\nSending the worker an image from the robot's camera requires mobile connectivity. If the robot reaches an area where the signal is poor, getting the picture quickly may be harder. The companies intend to develop ways of choosing routes that take this into account.\n\nThey also want to test programs that help people monitor multiple robots. Some computing can take place on computers closer to the mobile network rather than far away. That could shorten the time needed to send information for processing and receive results. The companies have not yet said when all those machines will be connected or how the delivery service will improve.",
+      "time_window": "72h",
+      "body": "On December 11, Japan’s Narita Airport and a company called Cuebus said they would test an unusual shop display in Terminal 2. From December 17, passengers in the departures hall will be able to choose an item, such as a T-shirt with a cartoon character. A tray with the item will move to a point where the shopper can collect it.\n\nThink of boxes stacked on shelves inside a cabinet. To get one from a distant shelf, you usually have to walk over and find it yourself. In the new display, a program selects the tray and a motor moves it inside the machine. That lets the shop keep goods close to the counter, even when space is limited.\n\nThe team will check how accurately the trays reach their destination and whether the mechanism stops safely when needed. The shop trial is scheduled to last until January 31. Later, the developers want to find out whether similar equipment could store suitcases that passengers bring to the airport well before their flights.",
       "image": null
     },
     {
-      "id": "wm4vla-execution-time-forecast",
-      "title": "A robot predicts where a moving object will be",
-      "summary": "Kangye Ji and colleagues tested a program that predicts a future camera image. The robot uses the prediction when picking an object from a moving belt.",
-      "details": "On December 10, Kangye Ji and colleagues described a study of a robot that picks objects from a moving belt. If its computer takes too long to calculate where the arm should go, the object has time to move away. By the time the arm starts moving, the camera image is already out of date.",
-      "technical_novelty": "The program calculates a future view of the workspace.",
-      "engineering_impact": "This helps plan movement after the object has changed position.",
-      "limitations": "A prediction can be inaccurate.",
-      "evidence_status": "Research published on December 10.",
-      "published_at": "2026-12-10",
-      "organization": "Kangye Ji et al.",
+      "id": "astroscale-adras-j-reentry-inspection-closeout",
+      "title": "A spacecraft finishes inspecting an old rocket stage",
+      "summary": "Japan’s Astroscale announced that its inspection spacecraft had reentered Earth’s atmosphere. It shared new pictures of an old rocket stage taken from about 15 metres away.",
+      "details": "On December 11, Japan’s Astroscale announced the end of a spacecraft mission to inspect an old rocket stage. During the mission, the craft came within about 15 metres of the stage and photographed parts of it. The company released new pictures that were taken in November 2024.",
+      "technical_novelty": "The spacecraft approached the stage and photographed it from different angles.",
+      "engineering_impact": "The pictures help prepare another mission.",
+      "limitations": "A different spacecraft is being prepared to capture the stage.",
+      "evidence_status": "Mission operator’s announcement dated December 11.",
+      "published_at": "2026-12-11",
+      "organization": "Astroscale Japan",
       "source_ids": [
-        "wm-paper"
+        "orbit-release"
       ],
       "time_window": "72h",
-      "body": "On December 10, Kangye Ji and colleagues described a study of a robot that picks objects from a moving belt. If its computer takes too long to calculate where the arm should go, the object has time to move away. By the time the arm starts moving, the camera image is already out of date.\n\nThe researchers proposed predicting what the camera would see when the next movement begins. To do this, the computer takes into account robot movements that have already been planned. Another program then uses the predicted picture to calculate the next movement.\n\nThe scientists reduced the time needed to produce such an image from 4.18 seconds to 31.3 thousandths of a second on a specialized computing device. They tried the method in virtual environments and with a real robot arm picking from a moving belt. In the physical test, one previous method without forecasting succeeded 20 times out of 50, while the new method succeeded 31 times out of 50. If the object suddenly changes direction, though, the prediction may not match what happens.",
+      "body": "On December 11, Japan’s Astroscale announced the end of a spacecraft mission to inspect an old rocket stage. During the mission, the craft came within about 15 metres of the stage and photographed parts of it. The company released new pictures that were taken in November 2024.\n\nA rocket stage is a part of the rocket that works during launch and then separates. This one remained in orbit, meaning that it kept travelling around Earth. It is about 11 metres long and weighs about three tonnes. The spacecraft flew around it to see different sides. The team also tested whether the craft could move away on its own if it was in danger of hitting the stage.\n\nThe spacecraft that took the pictures gradually lowered its orbit and reentered Earth’s atmosphere on December 8. One of the new images shows the part that another spacecraft is intended to grab. Engineers are developing and testing that second craft, with launch planned for fiscal year 2027.",
       "image": null
     },
     {
-      "id": "kddi-technology-phaise-controller",
-      "title": "A robot can use a computer that is far away",
-      "summary": "Japanese company KDDI Technology plans to demonstrate a robot-control system in Tokyo. Some calculations happen remotely and others close to the machine.",
-      "details": "On December 10, Japanese company KDDI Technology announced that it plans to demonstrate robots in Tokyo on December 16 and 17. It has developed a system in which a robot can get computing help from machines located far away. Using remote computers in this way is called cloud computing.",
-      "technical_novelty": "Programs on different computers work together.",
-      "engineering_impact": "The system calculates movements and can assess whether tasks succeeded.",
-      "limitations": "The new demonstration is planned for December 16–17.",
-      "evidence_status": "Company announcement dated December 10.",
+      "id": "wandercraft-calvin-two-hour-cargo-test",
+      "title": "A robot spent two hours carrying boxes",
+      "summary": "France’s Wandercraft showed a two-legged machine moving boxes. The company says the weight of all the loads it moved in two hours added up to two tonnes.",
+      "details": "French company Wandercraft showed a two-legged robot moving boxes from a cart to a row of rollers. Humanoids Daily reported on the trial on December 10. The robot picked up a loaded box, walked a short distance and set it down. This job was repeated for two hours.",
+      "technical_novelty": "The machine takes a box from a cart and sets it onto rollers.",
+      "engineering_impact": "The trial shows how long the robot repeated one route.",
+      "limitations": "The company did not say how many boxes it moved or whether an operator helped.",
+      "evidence_status": "Developer footage covered on December 10.",
       "published_at": "2026-12-10",
-      "organization": "KDDI Technology",
+      "organization": "Wandercraft",
       "source_ids": [
-        "kddi-release"
+        "calvin-video",
+        "calvin-coverage"
       ],
       "time_window": "72h",
-      "body": "On December 10, Japanese company KDDI Technology announced that it plans to demonstrate robots in Tokyo on December 16 and 17. It has developed a system in which a robot can get computing help from machines located far away. Using remote computers in this way is called cloud computing.\n\nWhen a robot receives an instruction, a remote program can help work out the task. Together with software running nearby, it calculates the path the robot arm should follow. The system can also use information from the equipment to check whether the operation succeeded.\n\nIn September, the company already demonstrated an industrial robot following an instruction without having been taught that particular movement in advance. At the December exhibition, it plans to show a new arrangement and its use with a humanoid inside a computer simulation. The developers want to reduce the number of individual movements that need to be taught beforehand. The upcoming demonstration has not yet taken place.",
+      "body": "French company Wandercraft showed a two-legged robot moving boxes from a cart to a row of rollers. Humanoids Daily reported on the trial on December 10. The robot picked up a loaded box, walked a short distance and set it down. This job was repeated for two hours.\n\nImagine putting a box onto the rollers so it can travel onwards. If you place it too far to one side, it may get in the way of the next movement. The developer says the robot placed the boxes with less than a centimetre of error. Together, the loads moved during the test weighed 2,000 kilograms.\n\nThe video shown to the public lasts less than two minutes. A clock in the footage shows how the two-hour test progressed. The company says there were no failed moves. To work out how often the robot delivered another box, we would need the number of moves it made. The company did not say. The robot is called Calvin.",
+      "image": null
+    },
+    {
+      "id": "midivla-video-latent-action-pretraining",
+      "title": "Videos help a robot learn how objects move",
+      "summary": "Weiyu Zhao and colleagues found a way to use ordinary videos to teach a robot. They tested whether this helped a real arm pick up and move objects.",
+      "details": "On December 10, researchers led by Weiyu Zhao described a way to use videos to train a mechanical arm to handle objects. They checked whether learning from video helped it with tasks such as stacking cups. A video shows how the objects moved, but it does not come with commands telling a robot how to move its motors.",
+      "technical_novelty": "The program learns to spot changes between frames.",
+      "engineering_impact": "Videos provide examples of objects moving.",
+      "limitations": "The robot also needs examples from its own hardware.",
+      "evidence_status": "Research posted on arXiv on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Weiyu Zhao et al.",
+      "source_ids": [
+        "midi-paper"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, researchers led by Weiyu Zhao described a way to use videos to train a mechanical arm to handle objects. They checked whether learning from video helped it with tasks such as stacking cups. A video shows how the objects moved, but it does not come with commands telling a robot how to move its motors.\n\nThe computer compares successive frames and learns to pick out useful changes. For example, a cup has moved upwards and then gone down onto another cup. The colour of the table can vary. After that stage, the researchers train the program further on recordings from the machine itself, giving it examples of how to move its own arm.\n\nThe researchers tested four tasks, including moving a carrot onto a plate and choosing a fruit. The new method scored about 62 percent on average. Two other methods scored about 39 and 49 percent. Those measurements came from tests of one type of mechanical arm with specific objects.",
+      "image": null
+    },
+    {
+      "id": "hitachi-sakana-industrial-ai-governance-alliance",
+      "title": "How do you protect machines controlled by computers?",
+      "summary": "Japan’s Hitachi and Sakana AI agreed to develop ways to protect computers used in industry. A program would help people work out how a software problem might affect equipment.",
+      "details": "On December 11, Japanese companies Hitachi and Sakana AI announced that they would work together to protect the computer systems used at factories and other important sites. A program can receive information from equipment and help people check how it is working. When there is a problem with that program, it matters what might happen to the machinery.",
+      "technical_novelty": "Artificial intelligence would help people investigate computer problems.",
+      "engineering_impact": "Specialists would decide which fixes are safe for operating equipment.",
+      "limitations": "The companies announced plans for development and future tests.",
+      "evidence_status": "The companies announced the partnership on December 11.",
+      "published_at": "2026-12-11",
+      "organization": "Hitachi and Sakana AI",
+      "source_ids": [
+        "hitachi-release",
+        "sakana-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Japanese companies Hitachi and Sakana AI announced that they would work together to protect the computer systems used at factories and other important sites. A program can receive information from equipment and help people check how it is working. When there is a problem with that program, it matters what might happen to the machinery.\n\nOne question the companies want to test is whether artificial intelligence can help people understand the records of a problem. Imagine that a factory computer stops receiving information from a sensor. A specialist needs to find which machines use that information and whether it is safe to change any settings. The program would help examine the information and a person would decide what to do.\n\nThe companies plan to test their technology on railway, energy and manufacturing systems. They also want to use programs developed and maintained in Japan. A smaller version of one of these programs is planned for release in spring 2027.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Keeping a mug from slipping",
-    "summary": "Researchers teach a computer to add commands to movement recordings so mechanical fingers can maintain contact.",
-    "implications": "They tested the idea on tasks involving mugs and test tubes."
+    "title": "A display brings the goods to the shopper",
+    "summary": "Narita Airport and Cuebus are preparing a shop where the item you choose travels on a tray to a collection point.",
+    "implications": "Starting December 17, the team will check how accurately trays move and whether they stop safely."
   },
   "sources": [
     {
-      "id": "burro-release",
-      "url": "https://burro.ai/burro-raises-30-million-series-c/",
-      "domain": "burro.ai",
-      "organization": "Burro",
-      "published_at": "2026-12-08",
-      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
-    },
-    {
-      "id": "gas-paper",
-      "url": "https://arxiv.org/abs/2612.17334",
-      "domain": "arxiv.org",
-      "organization": "Elvis Hsieh et al.",
-      "published_at": "2026-12-10",
-      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
-    },
-    {
-      "id": "serve-release",
-      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
-      "domain": "www.globenewswire.com",
-      "organization": "Serve Robotics",
-      "published_at": "2026-12-11",
-      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
-    },
-    {
-      "id": "serve-rtt",
-      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
-      "domain": "www.rttnews.com",
-      "organization": "RTTNews",
-      "published_at": "2026-12-11",
-      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
-    },
-    {
-      "id": "wm-paper",
-      "url": "https://arxiv.org/abs/2612.17132",
-      "domain": "arxiv.org",
-      "organization": "Kangye Ji et al.",
-      "published_at": "2026-12-10",
-      "title": "Real-Time VLAs with World Model Foresight"
-    },
-    {
-      "id": "kddi-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
+      "id": "narita-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000001126.000004762.html",
       "domain": "prtimes.jp",
-      "organization": "KDDI Technology",
+      "organization": "Narita International Airport",
+      "published_at": "2026-12-11",
+      "title": "成田空港に「動くショーケース」が登場 ～自動物流道路実証実験の技術をリテール分野でも検証～"
+    },
+    {
+      "id": "cuebus-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000015.000137383.html",
+      "domain": "prtimes.jp",
+      "organization": "Cuebus",
+      "published_at": "2026-12-11",
+      "title": "Cuebus、成田国際空港で「動くショーケース」による次世代リテールの実証運用を開始"
+    },
+    {
+      "id": "orbit-release",
+      "url": "https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission",
+      "domain": "www.astroscale.com",
+      "organization": "Astroscale Japan",
+      "published_at": "2026-12-11",
+      "title": "Astroscale’s ADRAS-J Reenters Earth’s Atmosphere, Completing Historic Debris Inspection Mission"
+    },
+    {
+      "id": "calvin-video",
+      "url": "https://www.youtube.com/watch?v=84A5HnABJZM",
+      "domain": "www.youtube.com",
+      "organization": "Wandercraft",
       "published_at": "2026-12-10",
-      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
+      "title": "This Humanoid Robot Moved 2,000 kg in 2 Hours with 100% Success"
+    },
+    {
+      "id": "calvin-coverage",
+      "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-10",
+      "title": "Wandercraft’s Calvin Moves 2,000 kg Across a Two-Hour Endurance Run"
+    },
+    {
+      "id": "midi-paper",
+      "url": "https://arxiv.org/abs/2612.16918",
+      "domain": "arxiv.org",
+      "organization": "Weiyu Zhao et al.",
+      "published_at": "2026-12-10",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+    },
+    {
+      "id": "hitachi-release",
+      "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+      "domain": "www.hitachi.com",
+      "organization": "Hitachi",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI"
+    },
+    {
+      "id": "sakana-release",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "domain": "sakana.ai",
+      "organization": "Sakana AI",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI"
     }
   ]
 }

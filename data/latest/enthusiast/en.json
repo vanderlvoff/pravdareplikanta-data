@@ -2,159 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-12",
-  "issue_id": "daily-2026-12-12",
+  "issue_date": "2026-12-13",
+  "issue_id": "daily-2026-12-13",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-11T21:07:07Z",
-  "title": "What a robot needs to know about movement",
-  "lead": "Researchers are recovering finger commands from human recordings and predicting where an object will move on a conveyor.",
+  "generated_at": "2026-12-12T21:15:18Z",
+  "title": "A close look at a discarded rocket stage",
+  "lead": "Astroscale’s Japanese inspection spacecraft completed its mission. The company shared images taken from about 15 metres away.",
   "news": [
     {
-      "id": "gas-dexterous-action-synthesis",
-      "title": "Why copying a hand's shape is not enough to grasp",
-      "summary": "Elvis Hsieh and colleagues evaluated a way to teach robot hands from human movements. They add estimates of commands needed to maintain contact with an object.",
-      "details": "On December 10, Elvis Hsieh and colleagues published an arXiv study on training dexterous robot hands. Imagine fingers holding a mug: they are no longer moving inward, but they continue pressing against the surface. Simply copying the shape of the human hand therefore omits information that a robot may need to keep hold of the object.",
-      "technical_novelty": "A generative model estimates the difference between commanded and observed joint positions.",
-      "engineering_impact": "Movement recordings made without operating the robot can supplement training data for dexterous manipulation.",
-      "limitations": "The additional commands are generated estimates; results concern the tested tasks and equipment.",
-      "evidence_status": "Authors' preprint dated December 10.",
-      "published_at": "2026-12-10",
-      "organization": "Elvis Hsieh et al.",
-      "source_ids": [
-        "gas-paper"
-      ],
-      "time_window": "72h",
-      "body": "On December 10, Elvis Hsieh and colleagues published an arXiv study on training dexterous robot hands. Imagine fingers holding a mug: they are no longer moving inward, but they continue pressing against the surface. Simply copying the shape of the human hand therefore omits information that a robot may need to keep hold of the object.\n\nDuring teleoperation, where a person remotely controls the robot, both the intended joint targets and the actual positions measured by sensors can be recorded. The difference carries information useful for reproducing contact. The researchers train a conditional generative model on these robot data to estimate plausible differences from images and sequences of joint positions. The method is called Generative Action Synthesis, or GAS. Because the action labels are generated after recording, the model can use observations both before and after the particular instant. The resulting commands are added to glove-based recordings so that a robot controller can subsequently learn from the labeled examples through imitation.\n\nThe authors evaluated replay without feedback across seven tasks and subsequent controller training across five tasks. Tested activities included grasping a mug, inserting a test tube, twisting a cap and folding a towel. The generated commands improved performance relative to directly using the observed positions or applying a simple constant offset. When collection effort was matched, gloves yielded more examples. Across five tasks with 20 trials each, mean success was 86 percent for the controllers trained on supplemented glove recordings versus 55 percent for those trained on teleoperation data. In a separate four-task test using equal numbers of demonstrations, controllers trained on teleoperation data succeeded more often.\n\nThe missing part of the training example is not simply the path followed by the fingers. It is the intended movement command that helps the mechanical fingers maintain contact.",
-      "image": null
-    },
-    {
-      "id": "wm4vla-execution-time-forecast",
-      "title": "Why a conveyor robot needs to look ahead",
-      "summary": "Kangye Ji and colleagues proposed predicting the camera view at the start of a robot's next movement. They tested the approach in virtual environments and on a physical arm with a conveyor.",
-      "details": "On December 10, Kangye Ji and colleagues published a study of robots picking moving objects. A camera may see a part in one place, but while the computer works out where the arm should go, the part moves on. A vision-language-action model, or VLA, is a program that turns images and instructions into movements; this timing problem matters especially on a conveyor.",
-      "technical_novelty": "The model predicts a future image for a scheduled instant using actions already committed for execution.",
-      "engineering_impact": "Matching observation time to execution time can reduce the effects of computation delays.",
-      "limitations": "The reported speedup concerns image forecasting rather than the complete physical operation.",
-      "evidence_status": "Authors' experimental results in a December 10 preprint.",
-      "published_at": "2026-12-10",
-      "organization": "Kangye Ji et al.",
-      "source_ids": [
-        "wm-paper"
-      ],
-      "time_window": "72h",
-      "body": "On December 10, Kangye Ji and colleagues published a study of robots picking moving objects. A camera may see a part in one place, but while the computer works out where the arm should go, the part moves on. A vision-language-action model, or VLA, is a program that turns images and instructions into movements; this timing problem matters especially on a conveyor.\n\nAsynchronous control lets a robot execute previously calculated commands while the computer plans the next sequence. That overlap alone does not make the old image match the scene at execution time. The proposed approach first forecasts the observation at the scheduled start of the next sequence, then lets the VLA plan from that prediction. The forecast accounts for actions already committed but not yet executed. A world model, a program that predicts how the observed scene changes, generates the required future frame directly rather than calculating every intervening image.\n\nThe researchers report reducing the image-to-image processing latency from 4.18 seconds to 31.3 milliseconds on one NVIDIA RTX 4090 graphics processor. A variant called WM4VLA+ additionally adapts the controller using predicted images paired with robot states and expert actions at the target time. Evaluations covered the Kinetix and Meta-World simulation environments as well as a physical conveyor-picking setup with a Franka Research 3 arm. In the physical test, straightforward asynchronous control succeeded in 20 of 50 trials (40 percent), versus 31 of 50 (62 percent) for WM4VLA. Mean completion time among successful trials fell from 25.36 to 18.04 seconds.\n\nThe useful prediction is timed to the moment the gripper starts moving. If the predicted location is wrong, the robot may reach toward a place where the object is no longer present.",
-      "image": null
-    },
-    {
-      "id": "burro-series-c-outdoor-autonomy",
-      "title": "How journeys by different robots help develop shared software",
-      "summary": "Burro raised $30 million to expand its mobile robotics business. It uses records of operation across 17 countries to develop outdoor navigation software.",
-      "details": "On December 8, US company Burro announced $30 million in funding for mobile robots. An orchard, a farm and an industrial yard can present different driving conditions, so records of journeys through each can be useful to the developer. Capri Ventures and Catalyst Investors co-led the round; Burro reports $63 million in total funding to date.",
-      "technical_novelty": "Burro intends to develop its Large Ground Model-140 using operational fleet data.",
-      "engineering_impact": "Data collected in agriculture and industrial environments can support updates to shared robot-control software.",
-      "limitations": "Fleet figures, runtime and equipment capabilities are company-reported.",
-      "evidence_status": "Burro announcement dated December 8.",
-      "published_at": "2026-12-08",
-      "organization": "Burro",
-      "source_ids": [
-        "burro-release"
-      ],
-      "time_window": "7d",
-      "body": "On December 8, US company Burro announced $30 million in funding for mobile robots. An orchard, a farm and an industrial yard can present different driving conditions, so records of journeys through each can be useful to the developer. Capri Ventures and Catalyst Investors co-led the round; Burro reports $63 million in total funding to date.\n\nThe developer plans to expand manufacturing and sales while training later versions of Large Ground Model-140, its foundation model for outdoor navigation. Unlike following a fixed path across a smooth floor, navigating outdoor work sites involves changing ground and surrounding conditions. The company reports more than 800 robots deployed across 17 countries and over one million autonomous operating hours in aggregate. Operational data from this fleet are used to develop the common navigation model. In this arrangement, observations recorded at one location can contribute examples for subsequent training of the shared controller.\n\nBurro says its robots can be deployed without requiring satellite positioning, Wi-Fi or alterations to existing facility layouts. It also highlights the Grande 44, which began shipping in the third quarter and is rated by the company to tow up to 6,000 pounds (about 2.7 metric tonnes). Proceeds from the new round will help increase manufacturing capacity and expand the international network of dealers and system integrators.\n\nOne robot might encounter muddy ground on a farm while another encounters an uneven road. Records from both can provide examples for developing the next version of the shared navigation software.",
-      "image": null
-    },
-    {
-      "id": "serve-tmobile-robot-connectivity",
-      "title": "Why mobile network coverage matters to delivery robots",
-      "summary": "Serve Robotics and T-Mobile announced a partnership initially connecting 1,700 robots. They also plan to develop navigation that accounts for network availability.",
-      "details": "On December 11, US companies Serve Robotics and T-Mobile announced a multi-year partnership for mobile connectivity, starting with 1,700 delivery robots. Cameras and other sensors provide information that can help remote operators monitor the machines' work. Serve collaborates with DoorDash, Uber Eats and Grubhub.",
-      "technical_novelty": "The partners plan to combine 5G Advanced mobile connectivity with distributed computing and account for network conditions in navigation.",
-      "engineering_impact": "The agreement links delivery expansion to network coverage and remote supervision.",
-      "limitations": "The connection completion date and financial impact have not been disclosed.",
-      "evidence_status": "December 11 company announcement corroborated by trade reporting.",
+      "id": "astroscale-adras-j-reentry-inspection-closeout",
+      "title": "Why a spacecraft flew around an old rocket stage",
+      "summary": "Japan’s Astroscale announced the conclusion of a mission that approached a discarded stage to within about 15 metres. New close-ups show the fitting another spacecraft is intended to grasp.",
+      "details": "On December 11, Japanese company Astroscale announced the end of the ADRAS-J mission, which inspected a large piece of space debris. The spacecraft reentered Earth’s atmosphere on December 8 after lowering its own orbit. During the mission it observed a spent rocket upper stage around 11 metres long and weighing about three tonnes. At the close of the mission, the company published more images from a November 2024 approach that brought the inspector within about 15 metres.",
+      "technical_novelty": "The spacecraft approached an uncooperative target and tested autonomous collision avoidance.",
+      "engineering_impact": "Inspection images and approach data can support preparation for a later capture attempt.",
+      "limitations": "The follow-on spacecraft intended to capture the stage is still being developed and tested.",
+      "evidence_status": "Mission operator statement dated December 11.",
       "published_at": "2026-12-11",
-      "organization": "Serve Robotics and T-Mobile",
+      "organization": "Astroscale Japan",
       "source_ids": [
-        "serve-release",
-        "serve-rtt"
+        "orbit-release"
       ],
-      "time_window": "24h",
-      "body": "On December 11, US companies Serve Robotics and T-Mobile announced a multi-year partnership for mobile connectivity, starting with 1,700 delivery robots. Cameras and other sensors provide information that can help remote operators monitor the machines' work. Serve collaborates with DoorDash, Uber Eats and Grubhub.\n\nThe partners link technical development to 5G Advanced, an evolution of fifth-generation mobile connectivity. Transmission from a robot to the network matters for these machines: sending camera video, for example, requires capacity in the direction from the device to a remote operator. Distributed computing is another part of the effort, allowing some processing to take place on network computers closer to a mobile device rather than in a distant data center. The companies plan to jointly develop and validate capabilities including remote operation, AI-assisted supervision intended to reduce human intervention, and navigation that takes network conditions into account.\n\nThe agreement therefore covers both connectivity and future engineering work on the robots and network. As delivery service expands geographically, network coverage becomes a factor to consider alongside sidewalk accessibility and customer locations. The partners also see potential to apply the resulting technology to other autonomous systems in the future.\n\nThe robot carries the actual order on the street, but availability of remote assistance depends on the network. The partners therefore want route planning to take connectivity into account as well.",
+      "time_window": "72h",
+      "body": "On December 11, Japanese company Astroscale announced the end of the ADRAS-J mission, which inspected a large piece of space debris. The spacecraft reentered Earth’s atmosphere on December 8 after lowering its own orbit. During the mission it observed a spent rocket upper stage around 11 metres long and weighing about three tonnes. At the close of the mission, the company published more images from a November 2024 approach that brought the inspector within about 15 metres.\n\nThe spacecraft launched in February 2024 for the first phase of a debris-removal demonstration led by JAXA, the Japan Aerospace Exploration Agency. The target did not provide information to help with the approach. Astroscale says the inspector approached and flew around the stage, took images and tested its ability to evade collision autonomously. The newly released views include the payload attachment fitting that the follow-on spacecraft is intended to grasp.\n\nAstroscale began lowering the inspector’s orbit on March 5, 2026. Following further manoeuvres in April, the orbit continued to decay naturally and the spacecraft completed its final disposal operations on October 13. The inspector itself reached the atmosphere in December. Astroscale is developing and testing a second spacecraft, ADRAS-J2, to demonstrate the capture and removal of the same stage. The launch is scheduled for fiscal year 2027.\n\nThe discarded stage supplies no navigation data to the approaching spacecraft. To photograph it from different angles, the spacecraft must find and change its own position while leaving room to move away safely.",
       "image": null
     },
     {
-      "id": "kddi-technology-phaise-controller",
-      "title": "How remote computers can help a robot move",
-      "summary": "KDDI Technology plans a Tokyo exhibition on December 16–17 of robot control using remote models. Local software works alongside a model accessed through a network.",
-      "details": "On December 10, Japan's KDDI Technology announced a robot-control demonstration at PHAISE, Tokyo Big Sight, on December 16–17. Some of the robot's computations can take place on a distant computer, with other calculations performed near the machine. This use of remote computing is called cloud computing; the developer hopes to reduce the movements that must be taught individually.",
-      "technical_novelty": "The controller combines remote model output and local processing to generate paths and assess task completion.",
-      "engineering_impact": "Separating computation allows different configurations of on-site equipment to be considered.",
-      "limitations": "Measurements of the new demonstration and communication latency are not yet available.",
-      "evidence_status": "KDDI Technology announcement dated December 10.",
+      "id": "midivla-video-latent-action-pretraining",
+      "title": "How a video can teach a robot about motion",
+      "summary": "Weiyu Zhao and colleagues tested a way of teasing out movement from the visual details of a video. They used that information to prepare a controller and then tested it on a real robot arm.",
+      "details": "On December 10, Weiyu Zhao and colleagues released an arXiv study of MiDiVLA, a method for preparing robot-control models with video. A vision-language-action model, or VLA, uses images and language instructions to generate robot commands. The researchers asked whether it could learn useful changes between frames of videos that had no human-written action labels. They then tested whether this preparation helped a physical arm follow instructions.",
+      "technical_novelty": "Compressed representations of changes between video frames serve as training labels.",
+      "engineering_impact": "Video pretraining can broaden the sources of movement examples.",
+      "limitations": "The physical results concern four tasks on one type of arm after further training on robot data.",
+      "evidence_status": "Authors’ preprint posted to arXiv on December 10.",
       "published_at": "2026-12-10",
-      "organization": "KDDI Technology",
+      "organization": "Weiyu Zhao et al.",
       "source_ids": [
-        "kddi-release"
+        "midi-paper"
       ],
       "time_window": "72h",
-      "body": "On December 10, Japan's KDDI Technology announced a robot-control demonstration at PHAISE, Tokyo Big Sight, on December 16–17. Some of the robot's computations can take place on a distant computer, with other calculations performed near the machine. This use of remote computing is called cloud computing; the developer hopes to reduce the movements that must be taught individually.\n\nAt September's Smart Factory Expo, the company previously demonstrated an industrial robot following an instruction without having been explicitly taught that particular movement beforehand. At the upcoming event it plans to show a connection to Google's Gemini Robotics ER model, developed by Google DeepMind for robotics. The software can also use other models according to the response speed and task complexity required. The company's controller combines the remote model's output with its own local processing to generate robot movement paths. It also combines the model's results with information from the equipment to assess whether an operation succeeded.\n\nThe developer says this division of processing can avoid the need for an expensive graphics processor on site. Planned demonstrations also include applying the system to a simulated humanoid robot and to verification work previously undertaken by people. Some of the technology is patent pending. The new exhibits have been announced, but performance measurements from the upcoming event are not yet available.\n\nA robot can use computing resources located far away with this arrangement. Its response to a change in the workspace depends on when the relevant information arrives and the next motion is calculated.",
+      "body": "On December 10, Weiyu Zhao and colleagues released an arXiv study of MiDiVLA, a method for preparing robot-control models with video. A vision-language-action model, or VLA, uses images and language instructions to generate robot commands. The researchers asked whether it could learn useful changes between frames of videos that had no human-written action labels. They then tested whether this preparation helped a physical arm follow instructions.\n\nThe team compressed video information at several levels of detail. Its training procedure encouraged the coarsest representation to retain changes that matter for an action, such as the movement of an object. Finer layers retained more information about how the scene looked. The resulting representations of change act as approximate action labels in pretraining. Afterward, the control model still needs examples from the robot to learn how to produce commands for its actual hardware.\n\nThe researchers evaluated a Franka Research 3 arm on placing a carrot on a plate, knocking over boxes, stacking cups and picking a fruit. With the same fine-tuning budget and pretraining on the EgoDex video dataset, MiDiVLA reached 61.7 percent average success across the four tasks. The comparison methods LAPA and UniVLA reached 38.7 and 49.3 percent, respectively. Each method was evaluated in 25 trials per task for each of three runs using different random seeds.\n\nA recording can show that one cup ended up on top of another. To reproduce that result, the robot still needs examples that connect the positions of its own joints to the commands that get it there.",
+      "image": null
+    },
+    {
+      "id": "wandercraft-calvin-two-hour-cargo-test",
+      "title": "What a two-hour box-handling video shows",
+      "summary": "France’s Wandercraft showed a humanoid carrying boxes from a cart to a roller conveyor. The developer reports that the total load moved in two hours weighed two tonnes.",
+      "details": "On December 10, specialist outlet Humanoids Daily covered footage released by French developer Wandercraft in which its bipedal Calvin robot carries loaded containers from a cart to a roller conveyor. The robot lifts a container, walks a short distance and sets it down on the rollers. The trial was designed to show whether the robot could repeat the sequence over two hours.",
+      "technical_novelty": "A bipedal robot repeatedly carried containers from a cart to a roller conveyor.",
+      "engineering_impact": "A sustained series is useful for evaluating repeatability of placement.",
+      "limitations": "The developer did not disclose cycle count, individual box weights or the operator’s role.",
+      "evidence_status": "Company footage covered by a specialist publication on December 10.",
+      "published_at": "2026-12-10",
+      "organization": "Wandercraft",
+      "source_ids": [
+        "calvin-video",
+        "calvin-coverage"
+      ],
+      "time_window": "72h",
+      "body": "On December 10, specialist outlet Humanoids Daily covered footage released by French developer Wandercraft in which its bipedal Calvin robot carries loaded containers from a cart to a roller conveyor. The robot lifts a container, walks a short distance and sets it down on the rollers. The trial was designed to show whether the robot could repeat the sequence over two hours.\n\nWandercraft reports a total of 2,000 kilograms handled, placement accurate to less than one centimetre and no failed cycles. Dividing the reported mass by 120 minutes gives about 16.7 kilograms per minute on average. That measures weight moved over time. To calculate the number of containers handled per hour, a reader would need a cycle count or the weight of each container. The developer did not publish the full procedure for measuring placement error.\n\nThe edited video runs for one minute and 58 seconds and shows a clock in the test hall. The cart, the placement station and the short route between them are visible. The footage makes the sequence of operations clear, while the record of individual cycles and any operator interventions remains unavailable. Reproducing the test elsewhere would require a stated load, starting positions for the cart and container and a defined placement tolerance at handover.\n\nThe clock makes the duration visible. Looking at the route and the conveyor explains why a total weight alone cannot tell you how frequently the robot completed the job.",
+      "image": null
+    },
+    {
+      "id": "narita-cuebus-mobile-showcase-trial",
+      "title": "How a display brings a selected item to the shopper",
+      "summary": "Narita Airport and Cuebus are preparing a trial of a display with goods that travel inside it on trays. The trial is due to start in Terminal 2 on December 17.",
+      "details": "On December 11, Narita International Airport and robotics company Cuebus announced that they would begin testing an automated shop display in the Terminal 2 departures lobby on December 17. The CaraCuriCube system combines a storefront display with compact storage. Its initial products will include T-shirts and other licensed Japanese character merchandise. The retail trial is scheduled to continue through January 31, 2027.",
+      "technical_novelty": "A linear motor moves individual trays inside a three-dimensional storage system.",
+      "engineering_impact": "The trial will test storage and retrieval while serving shoppers in a terminal.",
+      "limitations": "Throughput and trial results have yet to be published.",
+      "evidence_status": "December 11 announcements from the airport operator and supplier.",
+      "published_at": "2026-12-11",
+      "organization": "Narita International Airport and Cuebus",
+      "source_ids": [
+        "narita-release",
+        "cuebus-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Narita International Airport and robotics company Cuebus announced that they would begin testing an automated shop display in the Terminal 2 departures lobby on December 17. The CaraCuriCube system combines a storefront display with compact storage. Its initial products will include T-shirts and other licensed Japanese character merchandise. The retail trial is scheduled to continue through January 31, 2027.\n\nIndividual trays move within the store’s storage system. Cuebus uses a linear motor, which produces movement in a line rather than rotating a shaft. The controller selects a tray and moves it to the point where the customer can collect the item. The supplier plans to examine movement accuracy, how the mechanism holds up during continued operation, how quickly the control software responds and whether the equipment stops safely. The airport says the test will take place at the north end of the third-floor departures lobby.\n\nThe partners were involved in a November trial of related automated freight transport technology by Terminal 3. The shop will now provide a public setting in which they can assess a compact storage and handover mechanism with real goods and customers. Cuebus is also considering an application for temporarily holding bags that arrive well ahead of departure. The company intends to use the trial data to inform the design of larger equipment for terminals and other transport facilities.\n\nIn an ordinary shop the shopper walks to the display. Here the selected object travels inside the storage unit, so serving shoppers will also test how the mechanism deals with repeated requests.",
+      "image": null
+    },
+    {
+      "id": "hitachi-sakana-industrial-ai-governance-alliance",
+      "title": "How software can help people protect working machinery",
+      "summary": "Hitachi and Sakana AI plan to test software that helps people understand how a computer problem could affect equipment. A specialist will decide whether to apply a fix to a running system.",
+      "details": "On December 11, Japanese companies Hitachi and Sakana AI announced a partnership aimed at protecting industrial and infrastructure systems in which software analyses equipment data and helps people make decisions. They plan to validate the technologies in railway, energy and manufacturing systems. In these settings a software change can affect physical machinery, so specialists will decide whether to apply a proposed fix.",
+      "technical_novelty": "The partners combine analysis tools with expertise in systems that control equipment.",
+      "engineering_impact": "The work addresses access rights for models and responsibility for changes to operating equipment.",
+      "limitations": "Deployment dates and measured validation results were not announced.",
+      "evidence_status": "Matching December 11 announcements by both companies.",
+      "published_at": "2026-12-11",
+      "organization": "Hitachi and Sakana AI",
+      "source_ids": [
+        "hitachi-release",
+        "sakana-release"
+      ],
+      "time_window": "72h",
+      "body": "On December 11, Japanese companies Hitachi and Sakana AI announced a partnership aimed at protecting industrial and infrastructure systems in which software analyses equipment data and helps people make decisions. They plan to validate the technologies in railway, energy and manufacturing systems. In these settings a software change can affect physical machinery, so specialists will decide whether to apply a proposed fix.\n\nOne area of work will provide support for people responsible for cyber defence. It combines Hitachi’s experience with industrial equipment and Sakana Fugu Cyber, a platform that uses a language model to analyse text and other security-related information. The partners intend it to help assess the possible impact of identified problems on equipment and operations. They also plan to use findings from defensive analysis to refine rules that govern what AI models and programs that use tools are allowed to access and do.\n\nThe second area concerns a platform for using models and data under governance arrangements in Japan. It will draw on models developed, adapted and maintained in the country. One of them is Sakana Sawara, which the developer is training from scratch, with a small version planned for spring 2027. Hitachi intends to apply results from the collaboration to HMAX Cyber, its service for helping industrial operators maintain continuity. The partners have announced research and validation plans, with field performance still to be measured.\n\nA program can help work out which equipment a computer problem might affect. Changing settings in a running system is a separate step, and the partners say a specialist will make that decision.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Hand geometry alone cannot guarantee a grasp",
-    "summary": "A command-recovery method called GAS supplements movement recordings with estimates of commands needed during contact.",
-    "implications": "Tests involving mugs and test tubes help illustrate why maintaining contact matters."
+    "title": "Inspection informs a planned capture",
+    "summary": "Astroscale released a view of the fitting a follow-on spacecraft is intended to grasp.",
+    "implications": "Inspection data will help prepare a mission scheduled to launch in fiscal year 2027."
   },
   "sources": [
     {
-      "id": "gas-paper",
-      "url": "https://arxiv.org/abs/2612.17334",
-      "domain": "arxiv.org",
-      "organization": "Elvis Hsieh et al.",
-      "published_at": "2026-12-10",
-      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
-    },
-    {
-      "id": "wm-paper",
-      "url": "https://arxiv.org/abs/2612.17132",
-      "domain": "arxiv.org",
-      "organization": "Kangye Ji et al.",
-      "published_at": "2026-12-10",
-      "title": "Real-Time VLAs with World Model Foresight"
-    },
-    {
-      "id": "burro-release",
-      "url": "https://burro.ai/burro-raises-30-million-series-c/",
-      "domain": "burro.ai",
-      "organization": "Burro",
-      "published_at": "2026-12-08",
-      "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets"
-    },
-    {
-      "id": "serve-release",
-      "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
-      "domain": "www.globenewswire.com",
-      "organization": "Serve Robotics",
+      "id": "orbit-release",
+      "url": "https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission",
+      "domain": "www.astroscale.com",
+      "organization": "Astroscale Japan",
       "published_at": "2026-12-11",
-      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity"
+      "title": "Astroscale’s ADRAS-J Reenters Earth’s Atmosphere, Completing Historic Debris Inspection Mission"
     },
     {
-      "id": "serve-rtt",
-      "url": "https://www.rttnews.com/3722686/serve-robotics-t-mobile-ink-multi-year-deal-to-boost-physical-ai-with-5g-advanced-connectivity.aspx?type=bn",
-      "domain": "www.rttnews.com",
-      "organization": "RTTNews",
-      "published_at": "2026-12-11",
-      "title": "Serve Robotics, T-Mobile Ink Multi-Year Deal To Boost Physical AI With 5G-Advanced Connectivity"
+      "id": "midi-paper",
+      "url": "https://arxiv.org/abs/2612.16918",
+      "domain": "arxiv.org",
+      "organization": "Weiyu Zhao et al.",
+      "published_at": "2026-12-10",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
     },
     {
-      "id": "kddi-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000041.000110117.html",
+      "id": "calvin-video",
+      "url": "https://www.youtube.com/watch?v=84A5HnABJZM",
+      "domain": "www.youtube.com",
+      "organization": "Wandercraft",
+      "published_at": "2026-12-10",
+      "title": "This Humanoid Robot Moved 2,000 kg in 2 Hours with 100% Success"
+    },
+    {
+      "id": "calvin-coverage",
+      "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-10",
+      "title": "Wandercraft’s Calvin Moves 2,000 kg Across a Two-Hour Endurance Run"
+    },
+    {
+      "id": "narita-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000001126.000004762.html",
       "domain": "prtimes.jp",
-      "organization": "KDDI Technology",
-      "published_at": "2026-12-10",
-      "title": "「PHAISE 2026冬」第１回フィジカルAI実装戦略展に出展"
+      "organization": "Narita International Airport",
+      "published_at": "2026-12-11",
+      "title": "成田空港に「動くショーケース」が登場 ～自動物流道路実証実験の技術をリテール分野でも検証～"
+    },
+    {
+      "id": "cuebus-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000015.000137383.html",
+      "domain": "prtimes.jp",
+      "organization": "Cuebus",
+      "published_at": "2026-12-11",
+      "title": "Cuebus、成田国際空港で「動くショーケース」による次世代リテールの実証運用を開始"
+    },
+    {
+      "id": "hitachi-release",
+      "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+      "domain": "www.hitachi.com",
+      "organization": "Hitachi",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI"
+    },
+    {
+      "id": "sakana-release",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "domain": "sakana.ai",
+      "organization": "Sakana AI",
+      "published_at": "2026-12-11",
+      "title": "Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI"
     }
   ]
 }
