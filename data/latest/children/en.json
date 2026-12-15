@@ -2,186 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-15",
-  "issue_id": "daily-2026-12-15",
+  "issue_date": "2026-12-16",
+  "issue_id": "daily-2026-12-16",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-14T21:07:43Z",
-  "title": "One robot answers and another shows the way",
-  "lead": "In Singapore, a company wants to see how two robots can help people find the right room. In Tokyo, a team recorded a chef’s movements so people can see what both hands did.",
+  "generated_at": "2026-12-15T21:16:19Z",
+  "title": "Where do the fingers go when a robot lifts a box?",
+  "lead": "An exhibition in Tokyo showed a machine whose fingers can move separately. Researchers in France tested how a virtual robot could reach an object that had been moved.",
   "news": [
     {
-      "id": "ncs-imda-punggol-wayfinding-robots",
-      "title": "One robot takes the question and another shows the way",
-      "summary": "Singapore company NCS agreed to develop robot services in Punggol. One machine is meant to answer questions and another can guide visitors to their destinations.",
-      "details": "When you are looking for a classroom in a large building, you can ask someone at the front desk. In Singapore’s Punggol district, company NCS wants to try another way to help. One robot would take the question and another would guide the visitor. That is part of a plan for four services in the district and on a college campus.",
-      "technical_novelty": "The proposed robots divide reception and guiding between them.",
-      "engineering_impact": "A guiding robot has to travel through a building and may have to use a lift that people also use.",
-      "limitations": "The services are planned and NCS has not given a start date or journey times.",
-      "evidence_status": "NCS announced the agreement and described the plan.",
-      "published_at": "2026-12-14",
-      "organization": "NCS / Infocomm Media Development Authority",
+      "id": "techshare-h2plus-akihabara-first-unit",
+      "title": "A robot with moving fingers goes on show in Tokyo",
+      "summary": "TechShare showed a robot with two five-fingered hands at an exhibition in Tokyo’s Akihabara district. The organisers also plan to show how movements can be recorded as examples for robots.",
+      "details": "On December 15, TechShare opened a robot exhibition in Tokyo’s Akihabara district. It showed a human-shaped machine with two five-fingered hands. The moving fingers give researchers more ways to study how a machine can hold an object.",
+      "technical_novelty": "Each hand can move its fingers in several ways.",
+      "engineering_impact": "A recording can give a robot program an example of a motion.",
+      "limitations": "The programme does not say how often a robot can pick up the same object successfully.",
+      "evidence_status": "HuRoC reported the showing and TechShare published the programme.",
+      "published_at": "2026-12-15",
+      "organization": "TechShare / Unitree Robotics",
       "source_ids": [
-        "ncs-punggol-release"
+        "huroc-akihabara",
+        "techshare-h2plus"
       ],
       "time_window": "24h",
-      "body": "When you are looking for a classroom in a large building, you can ask someone at the front desk. In Singapore’s Punggol district, company NCS wants to try another way to help. One robot would take the question and another would guide the visitor. That is part of a plan for four services in the district and on a college campus.\n\nGiving directions and guiding someone are different jobs. The second robot may have to go through doors and use a lift that people use too. NCS and a government agency plan to write rules for robots travelling through shared buildings.\n\nThe company wants to help visitors in several languages and let staff handle more complicated questions. The announcement explains how the two types of robot would share the work. It does not give the destinations the guide will be able to reach or how long the trips will take.",
+      "body": "On December 15, TechShare opened a robot exhibition in Tokyo’s Akihabara district. It showed a human-shaped machine with two five-fingered hands. The moving fingers give researchers more ways to study how a machine can hold an object.\n\nThink about how you pick up a bottle and then a thin box. Your fingers can curve around the bottle. With the box, you may move them so they hold the edges. Each of the robot’s hands can move in 22 independent directions, and the machine with both hands fitted has 75 altogether. A particular grasp uses only the movements it needs.\n\nOn December 16 and 17 the organisers plan separate demonstrations of recording examples and using movements learned from examples. A recording can show where the fingers go, which is difficult to explain in a sentence. The programme does not tell us how many times the machine can pick up a bottle like the one in our example.",
       "image": null
     },
     {
-      "id": "izutsuya-kakegawa-cooking-motion-record",
-      "title": "Saving the way a chef moves his hands",
-      "summary": "Tokyo company IZUTSUYA filmed chef Kakegawa slicing meat. The team copied his hand movements onto a robot model on screen and made a separate record of the finished dish.",
-      "details": "A team at IZUTSUYA in Tokyo filmed chef Kakegawa slicing meat. It wanted a way to save what can be hard to put into a recipe, such as where his hands were and how each finger moved. The team took that movement from the film and put it onto a model of a human-shaped robot on a screen.",
-      "technical_novelty": "The recording shows the movements of the chef’s hands and fingers.",
-      "engineering_impact": "A viewer can see what each hand does at the same time.",
-      "limitations": "The team showed the movement on a screen and has not reported a kitchen test with a real robot.",
-      "evidence_status": "The company running the project published the demonstration.",
+      "id": "kinematic-reanchoring-frozen-vla-libero",
+      "title": "How can a robot reach a cup that has moved?",
+      "summary": "Researchers in France tested what would happen if a robot arm met an object in a new place. In one computer test it succeeded in 713 out of 750 scenes after the team adjusted the coordinates using exact information about the objects.",
+      "details": "Researchers from Université Paris-Saclay and CentraleSupélec in France tested how a virtual robot arm could pick something up when it had been moved from the place shown during training. They shifted objects by 7 to 28 centimetres in a computer test. The team wanted to see whether adjusting the positions the program sees would help it choose a movement.",
+      "technical_novelty": "The system lets a movement program work from familiar positions when an object has moved.",
+      "engineering_impact": "The arm can aim first for the object and then for its destination.",
+      "limitations": "The figures come from simulated shifts of 7–28 centimetres. The higher result uses exact object information.",
+      "evidence_status": "The researchers describe their work in an arXiv preprint.",
       "published_at": "2026-12-14",
-      "organization": "IZUTSUYA / Kakegawa",
+      "organization": "Université Paris-Saclay / CentraleSupélec",
       "source_ids": [
-        "izutsuya-project",
-        "izutsuya-demonstration"
+        "hu-zeng-preprint"
       ],
-      "time_window": "24h",
-      "body": "A team at IZUTSUYA in Tokyo filmed chef Kakegawa slicing meat. It wanted a way to save what can be hard to put into a recipe, such as where his hands were and how each finger moved. The team took that movement from the film and put it onto a model of a human-shaped robot on a screen.\n\nImagine showing someone how to fold a paper plane. A list of steps helps, but sometimes it is easier to see which finger presses down on the fold while the other hand holds the paper. Recording a cook at work lets people notice details like that. In this demonstration both hands are visible, including the hand beside the food.\n\nThe team also made a separate record of the completed dish so people can look at it from different angles. One record shows the movements and the other shows the finished food. The team has yet to report how the movements work with a real blade on real food.",
+      "time_window": "72h",
+      "body": "Researchers from Université Paris-Saclay and CentraleSupélec in France tested how a virtual robot arm could pick something up when it had been moved from the place shown during training. They shifted objects by 7 to 28 centimetres in a computer test. The team wanted to see whether adjusting the positions the program sees would help it choose a movement.\n\nThink of a cup and a saucer on a table. When the cup moves, a hand has to reach to its new place. Once the cup is in the hand, the important place is the saucer. The researchers gave their system both reference points and converted movements using whichever point mattered at that stage. The program that produces the movements stayed the same.\n\nWithout those adjustments the software succeeded in 335 of 750 scenes. When adjusted, with exact information about where objects were, it succeeded in 713 of the same 750. On a real table, a program would first need to find out where the objects are, including when something hides part of one from the camera.",
       "image": null
     },
     {
-      "id": "dnp-atom-domestic-humanoid-agreement",
-      "title": "A robot body should be easy to clean",
-      "summary": "Japan’s Dai Nippon Printing and Atom agreed to develop human-shaped robots together. They want to test the machines at work and explore parts that are easier to clean or replace.",
-      "details": "Japan’s Dai Nippon Printing and Atom have agreed to work together on human-shaped robots. Atom is building a machine with two arms and two legs. The companies want to find out how a robot can carry or inspect goods and how its body can be protected from dirt and wear. They announced their plans on December 14.",
-      "technical_novelty": "The partners plan to try protective films for the outside of the robot.",
-      "engineering_impact": "A robot handling boxes repeatedly may touch them with the same parts of its body.",
-      "limitations": "The companies announced their plans and have not measured how long the new parts will last.",
-      "evidence_status": "Dai Nippon Printing announced the agreement.",
-      "published_at": "2026-12-14",
-      "organization": "Dai Nippon Printing / Atom",
+      "id": "agility-digit5-ces2027-live-prototype",
+      "title": "A new robot for heavy work will go on show in January",
+      "summary": "US company Agility Robotics has set a date to show its new machine in Las Vegas. The two-legged robot with changeable gripping tools is due to move in front of visitors from January 6 to 9.",
+      "details": "On December 15 a US company called Agility Robotics announced when visitors to a Las Vegas technology show could see its new robot in action. The company is designing it to handle work that needs to be repeated, such as moving loads. From January 6 to 9 the team plans to show a prototype, a machine it is still developing.",
+      "technical_novelty": "The robot can be fitted with a different gripping tool for a different object.",
+      "engineering_impact": "A useful test would show the robot lifting an object, carrying it and putting it down.",
+      "limitations": "The dates are planned and the prototype’s specifications could change.",
+      "evidence_status": "The dates and preliminary figures come from Agility Robotics.",
+      "published_at": "2026-12-15",
+      "organization": "Agility Robotics",
       "source_ids": [
-        "dnp-atom-release",
-        "aiwatch-dnp"
+        "agility-ces-dates",
+        "agility-digit5-unveiling"
       ],
       "time_window": "24h",
-      "body": "Japan’s Dai Nippon Printing and Atom have agreed to work together on human-shaped robots. Atom is building a machine with two arms and two legs. The companies want to find out how a robot can carry or inspect goods and how its body can be protected from dirt and wear. They announced their plans on December 14.\n\nIf you carry boxes often, the edges may brush the same parts of your hands or clothes. A robot that repeats a job can touch packages with the same parts of its body too. The developers want to try films and other parts for the outside that can be wiped clean or replaced when they wear out.\n\nThe companies plan to test robots first at sites run by Dai Nippon Printing. There they can see how a machine works in a particular job. The partners have not said how long the new outer parts would last.",
+      "body": "On December 15 a US company called Agility Robotics announced when visitors to a Las Vegas technology show could see its new robot in action. The company is designing it to handle work that needs to be repeated, such as moving loads. From January 6 to 9 the team plans to show a prototype, a machine it is still developing.\n\nThe parts at the ends of the arms hold objects. They are called grippers, and the team designed them so one kind can be swapped for another. A box might be easiest to support from underneath. A smaller object that has to fit into an opening might need a tool that can hold it from the sides.\n\nThe company gives early figures of about 23 kilograms for a load and about 2.2 metres for the height it can reach. It got those numbers while testing versions it was still developing. At the show, visitors will see some of the motions the machine can make. The announcement leaves open the conditions under which it could put heavy boxes on a high shelf over and over.",
       "image": null
     },
     {
-      "id": "commissure-universal-robots-contact-work-partnership",
-      "title": "How two robot arms can work on one part",
-      "summary": "Japanese company commissure is teaming up with robot-arm maker Universal Robots. The partners want to test jobs where a machine has to touch, hold or insert a part.",
-      "details": "Japanese company commissure says it will work with a maker of robot arms to test factory jobs where machines touch objects. One example is picking up a part and fitting it into a space. The team wants to record people doing jobs like this and then try those operations using robot arms.",
-      "technical_novelty": "The team plans to record the way people do a job and try the operation on a machine.",
-      "engineering_impact": "One arm can hold an object while the other makes a different movement.",
-      "limitations": "The team plans an exhibition display and has not reported factory results.",
-      "evidence_status": "The partnership and display plans were announced by commissure.",
+      "id": "atomharness-short-actions-simulation",
+      "title": "A robot checks the result of each short move",
+      "summary": "Wenrui Bao and colleagues tried a way to control a robot arm in computer tests. One program works out the order of the moves and helps the arm try again if a move fails.",
+      "details": "Wenrui Bao and colleagues checked whether a virtual robot arm could do a job by breaking it into short steps. They wanted to call the program that reads instructions and makes a plan less often. It first works out what to do in what order. Other programs then move the arm for each step.",
+      "technical_novelty": "Each short move ends with a result the system can check.",
+      "engineering_impact": "If a part is still on the table, the system can work out how to try again.",
+      "limitations": "The comparisons come from computer tests. The number of planner calls does not tell us how long a real move would take.",
+      "evidence_status": "The researchers report the experiment in an arXiv preprint.",
       "published_at": "2026-12-14",
-      "organization": "commissure / Teradyne Robotics",
+      "organization": "Wenrui Bao et al.",
       "source_ids": [
-        "commissure-ur-release",
-        "logitoday-commissure"
+        "atomharness-preprint"
       ],
-      "time_window": "24h",
-      "body": "Japanese company commissure says it will work with a maker of robot arms to test factory jobs where machines touch objects. One example is picking up a part and fitting it into a space. The team wants to record people doing jobs like this and then try those operations using robot arms.\n\nImagine building with blocks. One hand can hold the base while your other hand fits a piece into it. When the base slips, the hand fitting the piece has to move a little. That is one reason a machine may need to use both arms together to finish the job.\n\nThe team plans to show a two-arm setup in Tokyo on December 16 and 17. Visitors will see how the company makes records of the work. Those records provide examples to use when testing the movements. The company has not announced how many parts its machines can fit in a row at a factory.",
+      "time_window": "72h",
+      "body": "Wenrui Bao and colleagues checked whether a virtual robot arm could do a job by breaking it into short steps. They wanted to call the program that reads instructions and makes a plan less often. It first works out what to do in what order. Other programs then move the arm for each step.\n\nImagine a part on a table that needs to go into a tray. The arm must get close, pick it up, move it and let it go. After trying to pick up the part, the system can check whether it is still on the table. If it is, the planner comes back to decide how the robot should try again.\n\nIn one computer test this method did about as well as another program while calling the planner about one seventh as often. That figure comes from computer tests where the result of each move could be checked. At a real table, the system would also need a reliable way to tell whether a part was actually picked up.",
       "image": null
     },
     {
-      "id": "nvidia-ltn-compute-india-infrastructure-investment",
-      "title": "Who is investing in places for big computing jobs?",
-      "summary": "Chipmaker NVIDIA invested about 2.19 billion rupees in India’s LTN Compute. The company develops facilities where many computers can work on demanding tasks.",
-      "details": "A team teaching robot software to recognise objects may have lots of camera recordings to process. In India, a company called LTN Compute develops facilities where many computers handle jobs like that. On December 14 it was announced that chipmaker NVIDIA had invested about 2.19 billion rupees in the company.",
-      "technical_novelty": "NVIDIA bought a 14.04 percent share of an Indian computing infrastructure company.",
-      "engineering_impact": "Facilities like this can help process records used to train robot software.",
-      "limitations": "The announcement does not say which robot teams will get access or when.",
-      "evidence_status": "India’s Larsen & Toubro reported the agreement, the amount and the stake in a stock exchange filing.",
-      "published_at": "2026-12-14",
-      "organization": "NVIDIA / Larsen & Toubro",
+      "id": "gartner-dec15-warehouse-robotics-procurement",
+      "title": "Warehouse robots will need spare parts years after they arrive",
+      "summary": "Gartner asked 348 people who help run companies’ supply operations about spending on machines that work with goods. The researchers say buyers should think ahead about repairs and replacements.",
+      "details": "On December 15 a US research company called Gartner released the results of a survey of 348 people who knew how their organisations use automated equipment. Some of the machines involved are warehouse robots. A robot might carry a box from a shelf to the place where somebody will pack it for delivery.",
+      "technical_novelty": "A buyer can arrange for spare parts before an old part wears out.",
+      "engineering_impact": "Warehouse software may need to send jobs to machines from different makers.",
+      "limitations": "The replies describe plans and give no count of robots that will be bought.",
+      "evidence_status": "US research firm Gartner published results from its own survey.",
+      "published_at": "2026-12-15",
+      "organization": "Gartner",
       "source_ids": [
-        "lt-exchange",
-        "reuters-ltn"
+        "gartner-survey"
       ],
       "time_window": "24h",
-      "body": "A team teaching robot software to recognise objects may have lots of camera recordings to process. In India, a company called LTN Compute develops facilities where many computers handle jobs like that. On December 14 it was announced that chipmaker NVIDIA had invested about 2.19 billion rupees in the company.\n\nA building that runs many computers is called a data centre. The machines need electricity, a way to exchange information and equipment to carry heat away. A team can send recordings to the centre and get results back while the robot itself stays somewhere else.\n\nIn exchange for its investment, NVIDIA received 14.04 percent of the company. That means it owns a share of the business. The deal tells us who is paying to develop computing facilities. A robot team would still have to find out how much computer time it could buy.",
+      "body": "On December 15 a US research company called Gartner released the results of a survey of 348 people who knew how their organisations use automated equipment. Some of the machines involved are warehouse robots. A robot might carry a box from a shelf to the place where somebody will pack it for delivery.\n\nImagine the wheel comes off a cart that is meant to last for years. A wheel from a different cart will work only if it fits. A robot can wear out a part too. If one company is the only place to get the replacement, it helps to know how long that company will keep supplying it.\n\nThe people surveyed plan to spend nearly 30 percent more on automation using artificial intelligence over the next two years, on average. Gartner says buyers can make plans for spare parts now. They can also check whether one program can send jobs to robots from different companies. The survey describes what people at organisations already using this technology plan to spend. It does not give a number of robots they will buy.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Answering a question and showing the way",
-    "summary": "In Singapore’s Punggol district, one robot would take a question and another would guide the visitor to the right place.",
-    "implications": "A guide will have to use some of the same corridors and lifts as people."
+    "title": "A recording can show a robot how to hold something",
+    "summary": "At a Tokyo exhibition, the organisers plan to show how they record movements to give a robot examples.",
+    "implications": "The recording can show where each finger touched a box or a bottle."
   },
   "sources": [
     {
-      "id": "ncs-punggol-release",
-      "url": "https://www.prnewswire.com/apac/news-releases/ncs-partners-imda-to-deliver-concierge-and-wayfinding-robots-at-the-robot-precinct-in-punggol-302966325.html",
-      "domain": "www.prnewswire.com",
-      "organization": "NCS",
-      "published_at": "2026-12-14",
-      "title": "NCS Partners IMDA to Deliver Concierge and Wayfinding Robots at the Robot Precinct in Punggol"
+      "id": "huroc-akihabara",
+      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
+      "domain": "media.huroc.org",
+      "organization": "HuRoC",
+      "published_at": "2026-12-15",
+      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
     },
     {
-      "id": "izutsuya-project",
-      "url": "https://izutsuya.io/2026/12/14/physical-ai/",
-      "domain": "izutsuya.io",
-      "organization": "IZUTSUYA",
-      "published_at": "2026-12-14",
-      "title": "ミシュランシェフ・掛川哲司氏と、料理人の技能継承プロジェクトを発表"
+      "id": "techshare-h2plus",
+      "url": "https://techshare.co.jp/unitree-h2plus-release/",
+      "domain": "techshare.co.jp",
+      "organization": "TechShare",
+      "published_at": "2026-11-20",
+      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
     },
     {
-      "id": "izutsuya-demonstration",
-      "url": "https://prtimes.jp/main/html/rd/p/000000051.000138121.html",
-      "domain": "prtimes.jp",
-      "organization": "IZUTSUYA",
+      "id": "hu-zeng-preprint",
+      "url": "https://arxiv.org/abs/2612.22954",
+      "domain": "arxiv.org",
+      "organization": "Wenxuan Hu / Zhiguo Zeng",
       "published_at": "2026-12-14",
-      "title": "料理人の技能継承プロジェクトを発足"
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
     },
     {
-      "id": "dnp-atom-release",
-      "url": "https://www.dnp.co.jp/news/detail/20178875_1587.html",
-      "domain": "www.dnp.co.jp",
-      "organization": "Dai Nippon Printing",
-      "published_at": "2026-12-14",
-      "title": "フィジカルAIの社会実装に向け国産ヒューマノイドロボット開発のアトムと基本合意書を締結"
+      "id": "agility-ces-dates",
+      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-15",
+      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
     },
     {
-      "id": "aiwatch-dnp",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164415.html",
-      "domain": "ai.watch.impress.co.jp",
-      "organization": "AI Watch",
-      "published_at": "2026-12-14",
-      "title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意"
+      "id": "agility-digit5-unveiling",
+      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-09-15",
+      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
     },
     {
-      "id": "commissure-ur-release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000046.000118478.html",
-      "domain": "prtimes.jp",
-      "organization": "commissure",
+      "id": "atomharness-preprint",
+      "url": "https://arxiv.org/abs/2612.22959",
+      "domain": "arxiv.org",
+      "organization": "Wenrui Bao et al.",
       "published_at": "2026-12-14",
-      "title": "東京大学発のcommissure、ユニバーサルロボットと戦略的パートナーシップを開始"
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
     },
     {
-      "id": "logitoday-commissure",
-      "url": "https://www.logi-today.com/1031873",
-      "domain": "www.logi-today.com",
-      "organization": "LOGI-TODAY",
-      "published_at": "2026-12-14",
-      "title": "東大発の触覚技術、米社の協働ロボに活用"
-    },
-    {
-      "id": "lt-exchange",
-      "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
-      "domain": "nsearchives.nseindia.in",
-      "organization": "Larsen & Toubro",
-      "published_at": "2026-12-14",
-      "title": "Execution of Shareholders’ Agreement and Share Subscription Agreement by Vyoma.AI Limited and LTN Compute Private Limited with NVIDIA"
-    },
-    {
-      "id": "reuters-ltn",
-      "url": "https://www.reuters.com/world/india/nvidia-invests-219-bln-rupees-indias-lt-unit-ltn-compute-2026-12-14/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-14",
-      "title": "Nvidia invests $24 million in AI infrastructure unit of India’s L&T"
+      "id": "gartner-survey",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
+      "domain": "www.gartner.com",
+      "organization": "Gartner",
+      "published_at": "2026-12-15",
+      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
     }
   ]
 }
