@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-16",
+  "issue_id": "daily-2026-12-16",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-15T21:16:19Z",
+  "title": "What a robot can learn from the way a hand moves",
+  "lead": "TechShare showed a machine with articulated fingers at Tokyo’s Robot Innovation Week. The programme also includes demonstrations of motion recording. A team in France tackled another part of learning from examples: what to do when the object is moved.",
+  "news": [
+    {
+      "id": "techshare-h2plus-akihabara-first-unit",
+      "title": "Why put five moving fingers on a robot hand?",
+      "summary": "TechShare showed a humanoid robot with five-fingered hands in Tokyo. The exhibition programme includes demonstrations of recording movements and teaching a robot from examples.",
+      "details": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.",
+      "technical_novelty": "With two Sharpa Wave hands fitted, the stated configuration has 75 degrees of freedom, including 44 in the hands.",
+      "engineering_impact": "The exhibition programme distinguishes collecting training examples from demonstrating a skill learned from examples.",
+      "limitations": "The joint-motion count describes a configuration. The organisers published no success rate for a repeated manipulation task.",
+      "evidence_status": "HuRoC reported the December 15 showing. TechShare published the configuration and exhibition programme.",
+      "published_at": "2026-12-15",
+      "organization": "TechShare / Unitree Robotics",
+      "source_ids": [
+        "huroc-akihabara",
+        "techshare-h2plus"
+      ],
+      "time_window": "24h",
+      "body": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.\n\nTechShare gives the base robot 31 degrees of freedom, meaning independent directions in which its mechanisms can move. Each optional five-finger Sharpa Wave hand adds 22, for a combined total of 75. Movements in the fingers give a controller more ways to bring the hand into contact with an object and adjust a grasp. Successful use of those movements still depends on the object, the sensors and the control system.\n\nFor December 16 and 17 the exhibition programme lists a demonstration of imitation learning with the Sharpa hands. Imitation learning uses recorded examples of an action to train a controller. There is also a separate demonstration of Isaac Capture, NVIDIA’s tool for collecting examples used in training. The published schedule describes the equipment and the demonstrations without reporting success rates for a repeated grasp.\n\nExtra finger motion gives the robot more ways to approach an object. Try picking up a thin box and a smooth bottle: the position of the fingers changes. The tools on the exhibition schedule are meant to record and teach movements of that kind.",
+      "image": null
+    },
+    {
+      "id": "kinematic-reanchoring-frozen-vla-libero",
+      "title": "A robot can reach for a moved object and still put it in the right place",
+      "summary": "A team at Université Paris-Saclay and CentraleSupélec gave a simulated arm two reference points, one for pickup and one for placement. With exact information about moved objects, the system improved from 335 to 713 successes in 750 scenes.",
+      "details": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.",
+      "technical_novelty": "The interface maps observations into the demonstration frame and transforms predicted actions back into the robot’s current frame.",
+      "engineering_impact": "Evaluation can separate errors in locating objects from errors in producing movement with the frozen policy.",
+      "limitations": "The 335 and 713 results concern 7–28 cm shifts in a particular simulator test, with ground-truth scene inputs for the higher result.",
+      "evidence_status": "The results are reported by the authors in an arXiv preprint.",
+      "published_at": "2026-12-14",
+      "organization": "Université Paris-Saclay / CentraleSupélec",
+      "source_ids": [
+        "hu-zeng-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.\n\nThe planner sends the identities of the object and placement target and their offsets from the demonstrated positions once per attempt. The interface maps the arm state and camera view into the familiar frame. It converts the resulting commands back using the geometry of the robot’s joints. During transport it changes the reference from the object to the destination so that reaching the moved object and placing it are handled relative to their own locations.\n\nIn LIBERO-PRO, a simulated robot benchmark, the baseline solved 335 of 750 scenes with position shifts of 7 to 28 centimetres. With the interface and exact object masks and offsets, it solved 713 scenes using a consistent view derived from one fixed camera. A version using estimated scene information solved 706 of the same 750 scenes.\n\nImagine reaching for a mug someone has moved across a table, then setting it on a saucer that stayed put. The useful reference changes halfway through the job. That is the kind of change the researchers tested on a virtual robot.",
+      "image": null
+    },
+    {
+      "id": "atomharness-short-actions-simulation",
+      "title": "A robot calls its language planner for a plan and for recovery",
+      "summary": "Wenrui Bao and colleagues tested AtomHarness, a way to reduce language-model calls in simulated robot manipulation. An initial plan is broken into short motions whose outcomes the system can check.",
+      "details": "Wenrui Bao and colleagues introduced AtomHarness on arXiv to test how often a robot arm needs help from a large language model. In this system the language model interprets an instruction and sets out a sequence of short actions, each with an observable result, such as ending a move with an object in the gripper. The team tested the design in two simulated robot benchmarks, LIBERO-PRO and RoboTwin 2.0.",
+      "technical_novelty": "The framework assigns short actions to programmed motions or an unchanged vision-language-action policy.",
+      "engineering_impact": "After each action, the system checks the result and can ask the planner what to do if it failed.",
+      "limitations": "The reported gains and call counts concern simulated tasks. A language-model call count does not measure elapsed robot time.",
+      "evidence_status": "The authors report the experiments in an arXiv preprint.",
+      "published_at": "2026-12-14",
+      "organization": "Wenrui Bao et al.",
+      "source_ids": [
+        "atomharness-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Wenrui Bao and colleagues introduced AtomHarness on arXiv to test how often a robot arm needs help from a large language model. In this system the language model interprets an instruction and sets out a sequence of short actions, each with an observable result, such as ending a move with an object in the gripper. The team tested the design in two simulated robot benchmarks, LIBERO-PRO and RoboTwin 2.0.\n\nDuring execution, a short action goes either to a programmed motion or to a vision-language-action model, which produces movement commands from images and instructions. The researchers kept that model’s parameters unchanged. The language model is called during execution if an action fails and the system requests a recovery plan. The separation gives the movement controller responsibility for the geometry of an individual motion.\n\nAgainst the original π₀.₅ policy, the authors report gains of 48.0 percentage points on LIBERO-PRO and 15.8 points on RoboTwin 2.0. In a separate comparison on LIBERO-PRO they report matching Harness VLA’s result with about one seventh as many language-model calls. The two comparisons use different baselines, so the gain in success and the reduction in calls describe distinct comparisons.\n\nPicture an arm that must pick up a part before it can move the part to a tray. Seeing whether the part actually left the table gives the program a reason to stop and revise the plan. The study tests that way of separating deliberate planning from individual movements.",
+      "image": null
+    },
+    {
+      "id": "agility-digit5-ces2027-live-prototype",
+      "title": "Agility schedules the first public live showing of Digit 5",
+      "summary": "US robot maker Agility Robotics plans live demonstrations of its Digit 5 humanoid prototype at CES in Las Vegas on January 6–9. The company expects early access in the first half of 2027 for the machine designed for repetitive physical work.",
+      "details": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.",
+      "technical_novelty": "Digit 5 has interchangeable grippers and preliminary manufacturer estimates of about 23 kilograms of payload and 2.2 metres of reach.",
+      "engineering_impact": "The show will make selected motions visible and give prospective users a chance to ask about testing their own work.",
+      "limitations": "Specifications and dates are provisional. The company says the cited multiyear orders depend on contractual milestones.",
+      "evidence_status": "Agility Robotics published the event schedule, expected availability and preliminary specifications.",
+      "published_at": "2026-12-15",
+      "organization": "Agility Robotics",
+      "source_ids": [
+        "agility-ces-dates",
+        "agility-digit5-unveiling"
+      ],
+      "time_window": "24h",
+      "body": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.\n\nThe company describes interchangeable grippers, the tools at the end of each arm that hold an object. Handling a container and feeding a part into a machine can require different tools or contact points. Agility lists preliminary figures of about 23 kilograms of payload and up to 2.2 metres of reach. It bases those specifications on internal tests and benchmarks involving preproduction hardware and software. The CES announcement gives few details about the conditions of the forthcoming demonstrations.\n\nEarly access is anticipated in the first half of 2027, with broader availability targeted for the end of the year. Agility also cites more than 300 million dollars in previously announced multiyear orders specifically for Digit 5. Those orders depend on contractual milestones, including product features and performance specifications.\n\nAfter the robot lifts a container, it has to keep the load steady and release it where it belongs. That is where the shape of a tool starts to matter. The exhibition announcement leaves the exact sequence of demonstrations open.",
+      "image": null
+    },
+    {
+      "id": "gartner-dec15-warehouse-robotics-procurement",
+      "title": "Gartner puts spare parts and software compatibility on the warehouse robot agenda",
+      "summary": "US research firm Gartner surveyed 348 senior supply-chain leaders at organisations already using physical automation with AI. Its December release says spending plans should be assessed alongside the ability to maintain and expand a robot fleet.",
+      "details": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.",
+      "technical_novelty": "The survey records spending intentions and financial concerns, while Gartner identifies regulatory exposure over a robot fleet’s operating life.",
+      "engineering_impact": "Warehouse operators can assess whether task dispatch can work with machines from more than one supplier.",
+      "limitations": "The figures describe a selected group’s intentions and concerns. Gartner’s recommendations and outlook are its own analysis.",
+      "evidence_status": "Gartner disclosed the sample, survey period and response shares.",
+      "published_at": "2026-12-15",
+      "organization": "Gartner",
+      "source_ids": [
+        "gartner-survey"
+      ],
+      "time_window": "24h",
+      "body": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.\n\nHigh initial investment was the top financial concern for 34 percent of respondents. Uncertainty about the return on the investment led for 27 percent. Gartner looked beyond those upfront calculations to the years in which a fleet needs parts, updates and additional machines. A vendor’s registered address says little about where the sensors, motors and communications equipment inside its robots come from.\n\nThe research firm recommends checking whether warehouse software can assign tasks to machines from different suppliers. That matters when existing equipment and a new fleet must share the same work orders. The release also proposes investigating the origin of components, arranging spare-parts supply for five years and negotiating the right to take operational data to another provider.\n\nThe nearly 30 percent figure describes planned spending by the organisations Gartner surveyed. The release gives no separate share of that budget for warehouse robots.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Recorded finger movements can teach a robot a grasp",
+    "summary": "At the Akihabara exhibition, TechShare plans separate demonstrations of recording examples and using learned motions with robot hands.",
+    "implications": "Recordings make it possible to inspect where fingers approach an object before testing whether the same motion works on another one."
+  },
+  "sources": [
+    {
+      "id": "huroc-akihabara",
+      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
+      "domain": "media.huroc.org",
+      "organization": "HuRoC",
+      "published_at": "2026-12-15",
+      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
+    },
+    {
+      "id": "techshare-h2plus",
+      "url": "https://techshare.co.jp/unitree-h2plus-release/",
+      "domain": "techshare.co.jp",
+      "organization": "TechShare",
+      "published_at": "2026-11-20",
+      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
+    },
+    {
+      "id": "hu-zeng-preprint",
+      "url": "https://arxiv.org/abs/2612.22954",
+      "domain": "arxiv.org",
+      "organization": "Wenxuan Hu / Zhiguo Zeng",
+      "published_at": "2026-12-14",
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
+    },
+    {
+      "id": "atomharness-preprint",
+      "url": "https://arxiv.org/abs/2612.22959",
+      "domain": "arxiv.org",
+      "organization": "Wenrui Bao et al.",
+      "published_at": "2026-12-14",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+    },
+    {
+      "id": "agility-ces-dates",
+      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-12-15",
+      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
+    },
+    {
+      "id": "agility-digit5-unveiling",
+      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+      "domain": "www.agilityrobotics.com",
+      "organization": "Agility Robotics",
+      "published_at": "2026-09-15",
+      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
+    },
+    {
+      "id": "gartner-survey",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
+      "domain": "www.gartner.com",
+      "organization": "Gartner",
+      "published_at": "2026-12-15",
+      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+    }
+  ]
+}
