@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-17",
+  "issue_id": "daily-2026-12-17",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-16T21:16:17Z",
+  "title": "When a car’s messages arrive at different speeds",
+  "lead": "Kyoto University and Mitsubishi Electric used a remote computer to control a car on a test course. They took account of changing message delays when designing the controller.",
+  "news": [
+    {
+      "id": "kyoto-mitsubishi-ako-network-delay-driving",
+      "title": "How does a car keep moving when a message arrives late?",
+      "summary": "Kyoto University and Mitsubishi Electric measured mobile-network delay before designing a remote controller. During a drive on a Japanese test course, the car moved stably while the message delays changed.",
+      "details": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.",
+      "technical_novelty": "Controller design uses the statistical distribution of measured wireless delays.",
+      "engineering_impact": "The approach connects requirements for vehicle motion with assumptions about the network.",
+      "limitations": "The drive took place at a test site. The mathematical guarantees depend on the adopted network model.",
+      "evidence_status": "The research partners announced the demonstration and published the study in Automatica.",
+      "published_at": "2026-12-16",
+      "organization": "Kyoto University / Mitsubishi Electric",
+      "source_ids": [
+        "kyoto-ako",
+        "mitsubishi-ako"
+      ],
+      "time_window": "24h",
+      "body": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.\n\nThe vehicle sent sensor readings to a server, and the controller sent movement commands back. A delayed reading can therefore describe where the car was rather than where it is now. The researchers treated delay as a randomly varying input and used stochastic control, a way of designing controls under variable conditions. Under the assumptions of their mathematical model they could analyse the conditions for stable motion.\n\nThe research partners said their physical car travelled stably despite variations in delay during the trial. They published the work in Automatica. In severely degraded network conditions, they say the new design remained stable where a controller tuned only to average delay did not. Applying the method elsewhere would require information about that location’s connection and the dynamics of the new vehicle. Two networks can have the same average delay while differing in how often a message arrives very late.\n\nBy the time a server receives a reading, a car may have moved beyond the spot it reports. The team counted on measured variation in those delays when designing the controller, and drove the test car while the delay changed.",
+      "image": null
+    },
+    {
+      "id": "physical-intelligence-pi1-task-horizon",
+      "title": "Physical Intelligence tests how much work a robot model can handle",
+      "summary": "US robotics company Physical Intelligence introduced its π₁ controller and compared it with an earlier model on multistep tasks. At the estimated point where it completes half the steps, the tasks were equivalent to just under seven minutes of work by a skilled human operating the same robot.",
+      "details": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.",
+      "technical_novelty": "The model learns to predict both video and robot actions and breaks instructions into intermediate goals.",
+      "engineering_impact": "The evaluation relates completion of task steps to the time an expert operator needs for the same job.",
+      "limitations": "The nearly seven-minute figure is a calculated benchmark result at half the task steps. Some longer demonstrations used extra training data.",
+      "evidence_status": "Physical Intelligence published the tests. Reuters attributed the funding details to a source familiar with the transaction.",
+      "published_at": "2026-12-16",
+      "organization": "Physical Intelligence",
+      "source_ids": [
+        "pi1-research",
+        "reuters-pi-financing"
+      ],
+      "time_window": "24h",
+      "body": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.\n\nThe model takes images and an instruction, selects an intermediate goal and works out movements to achieve it. During training it learned to predict video as well as robot commands. Video conveys how objects move and interact. Commands specify movement such as a joint motion or closing a gripper. The evaluation used more than 300 instructions and credited the steps each model completed. The test objects were bought for the evaluation. The authors reported finding no similar training prompts in the longest group of tasks.\n\nThe researchers measured task duration by timing an expert operating the same robot remotely. On their fitted scale, the duration at which π₁ was expected to complete half the steps was just under seven minutes, against 39 seconds for π₀.₇. Reuters also reported, citing a source familiar with the transaction, that Physical Intelligence had raised more than $1.5 billion at a valuation of $20.6 billion.\n\nIn one separate demonstration, the robot assembled kits of small parts and used a scale to check quantities. The team collected additional training data for jobs of that length. The main comparison uses a different collection of instructions.",
+      "image": null
+    },
+    {
+      "id": "sage-dexman-physical-hand-object-prediction",
+      "title": "A robot hand model connects finger motion to what happens to an object",
+      "summary": "The authors of the Sage-DexMan preprint trained a model to predict three-dimensional motion of a robot hand and an object alongside commands for the robot. It averaged 62.5 percent success on six physical tasks, 16.7 percentage points above the strongest method in that comparison.",
+      "details": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.",
+      "technical_novelty": "The model connects predicted images, motion of surface points, finger configuration and joint commands.",
+      "engineering_impact": "Intermediate predictions offer a way to inspect where an expected hand or object movement was lost.",
+      "limitations": "The physical and simulated evaluations used different task sets. The authors reported the results in a preprint.",
+      "evidence_status": "The researchers reported the methods, task sets and results on arXiv.",
+      "published_at": "2026-12-15",
+      "organization": "Chaojian Shi et al.",
+      "source_ids": [
+        "sage-dexman-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.\n\nThe model predicts future frames, changes in the positions of points on the hand and object, finger configuration and robot commands together. Camera geometry relates the positions of three-dimensional points to what appears in the image. Forward kinematics, which calculates where parts of a mechanism are from its joint angles, constrains the relationship between commands and the hand’s configuration. The constraints help connect a predicted motion to the action that should produce it.\n\nThe paper reports 22 simulated tasks and six tasks on physical hardware. Average success was 53.2 percent in simulation and 62.5 percent in the physical experiments. Those figures were 5.6 and 16.7 percentage points above the strongest respective baselines. The physical tests used 20 trials per task, including uncapping a bottle, assembling a sandwich and cutting paper. Each gain compares methods within the same set of tasks.\n\nA camera may see only the exposed part of an object when fingers cover it. Predicting the movement of points in space gives the controller another way to relate what it sees to what the object does when touched.",
+      "image": null
+    },
+    {
+      "id": "phaise-opening-elsa-simulation-camera-hand",
+      "title": "A Tokyo robotics show puts simulation and camera-driven hand control on display",
+      "summary": "PHAISE opened at Tokyo Big Sight. ELSA Japan listed a physics simulation and a separate demonstration with AVerMedia in which a robot hand follows a person’s fingers.",
+      "details": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.",
+      "technical_novelty": "The programme distinguishes virtual robot physics from visual control of a physical hand.",
+      "engineering_impact": "Comparing contact in simulation and measuring a camera-controlled hand’s delay require different tests.",
+      "limitations": "The exhibition programme gives no measured delay, simulation-to-hardware error or task repetition statistics.",
+      "evidence_status": "Synon reported the opening. ELSA Japan described the equipment and demonstrations.",
+      "published_at": "2026-12-16",
+      "organization": "ELSA Japan / AVerMedia / Eight",
+      "source_ids": [
+        "synon-expo-opening",
+        "elsa-phaise-programme"
+      ],
+      "time_window": "24h",
+      "body": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.\n\nThe simulation uses NVIDIA Isaac Sim, software that calculates movement and interactions in a virtual scene. The listed workstation uses an NVIDIA RTX PRO 6000 Blackwell graphics accelerator. Such an environment can be used when developing ways to transfer a controller from simulation to a real machine, an approach called sim-to-real. An evaluation of the transfer would compare the simulated and physical robot on a similar task and record where the arm moves or whether the grasp succeeds.\n\nFor the hand-control demonstration, a camera captures finger motion and an AVerMedia device processes the images close to the camera. Commands then go to a LinkerHand O6 robot hand. The demonstration is designed so visitors can watch the person’s fingers and the robot hand together. Its descriptions specify the equipment without supplying measurements of response time or the accuracy of the match.\n\nThe computer calculates what happens when virtual objects touch. In the separate camera demonstration, a person supplies the movement for a physical hand. Visitors can see different ways software and robots relate to the motion of an object.",
+      "image": null
+    },
+    {
+      "id": "hanjin-gs-apartment-parcel-robot-trial",
+      "title": "Hanjin and GS E&C plan to test robot deliveries to apartment doors",
+      "summary": "South Korean companies Hanjin and GS E&C agreed to test delivery of real parcels by robot at an occupied apartment complex. They plan to start the three-month trial in March 2027.",
+      "details": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.",
+      "technical_novelty": "The proposed delivery route connects a parcel collection point, a shared lift and an apartment door.",
+      "engineering_impact": "The service needs a practical handover between courier, robot and resident.",
+      "limitations": "The companies held a demonstration at a test centre and plan a trial in a residential complex.",
+      "evidence_status": "Yonhap and The Korea Herald published the companies’ description of the plans and demonstration.",
+      "published_at": "2026-12-14",
+      "organization": "Hanjin / GS E&C",
+      "source_ids": [
+        "yonhap-hanjin",
+        "herald-hanjin"
+      ],
+      "time_window": "72h",
+      "body": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.\n\nThe system would collect parcels from a designated point in the complex. The route to a flat can include shared spaces, a lift and the final corridor to the resident’s door. GS E&C will provide a test site and look at building design, while Hanjin will oversee the logistics and delivery operation. The companies want to find out how delivery workers and robots can work together and how convenient the service is for residents.\n\nThe residential trial is scheduled to start in March 2027 and last three months. It will use actual Hanjin parcels. The partners intend to assess the business case from what happens in the trial. Depending on the results, GS E&C may consider adding logistics areas and supporting equipment when it designs apartment complexes.\n\nA lift in an occupied building has to serve residents as well as delivery traffic. The trial can reveal where a courier and a robot can transfer a parcel without making the resident’s journey harder.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Measuring wireless delays before the drive",
+    "summary": "The Japanese team measured messages crossing a mobile network and used the resulting delay statistics to design a controller for a test car.",
+    "implications": "Repeated measurements show how often a message takes longer to arrive than usual."
+  },
+  "sources": [
+    {
+      "id": "kyoto-ako",
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
+      "domain": "www.t.kyoto-u.ac.jp",
+      "organization": "Kyoto University",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証"
+    },
+    {
+      "id": "mitsubishi-ako",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric / Kyoto University / JST",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
+    },
+    {
+      "id": "pi1-research",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "www.pi.website",
+      "organization": "Physical Intelligence",
+      "published_at": "2026-12-16",
+      "title": "π1: Expanding the Horizon of Physical Autonomy"
+    },
+    {
+      "id": "reuters-pi-financing",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-16",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
+    },
+    {
+      "id": "sage-dexman-preprint",
+      "url": "https://arxiv.org/abs/2612.24998",
+      "domain": "arxiv.org",
+      "organization": "Chaojian Shi et al.",
+      "published_at": "2026-12-15",
+      "title": "Grounding Dexterous World Action Models in Physical Representations"
+    },
+    {
+      "id": "synon-expo-opening",
+      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
+      "domain": "synon.co.jp",
+      "organization": "Synon",
+      "published_at": "2026-12-16",
+      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
+    },
+    {
+      "id": "elsa-phaise-programme",
+      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
+      "domain": "www.elsa-jp.co.jp",
+      "organization": "ELSA Japan",
+      "published_at": "2026-12-11",
+      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
+    },
+    {
+      "id": "yonhap-hanjin",
+      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap",
+      "published_at": "2026-12-14",
+      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
+    },
+    {
+      "id": "herald-hanjin",
+      "url": "https://www.koreaherald.com/article/10968804",
+      "domain": "www.koreaherald.com",
+      "organization": "The Korea Herald",
+      "published_at": "2026-12-14",
+      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
+    }
+  ]
+}

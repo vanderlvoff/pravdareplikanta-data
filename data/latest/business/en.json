@@ -2,186 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-16",
-  "issue_id": "daily-2026-12-16",
+  "issue_date": "2026-12-17",
+  "issue_id": "daily-2026-12-17",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-15T21:16:19Z",
-  "title": "Planning for the next warehouse robot purchase",
-  "lead": "Gartner’s survey found plans for higher investment among organisations already using AI to automate physical work. Its analysis asks warehouse operators to consider parts supply and whether existing software can dispatch work to more than one brand.",
+  "generated_at": "2026-12-16T21:16:17Z",
+  "title": "Testing a robot in the place it will work",
+  "lead": "PIA Automation described a container-handling trial with Siemens. In South Korea, Hanjin and GS E&C plan to test parcel delivery in an occupied building.",
   "news": [
     {
-      "id": "gartner-dec15-warehouse-robotics-procurement",
-      "title": "Gartner puts spare parts and software compatibility on the warehouse robot agenda",
-      "summary": "US research firm Gartner surveyed 348 senior supply-chain leaders at organisations already using physical automation with AI. Its December release says spending plans should be assessed alongside the ability to maintain and expand a robot fleet.",
-      "details": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.",
-      "technical_novelty": "The survey records spending intentions and financial concerns, while Gartner identifies regulatory exposure over a robot fleet’s operating life.",
-      "engineering_impact": "Warehouse operators can assess whether task dispatch can work with machines from more than one supplier.",
-      "limitations": "The figures describe a selected group’s intentions and concerns. Gartner’s recommendations and outlook are its own analysis.",
-      "evidence_status": "Gartner disclosed the sample, survey period and response shares.",
-      "published_at": "2026-12-15",
-      "organization": "Gartner",
+      "id": "physical-intelligence-pi1-task-horizon",
+      "title": "Physical Intelligence unveils a new controller as Reuters reports fresh funding",
+      "summary": "US robotics company Physical Intelligence published results for a controller designed to carry out multistep tasks. Reuters reported more than $1.5 billion in fresh funding, citing a source familiar with the transaction.",
+      "details": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.",
+      "technical_novelty": "The model learns to predict both video and robot actions and breaks instructions into intermediate goals.",
+      "engineering_impact": "The evaluation relates completion of task steps to the time an expert operator needs for the same job.",
+      "limitations": "The nearly seven-minute figure is a calculated benchmark result at half the task steps. Some longer demonstrations used extra training data.",
+      "evidence_status": "Physical Intelligence published the tests. Reuters attributed the funding details to a source familiar with the transaction.",
+      "published_at": "2026-12-16",
+      "organization": "Physical Intelligence",
       "source_ids": [
-        "gartner-survey"
+        "pi1-research",
+        "reuters-pi-financing"
       ],
       "time_window": "24h",
-      "body": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.\n\nHigh initial investment was the top financial concern for 34 percent of respondents. Uncertainty about the return on the investment led for 27 percent. Gartner looked beyond those upfront calculations to the years in which a fleet needs parts, updates and additional machines. A vendor’s registered address says little about where the sensors, motors and communications equipment inside its robots come from.\n\nThe research firm recommends checking whether warehouse software can assign tasks to machines from different suppliers. That matters when existing equipment and a new fleet must share the same work orders. The release also proposes investigating the origin of components, arranging spare-parts supply for five years and negotiating the right to take operational data to another provider.\n\nA purchasing team can ask who bears the cost if an installed fleet becomes difficult to expand. Parts availability, data export and the terms for changing support providers can all be negotiated while suppliers are competing for the contract.",
+      "body": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.\n\nThe model takes images and an instruction, selects an intermediate goal and works out movements to achieve it. During training it learned to predict video as well as robot commands. Video conveys how objects move and interact. Commands specify movement such as a joint motion or closing a gripper. The evaluation used more than 300 instructions and credited the steps each model completed. The test objects were bought for the evaluation. The authors reported finding no similar training prompts in the longest group of tasks.\n\nThe researchers measured task duration by timing an expert operating the same robot remotely. On their fitted scale, the duration at which π₁ was expected to complete half the steps was just under seven minutes, against 39 seconds for π₀.₇. Reuters also reported, citing a source familiar with the transaction, that Physical Intelligence had raised more than $1.5 billion at a valuation of $20.6 billion.\n\nA purchasing trial can measure completion and elapsed time on the customer’s own goods and layout. The developer’s public report supplies a benchmark and examples of adapted workflows. The Reuters figure describes financing for the company.",
       "image": null
     },
     {
-      "id": "nvidia-amazon-chip-payment-terms-ft",
-      "title": "FT reports longer payment terms for Amazon’s NVIDIA chip purchases",
-      "summary": "The Financial Times reported, citing people familiar with the deal, that Amazon was given 364 days to pay for advanced NVIDIA processors. NVIDIA’s US filing describes terms of 90 days to a year for some qualifying customers without naming buyers in that disclosure.",
-      "details": "The Financial Times reported on December 15 that NVIDIA gave Amazon 364 days to pay for deliveries of its advanced graphics processing units, citing people familiar with the contracts. These chips run many calculations in parallel and are used in data centres. The FT said a separate deal gave Meta 90 days to pay. Reuters carried the report and said it could not immediately verify the terms independently.",
-      "technical_novelty": "The FT reported specific payment terms while NVIDIA disclosed a general option to extend payment windows.",
-      "engineering_impact": "Changing when a chip invoice is due affects how much cash a data-centre builder needs at delivery.",
-      "limitations": "The contract terms come from unnamed sources. Reuters said it could not immediately verify the report independently.",
-      "evidence_status": "The Financial Times reported the contract details. NVIDIA’s Form 10-Q supports the general payment practice.",
+      "id": "pia-amberg-humanoid-stations-siemens-trial",
+      "title": "PIA shows humanoid work at industrial stations in Amberg",
+      "summary": "Automation integrator PIA Automation demonstrated four humanoid robots at an industry event in Germany. It also described a separate trial with Siemens involving containers in relay production.",
+      "details": "PIA Automation published an account of an industry event in Amberg, Germany, on December 15. The company, which combines machines and software into working production systems, demonstrated four I-Bot 2.0 humanoids at selected stations for battery management systems. It said the robots moved materials, applied labels and supported quality checks. PIA put attendance at around 130 people from industry, academia and government.",
+      "technical_novelty": "The demonstrations covered material transport, labelling and support for quality checks.",
+      "engineering_impact": "The Siemens test isolates a container cycle that can be measured for stability and availability.",
+      "limitations": "PIA did not publish cycle times, fault rates or the share of time the robot was available.",
+      "evidence_status": "PIA Automation described its demonstrations and the joint trial with Siemens.",
       "published_at": "2026-12-15",
-      "organization": "NVIDIA / Amazon / Meta",
+      "organization": "PIA Automation / Siemens",
       "source_ids": [
-        "ft-nvidia-payment",
-        "nvidia-form10q",
-        "reuters-nvidia-payment"
-      ],
-      "time_window": "24h",
-      "body": "The Financial Times reported on December 15 that NVIDIA gave Amazon 364 days to pay for deliveries of its advanced graphics processing units, citing people familiar with the contracts. These chips run many calculations in parallel and are used in data centres. The FT said a separate deal gave Meta 90 days to pay. Reuters carried the report and said it could not immediately verify the terms independently.\n\nNVIDIA’s quarterly filing for the period ended October 25 confirms the broader practice. It says customers generally pay shortly after delivery, but in certain cases it has given or may give qualifying customers between 90 days and a year to pay for purchases tied to large data-centre builds. The note about extended payment terms does not identify Amazon or Meta.\n\nPaying later reduces how much money a builder needs to transfer at the moment it takes delivery. A supplier offering that time waits longer to collect. For robotics developers that rent computing time, the practical question is when a facility can run their training or simulation workload and what it will cost.\n\nThe due date on a chip invoice and the date that data-centre capacity is ready are separate matters. Power, cooling and networking must still be installed and tested. The public NVIDIA disclosure gives no schedule for when a particular cloud customer could use capacity from these reported deals.",
-      "image": null
-    },
-    {
-      "id": "agility-digit5-ces2027-live-prototype",
-      "title": "Agility sets a public demo date and targets early access in 2027",
-      "summary": "US company Agility Robotics plans to show its Digit 5 humanoid prototype at the CES technology show in Las Vegas on January 6–9. The company aims to provide early access for some users in the first half of 2027.",
-      "details": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.",
-      "technical_novelty": "Digit 5 has interchangeable grippers and preliminary manufacturer estimates of about 23 kilograms of payload and 2.2 metres of reach.",
-      "engineering_impact": "The show will make selected motions visible and give prospective users a chance to ask about testing their own work.",
-      "limitations": "Specifications and dates are provisional. The company says the cited multiyear orders depend on contractual milestones.",
-      "evidence_status": "Agility Robotics published the event schedule, expected availability and preliminary specifications.",
-      "published_at": "2026-12-15",
-      "organization": "Agility Robotics",
-      "source_ids": [
-        "agility-ces-dates",
-        "agility-digit5-unveiling"
-      ],
-      "time_window": "24h",
-      "body": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.\n\nThe company describes interchangeable grippers, the tools at the end of each arm that hold an object. Handling a container and feeding a part into a machine can require different tools or contact points. Agility lists preliminary figures of about 23 kilograms of payload and up to 2.2 metres of reach. It bases those specifications on internal tests and benchmarks involving preproduction hardware and software. The CES announcement gives few details about the conditions of the forthcoming demonstrations.\n\nEarly access is anticipated in the first half of 2027, with broader availability targeted for the end of the year. Agility also cites more than 300 million dollars in previously announced multiyear orders specifically for Digit 5. Those orders depend on contractual milestones, including product features and performance specifications.\n\nProspective operators still need to align the early-access timeline with site preparation and acceptance tests. The announcement supplies neither pricing nor individual delivery dates. The order value covers multiple years and depends on meeting the relevant contractual conditions.",
-      "image": null
-    },
-    {
-      "id": "techshare-h2plus-akihabara-first-unit",
-      "title": "TechShare shows Japan’s first Unitree H2 Plus unit in Akihabara",
-      "summary": "TechShare opened Robot Innovation Week in Tokyo with a special showing of a humanoid research robot with articulated fingers. The December 16–17 exhibition programme lists separate demonstrations of learning from examples and recording training data.",
-      "details": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.",
-      "technical_novelty": "With two Sharpa Wave hands fitted, the stated configuration has 75 degrees of freedom, including 44 in the hands.",
-      "engineering_impact": "The exhibition programme distinguishes collecting training examples from demonstrating a skill learned from examples.",
-      "limitations": "The joint-motion count describes a configuration. The organisers published no success rate for a repeated manipulation task.",
-      "evidence_status": "HuRoC reported the December 15 showing. TechShare published the configuration and exhibition programme.",
-      "published_at": "2026-12-15",
-      "organization": "TechShare / Unitree Robotics",
-      "source_ids": [
-        "huroc-akihabara",
-        "techshare-h2plus"
-      ],
-      "time_window": "24h",
-      "body": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.\n\nTechShare gives the base robot 31 degrees of freedom, meaning independent directions in which its mechanisms can move. Each optional five-finger Sharpa Wave hand adds 22, for a combined total of 75. Movements in the fingers give a controller more ways to bring the hand into contact with an object and adjust a grasp. Successful use of those movements still depends on the object, the sensors and the control system.\n\nFor December 16 and 17 the exhibition programme lists a demonstration of imitation learning with the Sharpa hands. Imitation learning uses recorded examples of an action to train a controller. There is also a separate demonstration of Isaac Capture, NVIDIA’s tool for collecting examples used in training. The published schedule describes the equipment and the demonstrations without reporting success rates for a repeated grasp.\n\nA team buying a development system would need to check which hands and recording tools come with its order. The 75 figure applies to the machine fitted with two Sharpa Wave hands. The exhibition timetable gives no installation or training costs for a customer’s specific job.",
-      "image": null
-    },
-    {
-      "id": "kinematic-reanchoring-frozen-vla-libero",
-      "title": "Changing coordinates could reduce retraining when parts move",
-      "summary": "Researchers at Université Paris-Saclay and CentraleSupélec tested a way to reuse an existing robot controller. In simulation it grasped shifted objects more often after its inputs and movements were adjusted to the new positions.",
-      "details": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.",
-      "technical_novelty": "The interface maps observations into the demonstration frame and transforms predicted actions back into the robot’s current frame.",
-      "engineering_impact": "Evaluation can separate errors in locating objects from errors in producing movement with the frozen policy.",
-      "limitations": "The 335 and 713 results concern 7–28 cm shifts in a particular simulator test, with ground-truth scene inputs for the higher result.",
-      "evidence_status": "The results are reported by the authors in an arXiv preprint.",
-      "published_at": "2026-12-14",
-      "organization": "Université Paris-Saclay / CentraleSupélec",
-      "source_ids": [
-        "hu-zeng-preprint"
+        "pia-amberg"
       ],
       "time_window": "72h",
-      "body": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.\n\nThe planner sends the identities of the object and placement target and their offsets from the demonstrated positions once per attempt. The interface maps the arm state and camera view into the familiar frame. It converts the resulting commands back using the geometry of the robot’s joints. During transport it changes the reference from the object to the destination so that reaching the moved object and placing it are handled relative to their own locations.\n\nIn LIBERO-PRO, a simulated robot benchmark, the baseline solved 335 of 750 scenes with position shifts of 7 to 28 centimetres. With the interface and exact object masks and offsets, it solved 713 scenes using a consistent view derived from one fixed camera. A version using estimated scene information solved 706 of the same 750 scenes.\n\nFor a customer trial, the camera’s ability to locate the object and its destination matters to the result. The researchers included a version using estimated positions, but the 750-scene comparison supplies no result from a customer site.",
+      "body": "PIA Automation published an account of an industry event in Amberg, Germany, on December 15. The company, which combines machines and software into working production systems, demonstrated four I-Bot 2.0 humanoids at selected stations for battery management systems. It said the robots moved materials, applied labels and supported quality checks. PIA put attendance at around 130 people from industry, academia and government.\n\nThe event also discussed a separate test at Siemens’ plant in Amberg. The trial involves relay production. In the operation described by PIA, a robot collects a filled material container, empties it at another point and returns the empty bin to the designated pickup station. This gives the test a repeatable cycle with defined start and end points in a factory that already operates.\n\nPIA said its priorities for the test were process stability and system availability, meaning that the equipment should be ready when the task needs doing. The event demonstrations and the Siemens trial concern separate settings. The programme also included a discussion of motion safety and European conformity requirements for systems used around people. PIA’s account gives no measured cycle counts, duration without an intervention or rate for different batches of materials.\n\nA site trial needs to show who responds to an interruption and how the operation fits the existing flow of containers. The published figures do not yet allow a comparison of the cost per batch with the plant’s current method.",
+      "image": null
+    },
+    {
+      "id": "hanjin-gs-apartment-parcel-robot-trial",
+      "title": "Hanjin and GS E&C will test where the courier hands over to a robot",
+      "summary": "The South Korean logistics company and builder plan a trial in an occupied apartment complex. Starting in March, they intend to use real parcels for three months to test how couriers and robots can share the work.",
+      "details": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.",
+      "technical_novelty": "The proposed delivery route connects a parcel collection point, a shared lift and an apartment door.",
+      "engineering_impact": "The service needs a practical handover between courier, robot and resident.",
+      "limitations": "The companies held a demonstration at a test centre and plan a trial in a residential complex.",
+      "evidence_status": "Yonhap and The Korea Herald published the companies’ description of the plans and demonstration.",
+      "published_at": "2026-12-14",
+      "organization": "Hanjin / GS E&C",
+      "source_ids": [
+        "yonhap-hanjin",
+        "herald-hanjin"
+      ],
+      "time_window": "72h",
+      "body": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.\n\nThe system would collect parcels from a designated point in the complex. The route to a flat can include shared spaces, a lift and the final corridor to the resident’s door. GS E&C will provide a test site and look at building design, while Hanjin will oversee the logistics and delivery operation. The companies want to find out how delivery workers and robots can work together and how convenient the service is for residents.\n\nThe residential trial is scheduled to start in March 2027 and last three months. It will use actual Hanjin parcels. The partners intend to assess the business case from what happens in the trial. Depending on the results, GS E&C may consider adding logistics areas and supporting equipment when it designs apartment complexes.\n\nThe operating model requires agreement on lift access and responsibility for a parcel at each handoff. The announcement supplies the planned division of work but gives no tariff or measured delivery times.",
+      "image": null
+    },
+    {
+      "id": "phaise-opening-elsa-simulation-camera-hand",
+      "title": "A Tokyo robotics show puts simulation and camera-driven hand control on display",
+      "summary": "PHAISE opened at Tokyo Big Sight. ELSA Japan listed a physics simulation and a separate demonstration with AVerMedia in which a robot hand follows a person’s fingers.",
+      "details": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.",
+      "technical_novelty": "The programme distinguishes virtual robot physics from visual control of a physical hand.",
+      "engineering_impact": "Comparing contact in simulation and measuring a camera-controlled hand’s delay require different tests.",
+      "limitations": "The exhibition programme gives no measured delay, simulation-to-hardware error or task repetition statistics.",
+      "evidence_status": "Synon reported the opening. ELSA Japan described the equipment and demonstrations.",
+      "published_at": "2026-12-16",
+      "organization": "ELSA Japan / AVerMedia / Eight",
+      "source_ids": [
+        "synon-expo-opening",
+        "elsa-phaise-programme"
+      ],
+      "time_window": "24h",
+      "body": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.\n\nThe simulation uses NVIDIA Isaac Sim, software that calculates movement and interactions in a virtual scene. The listed workstation uses an NVIDIA RTX PRO 6000 Blackwell graphics accelerator. Such an environment can be used when developing ways to transfer a controller from simulation to a real machine, an approach called sim-to-real. An evaluation of the transfer would compare the simulated and physical robot on a similar task and record where the arm moves or whether the grasp succeeds.\n\nFor the hand-control demonstration, a camera captures finger motion and an AVerMedia device processes the images close to the camera. Commands then go to a LinkerHand O6 robot hand. The demonstration is designed so visitors can watch the person’s fingers and the robot hand together. Its descriptions specify the equipment without supplying measurements of response time or the accuracy of the match.\n\nThe workstation and the device beside the camera serve different parts of the workflow. Comparing their cost starts with specifying which operations would be tested virtually and which require the original physical equipment.",
+      "image": null
+    },
+    {
+      "id": "kyoto-mitsubishi-ako-network-delay-driving",
+      "title": "A Japanese driving trial tests remote control under changing network delay",
+      "summary": "Kyoto University and Mitsubishi Electric reported a trial at the Ako test site in Japan. They tuned a remote controller using measured mobile-network delays and tested it on a physical car.",
+      "details": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.",
+      "technical_novelty": "Controller design uses the statistical distribution of measured wireless delays.",
+      "engineering_impact": "The approach connects requirements for vehicle motion with assumptions about the network.",
+      "limitations": "The drive took place at a test site. The mathematical guarantees depend on the adopted network model.",
+      "evidence_status": "The research partners announced the demonstration and published the study in Automatica.",
+      "published_at": "2026-12-16",
+      "organization": "Kyoto University / Mitsubishi Electric",
+      "source_ids": [
+        "kyoto-ako",
+        "mitsubishi-ako"
+      ],
+      "time_window": "24h",
+      "body": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.\n\nThe vehicle sent sensor readings to a server, and the controller sent movement commands back. A delayed reading can therefore describe where the car was rather than where it is now. The researchers treated delay as a randomly varying input and used stochastic control, a way of designing controls under variable conditions. Under the assumptions of their mathematical model they could analyse the conditions for stable motion.\n\nThe research partners said their physical car travelled stably despite variations in delay during the trial. They published the work in Automatica. In severely degraded network conditions, they say the new design remained stable where a controller tuned only to average delay did not. Applying the method elsewhere would require information about that location’s connection and the dynamics of the new vehicle. Two networks can have the same average delay while differing in how often a message arrives very late.\n\nAcceptance criteria for remote control can include the network as well as the vehicle. Coverage on a customer’s course determines how much of the test can be repeated under comparable conditions.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Warehouses can test compatibility before buying robots",
-    "summary": "Gartner recommends showing that a warehouse’s existing software can send work orders to equipment from different suppliers.",
-    "implications": "Parts availability and data export rights affect the cost of changing equipment or suppliers later."
+    "title": "Following a container through a complete cycle",
+    "summary": "In the PIA and Siemens trial, a robot collects a full container, empties it and returns it to a pickup point.",
+    "implications": "Timing the complete cycle can show how many batches a work area could handle without making nearby stations wait."
   },
   "sources": [
     {
-      "id": "gartner-survey",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
-      "domain": "www.gartner.com",
-      "organization": "Gartner",
-      "published_at": "2026-12-15",
-      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+      "id": "pi1-research",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "www.pi.website",
+      "organization": "Physical Intelligence",
+      "published_at": "2026-12-16",
+      "title": "π1: Expanding the Horizon of Physical Autonomy"
     },
     {
-      "id": "ft-nvidia-payment",
-      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
-      "domain": "www.ft.com",
-      "organization": "Financial Times",
-      "published_at": "2026-12-15",
-      "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips"
-    },
-    {
-      "id": "nvidia-form10q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA Corporation",
-      "published_at": "2026-12-09",
-      "title": "Form 10-Q for the quarter ended October 25, 2026"
-    },
-    {
-      "id": "reuters-nvidia-payment",
-      "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/",
+      "id": "reuters-pi-financing",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
       "domain": "www.reuters.com",
       "organization": "Reuters",
+      "published_at": "2026-12-16",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
+    },
+    {
+      "id": "pia-amberg",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421531/0/en/pia-automation-demonstrates-industrial-applications-of-humanoid-robots-at-german-industry-event.html",
+      "domain": "www.globenewswire.com",
+      "organization": "PIA Automation",
       "published_at": "2026-12-15",
-      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports"
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event"
     },
     {
-      "id": "agility-ces-dates",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-12-15",
-      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
-    },
-    {
-      "id": "agility-digit5-unveiling",
-      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-09-15",
-      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
-    },
-    {
-      "id": "huroc-akihabara",
-      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
-      "domain": "media.huroc.org",
-      "organization": "HuRoC",
-      "published_at": "2026-12-15",
-      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
-    },
-    {
-      "id": "techshare-h2plus",
-      "url": "https://techshare.co.jp/unitree-h2plus-release/",
-      "domain": "techshare.co.jp",
-      "organization": "TechShare",
-      "published_at": "2026-11-20",
-      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
-    },
-    {
-      "id": "hu-zeng-preprint",
-      "url": "https://arxiv.org/abs/2612.22954",
-      "domain": "arxiv.org",
-      "organization": "Wenxuan Hu / Zhiguo Zeng",
+      "id": "yonhap-hanjin",
+      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap",
       "published_at": "2026-12-14",
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
+      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
+    },
+    {
+      "id": "herald-hanjin",
+      "url": "https://www.koreaherald.com/article/10968804",
+      "domain": "www.koreaherald.com",
+      "organization": "The Korea Herald",
+      "published_at": "2026-12-14",
+      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
+    },
+    {
+      "id": "synon-expo-opening",
+      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
+      "domain": "synon.co.jp",
+      "organization": "Synon",
+      "published_at": "2026-12-16",
+      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
+    },
+    {
+      "id": "elsa-phaise-programme",
+      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
+      "domain": "www.elsa-jp.co.jp",
+      "organization": "ELSA Japan",
+      "published_at": "2026-12-11",
+      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
+    },
+    {
+      "id": "kyoto-ako",
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
+      "domain": "www.t.kyoto-u.ac.jp",
+      "organization": "Kyoto University",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証"
+    },
+    {
+      "id": "mitsubishi-ako",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric / Kyoto University / JST",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
     }
   ]
 }
