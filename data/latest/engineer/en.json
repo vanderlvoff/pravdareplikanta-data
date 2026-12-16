@@ -2,168 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-16",
-  "issue_id": "daily-2026-12-16",
+  "issue_date": "2026-12-17",
+  "issue_id": "daily-2026-12-17",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-15T21:16:19Z",
-  "title": "Giving a trained robot a new reference point",
-  "lead": "A team in France tested whether changing coordinate frames helps a trained robot arm pick up a shifted object. A second study tested when a robot arm needs to call its language planner.",
+  "generated_at": "2026-12-16T21:16:17Z",
+  "title": "Measuring how far a robot gets through a long job",
+  "lead": "Physical Intelligence compared controllers by the fraction of steps they completed as jobs got longer. It measured job length using a skilled person operating the same robot remotely.",
   "news": [
     {
-      "id": "kinematic-reanchoring-frozen-vla-libero",
-      "title": "A change of coordinates helps a trained robot policy reach shifted objects",
-      "summary": "Researchers at Université Paris-Saclay and CentraleSupélec tested a geometric interface for grasping and placing shifted objects. In one simulation the robot succeeded in 713 of 750 scenes, up from 335, when the interface used exact object locations and outlines on the image.",
-      "details": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.",
-      "technical_novelty": "The interface maps observations into the demonstration frame and transforms predicted actions back into the robot’s current frame.",
-      "engineering_impact": "Evaluation can separate errors in locating objects from errors in producing movement with the frozen policy.",
-      "limitations": "The 335 and 713 results concern 7–28 cm shifts in a particular simulator test, with ground-truth scene inputs for the higher result.",
-      "evidence_status": "The results are reported by the authors in an arXiv preprint.",
-      "published_at": "2026-12-14",
-      "organization": "Université Paris-Saclay / CentraleSupélec",
+      "id": "physical-intelligence-pi1-task-horizon",
+      "title": "Physical Intelligence tests how much work a robot model can handle",
+      "summary": "US robotics company Physical Intelligence introduced its π₁ controller and compared it with an earlier model on multistep tasks. At the estimated point where it completes half the steps, the tasks were equivalent to just under seven minutes of work by a skilled human operating the same robot.",
+      "details": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.",
+      "technical_novelty": "The model learns to predict both video and robot actions and breaks instructions into intermediate goals.",
+      "engineering_impact": "The evaluation relates completion of task steps to the time an expert operator needs for the same job.",
+      "limitations": "The nearly seven-minute figure is a calculated benchmark result at half the task steps. Some longer demonstrations used extra training data.",
+      "evidence_status": "Physical Intelligence published the tests. Reuters attributed the funding details to a source familiar with the transaction.",
+      "published_at": "2026-12-16",
+      "organization": "Physical Intelligence",
       "source_ids": [
-        "hu-zeng-preprint"
+        "pi1-research",
+        "reuters-pi-financing"
+      ],
+      "time_window": "24h",
+      "body": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.\n\nThe model takes images and an instruction, selects an intermediate goal and works out movements to achieve it. During training it learned to predict video as well as robot commands. Video conveys how objects move and interact. Commands specify movement such as a joint motion or closing a gripper. The evaluation used more than 300 instructions and credited the steps each model completed. The test objects were bought for the evaluation. The authors reported finding no similar training prompts in the longest group of tasks.\n\nThe researchers measured task duration by timing an expert operating the same robot remotely. On their fitted scale, the duration at which π₁ was expected to complete half the steps was just under seven minutes, against 39 seconds for π₀.₇. Reuters also reported, citing a source familiar with the transaction, that Physical Intelligence had raised more than $1.5 billion at a valuation of $20.6 billion.\n\nA replication needs the same task distribution and rules for crediting individual steps. The duration is the operator’s time, while performance is the fraction of steps the model completes under the evaluation conditions.",
+      "image": null
+    },
+    {
+      "id": "sage-dexman-physical-hand-object-prediction",
+      "title": "A robot hand model connects finger motion to what happens to an object",
+      "summary": "The authors of the Sage-DexMan preprint trained a model to predict three-dimensional motion of a robot hand and an object alongside commands for the robot. It averaged 62.5 percent success on six physical tasks, 16.7 percentage points above the strongest method in that comparison.",
+      "details": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.",
+      "technical_novelty": "The model connects predicted images, motion of surface points, finger configuration and joint commands.",
+      "engineering_impact": "Intermediate predictions offer a way to inspect where an expected hand or object movement was lost.",
+      "limitations": "The physical and simulated evaluations used different task sets. The authors reported the results in a preprint.",
+      "evidence_status": "The researchers reported the methods, task sets and results on arXiv.",
+      "published_at": "2026-12-15",
+      "organization": "Chaojian Shi et al.",
+      "source_ids": [
+        "sage-dexman-preprint"
       ],
       "time_window": "72h",
-      "body": "Wenxuan Hu and Zhiguo Zeng of Université Paris-Saclay and CentraleSupélec developed an interface for a robot arm that must pick up or place an object whose position differs from its training examples. They tested a vision-language-action policy, a model that uses images and instructions to produce movement commands. They left its learned parameters unchanged and asked whether adjusting the coordinate frame at execution time could recover performance.\n\nThe planner sends the identities of the object and placement target and their offsets from the demonstrated positions once per attempt. The interface maps the arm state and camera view into the familiar frame. It converts the resulting commands back using the geometry of the robot’s joints. During transport it changes the reference from the object to the destination so that reaching the moved object and placing it are handled relative to their own locations.\n\nIn LIBERO-PRO, a simulated robot benchmark, the baseline solved 335 of 750 scenes with position shifts of 7 to 28 centimetres. With the interface and exact object masks and offsets, it solved 713 scenes using a consistent view derived from one fixed camera. A version using estimated scene information solved 706 of the same 750 scenes.\n\nA reproduction needs to specify where those offsets come from and how the camera images are transformed. Ground-truth scene annotations and perception estimates exercise different parts of the system. The reported 750-scene comparison isolates simple shifts in simulation.",
+      "body": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.\n\nThe model predicts future frames, changes in the positions of points on the hand and object, finger configuration and robot commands together. Camera geometry relates the positions of three-dimensional points to what appears in the image. Forward kinematics, which calculates where parts of a mechanism are from its joint angles, constrains the relationship between commands and the hand’s configuration. The constraints help connect a predicted motion to the action that should produce it.\n\nThe paper reports 22 simulated tasks and six tasks on physical hardware. Average success was 53.2 percent in simulation and 62.5 percent in the physical experiments. Those figures were 5.6 and 16.7 percentage points above the strongest respective baselines. The physical tests used 20 trials per task, including uncapping a bottle, assembling a sandwich and cutting paper. Each gain compares methods within the same set of tasks.\n\nA reproduction needs the hand configuration, camera parameters and criteria for a completed task. Those details help distinguish a geometric prediction error from a failure caused by how a fingertip made contact.",
       "image": null
     },
     {
-      "id": "atomharness-short-actions-simulation",
-      "title": "A robot calls its language planner for a plan and for recovery",
-      "summary": "Wenrui Bao and colleagues tested AtomHarness, a way to reduce language-model calls in simulated robot manipulation. An initial plan is broken into short motions whose outcomes the system can check.",
-      "details": "Wenrui Bao and colleagues introduced AtomHarness on arXiv to test how often a robot arm needs help from a large language model. In this system the language model interprets an instruction and sets out a sequence of short actions, each with an observable result, such as ending a move with an object in the gripper. The team tested the design in two simulated robot benchmarks, LIBERO-PRO and RoboTwin 2.0.",
-      "technical_novelty": "The framework assigns short actions to programmed motions or an unchanged vision-language-action policy.",
-      "engineering_impact": "After each action, the system checks the result and can ask the planner what to do if it failed.",
-      "limitations": "The reported gains and call counts concern simulated tasks. A language-model call count does not measure elapsed robot time.",
-      "evidence_status": "The authors report the experiments in an arXiv preprint.",
-      "published_at": "2026-12-14",
-      "organization": "Wenrui Bao et al.",
+      "id": "kyoto-mitsubishi-ako-network-delay-driving",
+      "title": "A Japanese driving trial tests remote control under changing network delay",
+      "summary": "Kyoto University and Mitsubishi Electric reported a trial at the Ako test site in Japan. They tuned a remote controller using measured mobile-network delays and tested it on a physical car.",
+      "details": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.",
+      "technical_novelty": "Controller design uses the statistical distribution of measured wireless delays.",
+      "engineering_impact": "The approach connects requirements for vehicle motion with assumptions about the network.",
+      "limitations": "The drive took place at a test site. The mathematical guarantees depend on the adopted network model.",
+      "evidence_status": "The research partners announced the demonstration and published the study in Automatica.",
+      "published_at": "2026-12-16",
+      "organization": "Kyoto University / Mitsubishi Electric",
       "source_ids": [
-        "atomharness-preprint"
+        "kyoto-ako",
+        "mitsubishi-ako"
+      ],
+      "time_window": "24h",
+      "body": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.\n\nThe vehicle sent sensor readings to a server, and the controller sent movement commands back. A delayed reading can therefore describe where the car was rather than where it is now. The researchers treated delay as a randomly varying input and used stochastic control, a way of designing controls under variable conditions. Under the assumptions of their mathematical model they could analyse the conditions for stable motion.\n\nThe research partners said their physical car travelled stably despite variations in delay during the trial. They published the work in Automatica. In severely degraded network conditions, they say the new design remained stable where a controller tuned only to average delay did not. Applying the method elsewhere would require information about that location’s connection and the dynamics of the new vehicle. Two networks can have the same average delay while differing in how often a message arrives very late.\n\nFor a reproduction, document the delay measurements, the course and the criterion for an unacceptable deviation. Operation with delayed packets and operation after a complete loss of connection call for separate tests.",
+      "image": null
+    },
+    {
+      "id": "pia-amberg-humanoid-stations-siemens-trial",
+      "title": "PIA shows humanoid work at industrial stations in Amberg",
+      "summary": "Automation integrator PIA Automation demonstrated four humanoid robots at an industry event in Germany. It also described a separate trial with Siemens involving containers in relay production.",
+      "details": "PIA Automation published an account of an industry event in Amberg, Germany, on December 15. The company, which combines machines and software into working production systems, demonstrated four I-Bot 2.0 humanoids at selected stations for battery management systems. It said the robots moved materials, applied labels and supported quality checks. PIA put attendance at around 130 people from industry, academia and government.",
+      "technical_novelty": "The demonstrations covered material transport, labelling and support for quality checks.",
+      "engineering_impact": "The Siemens test isolates a container cycle that can be measured for stability and availability.",
+      "limitations": "PIA did not publish cycle times, fault rates or the share of time the robot was available.",
+      "evidence_status": "PIA Automation described its demonstrations and the joint trial with Siemens.",
+      "published_at": "2026-12-15",
+      "organization": "PIA Automation / Siemens",
+      "source_ids": [
+        "pia-amberg"
       ],
       "time_window": "72h",
-      "body": "Wenrui Bao and colleagues introduced AtomHarness on arXiv to test how often a robot arm needs help from a large language model. In this system the language model interprets an instruction and sets out a sequence of short actions, each with an observable result, such as ending a move with an object in the gripper. The team tested the design in two simulated robot benchmarks, LIBERO-PRO and RoboTwin 2.0.\n\nDuring execution, a short action goes either to a programmed motion or to a vision-language-action model, which produces movement commands from images and instructions. The researchers kept that model’s parameters unchanged. The language model is called during execution if an action fails and the system requests a recovery plan. The separation gives the movement controller responsibility for the geometry of an individual motion.\n\nAgainst the original π₀.₅ policy, the authors report gains of 48.0 percentage points on LIBERO-PRO and 15.8 points on RoboTwin 2.0. In a separate comparison on LIBERO-PRO they report matching Harness VLA’s result with about one seventh as many language-model calls. The two comparisons use different baselines, so the gain in success and the reduction in calls describe distinct comparisons.\n\nThe action outcome checker is part of the control loop. If the system mistakes a missed grasp for a successful one, it can start moving an empty gripper towards the destination. The preprint’s call counts reflect its evaluation setup, leaving elapsed recovery time on a factory arm to be measured.",
+      "body": "PIA Automation published an account of an industry event in Amberg, Germany, on December 15. The company, which combines machines and software into working production systems, demonstrated four I-Bot 2.0 humanoids at selected stations for battery management systems. It said the robots moved materials, applied labels and supported quality checks. PIA put attendance at around 130 people from industry, academia and government.\n\nThe event also discussed a separate test at Siemens’ plant in Amberg. The trial involves relay production. In the operation described by PIA, a robot collects a filled material container, empties it at another point and returns the empty bin to the designated pickup station. This gives the test a repeatable cycle with defined start and end points in a factory that already operates.\n\nPIA said its priorities for the test were process stability and system availability, meaning that the equipment should be ready when the task needs doing. The event demonstrations and the Siemens trial concern separate settings. The programme also included a discussion of motion safety and European conformity requirements for systems used around people. PIA’s account gives no measured cycle counts, duration without an intervention or rate for different batches of materials.\n\nThe container cycle has three observable stages: pickup, emptying and return. Timestamping each stage would separate time spent moving from time spent waiting for a station to become available.",
       "image": null
     },
     {
-      "id": "techshare-h2plus-akihabara-first-unit",
-      "title": "TechShare shows Japan’s first Unitree H2 Plus unit in Akihabara",
-      "summary": "TechShare opened Robot Innovation Week in Tokyo with a special showing of a humanoid research robot with articulated fingers. The December 16–17 exhibition programme lists separate demonstrations of learning from examples and recording training data.",
-      "details": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.",
-      "technical_novelty": "With two Sharpa Wave hands fitted, the stated configuration has 75 degrees of freedom, including 44 in the hands.",
-      "engineering_impact": "The exhibition programme distinguishes collecting training examples from demonstrating a skill learned from examples.",
-      "limitations": "The joint-motion count describes a configuration. The organisers published no success rate for a repeated manipulation task.",
-      "evidence_status": "HuRoC reported the December 15 showing. TechShare published the configuration and exhibition programme.",
-      "published_at": "2026-12-15",
-      "organization": "TechShare / Unitree Robotics",
+      "id": "phaise-opening-elsa-simulation-camera-hand",
+      "title": "A Tokyo robotics show puts simulation and camera-driven hand control on display",
+      "summary": "PHAISE opened at Tokyo Big Sight. ELSA Japan listed a physics simulation and a separate demonstration with AVerMedia in which a robot hand follows a person’s fingers.",
+      "details": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.",
+      "technical_novelty": "The programme distinguishes virtual robot physics from visual control of a physical hand.",
+      "engineering_impact": "Comparing contact in simulation and measuring a camera-controlled hand’s delay require different tests.",
+      "limitations": "The exhibition programme gives no measured delay, simulation-to-hardware error or task repetition statistics.",
+      "evidence_status": "Synon reported the opening. ELSA Japan described the equipment and demonstrations.",
+      "published_at": "2026-12-16",
+      "organization": "ELSA Japan / AVerMedia / Eight",
       "source_ids": [
-        "huroc-akihabara",
-        "techshare-h2plus"
+        "synon-expo-opening",
+        "elsa-phaise-programme"
       ],
       "time_window": "24h",
-      "body": "Robot Innovation Week opened on December 15 in Tokyo’s Akihabara district. Japanese distributor and organiser TechShare reserved a special session for the first Unitree H2 Plus unit brought into Japan, according to industry outlet HuRoC. NVIDIA selected this design as research hardware for its Isaac GR00T tools for training and testing humanoid robots. TechShare had started selling the machine in Japan in November.\n\nTechShare gives the base robot 31 degrees of freedom, meaning independent directions in which its mechanisms can move. Each optional five-finger Sharpa Wave hand adds 22, for a combined total of 75. Movements in the fingers give a controller more ways to bring the hand into contact with an object and adjust a grasp. Successful use of those movements still depends on the object, the sensors and the control system.\n\nFor December 16 and 17 the exhibition programme lists a demonstration of imitation learning with the Sharpa hands. Imitation learning uses recorded examples of an action to train a controller. There is also a separate demonstration of Isaac Capture, NVIDIA’s tool for collecting examples used in training. The published schedule describes the equipment and the demonstrations without reporting success rates for a repeated grasp.\n\nTo assess the manipulation configuration it would help to compare one task with objects presented at different angles or positions. The listed degrees of freedom describe possible motion. The exhibition programme does not quantify how often grasping succeeds when the object moves.",
-      "image": null
-    },
-    {
-      "id": "agility-digit5-ces2027-live-prototype",
-      "title": "Agility schedules the first public live showing of Digit 5",
-      "summary": "US robot maker Agility Robotics plans live demonstrations of its Digit 5 humanoid prototype at CES in Las Vegas on January 6–9. The company expects early access in the first half of 2027 for the machine designed for repetitive physical work.",
-      "details": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.",
-      "technical_novelty": "Digit 5 has interchangeable grippers and preliminary manufacturer estimates of about 23 kilograms of payload and 2.2 metres of reach.",
-      "engineering_impact": "The show will make selected motions visible and give prospective users a chance to ask about testing their own work.",
-      "limitations": "Specifications and dates are provisional. The company says the cited multiyear orders depend on contractual milestones.",
-      "evidence_status": "Agility Robotics published the event schedule, expected availability and preliminary specifications.",
-      "published_at": "2026-12-15",
-      "organization": "Agility Robotics",
-      "source_ids": [
-        "agility-ces-dates",
-        "agility-digit5-unveiling"
-      ],
-      "time_window": "24h",
-      "body": "Agility Robotics announced on December 15 that its Digit 5 humanoid prototype would make its first in-person public appearance at CES, the Las Vegas technology show, with live demonstrations from January 6 to 9. The US company first announced the machine in September as a design for repetitive physical tasks. The fresh announcement sets a date when the public can see the prototype in motion.\n\nThe company describes interchangeable grippers, the tools at the end of each arm that hold an object. Handling a container and feeding a part into a machine can require different tools or contact points. Agility lists preliminary figures of about 23 kilograms of payload and up to 2.2 metres of reach. It bases those specifications on internal tests and benchmarks involving preproduction hardware and software. The CES announcement gives few details about the conditions of the forthcoming demonstrations.\n\nEarly access is anticipated in the first half of 2027, with broader availability targeted for the end of the year. Agility also cites more than 300 million dollars in previously announced multiyear orders specifically for Digit 5. Those orders depend on contractual milestones, including product features and performance specifications.\n\nAn evaluation of lifting would record where the gripper holds the load, how far it reaches and how often the motion is repeated. The CES release does not specify a working cycle in which both the published load and reach figures are achieved together.",
-      "image": null
-    },
-    {
-      "id": "gartner-dec15-warehouse-robotics-procurement",
-      "title": "Gartner puts spare parts and software compatibility on the warehouse robot agenda",
-      "summary": "US research firm Gartner surveyed 348 senior supply-chain leaders at organisations already using physical automation with AI. Its December release says spending plans should be assessed alongside the ability to maintain and expand a robot fleet.",
-      "details": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.",
-      "technical_novelty": "The survey records spending intentions and financial concerns, while Gartner identifies regulatory exposure over a robot fleet’s operating life.",
-      "engineering_impact": "Warehouse operators can assess whether task dispatch can work with machines from more than one supplier.",
-      "limitations": "The figures describe a selected group’s intentions and concerns. Gartner’s recommendations and outlook are its own analysis.",
-      "evidence_status": "Gartner disclosed the sample, survey period and response shares.",
-      "published_at": "2026-12-15",
-      "organization": "Gartner",
-      "source_ids": [
-        "gartner-survey"
-      ],
-      "time_window": "24h",
-      "body": "US research firm Gartner published a survey of 348 senior supply-chain leaders on December 15. Respondents in North America, Europe and Asia-Pacific represented organisations that had already deployed some physical AI, meaning systems that use AI in operations involving the physical world. The survey ran in August and September. Gartner said organisations planned to increase investment in those operations, including warehouse robotics, by an average of nearly 30 percent over two years.\n\nHigh initial investment was the top financial concern for 34 percent of respondents. Uncertainty about the return on the investment led for 27 percent. Gartner looked beyond those upfront calculations to the years in which a fleet needs parts, updates and additional machines. A vendor’s registered address says little about where the sensors, motors and communications equipment inside its robots come from.\n\nThe research firm recommends checking whether warehouse software can assign tasks to machines from different suppliers. That matters when existing equipment and a new fleet must share the same work orders. The release also proposes investigating the origin of components, arranging spare-parts supply for five years and negotiating the right to take operational data to another provider.\n\nAn integration test can make that requirement observable. Give a new fleet a transport order from the existing warehouse system and check whether completion is visible in the same interface. The survey release gives no such results for any vendor.",
+      "body": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.\n\nThe simulation uses NVIDIA Isaac Sim, software that calculates movement and interactions in a virtual scene. The listed workstation uses an NVIDIA RTX PRO 6000 Blackwell graphics accelerator. Such an environment can be used when developing ways to transfer a controller from simulation to a real machine, an approach called sim-to-real. An evaluation of the transfer would compare the simulated and physical robot on a similar task and record where the arm moves or whether the grasp succeeds.\n\nFor the hand-control demonstration, a camera captures finger motion and an AVerMedia device processes the images close to the camera. Commands then go to a LinkerHand O6 robot hand. The demonstration is designed so visitors can watch the person’s fingers and the robot hand together. Its descriptions specify the equipment without supplying measurements of response time or the accuracy of the match.\n\nThe hand-control experiment could time the gap between a visible finger movement and the first response of the robot. A simulator is evaluated separately by checking how well it reproduces interactions with the same object.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Picking up and putting down use different reference points",
-    "summary": "Researchers at Université Paris-Saclay and CentraleSupélec tested an interface that refers to the object during pickup and switches to the destination during transport.",
-    "implications": "The setup makes it possible to measure errors in locating the object separately from failures to grasp or place it."
+    "title": "Counting the steps a robot completes",
+    "summary": "Physical Intelligence scored the fraction of steps completed and used expert operation of the same machine to measure job duration.",
+    "implications": "A fixed set of tasks and the same scoring rules let researchers compare controllers as jobs get longer."
   },
   "sources": [
     {
-      "id": "hu-zeng-preprint",
-      "url": "https://arxiv.org/abs/2612.22954",
+      "id": "pi1-research",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "www.pi.website",
+      "organization": "Physical Intelligence",
+      "published_at": "2026-12-16",
+      "title": "π1: Expanding the Horizon of Physical Autonomy"
+    },
+    {
+      "id": "reuters-pi-financing",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-16",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
+    },
+    {
+      "id": "sage-dexman-preprint",
+      "url": "https://arxiv.org/abs/2612.24998",
       "domain": "arxiv.org",
-      "organization": "Wenxuan Hu / Zhiguo Zeng",
-      "published_at": "2026-12-14",
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
-    },
-    {
-      "id": "atomharness-preprint",
-      "url": "https://arxiv.org/abs/2612.22959",
-      "domain": "arxiv.org",
-      "organization": "Wenrui Bao et al.",
-      "published_at": "2026-12-14",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
-    },
-    {
-      "id": "huroc-akihabara",
-      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
-      "domain": "media.huroc.org",
-      "organization": "HuRoC",
+      "organization": "Chaojian Shi et al.",
       "published_at": "2026-12-15",
-      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
+      "title": "Grounding Dexterous World Action Models in Physical Representations"
     },
     {
-      "id": "techshare-h2plus",
-      "url": "https://techshare.co.jp/unitree-h2plus-release/",
-      "domain": "techshare.co.jp",
-      "organization": "TechShare",
-      "published_at": "2026-11-20",
-      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
+      "id": "kyoto-ako",
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
+      "domain": "www.t.kyoto-u.ac.jp",
+      "organization": "Kyoto University",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証"
     },
     {
-      "id": "agility-ces-dates",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
+      "id": "mitsubishi-ako",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric / Kyoto University / JST",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
+    },
+    {
+      "id": "pia-amberg",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421531/0/en/pia-automation-demonstrates-industrial-applications-of-humanoid-robots-at-german-industry-event.html",
+      "domain": "www.globenewswire.com",
+      "organization": "PIA Automation",
       "published_at": "2026-12-15",
-      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event"
     },
     {
-      "id": "agility-digit5-unveiling",
-      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-09-15",
-      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
+      "id": "synon-expo-opening",
+      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
+      "domain": "synon.co.jp",
+      "organization": "Synon",
+      "published_at": "2026-12-16",
+      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
     },
     {
-      "id": "gartner-survey",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
-      "domain": "www.gartner.com",
-      "organization": "Gartner",
-      "published_at": "2026-12-15",
-      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+      "id": "elsa-phaise-programme",
+      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
+      "domain": "www.elsa-jp.co.jp",
+      "organization": "ELSA Japan",
+      "published_at": "2026-12-11",
+      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
     }
   ]
 }

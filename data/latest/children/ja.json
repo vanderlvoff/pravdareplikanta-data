@@ -2,168 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-16",
-  "issue_id": "daily-2026-12-16",
+  "issue_date": "2026-12-17",
+  "issue_id": "daily-2026-12-17",
   "edition": "children",
   "language": "ja",
-  "generated_at": "2026-12-15T21:16:19Z",
-  "title": "箱を取るとき、ロボットの指はどこに置く？",
-  "lead": "東京で、指を細かく動かせる機械が公開された。フランスの研究者は、物が動いたあとで、画面の中のロボットが新しい場所まで手をのばせるかを調べた。",
+  "generated_at": "2026-12-16T21:16:17Z",
+  "title": "買い物の袋を片付けるには、何回動く？",
+  "lead": "アメリカの研究チームが、いくつもの手順がある仕事をロボットにさせた。どこまで進めたかを調べるために、終わった手順を数えた。",
   "news": [
     {
-      "id": "techshare-h2plus-akihabara-first-unit",
-      "title": "東京で、細かく指を動かすロボットを公開",
-      "summary": "東京の秋葉原で、両手に五本ずつ指のある機械が公開された。主催のテックシェアは、人の動きを記録してロボットに教える方法も紹介する予定だ。",
-      "details": "12月15日、東京の秋葉原でロボットの展示会が始まった。主催するテックシェアは、人の形をした機械を公開した。左右の手には五本ずつ指があり、細かく動かせる。丸い物や角のある物を、どの指でどう支えればよいかを研究するときに使う。",
-      "technical_novelty": "曲げたり広げたりできる指が左右にある。",
-      "engineering_impact": "人が物を取る動きを記録すると、機械に教える見本になる。",
-      "limitations": "同じ物を何回うまく取れるかは、発表されていない。",
-      "evidence_status": "公開の様子はHuRoCが報じ、展示のお知らせはテックシェアが出した。",
-      "published_at": "2026-12-15",
-      "organization": "TechShare / Unitree Robotics",
+      "id": "physical-intelligence-pi1-task-horizon",
+      "title": "買い物の袋をからにするには、いくつ動けばいい？",
+      "summary": "アメリカの会社が、いくつもの手順がある仕事をロボットにやらせる方法を試した。仕事を小さな手順に分け、どこまで終わったかを数えた。",
+      "details": "アメリカの会社が、ロボットに長めの仕事を頼んだときに、何手順まで終えられるかを試した。買い物の袋から品物を出して片付ける場面を考えてみよう。箱を選び、手で持ち上げ、入れる場所を見つけて置く。まだ袋に品物があれば、今度はどれを取り出すかを決める。",
+      "technical_novelty": "ロボットを動かすプログラムが、目の前の仕事を小さな目標に分ける。",
+      "engineering_impact": "何を片付けたかが分かれば、次に運ぶ物を選べる。",
+      "limitations": "仕事の長さは、人が同じ機械を操作（そうさ）した時間で比べた。",
+      "evidence_status": "試験の結果はフィジカル・インテリジェンスが公表した。",
+      "published_at": "2026-12-16",
+      "organization": "Physical Intelligence",
       "source_ids": [
-        "huroc-akihabara",
-        "techshare-h2plus"
+        "pi1-research",
+        "reuters-pi-financing"
       ],
       "time_window": "24h",
-      "body": "12月15日、東京の秋葉原でロボットの展示会が始まった。主催するテックシェアは、人の形をした機械を公開した。左右の手には五本ずつ指があり、細かく動かせる。丸い物や角のある物を、どの指でどう支えればよいかを研究するときに使う。\n\n丸いびんを持つときと、うすい箱を持つときの指を思いうかべてみよう。びんには指を回して持てるが、箱では角やふちを支えるように指を動かすことがある。このロボットは、片手だけで別々に動かせる方向が22あり、両手を付けると体全体で75になる。実際の仕事では、物を持つのに必要な動きをその中から使う。\n\n16日と17日には、ロボットに動きを教えるための二つの実演（じつえん）が予定されている。一つは見本になる動きの取り方で、もう一つは見本を使って学んだ動きだ。文字で「びんを持つ」と書くだけでは、どの指をどこに置くかまでは分からない。動くところを記録すると、そこまで見返せる。何度でも同じようにつかめるかを知るには、物を取り上げた回数を条件ごとに確かめる必要がある。",
+      "body": "アメリカの会社が、ロボットに長めの仕事を頼んだときに、何手順まで終えられるかを試した。買い物の袋から品物を出して片付ける場面を考えてみよう。箱を選び、手で持ち上げ、入れる場所を見つけて置く。まだ袋に品物があれば、今度はどれを取り出すかを決める。\n\nロボットを動かすプログラムは、カメラの画像と頼まれた仕事を使う。一つの箱を片付けるなど、近い目標を決め、腕や手をどう動かすかを考える。学習するときには、続きの画像はどうなるかと、機械はどう動けばよいかの両方を予想する練習をした。\n\n仕事の長さを比べるため、研究チームは、同じロボットを人が遠くから操作（そうさ）して仕事を終えるまでの時間を測った。人なら7分弱で終える仕事では、新しいプログラムが半分ほどの手順を終えると計算した。箱を一つつかめた時点では袋にはまだ品物がある。どこまで片付いたかを知るには、終わった手順を一つずつ数える必要がある。品物を取ったあとに決めた場所へ置けたかも、別の手順として数えられる。",
       "image": null
     },
     {
-      "id": "kinematic-reanchoring-frozen-vla-libero",
-      "title": "カップが動いても、手をのばす場所を合わせたい",
-      "summary": "フランスの研究者は、動かした物を画面の中のロボットが取れるかを調べた。物の場所と動いた分を正しく知らせて動きを合わせると、750の場面のうち713の場面でうまくいった。",
-      "details": "フランスのパリ・サクレー大学と工学の学校の研究者は、画面の中で、見本を見せたときとちがう場所にある物をロボットが取れるかを調べた。物の場所を7〜28センチ動かしてから、腕に仕事をさせた。教えた動きを使いながら、新しい場所に手をのばせるようにすることが目的だ。",
-      "technical_novelty": "見本を見たときと今とで、物の場所がどれだけずれたかを使う。",
-      "engineering_impact": "取りに行くときは物に、置くときは置き先に合わせて動ける。",
-      "limitations": "数字は、物を7〜28センチ動かした画面の中の試験のものだ。",
-      "evidence_status": "研究者が試した方法と結果を論文に書いた。",
+      "id": "hanjin-gs-apartment-parcel-robot-trial",
+      "title": "荷物がエレベーターに乗って、玄関（げんかん）まで",
+      "summary": "韓国の二つの会社が、荷物を運ぶロボットを動かして見せた。来年の春には、人が住んでいる建物で、家の入口まで荷物を届ける試験をする計画だ。",
+      "details": "韓国で荷物を運ぶ会社ハンジンと、建物をつくるGS建設は、龍仁（ヨンイン）の試験施設（しせつ）で荷物を運ぶロボットを動かして見せた。会社は12月14日に発表した。試験の場所では、荷物を積み、決めた場所まで動き、荷物を届ける流れを見せた。次は、人が暮らす建物でためす計画だ。",
+      "technical_novelty": "決めた場所で荷物を受け取り、届け先の家まで運ぶ。",
+      "engineering_impact": "途中で、住んでいる人と同じエレベーターを使う。",
+      "limitations": "本物の荷物を使う試験は、来年3月から3カ月間を予定している。",
+      "evidence_status": "実演と計画は聯合ニュースとコリア・ヘラルドが報じた。",
       "published_at": "2026-12-14",
-      "organization": "Université Paris-Saclay / CentraleSupélec",
+      "organization": "Hanjin / GS E&C",
       "source_ids": [
-        "hu-zeng-preprint"
+        "yonhap-hanjin",
+        "herald-hanjin"
       ],
       "time_window": "72h",
-      "body": "フランスのパリ・サクレー大学と工学の学校の研究者は、画面の中で、見本を見せたときとちがう場所にある物をロボットが取れるかを調べた。物の場所を7〜28センチ動かしてから、腕に仕事をさせた。教えた動きを使いながら、新しい場所に手をのばせるようにすることが目的だ。\n\n机にカップと受け皿があり、カップだけを横に動かしたとしよう。取りに行くときには新しいカップの場所が大切だが、持ったあとは受け皿に合わせて手を動かす。研究者は物と置き先の両方の場所をプログラムに伝え、作業の途中でどちらに合わせるかを切りかえた。動きを決めるプログラムを一から学び直させず、同じプログラムを使った。\n\n動きを合わせる前は、750のうち335の場面でうまくいった。画面の中で物がどこにあるかを正しく知らせ、その位置に動きを合わせたときは713の場面でうまくいった。実際の机では、たとえばカメラで物の場所を調べる必要がある。物の半分が何かのかげにかくれているときにも見つけられるかは、そうした場面を使って確かめることになる。",
+      "body": "韓国で荷物を運ぶ会社ハンジンと、建物をつくるGS建設は、龍仁（ヨンイン）の試験施設（しせつ）で荷物を運ぶロボットを動かして見せた。会社は12月14日に発表した。試験の場所では、荷物を積み、決めた場所まで動き、荷物を届ける流れを見せた。次は、人が暮らす建物でためす計画だ。\n\n配達の人が箱を何個か、決められた場所に置くところを考えてみよう。ロボットは、届ける箱を受け取り、それを待っている人の家まで運ぶ。通り道にはエレベーターもある。住んでいる人も同じ場所を使うので、人が出かけたり帰ったりする建物の中で調べることになる。\n\n試験を始める予定は2027年の3月だ。それから3カ月間、本当に届ける荷物を使い、配達の人がロボットにどこで荷物をわたせばよいか、住んでいる人が便利に使えるかをたしかめる。試験で分かったことを使って、この方法を仕事として続けられるか、建物に荷物を置く場所をつくるとよいかを考える。荷物が多い日でも通り道を空けておけるかは、住む人にも関わる。",
       "image": null
     },
     {
-      "id": "agility-digit5-ces2027-live-prototype",
-      "title": "重い物を運ぶためのロボット、1月に動きを公開へ",
-      "summary": "アメリカのロボット会社が、ラスベガスの展示会で新しい機械を動かして見せる。物を持つ道具を取りかえられる二本足のロボットで、1月6日から9日まで実演（じつえん）する予定だ。",
-      "details": "12月15日、アメリカのアジリティ・ロボティクスは、ラスベガスの展示会で新しいロボットを実際に動かして見せると知らせた。荷物を運ぶなど、同じ動きをくり返す仕事に使うために作っている。1月6日から9日に見せる機械は、開発中の試作機（しさくき）だ。",
-      "technical_novelty": "持つ物に合わせて腕の先の道具を取りかえられる。",
-      "engineering_impact": "物を持ち上げ、運び、決めた所に置くところまで見れば、仕事の様子が分かる。",
-      "limitations": "展示の予定が発表された。開発中の機械の数字は変わることがある。",
-      "evidence_status": "日程と機械の数字は開発した会社が発表した。",
-      "published_at": "2026-12-15",
-      "organization": "Agility Robotics",
+      "id": "phaise-opening-elsa-simulation-camera-hand",
+      "title": "画面の中のロボットと、人の指をまねるロボットの手",
+      "summary": "東京でロボットの展示会が始まった。画面の中でロボットを動かす実演と、カメラを使ってロボットの手に人の指の動きをまねさせる実演が予定されている。",
+      "details": "12月16日、東京でロボットの展示会が始まった。エルザジャパンという会社は、二つの方法を見せる予定を立てた。一つ目は、画面の中でロボットを動かし、物に当たるとどうなるかをコンピューターで計算する。二つ目は、人の指をカメラで見て、同じ動きを本物のロボットの手に伝える。",
+      "technical_novelty": "物に当たるとどう動くかを、コンピューターの中で計算する。",
+      "engineering_impact": "カメラで人の指の動きを見て、本物の機械に伝える。",
+      "limitations": "指が動いてから機械が動くまでの時間は発表されていない。",
+      "evidence_status": "開幕はシンオンが伝え、実演の内容はエルザジャパンが発表した。",
+      "published_at": "2026-12-16",
+      "organization": "ELSA Japan / AVerMedia / Eight",
       "source_ids": [
-        "agility-ces-dates",
-        "agility-digit5-unveiling"
+        "synon-expo-opening",
+        "elsa-phaise-programme"
       ],
       "time_window": "24h",
-      "body": "12月15日、アメリカのアジリティ・ロボティクスは、ラスベガスの展示会で新しいロボットを実際に動かして見せると知らせた。荷物を運ぶなど、同じ動きをくり返す仕事に使うために作っている。1月6日から9日に見せる機械は、開発中の試作機（しさくき）だ。\n\n腕の先には物を持つための道具を付ける。箱を持ち上げるときには、下から支える形が使いやすいことがある。小さな部品を穴に入れるなら、横からはさんだ方が向きを合わせやすいかもしれない。このロボットでは、仕事に合わせて腕の先の道具を取りかえられるようにした。\n\n会社が開発中に調べた数字では、荷物の重さはおよそ23キロ、手が届く高さはおよそ2.2メートルだ。会場ではどう動くかをその場で見られる予定だ。高い棚（たな）に重い箱を何度も置く仕事なら、持ち上げたあと、箱を落とさずに運び、棚の決まった所で手を放す必要がある。そうした作業をどんな条件でくり返せるかは、今回のお知らせには書かれていない。",
+      "body": "12月16日、東京でロボットの展示会が始まった。エルザジャパンという会社は、二つの方法を見せる予定を立てた。一つ目は、画面の中でロボットを動かし、物に当たるとどうなるかをコンピューターで計算する。二つ目は、人の指をカメラで見て、同じ動きを本物のロボットの手に伝える。\n\n画面の中なら、物の場所を変えたり、もう一度ちがう道すじで手を動かしたりできる。本物のロボットを使って同じ仕事をさせたい場合は、本物の手で物にふれたときも、その方法がうまくいくかを試す必要がある。どこに手を近づければよいかを先に考えるときに、画面の中の実験を使える。\n\nカメラを使う方では、まず人が指を動かす。コンピューターが画像を見てどの指をどう曲げたかを調べ、ロボットの手にその動きを伝える。会場では、人の手と機械の手を見くらべられる。人が指を動かしてから、機械の指が動き出すまでに何秒かかるかは、案内には書かれていない。その時間を測るときは、人と機械の両方を同時に映せば比べられる。",
       "image": null
     },
     {
-      "id": "atomharness-short-actions-simulation",
-      "title": "ロボットの腕、短い動きのたびに結果をたしかめる",
-      "summary": "研究チームは、画面の中でロボットの腕を動かす方法を試した。先に仕事の順番を決め、うまくいかない動きがあったら、その場でやり直し方を考える。",
-      "details": "研究チームは、画面の中でロボットの腕を動かし、仕事を短い動きに分けて続けられるかを調べた。初めに、指示を読んで計画を立てるプログラムが、何をどの順番で行うかを決める。一つずつの動きは、腕を動かすための別のプログラムに任せる。計画を立てるプログラムを呼ぶ回数を減らすことがねらいだ。",
-      "technical_novelty": "一つの動きを終えるたびに、物がどうなったかをたしかめる。",
-      "engineering_impact": "部品が台の上に残っていれば、どこからやり直すかを決める。",
-      "limitations": "数を比べたのは画面の中の試験で、実際の機械の作業時間はこの試験からは分からない。",
-      "evidence_status": "研究した人たちが、方法や結果を論文に書いた。",
-      "published_at": "2026-12-14",
-      "organization": "Wenrui Bao et al.",
+      "id": "kyoto-mitsubishi-ako-network-delay-driving",
+      "title": "車にとどく指示がおくれたら、どうする？",
+      "summary": "京都大学と三菱電機は、日本の試験場で本物の車を遠くから動かした。知らせや指示がとどくまでの時間が変わっても、車は安定して走った。",
+      "details": "京都大学と三菱電機は、日本の赤穂（あこう）にある試験場で、本物の車を遠くにあるコンピューターから動かした。車からは、今いる場所などの知らせを送る。コンピューターはそれを受け取って、次の動き方を指示する。知らせがいつもすぐにとどくとはかぎらないので、おくれ方が変わるときにも車が走れるかを調べた。",
+      "technical_novelty": "携帯（けいたい）電話などで使う通信で、知らせがとどくまでの時間を何度も測った。",
+      "engineering_impact": "測った時間を使って、車に指示を出すプログラムを作った。",
+      "limitations": "発表した走行は、試験のためのコースで行った。",
+      "evidence_status": "京都大学と三菱電機が試験について発表した。",
+      "published_at": "2026-12-16",
+      "organization": "Kyoto University / Mitsubishi Electric",
       "source_ids": [
-        "atomharness-preprint"
+        "kyoto-ako",
+        "mitsubishi-ako"
+      ],
+      "time_window": "24h",
+      "body": "京都大学と三菱電機は、日本の赤穂（あこう）にある試験場で、本物の車を遠くにあるコンピューターから動かした。車からは、今いる場所などの知らせを送る。コンピューターはそれを受け取って、次の動き方を指示する。知らせがいつもすぐにとどくとはかぎらないので、おくれ方が変わるときにも車が走れるかを調べた。\n\n走るおもちゃをカメラで見ていて、映像（えいぞう）が少しおくれてとどくとしよう。画面でじゅうたんのはしに見えても、本物はもう少し先かもしれない。車の知らせが遠くのコンピューターにとどくまでにも、車は先へ進む。研究チームは、携帯電話などで使う通信で、知らせがとどくまでの時間を何度も測った。\n\n研究チームは、何度も測った結果を使って、車に指示を出すプログラムを作った。試験場では、通信にかかる時間が変わっても、車は安定して走った。別の場所では、おくれ方がちがうことがある。新しい場所で同じ方法を試すなら、そこで知らせが何秒でとどくかも測る必要がある。",
+      "image": null
+    },
+    {
+      "id": "sage-dexman-physical-hand-object-prediction",
+      "title": "指でおすと、物はどちらに動く？",
+      "summary": "研究チームは、ロボットの指を動かすとき、物がどちらに動くかも予想する方法を試した。本物の機械で六つの作業を調べると、成功した割合は平均62.5％だった。",
+      "details": "研究チームは、ロボットの手が物にさわるとき、指と物の両方の動きを予想するプログラムを試した。カメラに写るのは、見える側にある指や物の一部だ。指がどこに当たり、物がどちらに動くかも考えて、次にどう指を曲げるか決められるようにした。",
+      "technical_novelty": "指の動きと、さわった物の動きを一緒に予想する。",
+      "engineering_impact": "物の一部が指でかくれても、指をどちらに曲げたかが手がかりになる。",
+      "limitations": "本物の機械と画面の中の試験では、ちがう作業を試した。",
+      "evidence_status": "試験の方法と結果は研究チームが論文に書いた。",
+      "published_at": "2026-12-15",
+      "organization": "Chaojian Shi et al.",
+      "source_ids": [
+        "sage-dexman-preprint"
       ],
       "time_window": "72h",
-      "body": "研究チームは、画面の中でロボットの腕を動かし、仕事を短い動きに分けて続けられるかを調べた。初めに、指示を読んで計画を立てるプログラムが、何をどの順番で行うかを決める。一つずつの動きは、腕を動かすための別のプログラムに任せる。計画を立てるプログラムを呼ぶ回数を減らすことがねらいだ。\n\n台の上にある部品をトレーに入れるとしよう。まず手を近づけ、つかみ、運んでから放す。つかむ動きを終えたあと、部品がまだ台に残っているかをプログラムがたしかめる。部品が残っているなら、空の手をトレーまで動かしても仕事は終わらない。そこで計画を考えるプログラムをもう一度呼び、やり直すところを決める。\n\n一つの試験では、別の方法と同じくらい作業に成功しながら、計画を考えるプログラムを呼ぶ回数が約7分の1になった。これは、一つずつの動きの結果を画面の中で調べたときの数字だ。本物の機械を使うときには、台に残った部品を確実に見つけられるかもたしかめる必要がある。",
-      "image": null
-    },
-    {
-      "id": "gartner-dec15-warehouse-robotics-procurement",
-      "title": "倉庫のロボット、何年か先の部品も考えて買う",
-      "summary": "アメリカの調査会社ガートナーが、品物を運ぶ仕事などに自動で動く機械を使っている組織の責任者348人に聞いた。機械に使うお金を増やす計画があり、調査会社は修理（しゅうり）に使う部品も先に考えておこうと伝えた。",
-      "details": "12月15日、アメリカの調査会社ガートナーは、物を運ぶ仕事などに自動で動く機械をすでに使っている組織の責任者348人に聞いた結果を発表した。こうした機械には倉庫（そうこ）のロボットも入る。品物の箱を、棚（たな）から荷物を包む場所に運ぶような仕事がある。",
-      "technical_novelty": "こわれた部品を何年先まで買えるか、初めに決めておける。",
-      "engineering_impact": "別の会社のロボットにも、一つのプログラムで仕事を伝えられるかを調べる。",
-      "limitations": "調査で集めたのは使う予定のお金で、買うロボットの台数は示されていない。",
-      "evidence_status": "調査をしたガートナーが結果を発表した。",
-      "published_at": "2026-12-15",
-      "organization": "Gartner",
-      "source_ids": [
-        "gartner-survey"
-      ],
-      "time_window": "24h",
-      "body": "12月15日、アメリカの調査会社ガートナーは、物を運ぶ仕事などに自動で動く機械をすでに使っている組織の責任者348人に聞いた結果を発表した。こうした機械には倉庫（そうこ）のロボットも入る。品物の箱を、棚（たな）から荷物を包む場所に運ぶような仕事がある。\n\n何年も使う台車の車輪がこわれたところを考えてみよう。別の台車の車輪を持ってきても、付ける場所に合わなければ取りかえられない。ロボットの部品も長く使ううちにこわれることがある。決まった会社からしか買えない部品なら、その会社がいつまで送ってくれるかを先に聞いておくとよい。\n\n調査に答えた人たちの計画では、人工知能（じんこうちのう）を使った自動化にかけるお金を、これから二年で平均して約30％増やす。ガートナーは、いつまで予備の部品を買えるかを先に決めておくように勧める。ちがう会社の機械を追加（ついか）したときも、今のプログラムで運ぶ仕事を伝えられるかを確かめると、新しい機械を選びやすい。実際に何台買うかは、この調査の結果には書かれていない。",
+      "body": "研究チームは、ロボットの手が物にさわるとき、指と物の両方の動きを予想するプログラムを試した。カメラに写るのは、見える側にある指や物の一部だ。指がどこに当たり、物がどちらに動くかも考えて、次にどう指を曲げるか決められるようにした。\n\n机の上で小さな立方体をおして動かすとしよう。面のまん中をおすと、まっすぐ動くことがある。角の近くをおすと、向きも変わることがある。カメラからは見えない面もあるので、画面だけで変化をすべて知るのはむずかしい。プログラムは、指や物の表面の点が、空間の中でどちらに動くかも予想する。\n\n本物の機械では、びんのふたを外したり、紙を切ったりする六つの作業を調べた。成功した割合を平均すると62.5％だった。画面の中では、それとは別に22の作業を試した。もし初めての物を持たせたいときには、その物を使ってたしかめる必要がある。すべりやすい箱なら、持ち上げるところに加えて、決めた場所まで落とさず運べるかも見ておきたい。",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "物を持つときの指の動きを見本にする",
-    "summary": "東京の展示会では、人が物を持つ動きをどう記録し、ロボットに教える見本にするかを見せる予定だ。",
-    "implications": "動きを記録しておくと、指が箱やびんのどこに当たるかをあとから見られる。"
+    "title": "買った物を一つずつしまう",
+    "summary": "アメリカの会社は、長い仕事を小さな目標に分けて進めるロボットのプログラムを紹介した。",
+    "implications": "しまった品物を数えると、片付けがどこまで終わったかが分かる。"
   },
   "sources": [
     {
-      "id": "huroc-akihabara",
-      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
-      "domain": "media.huroc.org",
-      "organization": "HuRoC",
-      "published_at": "2026-12-15",
-      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
+      "id": "pi1-research",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "www.pi.website",
+      "organization": "Physical Intelligence",
+      "published_at": "2026-12-16",
+      "title": "π1: Expanding the Horizon of Physical Autonomy"
     },
     {
-      "id": "techshare-h2plus",
-      "url": "https://techshare.co.jp/unitree-h2plus-release/",
-      "domain": "techshare.co.jp",
-      "organization": "TechShare",
-      "published_at": "2026-11-20",
-      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
+      "id": "reuters-pi-financing",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-16",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
     },
     {
-      "id": "hu-zeng-preprint",
-      "url": "https://arxiv.org/abs/2612.22954",
-      "domain": "arxiv.org",
-      "organization": "Wenxuan Hu / Zhiguo Zeng",
+      "id": "yonhap-hanjin",
+      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap",
       "published_at": "2026-12-14",
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
+      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
     },
     {
-      "id": "agility-ces-dates",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-12-15",
-      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
-    },
-    {
-      "id": "agility-digit5-unveiling",
-      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-09-15",
-      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
-    },
-    {
-      "id": "atomharness-preprint",
-      "url": "https://arxiv.org/abs/2612.22959",
-      "domain": "arxiv.org",
-      "organization": "Wenrui Bao et al.",
+      "id": "herald-hanjin",
+      "url": "https://www.koreaherald.com/article/10968804",
+      "domain": "www.koreaherald.com",
+      "organization": "The Korea Herald",
       "published_at": "2026-12-14",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
     },
     {
-      "id": "gartner-survey",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
-      "domain": "www.gartner.com",
-      "organization": "Gartner",
+      "id": "synon-expo-opening",
+      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
+      "domain": "synon.co.jp",
+      "organization": "Synon",
+      "published_at": "2026-12-16",
+      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
+    },
+    {
+      "id": "elsa-phaise-programme",
+      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
+      "domain": "www.elsa-jp.co.jp",
+      "organization": "ELSA Japan",
+      "published_at": "2026-12-11",
+      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
+    },
+    {
+      "id": "kyoto-ako",
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
+      "domain": "www.t.kyoto-u.ac.jp",
+      "organization": "Kyoto University",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証"
+    },
+    {
+      "id": "mitsubishi-ako",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric / Kyoto University / JST",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
+    },
+    {
+      "id": "sage-dexman-preprint",
+      "url": "https://arxiv.org/abs/2612.24998",
+      "domain": "arxiv.org",
+      "organization": "Chaojian Shi et al.",
       "published_at": "2026-12-15",
-      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+      "title": "Grounding Dexterous World Action Models in Physical Representations"
     }
   ]
 }

@@ -2,168 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-16",
-  "issue_id": "daily-2026-12-16",
+  "issue_date": "2026-12-17",
+  "issue_id": "daily-2026-12-17",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-15T21:16:19Z",
-  "title": "Where do the fingers go when a robot lifts a box?",
-  "lead": "An exhibition in Tokyo showed a machine whose fingers can move separately. Researchers in France tested how a virtual robot could reach an object that had been moved.",
+  "generated_at": "2026-12-16T21:16:17Z",
+  "title": "How many moves does it take to unpack a bag?",
+  "lead": "A US team tested how much of a long job a robot could finish. They counted the steps it completed.",
   "news": [
     {
-      "id": "techshare-h2plus-akihabara-first-unit",
-      "title": "A robot with moving fingers goes on show in Tokyo",
-      "summary": "TechShare showed a robot with two five-fingered hands at an exhibition in Tokyo’s Akihabara district. The organisers also plan to show how movements can be recorded as examples for robots.",
-      "details": "On December 15, TechShare opened a robot exhibition in Tokyo’s Akihabara district. It showed a human-shaped machine with two five-fingered hands. The moving fingers give researchers more ways to study how a machine can hold an object.",
-      "technical_novelty": "Each hand can move its fingers in several ways.",
-      "engineering_impact": "A recording can give a robot program an example of a motion.",
-      "limitations": "The programme does not say how often a robot can pick up the same object successfully.",
-      "evidence_status": "HuRoC reported the showing and TechShare published the programme.",
-      "published_at": "2026-12-15",
-      "organization": "TechShare / Unitree Robotics",
+      "id": "physical-intelligence-pi1-task-horizon",
+      "title": "Putting things away takes more than a single move",
+      "summary": "A US team tested software that helps a robot carry out a job with several steps. The researchers counted how many steps the robot could finish.",
+      "details": "A US team at Physical Intelligence tested how many steps a robot could finish after receiving a long instruction. Imagine having to put away a bag of groceries. First the robot needs to choose a carton, pick it up, find a spot in the cupboard and set it down. Then it has to look at the bag again and choose the next thing to move.",
+      "technical_novelty": "The program chooses an immediate goal and works out the movement that could achieve it.",
+      "engineering_impact": "Knowing what has already been put away helps the program decide what to move next.",
+      "limitations": "The researchers used an expert operator’s time to compare the length of different tasks.",
+      "evidence_status": "Physical Intelligence published the experiments.",
+      "published_at": "2026-12-16",
+      "organization": "Physical Intelligence",
       "source_ids": [
-        "huroc-akihabara",
-        "techshare-h2plus"
+        "pi1-research",
+        "reuters-pi-financing"
       ],
       "time_window": "24h",
-      "body": "On December 15, TechShare opened a robot exhibition in Tokyo’s Akihabara district. It showed a human-shaped machine with two five-fingered hands. The moving fingers give researchers more ways to study how a machine can hold an object.\n\nThink about how you pick up a bottle and then a thin box. Your fingers can curve around the bottle. With the box, you may move them so they hold the edges. Each of the robot’s hands can move in 22 independent directions, and the machine with both hands fitted has 75 altogether. A particular grasp uses only the movements it needs.\n\nOn December 16 and 17 the organisers plan separate demonstrations of recording examples and using movements learned from examples. A recording can show where the fingers go, which is difficult to explain in a sentence. The programme does not tell us how many times the machine can pick up a bottle like the one in our example.",
+      "body": "A US team at Physical Intelligence tested how many steps a robot could finish after receiving a long instruction. Imagine having to put away a bag of groceries. First the robot needs to choose a carton, pick it up, find a spot in the cupboard and set it down. Then it has to look at the bag again and choose the next thing to move.\n\nThe program uses pictures from cameras and an instruction. It picks a small goal, such as putting away one package, and decides how to move the arm to do it. During training, it learned to predict both what would appear in the pictures and what movements the robot should make.\n\nTo compare jobs, the team timed a skilled person using a remote control to do each one with the same robot. For jobs that took the person just under seven minutes, the team estimated that the new program would finish about half the steps. That result depends on counting what actually got done. A good grip on one carton is only one step in emptying a whole bag.",
       "image": null
     },
     {
-      "id": "kinematic-reanchoring-frozen-vla-libero",
-      "title": "How can a robot reach a cup that has moved?",
-      "summary": "Researchers in France tested what would happen if a robot arm met an object in a new place. In one computer test it succeeded in 713 out of 750 scenes after the team adjusted the coordinates using exact information about the objects.",
-      "details": "Researchers from Université Paris-Saclay and CentraleSupélec in France tested how a virtual robot arm could pick something up when it had been moved from the place shown during training. They shifted objects by 7 to 28 centimetres in a computer test. The team wanted to see whether adjusting the positions the program sees would help it choose a movement.",
-      "technical_novelty": "The system lets a movement program work from familiar positions when an object has moved.",
-      "engineering_impact": "The arm can aim first for the object and then for its destination.",
-      "limitations": "The figures come from simulated shifts of 7–28 centimetres. The higher result uses exact object information.",
-      "evidence_status": "The researchers describe their work in an arXiv preprint.",
+      "id": "hanjin-gs-apartment-parcel-robot-trial",
+      "title": "A parcel may ride the lift to an apartment door",
+      "summary": "Two South Korean companies demonstrated a robot carrying parcels. They plan to test delivery to people’s doors in a building where residents live.",
+      "details": "South Korean delivery company Hanjin and builder GS E&C demonstrated a parcel-carrying robot at a test centre in Yongin. The companies announced it on December 14. The robot showed how a parcel could be loaded, carried through the site and dropped off at a destination. The companies want to try this kind of delivery in an apartment complex.",
+      "technical_novelty": "The proposed route takes a parcel from a collection point to a flat.",
+      "engineering_impact": "A delivery robot would share a lift with residents.",
+      "limitations": "Tests using real parcels are planned for March and will last three months.",
+      "evidence_status": "Yonhap and The Korea Herald reported the demonstration and plans.",
       "published_at": "2026-12-14",
-      "organization": "Université Paris-Saclay / CentraleSupélec",
+      "organization": "Hanjin / GS E&C",
       "source_ids": [
-        "hu-zeng-preprint"
+        "yonhap-hanjin",
+        "herald-hanjin"
       ],
       "time_window": "72h",
-      "body": "Researchers from Université Paris-Saclay and CentraleSupélec in France tested how a virtual robot arm could pick something up when it had been moved from the place shown during training. They shifted objects by 7 to 28 centimetres in a computer test. The team wanted to see whether adjusting the positions the program sees would help it choose a movement.\n\nThink of a cup and a saucer on a table. When the cup moves, a hand has to reach to its new place. Once the cup is in the hand, the important place is the saucer. The researchers gave their system both reference points and converted movements using whichever point mattered at that stage. The program that produces the movements stayed the same.\n\nWithout those adjustments the software succeeded in 335 of 750 scenes. When adjusted, with exact information about where objects were, it succeeded in 713 of the same 750. On a real table, a program would first need to find out where the objects are, including when something hides part of one from the camera.",
+      "body": "South Korean delivery company Hanjin and builder GS E&C demonstrated a parcel-carrying robot at a test centre in Yongin. The companies announced it on December 14. The robot showed how a parcel could be loaded, carried through the site and dropped off at a destination. The companies want to try this kind of delivery in an apartment complex.\n\nImagine that a courier leaves several boxes at one collection point. The robot has to take the right box and find the right door. The route might go through a lift that other people use. A test where residents already live lets the companies see how the route works when people are going about their day.\n\nThe companies plan to begin the test in March 2027. They will use real parcels for three months to find out how couriers can hand things over and how convenient delivery is for residents. The results will help them decide whether to offer the service and whether buildings need places of their own for handling parcels.",
       "image": null
     },
     {
-      "id": "agility-digit5-ces2027-live-prototype",
-      "title": "A new robot for heavy work will go on show in January",
-      "summary": "US company Agility Robotics has set a date to show its new machine in Las Vegas. The two-legged robot with changeable gripping tools is due to move in front of visitors from January 6 to 9.",
-      "details": "On December 15 a US company called Agility Robotics announced when visitors to a Las Vegas technology show could see its new robot in action. The company is designing it to handle work that needs to be repeated, such as moving loads. From January 6 to 9 the team plans to show a prototype, a machine it is still developing.",
-      "technical_novelty": "The robot can be fitted with a different gripping tool for a different object.",
-      "engineering_impact": "A useful test would show the robot lifting an object, carrying it and putting it down.",
-      "limitations": "The dates are planned and the prototype’s specifications could change.",
-      "evidence_status": "The dates and preliminary figures come from Agility Robotics.",
-      "published_at": "2026-12-15",
-      "organization": "Agility Robotics",
+      "id": "phaise-opening-elsa-simulation-camera-hand",
+      "title": "At the Tokyo show, one robot moves on a screen and another follows fingers",
+      "summary": "A robotics exhibition opened in Tokyo. One planned demonstration shows movement on a screen, and another uses a camera to make a real robot hand follow a person’s fingers.",
+      "details": "A robotics exhibition opened in Tokyo on December 16. A Japanese company called ELSA Japan prepared two different demonstrations. In one, a computer calculates how a robot moves on a screen and what happens when it touches an object. In the other, a camera sees a person’s fingers and a real robot hand gets commands to follow their movement.",
+      "technical_novelty": "A computer calculates how a virtual robot and objects move.",
+      "engineering_impact": "A camera can provide a real robot hand with a person’s movements to copy.",
+      "limitations": "The programme does not give a measured delay between the person moving and the hand responding.",
+      "evidence_status": "Synon reported the opening and ELSA Japan described the demonstrations.",
+      "published_at": "2026-12-16",
+      "organization": "ELSA Japan / AVerMedia / Eight",
       "source_ids": [
-        "agility-ces-dates",
-        "agility-digit5-unveiling"
+        "synon-expo-opening",
+        "elsa-phaise-programme"
       ],
       "time_window": "24h",
-      "body": "On December 15 a US company called Agility Robotics announced when visitors to a Las Vegas technology show could see its new robot in action. The company is designing it to handle work that needs to be repeated, such as moving loads. From January 6 to 9 the team plans to show a prototype, a machine it is still developing.\n\nThe parts at the ends of the arms hold objects. They are called grippers, and the team designed them so one kind can be swapped for another. A box might be easiest to support from underneath. A smaller object that has to fit into an opening might need a tool that can hold it from the sides.\n\nThe company gives early figures of about 23 kilograms for a load and about 2.2 metres for the height it can reach. It got those numbers while testing versions it was still developing. At the show, visitors will see some of the motions the machine can make. The announcement leaves open the conditions under which it could put heavy boxes on a high shelf over and over.",
+      "body": "A robotics exhibition opened in Tokyo on December 16. A Japanese company called ELSA Japan prepared two different demonstrations. In one, a computer calculates how a robot moves on a screen and what happens when it touches an object. In the other, a camera sees a person’s fingers and a real robot hand gets commands to follow their movement.\n\nWhen the robot is on the screen, a researcher can shift an object and try moving the robot’s arm along a different path. If the plan is to use that move on real equipment, someone needs to check what happens when a real hand touches a real object. The screen gives the team somewhere to test ideas first.\n\nIn the demonstration with the camera, the person moves first. A computer works out how the fingers are moving from the picture and sends the movement to the robot hand. A visitor can look from the person’s fingers to the machine’s fingers. The programme does not say how long the machine takes to respond.",
       "image": null
     },
     {
-      "id": "atomharness-short-actions-simulation",
-      "title": "A robot checks the result of each short move",
-      "summary": "Wenrui Bao and colleagues tried a way to control a robot arm in computer tests. One program works out the order of the moves and helps the arm try again if a move fails.",
-      "details": "Wenrui Bao and colleagues checked whether a virtual robot arm could do a job by breaking it into short steps. They wanted to call the program that reads instructions and makes a plan less often. It first works out what to do in what order. Other programs then move the arm for each step.",
-      "technical_novelty": "Each short move ends with a result the system can check.",
-      "engineering_impact": "If a part is still on the table, the system can work out how to try again.",
-      "limitations": "The comparisons come from computer tests. The number of planner calls does not tell us how long a real move would take.",
-      "evidence_status": "The researchers report the experiment in an arXiv preprint.",
-      "published_at": "2026-12-14",
-      "organization": "Wenrui Bao et al.",
+      "id": "kyoto-mitsubishi-ako-network-delay-driving",
+      "title": "What happens when a command reaches a car late?",
+      "summary": "Kyoto University and Mitsubishi Electric tested a real car controlled by a computer at a distance. It drove steadily on a Japanese test course while messages were arriving with changing delays.",
+      "details": "Kyoto University and a company called Mitsubishi Electric tested a car on a course in Japan. The computer that decided how it should move was away from the car. The car sent information about its position and the computer sent instructions back. The team wanted to see what would happen if the messages sometimes arrived fast and sometimes took longer.",
+      "technical_novelty": "The team measured how long messages took to cross a mobile network.",
+      "engineering_impact": "The team used those measurements when designing the program that sent the car its commands.",
+      "limitations": "The reported drive took place on a test course.",
+      "evidence_status": "Kyoto University and Mitsubishi Electric announced the test.",
+      "published_at": "2026-12-16",
+      "organization": "Kyoto University / Mitsubishi Electric",
       "source_ids": [
-        "atomharness-preprint"
+        "kyoto-ako",
+        "mitsubishi-ako"
+      ],
+      "time_window": "24h",
+      "body": "Kyoto University and a company called Mitsubishi Electric tested a car on a course in Japan. The computer that decided how it should move was away from the car. The car sent information about its position and the computer sent instructions back. The team wanted to see what would happen if the messages sometimes arrived fast and sometimes took longer.\n\nThink about watching a moving toy through a camera when the picture arrives late. When you see it at the edge of the carpet, it may already have travelled farther. A computer can get an old position from a moving car in the same way. The researchers measured how long messages took to cross a mobile network many times.\n\nThe team used those measurements to design the program that controlled the car. On the test course the car kept moving steadily while the delay changed. A different road may have a different kind of connection. The team would need measurements of how long signals take on that road to judge how the method might work there.",
+      "image": null
+    },
+    {
+      "id": "sage-dexman-physical-hand-object-prediction",
+      "title": "Where will an object go when a robot finger pushes it?",
+      "summary": "Researchers tested a program that moves robot fingers and predicts how an object will move. It achieved an average success rate of 62.5 percent across six tasks on real equipment.",
+      "details": "Chaojian Shi and colleagues wanted to see whether a robot hand would do better if its program predicted what the fingers and the object would do together. When a finger touches something, a camera can see only part of what happens. The team tried to make the program take the effect of that touch into account when choosing how the fingers should bend.",
+      "technical_novelty": "The program predicts motion of both the hand and the object.",
+      "engineering_impact": "When a finger hides part of an object from the camera, the program can also use information about the finger’s movement.",
+      "limitations": "The physical and computer tests used different tasks.",
+      "evidence_status": "The researchers published the results from six physical tasks.",
+      "published_at": "2026-12-15",
+      "organization": "Chaojian Shi et al.",
+      "source_ids": [
+        "sage-dexman-preprint"
       ],
       "time_window": "72h",
-      "body": "Wenrui Bao and colleagues checked whether a virtual robot arm could do a job by breaking it into short steps. They wanted to call the program that reads instructions and makes a plan less often. It first works out what to do in what order. Other programs then move the arm for each step.\n\nImagine a part on a table that needs to go into a tray. The arm must get close, pick it up, move it and let it go. After trying to pick up the part, the system can check whether it is still on the table. If it is, the planner comes back to decide how the robot should try again.\n\nIn one computer test this method did about as well as another program while calling the planner about one seventh as often. That figure comes from computer tests where the result of each move could be checked. At a real table, the system would also need a reliable way to tell whether a part was actually picked up.",
-      "image": null
-    },
-    {
-      "id": "gartner-dec15-warehouse-robotics-procurement",
-      "title": "Warehouse robots will need spare parts years after they arrive",
-      "summary": "Gartner asked 348 people who help run companies’ supply operations about spending on machines that work with goods. The researchers say buyers should think ahead about repairs and replacements.",
-      "details": "On December 15 a US research company called Gartner released the results of a survey of 348 people who knew how their organisations use automated equipment. Some of the machines involved are warehouse robots. A robot might carry a box from a shelf to the place where somebody will pack it for delivery.",
-      "technical_novelty": "A buyer can arrange for spare parts before an old part wears out.",
-      "engineering_impact": "Warehouse software may need to send jobs to machines from different makers.",
-      "limitations": "The replies describe plans and give no count of robots that will be bought.",
-      "evidence_status": "US research firm Gartner published results from its own survey.",
-      "published_at": "2026-12-15",
-      "organization": "Gartner",
-      "source_ids": [
-        "gartner-survey"
-      ],
-      "time_window": "24h",
-      "body": "On December 15 a US research company called Gartner released the results of a survey of 348 people who knew how their organisations use automated equipment. Some of the machines involved are warehouse robots. A robot might carry a box from a shelf to the place where somebody will pack it for delivery.\n\nImagine the wheel comes off a cart that is meant to last for years. A wheel from a different cart will work only if it fits. A robot can wear out a part too. If one company is the only place to get the replacement, it helps to know how long that company will keep supplying it.\n\nThe people surveyed plan to spend nearly 30 percent more on automation using artificial intelligence over the next two years, on average. Gartner says buyers can make plans for spare parts now. They can also check whether one program can send jobs to robots from different companies. The survey describes what people at organisations already using this technology plan to spend. It does not give a number of robots they will buy.",
+      "body": "Chaojian Shi and colleagues wanted to see whether a robot hand would do better if its program predicted what the fingers and the object would do together. When a finger touches something, a camera can see only part of what happens. The team tried to make the program take the effect of that touch into account when choosing how the fingers should bend.\n\nImagine pushing a small cube across a table. Pressing near the middle of one side may move it straight. Pushing near a corner may also turn it. The camera sees only the sides facing it. The program predicts how points on the fingers and the object will move and tries to choose movements that fit that prediction.\n\nThe team tested six tasks on physical equipment, including opening a bottle and cutting paper. The average success rate across those tasks was 62.5 percent. In a separate computer test they used 22 other tasks. If someone wanted a robot to work with a new object, such as a slippery carton, that object would need a test of its own.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A recording can show a robot how to hold something",
-    "summary": "At a Tokyo exhibition, the organisers plan to show how they record movements to give a robot examples.",
-    "implications": "The recording can show where each finger touched a box or a bottle."
+    "title": "A robot puts away one item at a time",
+    "summary": "Physical Intelligence showed software that divides a long instruction into smaller goals.",
+    "implications": "Counting the items put away can show how much of the work is done."
   },
   "sources": [
     {
-      "id": "huroc-akihabara",
-      "url": "https://media.huroc.org/articles/robot-innovation-week-2026-techshare-akihabara/",
-      "domain": "media.huroc.org",
-      "organization": "HuRoC",
-      "published_at": "2026-12-15",
-      "title": "75自由度のUnitree H2 Plusが日本初公開。秋葉原でRobot Innovation Week 2026"
+      "id": "pi1-research",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "www.pi.website",
+      "organization": "Physical Intelligence",
+      "published_at": "2026-12-16",
+      "title": "π1: Expanding the Horizon of Physical Autonomy"
     },
     {
-      "id": "techshare-h2plus",
-      "url": "https://techshare.co.jp/unitree-h2plus-release/",
-      "domain": "techshare.co.jp",
-      "organization": "TechShare",
-      "published_at": "2026-11-20",
-      "title": "Unitree H2 Plusの国内販売を開始、日本第1号機を実機公開"
+      "id": "reuters-pi-financing",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-16",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
     },
     {
-      "id": "hu-zeng-preprint",
-      "url": "https://arxiv.org/abs/2612.22954",
-      "domain": "arxiv.org",
-      "organization": "Wenxuan Hu / Zhiguo Zeng",
+      "id": "yonhap-hanjin",
+      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
+      "domain": "www.yna.co.kr",
+      "organization": "Yonhap",
       "published_at": "2026-12-14",
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs"
+      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
     },
     {
-      "id": "agility-ces-dates",
-      "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-12-15",
-      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027"
-    },
-    {
-      "id": "agility-digit5-unveiling",
-      "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
-      "domain": "www.agilityrobotics.com",
-      "organization": "Agility Robotics",
-      "published_at": "2026-09-15",
-      "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale"
-    },
-    {
-      "id": "atomharness-preprint",
-      "url": "https://arxiv.org/abs/2612.22959",
-      "domain": "arxiv.org",
-      "organization": "Wenrui Bao et al.",
+      "id": "herald-hanjin",
+      "url": "https://www.koreaherald.com/article/10968804",
+      "domain": "www.koreaherald.com",
+      "organization": "The Korea Herald",
       "published_at": "2026-12-14",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
     },
     {
-      "id": "gartner-survey",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
-      "domain": "www.gartner.com",
-      "organization": "Gartner",
+      "id": "synon-expo-opening",
+      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
+      "domain": "synon.co.jp",
+      "organization": "Synon",
+      "published_at": "2026-12-16",
+      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
+    },
+    {
+      "id": "elsa-phaise-programme",
+      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
+      "domain": "www.elsa-jp.co.jp",
+      "organization": "ELSA Japan",
+      "published_at": "2026-12-11",
+      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
+    },
+    {
+      "id": "kyoto-ako",
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
+      "domain": "www.t.kyoto-u.ac.jp",
+      "organization": "Kyoto University",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証"
+    },
+    {
+      "id": "mitsubishi-ako",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
+      "domain": "www.mitsubishielectric.co.jp",
+      "organization": "Mitsubishi Electric / Kyoto University / JST",
+      "published_at": "2026-12-16",
+      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
+    },
+    {
+      "id": "sage-dexman-preprint",
+      "url": "https://arxiv.org/abs/2612.24998",
+      "domain": "arxiv.org",
+      "organization": "Chaojian Shi et al.",
       "published_at": "2026-12-15",
-      "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+      "title": "Grounding Dexterous World Action Models in Physical Representations"
     }
   ]
 }
