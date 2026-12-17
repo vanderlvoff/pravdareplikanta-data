@@ -2,186 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-17",
-  "issue_id": "daily-2026-12-17",
+  "issue_date": "2026-12-18",
+  "issue_id": "daily-2026-12-18",
   "edition": "children",
   "language": "ja",
-  "generated_at": "2026-12-16T21:16:17Z",
-  "title": "買い物の袋を片付けるには、何回動く？",
-  "lead": "アメリカの研究チームが、いくつもの手順がある仕事をロボットにさせた。どこまで進めたかを調べるために、終わった手順を数えた。",
+  "generated_at": "2026-12-17T21:05:33Z",
+  "title": "台車にどの部品をのせる？",
+  "lead": "工場の試験場で、ロボットが車の部品を台車にのせた。どの部品からのせるかは、工場のコンピューターが知らせた。",
   "news": [
     {
-      "id": "physical-intelligence-pi1-task-horizon",
-      "title": "買い物の袋をからにするには、いくつ動けばいい？",
-      "summary": "アメリカの会社が、いくつもの手順がある仕事をロボットにやらせる方法を試した。仕事を小さな手順に分け、どこまで終わったかを数えた。",
-      "details": "アメリカの会社が、ロボットに長めの仕事を頼んだときに、何手順まで終えられるかを試した。買い物の袋から品物を出して片付ける場面を考えてみよう。箱を選び、手で持ち上げ、入れる場所を見つけて置く。まだ袋に品物があれば、今度はどれを取り出すかを決める。",
-      "technical_novelty": "ロボットを動かすプログラムが、目の前の仕事を小さな目標に分ける。",
-      "engineering_impact": "何を片付けたかが分かれば、次に運ぶ物を選べる。",
-      "limitations": "仕事の長さは、人が同じ機械を操作（そうさ）した時間で比べた。",
-      "evidence_status": "試験の結果はフィジカル・インテリジェンスが公表した。",
-      "published_at": "2026-12-16",
-      "organization": "Physical Intelligence",
+      "id": "atlas-hyundai-sequencing-week-trial",
+      "title": "車の部品を、使う順番に台車にのせる",
+      "summary": "アメリカのジョージア州にある試験場で、ロボットが車の部品を集めた。車を組み立てる人が使う順番に、決まった場所へ部品を入れる仕事だ。",
+      "details": "アメリカのジョージア州にある現代自動車グループの試験場で、ロボットが車の部品を台車にのせた。工場のコンピューターは、次に取る部品を知らせる。ロボットは同じような形の中から必要な部品を見つけ、運んで、台車の決まった場所へ入れる。",
+      "technical_novelty": "工場のコンピューターが、次に取る部品を知らせる。",
+      "engineering_impact": "線のもようを読むと、注文の部品かどうかを調べられる。",
+      "limitations": "途中で人が言葉で指示を伝えて助けた場合もある。",
+      "evidence_status": "ロボットを作った会社と自動車の会社が結果を発表した。",
+      "published_at": "2026-12-17",
+      "organization": "Boston Dynamics / Hyundai Motor Group",
       "source_ids": [
-        "pi1-research",
-        "reuters-pi-financing"
+        "hyundai-atlas-tech-talk",
+        "boston-dynamics-long-jobs"
       ],
       "time_window": "24h",
-      "body": "アメリカの会社が、ロボットに長めの仕事を頼んだときに、何手順まで終えられるかを試した。買い物の袋から品物を出して片付ける場面を考えてみよう。箱を選び、手で持ち上げ、入れる場所を見つけて置く。まだ袋に品物があれば、今度はどれを取り出すかを決める。\n\nロボットを動かすプログラムは、カメラの画像と頼まれた仕事を使う。一つの箱を片付けるなど、近い目標を決め、腕や手をどう動かすかを考える。学習するときには、続きの画像はどうなるかと、機械はどう動けばよいかの両方を予想する練習をした。\n\n仕事の長さを比べるため、研究チームは、同じロボットを人が遠くから操作（そうさ）して仕事を終えるまでの時間を測った。人なら7分弱で終える仕事では、新しいプログラムが半分ほどの手順を終えると計算した。箱を一つつかめた時点では袋にはまだ品物がある。どこまで片付いたかを知るには、終わった手順を一つずつ数える必要がある。品物を取ったあとに決めた場所へ置けたかも、別の手順として数えられる。",
+      "body": "アメリカのジョージア州にある現代自動車グループの試験場で、ロボットが車の部品を台車にのせた。工場のコンピューターは、次に取る部品を知らせる。ロボットは同じような形の中から必要な部品を見つけ、運んで、台車の決まった場所へ入れる。\n\n学校の劇で使う道具を、出番の順番で箱に入れるとしよう。次の場面ですぐに使うものが分かれば、うらで探す時間が少なくてすむ。工場でも、車を組み立てる順番に合わせて部品を用意する。ロボットはバーコードという線のもようを読んで、運んだ部品が合っているかを確かめてから台車に入れた。\n\nロボットを作った会社によると、部品を決められた場所に入れる仕事のうち、決めた手順を終えられた割合は98％だった。その中には人が言葉で手助けした場合もある。例えば、途中で部品を落としたら、ひろって別のたなに置き、そのあとで作業を続ける。落ちた部品を手で取る動きと、台車にどの部品が足りないかを確かめることは、同じ仕事の中の別の手順だ。",
       "image": null
     },
     {
-      "id": "hanjin-gs-apartment-parcel-robot-trial",
-      "title": "荷物がエレベーターに乗って、玄関（げんかん）まで",
-      "summary": "韓国の二つの会社が、荷物を運ぶロボットを動かして見せた。来年の春には、人が住んでいる建物で、家の入口まで荷物を届ける試験をする計画だ。",
-      "details": "韓国で荷物を運ぶ会社ハンジンと、建物をつくるGS建設は、龍仁（ヨンイン）の試験施設（しせつ）で荷物を運ぶロボットを動かして見せた。会社は12月14日に発表した。試験の場所では、荷物を積み、決めた場所まで動き、荷物を届ける流れを見せた。次は、人が暮らす建物でためす計画だ。",
-      "technical_novelty": "決めた場所で荷物を受け取り、届け先の家まで運ぶ。",
-      "engineering_impact": "途中で、住んでいる人と同じエレベーターを使う。",
-      "limitations": "本物の荷物を使う試験は、来年3月から3カ月間を予定している。",
-      "evidence_status": "実演と計画は聯合ニュースとコリア・ヘラルドが報じた。",
-      "published_at": "2026-12-14",
-      "organization": "Hanjin / GS E&C",
+      "id": "axis-rainbow-rby1-japan-order-rental",
+      "title": "二本のうでを車輪で運ぶ",
+      "summary": "日本の会社が、車輪と二本のうでを持つロボットを貸し出したり、動きを見せたりする申しこみを受け始めた。研究では、ロボットを机まで走らせて、物を取る動きを試せる。",
+      "details": "日本のアクシスという会社が、二本のうでを持ち、車輪で進むロボットの購入や貸し出しの申しこみを受け始めた。韓国の会社が研究用に作った機体だ。買うほかに、借りたり、実際に動くところを見せてもらったりできる。机のそばまで走り、物を取るにはどこに止まるとよいかなどを、同じ機体で試せる。",
+      "technical_novelty": "二本のうでが、車輪の付いた台にのっている。",
+      "engineering_impact": "一方の機体は机を向いたまま横へ動ける。",
+      "limitations": "カメラや物をつかむ道具は、使う人が別に選ぶ。",
+      "evidence_status": "ロボットを貸したり売ったりする日本の会社が発表した。",
+      "published_at": "2026-12-17",
+      "organization": "Axis / Rainbow Robotics",
       "source_ids": [
-        "yonhap-hanjin",
-        "herald-hanjin"
-      ],
-      "time_window": "72h",
-      "body": "韓国で荷物を運ぶ会社ハンジンと、建物をつくるGS建設は、龍仁（ヨンイン）の試験施設（しせつ）で荷物を運ぶロボットを動かして見せた。会社は12月14日に発表した。試験の場所では、荷物を積み、決めた場所まで動き、荷物を届ける流れを見せた。次は、人が暮らす建物でためす計画だ。\n\n配達の人が箱を何個か、決められた場所に置くところを考えてみよう。ロボットは、届ける箱を受け取り、それを待っている人の家まで運ぶ。通り道にはエレベーターもある。住んでいる人も同じ場所を使うので、人が出かけたり帰ったりする建物の中で調べることになる。\n\n試験を始める予定は2027年の3月だ。それから3カ月間、本当に届ける荷物を使い、配達の人がロボットにどこで荷物をわたせばよいか、住んでいる人が便利に使えるかをたしかめる。試験で分かったことを使って、この方法を仕事として続けられるか、建物に荷物を置く場所をつくるとよいかを考える。荷物が多い日でも通り道を空けておけるかは、住む人にも関わる。",
-      "image": null
-    },
-    {
-      "id": "phaise-opening-elsa-simulation-camera-hand",
-      "title": "画面の中のロボットと、人の指をまねるロボットの手",
-      "summary": "東京でロボットの展示会が始まった。画面の中でロボットを動かす実演と、カメラを使ってロボットの手に人の指の動きをまねさせる実演が予定されている。",
-      "details": "12月16日、東京でロボットの展示会が始まった。エルザジャパンという会社は、二つの方法を見せる予定を立てた。一つ目は、画面の中でロボットを動かし、物に当たるとどうなるかをコンピューターで計算する。二つ目は、人の指をカメラで見て、同じ動きを本物のロボットの手に伝える。",
-      "technical_novelty": "物に当たるとどう動くかを、コンピューターの中で計算する。",
-      "engineering_impact": "カメラで人の指の動きを見て、本物の機械に伝える。",
-      "limitations": "指が動いてから機械が動くまでの時間は発表されていない。",
-      "evidence_status": "開幕はシンオンが伝え、実演の内容はエルザジャパンが発表した。",
-      "published_at": "2026-12-16",
-      "organization": "ELSA Japan / AVerMedia / Eight",
-      "source_ids": [
-        "synon-expo-opening",
-        "elsa-phaise-programme"
+        "axis-rby1-offer"
       ],
       "time_window": "24h",
-      "body": "12月16日、東京でロボットの展示会が始まった。エルザジャパンという会社は、二つの方法を見せる予定を立てた。一つ目は、画面の中でロボットを動かし、物に当たるとどうなるかをコンピューターで計算する。二つ目は、人の指をカメラで見て、同じ動きを本物のロボットの手に伝える。\n\n画面の中なら、物の場所を変えたり、もう一度ちがう道すじで手を動かしたりできる。本物のロボットを使って同じ仕事をさせたい場合は、本物の手で物にふれたときも、その方法がうまくいくかを試す必要がある。どこに手を近づければよいかを先に考えるときに、画面の中の実験を使える。\n\nカメラを使う方では、まず人が指を動かす。コンピューターが画像を見てどの指をどう曲げたかを調べ、ロボットの手にその動きを伝える。会場では、人の手と機械の手を見くらべられる。人が指を動かしてから、機械の指が動き出すまでに何秒かかるかは、案内には書かれていない。その時間を測るときは、人と機械の両方を同時に映せば比べられる。",
+      "body": "日本のアクシスという会社が、二本のうでを持ち、車輪で進むロボットの購入や貸し出しの申しこみを受け始めた。韓国の会社が研究用に作った機体だ。買うほかに、借りたり、実際に動くところを見せてもらったりできる。机のそばまで走り、物を取るにはどこに止まるとよいかなどを、同じ機体で試せる。\n\n机が横に並んでいて、台車をとなりの机に移したいとしよう。ふつうの台車は、向きを変えてから押す。今回のロボットには二つの車輪の方式がある。一方の車輪には小さなローラーがななめについていて、機体の向きを変えずに横へずれることができる。その間も二本のうでは机の方を向いたままだ。\n\n売る会社の説明では、片方のうでが持てる重さは三キログラムだ。箱を見つけて持ち上げるには、箱の場所を知るためのカメラと、手の先につける道具も選ぶ。箱の横をはさんで取る方法と、下から支えて持ち上げる方法では、使いやすい道具の形がちがう。机のとなりに移る動きができても、手をどう使うかは、持ちたい物に合わせて試して決める。",
       "image": null
     },
     {
-      "id": "kyoto-mitsubishi-ako-network-delay-driving",
-      "title": "車にとどく指示がおくれたら、どうする？",
-      "summary": "京都大学と三菱電機は、日本の試験場で本物の車を遠くから動かした。知らせや指示がとどくまでの時間が変わっても、車は安定して走った。",
-      "details": "京都大学と三菱電機は、日本の赤穂（あこう）にある試験場で、本物の車を遠くにあるコンピューターから動かした。車からは、今いる場所などの知らせを送る。コンピューターはそれを受け取って、次の動き方を指示する。知らせがいつもすぐにとどくとはかぎらないので、おくれ方が変わるときにも車が走れるかを調べた。",
-      "technical_novelty": "携帯（けいたい）電話などで使う通信で、知らせがとどくまでの時間を何度も測った。",
-      "engineering_impact": "測った時間を使って、車に指示を出すプログラムを作った。",
-      "limitations": "発表した走行は、試験のためのコースで行った。",
-      "evidence_status": "京都大学と三菱電機が試験について発表した。",
-      "published_at": "2026-12-16",
-      "organization": "Kyoto University / Mitsubishi Electric",
-      "source_ids": [
-        "kyoto-ako",
-        "mitsubishi-ako"
-      ],
-      "time_window": "24h",
-      "body": "京都大学と三菱電機は、日本の赤穂（あこう）にある試験場で、本物の車を遠くにあるコンピューターから動かした。車からは、今いる場所などの知らせを送る。コンピューターはそれを受け取って、次の動き方を指示する。知らせがいつもすぐにとどくとはかぎらないので、おくれ方が変わるときにも車が走れるかを調べた。\n\n走るおもちゃをカメラで見ていて、映像（えいぞう）が少しおくれてとどくとしよう。画面でじゅうたんのはしに見えても、本物はもう少し先かもしれない。車の知らせが遠くのコンピューターにとどくまでにも、車は先へ進む。研究チームは、携帯電話などで使う通信で、知らせがとどくまでの時間を何度も測った。\n\n研究チームは、何度も測った結果を使って、車に指示を出すプログラムを作った。試験場では、通信にかかる時間が変わっても、車は安定して走った。別の場所では、おくれ方がちがうことがある。新しい場所で同じ方法を試すなら、そこで知らせが何秒でとどくかも測る必要がある。",
-      "image": null
-    },
-    {
-      "id": "sage-dexman-physical-hand-object-prediction",
-      "title": "指でおすと、物はどちらに動く？",
-      "summary": "研究チームは、ロボットの指を動かすとき、物がどちらに動くかも予想する方法を試した。本物の機械で六つの作業を調べると、成功した割合は平均62.5％だった。",
-      "details": "研究チームは、ロボットの手が物にさわるとき、指と物の両方の動きを予想するプログラムを試した。カメラに写るのは、見える側にある指や物の一部だ。指がどこに当たり、物がどちらに動くかも考えて、次にどう指を曲げるか決められるようにした。",
-      "technical_novelty": "指の動きと、さわった物の動きを一緒に予想する。",
-      "engineering_impact": "物の一部が指でかくれても、指をどちらに曲げたかが手がかりになる。",
-      "limitations": "本物の機械と画面の中の試験では、ちがう作業を試した。",
-      "evidence_status": "試験の方法と結果は研究チームが論文に書いた。",
+      "id": "nn-precision-humanoid-components-ramp",
+      "title": "ロボットの指を曲げる力は、どう伝わる？",
+      "summary": "アメリカの部品会社が、人型ロボットのうでや手に入れる部品の生産を増やしている。モーターで指を曲げるには、ひもに似たケーブルや、歯のついた車を使う方法がある。",
+      "details": "アメリカのNNという部品会社は、人型ロボットのための金属の部品を作る数を増やしていると発表した。使う場所として挙げたのは、かた、ひじ、手首、それに手だ。どんな種類の部品を作るかは説明したが、どの会社のどのロボットに入るかは発表していない。",
+      "technical_novelty": "ケーブルや歯車で、モーターの動きを指などへ伝える。",
+      "engineering_impact": "ケーブルを使うと、少し離れた場所から指を引ける。",
+      "limitations": "ロボットの名前や注文された部品の数は発表されていない。",
+      "evidence_status": "部品を作る会社が生産について発表した。",
       "published_at": "2026-12-15",
-      "organization": "Chaojian Shi et al.",
+      "organization": "NN, Inc.",
       "source_ids": [
-        "sage-dexman-preprint"
+        "nn-humanoid-component-production"
       ],
       "time_window": "72h",
-      "body": "研究チームは、ロボットの手が物にさわるとき、指と物の両方の動きを予想するプログラムを試した。カメラに写るのは、見える側にある指や物の一部だ。指がどこに当たり、物がどちらに動くかも考えて、次にどう指を曲げるか決められるようにした。\n\n机の上で小さな立方体をおして動かすとしよう。面のまん中をおすと、まっすぐ動くことがある。角の近くをおすと、向きも変わることがある。カメラからは見えない面もあるので、画面だけで変化をすべて知るのはむずかしい。プログラムは、指や物の表面の点が、空間の中でどちらに動くかも予想する。\n\n本物の機械では、びんのふたを外したり、紙を切ったりする六つの作業を調べた。成功した割合を平均すると62.5％だった。画面の中では、それとは別に22の作業を試した。もし初めての物を持たせたいときには、その物を使ってたしかめる必要がある。すべりやすい箱なら、持ち上げるところに加えて、決めた場所まで落とさず運べるかも見ておきたい。",
+      "body": "アメリカのNNという部品会社は、人型ロボットのための金属の部品を作る数を増やしていると発表した。使う場所として挙げたのは、かた、ひじ、手首、それに手だ。どんな種類の部品を作るかは説明したが、どの会社のどのロボットに入るかは発表していない。\n\nおもちゃの指にひもを結び、ひもを引くと指が曲がる仕組みを考えよう。ロボットの手では、ひもの代わりにじょうぶなケーブルを使うことがある。ケーブルを、みぞが付いた小さな車に通す。この車を滑車（かっしゃ）という。少し離れた所からモーターでケーブルを引くと、その力が指まで伝わる。\n\n歯車を使って動きを伝える方法もある。一つの車が回ると、その歯がとなりの歯をおして、次の車を回す。小さな関節に入れる部品は、いくつもぴったりかみ合う必要があるので、作った後に大きさを細かく測る。今回の発表には、ケーブルを使う部品と歯車を使う部品の両方が出てくる。取引先のロボットの指がどちらの仕組みを使うかは、まだ発表されていない。",
+      "image": null
+    },
+    {
+      "id": "mantis-reflex-engine-third-party-offer",
+      "title": "人に気づくために、ロボットと一緒に動くセンサー",
+      "summary": "アメリカの会社が、人の接近（せっきん）を知る仕組みをほかのロボット会社にも提供する。人が近づくと、別の装置がロボットの動きをおさえる。",
+      "details": "アメリカのマンティス・ロボティクスという会社が、人が近づいたときにロボットの動きをおさえる仕組みを、ほかの会社にも提供すると発表した。センサーという周りの様子を調べる機器を、ロボットの体につける。機体が走ると、センサーも一緒に動く。",
+      "technical_novelty": "機体に付けたセンサーが近づいてくるものを調べる。",
+      "engineering_impact": "別の装置がロボットの動きをおさえる。",
+      "limitations": "ほかの会社で使った例の発表は2027年の予定だ。",
+      "evidence_status": "仕組みを作った会社が内容を発表した。",
+      "published_at": "2026-12-16",
+      "organization": "Mantis Robotics",
+      "source_ids": [
+        "mantis-reflex-engine-announcement"
+      ],
+      "time_window": "72h",
+      "body": "アメリカのマンティス・ロボティクスという会社が、人が近づいたときにロボットの動きをおさえる仕組みを、ほかの会社にも提供すると発表した。センサーという周りの様子を調べる機器を、ロボットの体につける。機体が走ると、センサーも一緒に動く。\n\n自転車で曲がり角へ進むとき、向こうから人が来たら、その人に気づいてからブレーキをかける。ロボットの体にはいくつかの向きにセンサーがつく。コンピューターはそこから来た情報を見て、人が歩いているのか、荷物を運ぶ台車が動いているのかを分けて考える。動きをおさえる指示を実行するのは、安全のための別の装置だ。\n\n会社はすでに、自分たちが作ったロボットでこの仕組みを使っている。ほかの会社の機体に取りつけた例については、2027年に発表する予定だ。新しい機体では、うでや本体がじゃまをしてセンサーから見えない場所がないかもたしかめる。止まれという指示を受け取った時点と、車輪が実際に止まる時点には差がある。機体がその間にどこまで進むかは、試してみる必要がある。",
+      "image": null
+    },
+    {
+      "id": "x-square-xrzero-g1-human-motion-capture",
+      "title": "人が見せた動きを、ロボットの練習に使う",
+      "summary": "研究チームは、人が歩いて物を取るところを、頭や手の近くにつけたカメラで記録した。その記録を使って、形のちがうロボットに新しい作業を覚えさせた。",
+      "details": "研究チームは、人が物を取るときの動きを、ロボットの練習に使った。動きを見せる人は、物をつかめる小さな道具を両手に持った。頭と手の近くのカメラなどを使い、机へ歩く、体を下げる、両手で物をはさむといった動きを、一つの作業の流れとして記録した。",
+      "technical_novelty": "歩く動きと、両手の道具を動かすところを一緒に記録する。",
+      "engineering_impact": "カメラの画像から道具の通った道すじを調べる。",
+      "limitations": "うでの動きはロボットに合わせて調整する。",
+      "evidence_status": "研究チームが試験の結果を発表した。",
+      "published_at": "2026-12-16",
+      "organization": "X Square Robot",
+      "source_ids": [
+        "x-square-g1-official",
+        "x-square-g1-repository"
+      ],
+      "time_window": "72h",
+      "body": "研究チームは、人が物を取るときの動きを、ロボットの練習に使った。動きを見せる人は、物をつかめる小さな道具を両手に持った。頭と手の近くのカメラなどを使い、机へ歩く、体を下げる、両手で物をはさむといった動きを、一つの作業の流れとして記録した。\n\n友だちにびんのふたのしめ方を教えるときは、手首をどちらへ回すかを見せられる。ロボットは人と同じ形のうでを持っているとはかぎらない。記録された道具の動きを、機体のうでが実際に動ける形の指示に直す。道具が物にふれたときの情報も記録できる。物を穴に入れるときなら、ふちに当たったかどうかを知る手がかりになる。\n\n細かいところにふれる必要がある四つの作業では、ふれたときの情報も使う方法で、40回のうち32回うまくいった。研究チームは三種類のロボットでこの方法を試した。一人が見せた動きを使う場合でも、記録から受け取った指示を、それぞれの機体がどう動いて実行するかを調整する。手を開く広さや、うでのとどく場所がちがうためだ。",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "買った物を一つずつしまう",
-    "summary": "アメリカの会社は、長い仕事を小さな目標に分けて進めるロボットのプログラムを紹介した。",
-    "implications": "しまった品物を数えると、片付けがどこまで終わったかが分かる。"
+    "title": "部品の線のもようが目印になる",
+    "summary": "ロボットはバーコードという線のもようを読んで、運んだ部品が注文と合っているかを確かめた。",
+    "implications": "台車に入れる前に読めば、まちがった部品をまだ手に持っている間に気づける。"
   },
   "sources": [
     {
-      "id": "pi1-research",
-      "url": "https://www.pi.website/blog/pi1",
-      "domain": "www.pi.website",
-      "organization": "Physical Intelligence",
+      "id": "hyundai-atlas-tech-talk",
+      "published_at": "2026-12-17",
+      "url": "https://www.hyundaimotorgroup.com/en/tv/atlas-robot-hmgma-end-to-end-task-evolution",
+      "domain": "www.hyundaimotorgroup.com",
+      "organization": "Hyundai Motor Group",
+      "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics"
+    },
+    {
+      "id": "boston-dynamics-long-jobs",
       "published_at": "2026-12-16",
-      "title": "π1: Expanding the Horizon of Physical Autonomy"
+      "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "title": "Actions and Agents for Long-Horizon Work"
     },
     {
-      "id": "reuters-pi-financing",
-      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-16",
-      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
+      "id": "axis-rby1-offer",
+      "published_at": "2026-12-17",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000063795.html",
+      "domain": "prtimes.jp",
+      "organization": "Axis",
+      "title": "アクシス、韓国Rainbow Robotics社のモバイル双腕ロボット「RB-Y1」の販売・レンタル・実機デモ受付を開始"
     },
     {
-      "id": "yonhap-hanjin",
-      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
-      "domain": "www.yna.co.kr",
-      "organization": "Yonhap",
-      "published_at": "2026-12-14",
-      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
-    },
-    {
-      "id": "herald-hanjin",
-      "url": "https://www.koreaherald.com/article/10968804",
-      "domain": "www.koreaherald.com",
-      "organization": "The Korea Herald",
-      "published_at": "2026-12-14",
-      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
-    },
-    {
-      "id": "synon-expo-opening",
-      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
-      "domain": "synon.co.jp",
-      "organization": "Synon",
-      "published_at": "2026-12-16",
-      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
-    },
-    {
-      "id": "elsa-phaise-programme",
-      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
-      "domain": "www.elsa-jp.co.jp",
-      "organization": "ELSA Japan",
-      "published_at": "2026-12-11",
-      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
-    },
-    {
-      "id": "kyoto-ako",
-      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
-      "domain": "www.t.kyoto-u.ac.jp",
-      "organization": "Kyoto University",
-      "published_at": "2026-12-16",
-      "title": "確率制御理論を用いた遠隔自動運転の実証"
-    },
-    {
-      "id": "mitsubishi-ako",
-      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
-      "domain": "www.mitsubishielectric.co.jp",
-      "organization": "Mitsubishi Electric / Kyoto University / JST",
-      "published_at": "2026-12-16",
-      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
-    },
-    {
-      "id": "sage-dexman-preprint",
-      "url": "https://arxiv.org/abs/2612.24998",
-      "domain": "arxiv.org",
-      "organization": "Chaojian Shi et al.",
+      "id": "nn-humanoid-component-production",
       "published_at": "2026-12-15",
-      "title": "Grounding Dexterous World Action Models in Physical Representations"
+      "url": "https://investors.nninc.com/node/17861/pdf",
+      "domain": "investors.nninc.com",
+      "organization": "NN, Inc.",
+      "title": "NN, Inc. Announces New Business Wins and Ramp-up for Humanoid AI-Robotics Manufacturer"
+    },
+    {
+      "id": "mantis-reflex-engine-announcement",
+      "published_at": "2026-12-16",
+      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Mantis Robotics",
+      "title": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids"
+    },
+    {
+      "id": "x-square-g1-official",
+      "published_at": "2026-12-16",
+      "url": "https://x2robot.com/en/pages/xrzero-g1",
+      "domain": "x2robot.com",
+      "organization": "X Square Robot",
+      "title": "XRZero-G1"
+    },
+    {
+      "id": "x-square-g1-repository",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/X-Square-Robot/XRZero-G1",
+      "domain": "github.com",
+      "organization": "X Square Robot",
+      "title": "XRZero-G1: Cross-Embodiment Whole-Body Loco-Manipulation from Robot-Free Data"
     }
   ]
 }

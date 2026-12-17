@@ -2,186 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-17",
-  "issue_id": "daily-2026-12-17",
+  "issue_date": "2026-12-18",
+  "issue_id": "daily-2026-12-18",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-16T21:16:17Z",
-  "title": "When a car’s messages arrive at different speeds",
-  "lead": "Kyoto University and Mitsubishi Electric used a remote computer to control a car on a test course. They took account of changing message delays when designing the controller.",
+  "generated_at": "2026-12-17T21:05:33Z",
+  "title": "How to show a robot what to do",
+  "lead": "X Square Robot recorded a person walking and working with two gripping tools. The team tested how much of that motion could be transferred to different machines.",
   "news": [
     {
-      "id": "kyoto-mitsubishi-ako-network-delay-driving",
-      "title": "How does a car keep moving when a message arrives late?",
-      "summary": "Kyoto University and Mitsubishi Electric measured mobile-network delay before designing a remote controller. During a drive on a Japanese test course, the car moved stably while the message delays changed.",
-      "details": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.",
-      "technical_novelty": "Controller design uses the statistical distribution of measured wireless delays.",
-      "engineering_impact": "The approach connects requirements for vehicle motion with assumptions about the network.",
-      "limitations": "The drive took place at a test site. The mathematical guarantees depend on the adopted network model.",
-      "evidence_status": "The research partners announced the demonstration and published the study in Automatica.",
+      "id": "x-square-xrzero-g1-human-motion-capture",
+      "title": "Why a person uses grippers to show a robot a job",
+      "summary": "X Square Robot described a wearable system that records walking and two-handed work with portable grippers. The company tested the transfer of learned skills to three robot platforms in 740 trials across 18 tasks.",
+      "details": "X Square Robot tested a way to teach a machine to approach an object and handle it using a recording of a person. The person wears a camera and motion sensors and carries a gripper in each hand. A single demonstration can show how to reach the work surface, how far to lower the body and when each hand should move.",
+      "technical_novelty": "Cameras and motion sensors track the two grippers and the person’s movements together.",
+      "engineering_impact": "The recordings support adaptation to a target task using demonstrations supplied by people.",
+      "limitations": "The no-robot-demonstration condition applies to target-task adaptation. Each physical platform still needs calibration.",
+      "evidence_status": "X Square Robot published the methods, data preview and its evaluation results.",
       "published_at": "2026-12-16",
-      "organization": "Kyoto University / Mitsubishi Electric",
+      "organization": "X Square Robot",
       "source_ids": [
-        "kyoto-ako",
-        "mitsubishi-ako"
+        "x-square-g1-official",
+        "x-square-g1-repository"
       ],
-      "time_window": "24h",
-      "body": "Kyoto University and Mitsubishi Electric reported on December 16 that they had tested remote automated driving on a real car at the Ako test site in Japan. Their question was whether the vehicle could move stably when wireless messages arrived with varying delays. The researchers first measured delays in an actual mobile network and used the resulting statistics to design the controller that calculated the vehicle’s movements.\n\nThe vehicle sent sensor readings to a server, and the controller sent movement commands back. A delayed reading can therefore describe where the car was rather than where it is now. The researchers treated delay as a randomly varying input and used stochastic control, a way of designing controls under variable conditions. Under the assumptions of their mathematical model they could analyse the conditions for stable motion.\n\nThe research partners said their physical car travelled stably despite variations in delay during the trial. They published the work in Automatica. In severely degraded network conditions, they say the new design remained stable where a controller tuned only to average delay did not. Applying the method elsewhere would require information about that location’s connection and the dynamics of the new vehicle. Two networks can have the same average delay while differing in how often a message arrives very late.\n\nBy the time a server receives a reading, a car may have moved beyond the spot it reports. The team counted on measured variation in those delays when designing the controller, and drove the test car while the delay changed.",
+      "time_window": "72h",
+      "body": "X Square Robot tested a way to teach a machine to approach an object and handle it using a recording of a person. The person wears a camera and motion sensors and carries a gripper in each hand. A single demonstration can show how to reach the work surface, how far to lower the body and when each hand should move.\n\nThe cameras estimate movement together with inertial sensors that measure acceleration and rotation. The system synchronizes images with the paths of the grippers, checks the recordings and converts their movements into commands suited to a particular machine. Some configurations also record touch or the force applied at contact. The developers released a technical report and a preview containing one hundred hours of recordings. The duration describes the material gathered for training. Separate trials measured the results on physical robots.\n\nThe team reports 740 trials on physical equipment across 18 tasks. In a set of four tasks requiring precise contact, the version with touch information completed 32 of 40 trials, an average of 80 percent. The version using vision scored 67.5 percent on the same set. A separate set of eight mobile tasks produced 51 successes in 80 trials for the method with additional training on recovery examples. The two sets test different abilities.\n\nWhen a part must be pressed against something, a camera can show where it is while touch provides evidence that contact has occurred. The touch-enabled version gained 12.5 percentage points in the developer’s four-task comparison.",
       "image": null
     },
     {
-      "id": "physical-intelligence-pi1-task-horizon",
-      "title": "Physical Intelligence tests how much work a robot model can handle",
-      "summary": "US robotics company Physical Intelligence introduced its π₁ controller and compared it with an earlier model on multistep tasks. At the estimated point where it completes half the steps, the tasks were equivalent to just under seven minutes of work by a skilled human operating the same robot.",
-      "details": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.",
-      "technical_novelty": "The model learns to predict both video and robot actions and breaks instructions into intermediate goals.",
-      "engineering_impact": "The evaluation relates completion of task steps to the time an expert operator needs for the same job.",
-      "limitations": "The nearly seven-minute figure is a calculated benchmark result at half the task steps. Some longer demonstrations used extra training data.",
-      "evidence_status": "Physical Intelligence published the tests. Reuters attributed the funding details to a source familiar with the transaction.",
-      "published_at": "2026-12-16",
-      "organization": "Physical Intelligence",
+      "id": "axis-rainbow-rby1-japan-order-rental",
+      "title": "Axis opens Japanese orders for a two-armed robot on wheels",
+      "summary": "Japan’s Axis began accepting applications to buy, rent or see a demonstration of a Rainbow Robotics research robot. The machine has seven independently controlled degrees of freedom in each arm and a choice of two wheeled bases.",
+      "details": "Japan’s Axis opened applications on December 17 to buy, rent or see a demonstration of the RB-Y1 research robot from South Korea’s Rainbow Robotics. The machine puts two arms on a single wheeled base. Each arm has seven degrees of freedom, meaning seven independent ways its mechanism can move. This gives a research team a platform on which to test how a machine approaches an object and works with either or both arms.",
+      "technical_novelty": "Customers choose sensing and gripping equipment when specifying the platform.",
+      "engineering_impact": "The same platform supports experiments that combine travel with work by both arms.",
+      "limitations": "The Japanese distributor announced availability by application. It gave no results from customer applications.",
+      "evidence_status": "Axis published the Japanese sales announcement and specifications.",
+      "published_at": "2026-12-17",
+      "organization": "Axis / Rainbow Robotics",
       "source_ids": [
-        "pi1-research",
-        "reuters-pi-financing"
+        "axis-rby1-offer"
       ],
       "time_window": "24h",
-      "body": "US company Physical Intelligence introduced π₁ on December 16, a model that controls robots doing jobs with several steps. To put away groceries, for example, a machine has to track what is already put away, choose the next object and move its gripper into place. The developer compared the fraction of steps completed as tasks grew longer. It also showed separate demonstrations of extended jobs for which the team collected extra training data.\n\nThe model takes images and an instruction, selects an intermediate goal and works out movements to achieve it. During training it learned to predict video as well as robot commands. Video conveys how objects move and interact. Commands specify movement such as a joint motion or closing a gripper. The evaluation used more than 300 instructions and credited the steps each model completed. The test objects were bought for the evaluation. The authors reported finding no similar training prompts in the longest group of tasks.\n\nThe researchers measured task duration by timing an expert operating the same robot remotely. On their fitted scale, the duration at which π₁ was expected to complete half the steps was just under seven minutes, against 39 seconds for π₀.₇. Reuters also reported, citing a source familiar with the transaction, that Physical Intelligence had raised more than $1.5 billion at a valuation of $20.6 billion.\n\nIn one separate demonstration, the robot assembled kits of small parts and used a scale to check quantities. The team collected additional training data for jobs of that length. The main comparison uses a different collection of instructions.",
+      "body": "Japan’s Axis opened applications on December 17 to buy, rent or see a demonstration of the RB-Y1 research robot from South Korea’s Rainbow Robotics. The machine puts two arms on a single wheeled base. Each arm has seven degrees of freedom, meaning seven independent ways its mechanism can move. This gives a research team a platform on which to test how a machine approaches an object and works with either or both arms.\n\nAxis lists two base configurations. The A model turns by driving its wheels at different speeds. The M model uses wheels with angled rollers that let the chassis slide sideways without first turning. The listed total masses are 131 and 170 kilograms respectively. An arm supports a nominal payload of three kilograms, and its reach to the wrist is 600 millimetres. The distributor lists two wrist versions, one for precise repeatable operations and one for remote control and learning. Cameras and laser range sensors are specified separately, and the robot provides brackets for them.\n\nAxis lists development tools for Python and C++ and drivers for ROS 2, which lets separate robot programs exchange data. It also lists compatibility with MuJoCo and NVIDIA Isaac Sim and Isaac Lab, tools for simulating motion and contact or training controllers. A physical platform lets researchers check what happens when movements developed in those environments are run on an actual machine.\n\nThe difference between bases matters beside a table. A sideways move on the M version can keep the hands oriented toward the work surface while the body shifts.",
       "image": null
     },
     {
-      "id": "sage-dexman-physical-hand-object-prediction",
-      "title": "A robot hand model connects finger motion to what happens to an object",
-      "summary": "The authors of the Sage-DexMan preprint trained a model to predict three-dimensional motion of a robot hand and an object alongside commands for the robot. It averaged 62.5 percent success on six physical tasks, 16.7 percentage points above the strongest method in that comparison.",
-      "details": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.",
-      "technical_novelty": "The model connects predicted images, motion of surface points, finger configuration and joint commands.",
-      "engineering_impact": "Intermediate predictions offer a way to inspect where an expected hand or object movement was lost.",
-      "limitations": "The physical and simulated evaluations used different task sets. The authors reported the results in a preprint.",
-      "evidence_status": "The researchers reported the methods, task sets and results on arXiv.",
+      "id": "atlas-hyundai-sequencing-week-trial",
+      "title": "Atlas fills parts carts from factory orders at a Hyundai test site",
+      "summary": "Boston Dynamics reported a week-long Atlas trial at Hyundai’s Georgia plant. It reported a 98 percent end-to-end completion rate for part sequencing and a 9.5 percent intervention rate.",
+      "details": "Boston Dynamics described a week-long trial of its Atlas humanoid at Hyundai Motor Group Metaplant America in Georgia. In a test area designed to reproduce factory conditions, the robot assembled parts onto a cart in the order needed by the vehicle assembly line. The jobs lasted more than twenty minutes and covered ten to twenty pieces of vehicle trim at a time. A Hyundai presentation dated December 17 explains how the trial joined the physical job to the flow of work orders.",
+      "technical_novelty": "Atlas received orders from production software, selected the parts, scanned their barcodes and reported completion.",
+      "engineering_impact": "The software separates decisions about a job from the controls for balance and motion.",
+      "limitations": "The work ran in a test environment built to resemble factory conditions. The completion rate includes cases with human assistance.",
+      "evidence_status": "Boston Dynamics published the results and Hyundai Motor Group presented the trial.",
+      "published_at": "2026-12-17",
+      "organization": "Boston Dynamics / Hyundai Motor Group",
+      "source_ids": [
+        "hyundai-atlas-tech-talk",
+        "boston-dynamics-long-jobs"
+      ],
+      "time_window": "24h",
+      "body": "Boston Dynamics described a week-long trial of its Atlas humanoid at Hyundai Motor Group Metaplant America in Georgia. In a test area designed to reproduce factory conditions, the robot assembled parts onto a cart in the order needed by the vehicle assembly line. The jobs lasted more than twenty minutes and covered ten to twenty pieces of vehicle trim at a time. A Hyundai presentation dated December 17 explains how the trial joined the physical job to the flow of work orders.\n\nThe manufacturing execution system, software that coordinates work on the factory floor, identified the next part. The robot selected the correct variant from the supplier’s container, carried it to the sequencing cart and scanned the barcode before placing it in the assigned slot. It checked completion and sent the status back to the order system. A dropped part could be picked up and taken to a discard shelf. Boston Dynamics reported 98 percent end-to-end completion and a 9.5 percent intervention rate. Most interventions used prompts in ordinary language without anyone taking direct control of the movements.\n\nJob software interpreted the order and tracked progress about once every three seconds. A separate model issued action commands for walking and two-handed work five times a second. A lower layer maintained balance and controlled the whole body fifty times a second.\n\nA dropped part tests more than the robot’s ability to stoop. The order remains open while it puts the dropped item aside and works out which step is still due.",
+      "image": null
+    },
+    {
+      "id": "nn-precision-humanoid-components-ramp",
+      "title": "NN begins scaling production of components for humanoid arms and hands",
+      "summary": "US manufacturer NN reported a production ramp for an unnamed major humanoid robot customer. The first applications it identified include shoulders, elbows, wrists and hands.",
+      "details": "US parts maker NN said on December 15 that it is increasing component production for a major humanoid robot maker. The supplier specialises in making metal parts to precise dimensions. It listed shoulders, elbows, wrists and hands as initial applications. Parts for the neck and hips are areas where it is seeking business. The release did not name the customer or identify its machine.",
+      "technical_novelty": "The supplier makes precision parts that transfer motion and force to moving joints and fingers.",
+      "engineering_impact": "The programme adds a specialist manufacturer to the supply chain for humanoid components.",
+      "limitations": "NN withheld the customer’s name, order quantities and terms. It presented $50 million as a business goal.",
+      "evidence_status": "NN announced the production ramp and described the applications.",
       "published_at": "2026-12-15",
-      "organization": "Chaojian Shi et al.",
+      "organization": "NN, Inc.",
       "source_ids": [
-        "sage-dexman-preprint"
+        "nn-humanoid-component-production"
       ],
       "time_window": "72h",
-      "body": "Chaojian Shi and colleagues introduced Sage-DexMan on arXiv to control a robot hand with multiple moving fingers. The team wanted a stronger link between predicted pictures and the commands that change where the fingers and the object actually go. A credible image alone gives an incomplete account of the contact between a fingertip and an object. The researchers tested whether explicitly predicting three-dimensional movement would help the hand complete tasks.\n\nThe model predicts future frames, changes in the positions of points on the hand and object, finger configuration and robot commands together. Camera geometry relates the positions of three-dimensional points to what appears in the image. Forward kinematics, which calculates where parts of a mechanism are from its joint angles, constrains the relationship between commands and the hand’s configuration. The constraints help connect a predicted motion to the action that should produce it.\n\nThe paper reports 22 simulated tasks and six tasks on physical hardware. Average success was 53.2 percent in simulation and 62.5 percent in the physical experiments. Those figures were 5.6 and 16.7 percentage points above the strongest respective baselines. The physical tests used 20 trials per task, including uncapping a bottle, assembling a sandwich and cutting paper. Each gain compares methods within the same set of tasks.\n\nA camera may see only the exposed part of an object when fingers cover it. Predicting the movement of points in space gives the controller another way to relate what it sees to what the object does when touched.",
+      "body": "US parts maker NN said on December 15 that it is increasing component production for a major humanoid robot maker. The supplier specialises in making metal parts to precise dimensions. It listed shoulders, elbows, wrists and hands as initial applications. Parts for the neck and hips are areas where it is seeking business. The release did not name the customer or identify its machine.\n\nOne type of part in the portfolio is a pulley-and-cable assembly. It carries force to a finger in a way that resembles a tendon’s role in a human hand. Another type is a gear assembly, which transmits rotation and force when a joint needs to bend an arm or hold an object. When several parts fit together in a small joint, their measurements need to stay within the design’s allowed range across repeated production. NN lists metalworking and accurate component measurement among the capabilities that it is bringing to the market.\n\nNN says it is looking for orders from robot manufacturers and from suppliers that assemble the modules that go into them. Its management described building a $50 million line of business as a goal. The public announcement gives no value for the current orders, no quantity of shipped parts and no delivery schedule.\n\nA cable can let a motor pull a finger from elsewhere in the hand, while gears provide another way to transmit the movement. NN has disclosed categories of parts, and the customer’s actual hand design remains private.",
       "image": null
     },
     {
-      "id": "phaise-opening-elsa-simulation-camera-hand",
-      "title": "A Tokyo robotics show puts simulation and camera-driven hand control on display",
-      "summary": "PHAISE opened at Tokyo Big Sight. ELSA Japan listed a physics simulation and a separate demonstration with AVerMedia in which a robot hand follows a person’s fingers.",
-      "details": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.",
-      "technical_novelty": "The programme distinguishes virtual robot physics from visual control of a physical hand.",
-      "engineering_impact": "Comparing contact in simulation and measuring a camera-controlled hand’s delay require different tests.",
-      "limitations": "The exhibition programme gives no measured delay, simulation-to-hardware error or task repetition statistics.",
-      "evidence_status": "Synon reported the opening. ELSA Japan described the equipment and demonstrations.",
+      "id": "mantis-reflex-engine-third-party-offer",
+      "title": "Mantis offers its robot protection system to other manufacturers",
+      "summary": "US company Mantis Robotics opened its person-detection and motion-limiting system to other robot makers. Its design sends information from sensors and a nearby processor to a separate safety controller.",
+      "details": "US company Mantis Robotics announced that it will offer its robot safety system to other manufacturers, including makers of machines that travel and operate arms. The system combines sensors on the machine, a processor close to those sensors and a controller that can limit motion. The company wants robot manufacturers to fit those parts to their own machinery so they can detect an approaching person and adjust how the machine moves.",
+      "technical_novelty": "Body-mounted sensors monitor the surroundings, while a separate controller enforces protective actions.",
+      "engineering_impact": "The developer is offering the approach for robots with different physical designs.",
+      "limitations": "The release describes validation of the Mantis system. A third-party machine still needs assessment in its own configuration.",
+      "evidence_status": "Mantis published the announcement and describes the functions of its own system.",
       "published_at": "2026-12-16",
-      "organization": "ELSA Japan / AVerMedia / Eight",
+      "organization": "Mantis Robotics",
       "source_ids": [
-        "synon-expo-opening",
-        "elsa-phaise-programme"
-      ],
-      "time_window": "24h",
-      "body": "PHAISE, an exhibition on applying robotics and control technology, opened at Tokyo Big Sight on December 16. Exhibitor ELSA Japan listed two different demonstrations. One was to show robot physics simulated on a workstation. The other, with AVerMedia, was to relay the movements of a person’s fingers to a physical robot hand using a camera.\n\nThe simulation uses NVIDIA Isaac Sim, software that calculates movement and interactions in a virtual scene. The listed workstation uses an NVIDIA RTX PRO 6000 Blackwell graphics accelerator. Such an environment can be used when developing ways to transfer a controller from simulation to a real machine, an approach called sim-to-real. An evaluation of the transfer would compare the simulated and physical robot on a similar task and record where the arm moves or whether the grasp succeeds.\n\nFor the hand-control demonstration, a camera captures finger motion and an AVerMedia device processes the images close to the camera. Commands then go to a LinkerHand O6 robot hand. The demonstration is designed so visitors can watch the person’s fingers and the robot hand together. Its descriptions specify the equipment without supplying measurements of response time or the accuracy of the match.\n\nThe computer calculates what happens when virtual objects touch. In the separate camera demonstration, a person supplies the movement for a physical hand. Visitors can see different ways software and robots relate to the motion of an object.",
-      "image": null
-    },
-    {
-      "id": "hanjin-gs-apartment-parcel-robot-trial",
-      "title": "Hanjin and GS E&C plan to test robot deliveries to apartment doors",
-      "summary": "South Korean companies Hanjin and GS E&C agreed to test delivery of real parcels by robot at an occupied apartment complex. They plan to start the three-month trial in March 2027.",
-      "details": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.",
-      "technical_novelty": "The proposed delivery route connects a parcel collection point, a shared lift and an apartment door.",
-      "engineering_impact": "The service needs a practical handover between courier, robot and resident.",
-      "limitations": "The companies held a demonstration at a test centre and plan a trial in a residential complex.",
-      "evidence_status": "Yonhap and The Korea Herald published the companies’ description of the plans and demonstration.",
-      "published_at": "2026-12-14",
-      "organization": "Hanjin / GS E&C",
-      "source_ids": [
-        "yonhap-hanjin",
-        "herald-hanjin"
+        "mantis-reflex-engine-announcement"
       ],
       "time_window": "72h",
-      "body": "South Korean logistics company Hanjin and builder GS E&C announced a joint apartment delivery project on December 14. They signed an agreement and demonstrated a humanoid robot at a test centre in Yongin on December 11. According to the companies, the demonstration covered the sequence from loading a parcel to moving through the site and dropping it off at a destination. Their next trial is designed to carry real parcels in an occupied complex.\n\nThe system would collect parcels from a designated point in the complex. The route to a flat can include shared spaces, a lift and the final corridor to the resident’s door. GS E&C will provide a test site and look at building design, while Hanjin will oversee the logistics and delivery operation. The companies want to find out how delivery workers and robots can work together and how convenient the service is for residents.\n\nThe residential trial is scheduled to start in March 2027 and last three months. It will use actual Hanjin parcels. The partners intend to assess the business case from what happens in the trial. Depending on the results, GS E&C may consider adding logistics areas and supporting equipment when it designs apartment complexes.\n\nA lift in an occupied building has to serve residents as well as delivery traffic. The trial can reveal where a courier and a robot can transfer a parcel without making the resident’s journey harder.",
+      "body": "US company Mantis Robotics announced that it will offer its robot safety system to other manufacturers, including makers of machines that travel and operate arms. The system combines sensors on the machine, a processor close to those sensors and a controller that can limit motion. The company wants robot manufacturers to fit those parts to their own machinery so they can detect an approaching person and adjust how the machine moves.\n\nSensors mounted on the robot travel with it. The nearby processor uses their readings, and a separate controller enforces the protective response. Mantis also describes a software module that helps distinguish people from moving equipment such as carts. The developer says this software works alongside the safety controller, which retains authority over protective functions. That separation lets a test distinguish between what the software identified and what the machine actually did.\n\nMantis says the safety functions in its own system were validated to Performance Level d, or PL d, under ISO 13849 and ISO 10218. The standards concern the reliability of control functions related to safety and the requirements for industrial robots. The release identifies existing Mantis machines as the basis for the design. The company expects to announce additional deployments by other manufacturers in 2027.\n\nDetection is one part of the process. Comparing two robots that carry similar sensors also means asking what happens between a reading and the machine slowing or stopping.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Measuring wireless delays before the drive",
-    "summary": "The Japanese team measured messages crossing a mobile network and used the resulting delay statistics to design a controller for a test car.",
-    "implications": "Repeated measurements show how often a message takes longer to arrive than usual."
+    "title": "A recording follows both the walk and the hands",
+    "summary": "X Square Robot synchronised the images and tracks of the two gripping tools while a person moved.",
+    "implications": "The combined record shows where someone stood when the hands contacted an object and how they got there."
   },
   "sources": [
     {
-      "id": "kyoto-ako",
-      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261216",
-      "domain": "www.t.kyoto-u.ac.jp",
-      "organization": "Kyoto University",
+      "id": "x-square-g1-official",
       "published_at": "2026-12-16",
-      "title": "確率制御理論を用いた遠隔自動運転の実証"
+      "url": "https://x2robot.com/en/pages/xrzero-g1",
+      "domain": "x2robot.com",
+      "organization": "X Square Robot",
+      "title": "XRZero-G1"
     },
     {
-      "id": "mitsubishi-ako",
-      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf",
-      "domain": "www.mitsubishielectric.co.jp",
-      "organization": "Mitsubishi Electric / Kyoto University / JST",
-      "published_at": "2026-12-16",
-      "title": "確率制御理論を用いた遠隔自動運転の実証 ―通信環境下での自動運転車の安定制御を実現―"
+      "id": "x-square-g1-repository",
+      "published_at": "2026-12-14",
+      "url": "https://github.com/X-Square-Robot/XRZero-G1",
+      "domain": "github.com",
+      "organization": "X Square Robot",
+      "title": "XRZero-G1: Cross-Embodiment Whole-Body Loco-Manipulation from Robot-Free Data"
     },
     {
-      "id": "pi1-research",
-      "url": "https://www.pi.website/blog/pi1",
-      "domain": "www.pi.website",
-      "organization": "Physical Intelligence",
-      "published_at": "2026-12-16",
-      "title": "π1: Expanding the Horizon of Physical Autonomy"
+      "id": "axis-rby1-offer",
+      "published_at": "2026-12-17",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000063795.html",
+      "domain": "prtimes.jp",
+      "organization": "Axis",
+      "title": "アクシス、韓国Rainbow Robotics社のモバイル双腕ロボット「RB-Y1」の販売・レンタル・実機デモ受付を開始"
     },
     {
-      "id": "reuters-pi-financing",
-      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-16",
-      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says"
+      "id": "hyundai-atlas-tech-talk",
+      "published_at": "2026-12-17",
+      "url": "https://www.hyundaimotorgroup.com/en/tv/atlas-robot-hmgma-end-to-end-task-evolution",
+      "domain": "www.hyundaimotorgroup.com",
+      "organization": "Hyundai Motor Group",
+      "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics"
     },
     {
-      "id": "sage-dexman-preprint",
-      "url": "https://arxiv.org/abs/2612.24998",
-      "domain": "arxiv.org",
-      "organization": "Chaojian Shi et al.",
+      "id": "boston-dynamics-long-jobs",
+      "published_at": "2026-12-16",
+      "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics",
+      "title": "Actions and Agents for Long-Horizon Work"
+    },
+    {
+      "id": "nn-humanoid-component-production",
       "published_at": "2026-12-15",
-      "title": "Grounding Dexterous World Action Models in Physical Representations"
+      "url": "https://investors.nninc.com/node/17861/pdf",
+      "domain": "investors.nninc.com",
+      "organization": "NN, Inc.",
+      "title": "NN, Inc. Announces New Business Wins and Ramp-up for Humanoid AI-Robotics Manufacturer"
     },
     {
-      "id": "synon-expo-opening",
-      "url": "https://synon.co.jp/article/news/2026-12-16-physical-ai-daily",
-      "domain": "synon.co.jp",
-      "organization": "Synon",
+      "id": "mantis-reflex-engine-announcement",
       "published_at": "2026-12-16",
-      "title": "Agility Digit 5がCES 2027へ、セレスがAIROB、韓国で人型ロボ配送"
-    },
-    {
-      "id": "elsa-phaise-programme",
-      "url": "https://www.elsa-jp.co.jp/newsrelease/phaise-2026-winter/",
-      "domain": "www.elsa-jp.co.jp",
-      "organization": "ELSA Japan",
-      "published_at": "2026-12-11",
-      "title": "第１回 フィジカルAI 実装戦略展（PHAISE 2026 冬）へ出展いたします"
-    },
-    {
-      "id": "yonhap-hanjin",
-      "url": "https://www.yna.co.kr/view/AKR20261214039200030",
-      "domain": "www.yna.co.kr",
-      "organization": "Yonhap",
-      "published_at": "2026-12-14",
-      "title": "한진-GS건설, 로봇 배송 협약…아파트 단지 3개월 시범운영"
-    },
-    {
-      "id": "herald-hanjin",
-      "url": "https://www.koreaherald.com/article/10968804",
-      "domain": "www.koreaherald.com",
-      "organization": "The Korea Herald",
-      "published_at": "2026-12-14",
-      "title": "GS E&C, Hanjin tap humanoid robots for apartment deliveries"
+      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Mantis Robotics",
+      "title": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids"
     }
   ]
 }
