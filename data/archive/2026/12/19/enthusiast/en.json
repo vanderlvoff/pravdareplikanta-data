@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-19",
+  "issue_id": "daily-2026-12-19",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-18T21:10:29Z",
+  "title": "How a robot knows where to move its arm",
+  "lead": "In a simulated test, air pressure bent a soft arm. A program used pictures and a record of its earlier commands to choose what pressure to apply next.",
+  "news": [
+    {
+      "id": "soft-vla-virtual-pneumatic-arm",
+      "title": "A soft robot arm follows images in a simulated test",
+      "summary": "Nilay Kushawaha and colleagues tested control of a soft pneumatic arm in the MuJoCo simulator. They reported a mean tracking error of 1.60 millimetres across six held-out shapes and 83.3 percent accuracy on a separate three-object task.",
+      "details": "Nilay Kushawaha and colleagues tested a controller for a soft arm in MuJoCo, a physics simulator. Air pressure bends two flexible modules and positions a gripper at the end. The team wanted to see whether software could follow a pictured movement and move an object according to a written instruction without getting direct readings of how far the arm had bent. They called the controller SOFT-VLA, a vision-language-action model that uses visual information and a task goal to choose robot actions.",
+      "technical_novelty": "The controller predicts pressure changes from images, a goal and earlier commands.",
+      "engineering_impact": "The design supports experiments without measuring the arm’s bend directly.",
+      "limitations": "Both evaluations took place in simulation.",
+      "evidence_status": "The researchers reported the method and results in a preprint.",
+      "published_at": "2026-12-17",
+      "organization": "Nilay Kushawaha et al.",
+      "source_ids": [
+        "soft-vla-preprint"
+      ],
+      "time_window": "72h",
+      "body": "Nilay Kushawaha and colleagues tested a controller for a soft arm in MuJoCo, a physics simulator. Air pressure bends two flexible modules and positions a gripper at the end. The team wanted to see whether software could follow a pictured movement and move an object according to a written instruction without getting direct readings of how far the arm had bent. They called the controller SOFT-VLA, a vision-language-action model that uses visual information and a task goal to choose robot actions.\n\nIn the tracking test, images showed the desired path. The separate object-handling test used instructions in ordinary language. In both, the software predicted sequences of pressure changes from the image, the goal and previous commands. Those commands tell the controller what it already asked the arm to do. The image shows what the arm looks like now. The proposal dispenses with physical markers, built-in position sensors and an explicit mechanical model of the arm.\n\nThe team reported a mean tracking error of 1.60 millimetres on six shapes reserved for evaluation. It also reported 83.3 percent accuracy in a separate task involving three objects. When adding skills, the researchers replayed recordings of earlier demonstrations to retain what the model had already learned. They reported better results and shorter training time than two comparison methods on their simulated tasks.\n\nThe camera and the record of preceding commands carry different information. Testing the same approach outside the simulator would show how clearly a camera reveals the arm’s shape when the view or lighting changes.",
+      "image": null
+    },
+    {
+      "id": "amazon-far-six-task-training-scores",
+      "title": "Amazon compares five training rounds on six physical robot tasks",
+      "summary": "Amazon’s Frontier AI & Robotics team reported a rise from 52 to 92 percent in the average score across six physical robot tasks. The team used the same tests to track progress across five rounds of pretraining.",
+      "details": "Amazon’s Frontier AI & Robotics team reported a series of tests of software for robot arms. The system removed pen caps, cleared plates and pulled packaged food out of a paper bag, among other jobs. Across six tests on physical equipment, the average score rose from 52 to 92 percent between the first and fifth rounds of pretraining. The team kept the same evaluation tasks so that it could track how performance on particular movements changed.",
+      "technical_novelty": "Smaller experiments test individual changes between large training runs.",
+      "engineering_impact": "Scoring intermediate steps shows where a robot gets to in a longer job.",
+      "limitations": "The figures are internal test scores based on progress within a time limit.",
+      "evidence_status": "Amazon Frontier AI & Robotics published the methods and measurements.",
+      "published_at": "2026-12-16",
+      "organization": "Amazon Frontier AI & Robotics",
+      "source_ids": [
+        "far1-manipulation-tests"
+      ],
+      "time_window": "72h",
+      "body": "Amazon’s Frontier AI & Robotics team reported a series of tests of software for robot arms. The system removed pen caps, cleared plates and pulled packaged food out of a paper bag, among other jobs. Across six tests on physical equipment, the average score rose from 52 to 92 percent between the first and fifth rounds of pretraining. The team kept the same evaluation tasks so that it could track how performance on particular movements changed.\n\nThe tests awarded credit for steps completed before time ran out. A robot might earn one point for each bottle placed in a bin or each pen cap removed. Each task score was averaged across ten episodes, and every task contributed equally to the combined score. Between large training runs, the researchers tested changes individually in shorter experiments. They could alter which recordings the model learned from or how the software represented the action it was supposed to take. Results from those studies helped determine which changes to keep for the next large run.\n\nIn a separate demonstration, robots picked up products, turned them to present a barcode and placed them in destination bins. Four stations used the same software in parallel for almost four hours. Of 1,089 test barcodes, fourteen had appeared during training. Items with missing or unreadable codes could be placed in an exception bin while the station continued working.\n\nIf the robot puts only two bottles in the bin, both can count towards its score. A pen task uses a different rule and counts each cap removed. This preserves information about partial progress within the time limit.",
+      "image": null
+    },
+    {
+      "id": "boston-dynamics-veho-doorstep-trial",
+      "title": "Why a person maps a robot’s walk to the porch",
+      "summary": "Boston Dynamics and Veho are testing doorstep deliveries near Boston. A person first maps the route from the vehicle to the door so the machine can follow it around lawns and flowerbeds.",
+      "details": "Boston Dynamics and US delivery company Veho said on December 15 that they are testing the four-legged Spot robot in residential neighbourhoods around Boston. The partners want to see whether it can take a parcel from the delivery vehicle to a door while a driver makes another delivery. A person maps the path before the robot follows it. The project tests how drivers and machines can share short trips from the vehicle to separate addresses.",
+      "technical_novelty": "The companies plan for drivers and robots to make deliveries in parallel using routes initially mapped by a person.",
+      "engineering_impact": "Delivery has to respect a recipient’s placement choice and the layout of each property.",
+      "limitations": "The partners report that the trial is underway. They gave no completion rate or cost per parcel.",
+      "evidence_status": "Boston Dynamics and Veho jointly announced the trial and plans.",
+      "published_at": "2026-12-15",
+      "organization": "Boston Dynamics / Veho",
+      "source_ids": [
+        "boston-dynamics-veho-trial"
+      ],
+      "time_window": "7d",
+      "body": "Boston Dynamics and US delivery company Veho said on December 15 that they are testing the four-legged Spot robot in residential neighbourhoods around Boston. The partners want to see whether it can take a parcel from the delivery vehicle to a door while a driver makes another delivery. A person maps the path before the robot follows it. The project tests how drivers and machines can share short trips from the vehicle to separate addresses.\n\nThe layout can differ from one home to the next. A route might include steps and a paved path, with bins or other things left near the door. The companies describe mapping a path that keeps the robot off lawns and flower beds. The service is also intended to preserve the customer’s choice of where to leave the parcel and whether to request delivery by a person. Boston Dynamics says its coordination software will help organise the work of drivers and robots.\n\nTesting in the Boston area had already begun when the companies announced the partnership. They expect training for drivers to start in early 2027, with wider deployment anticipated later in the year. They gave no figures on the number of households reached, the share of deliveries completed at the chosen place or how often a person intervened. Those observations would help explain which kinds of route save a driver time. The trial has to fit the walk to the door into the rest of the delivery round.\n\nDelivering to a new address differs from visiting a familiar porch. A customer may ask for a parcel to be placed under a cover or beside a door. The choice of placement stays part of the order.",
+      "image": null
+    },
+    {
+      "id": "tokyo-metropolitan-government-three-robotics-pilots",
+      "title": "Tokyo names partners for three robotics trials at its government complex",
+      "summary": "The Tokyo Metropolitan Government announced partners for three robotics projects. The first, an indoor drone trial with Liberaware, is scheduled to start on December 24.",
+      "details": "The Tokyo Metropolitan Government named companies on December 18 for three robotics trials in or around the metropolitan government complex. The first is scheduled for December 24. Liberaware is to test autonomous drone flight indoors and the use of computer recognition in building security. The city also identified the companies selected to explore visitor guidance with humanoid robots and food delivery by drone from nearby businesses.",
+      "technical_novelty": "The programme separates indoor flight, guidance for visitors and food delivery into distinct trials.",
+      "engineering_impact": "A government complex gives the partners a place to test how the equipment fits everyday operations.",
+      "limitations": "Tokyo named the partners and dated the first trial. Details on the two other projects are due separately.",
+      "evidence_status": "The Tokyo Metropolitan Government announced the selections and plans.",
+      "published_at": "2026-12-18",
+      "organization": "Tokyo Metropolitan Government",
+      "source_ids": [
+        "tokyo-metropolitan-robotics-pilots",
+        "liberaware-tokyo-pilot"
+      ],
+      "time_window": "24h",
+      "body": "The Tokyo Metropolitan Government named companies on December 18 for three robotics trials in or around the metropolitan government complex. The first is scheduled for December 24. Liberaware is to test autonomous drone flight indoors and the use of computer recognition in building security. The city also identified the companies selected to explore visitor guidance with humanoid robots and food delivery by drone from nearby businesses.\n\nTokyo named AVITA and Highlanders for the visitor guidance programme. Officials said that they would release the details later. The announcement therefore leaves open what visitors might ask, how far a robot would accompany a person and when a human member of staff would take over. A separate company, MCD3, was picked for the food project. Its trial concerns getting meals and drinks from businesses around the government complex, which is a different use of a flying machine from the indoor trial.\n\nThe government is using its own buildings as a place to examine how equipment fits daily work. The programme calls for investigation of technical, operational and institutional issues. Liberaware says the first project is scheduled to run through the end of March 2027. Tokyo’s announcement gives the date for that indoor test and leaves a later announcement for the other projects.\n\nAn indoor guide helps visitors find a destination, while a food delivery drone has to carry an item between locations. Tokyo has published a start date for the separate indoor flight trial.",
+      "image": null
+    },
+    {
+      "id": "muso-action-universal-robots-shared-arm-development",
+      "title": "Muso Action pairs robot learning with a shared industrial platform",
+      "summary": "Japan’s Muso Action announced a partnership with the maker of Universal Robots arms. The companies plan to use the same industrial platform for collecting examples, training software and testing at work sites.",
+      "details": "Japan’s Muso Action said on December 18 that it would work with Teradyne Robotics on tasks such as selecting goods and sorting parts in factories and warehouses. Teradyne makes Universal Robots arms, industrial machines intended for work near people under specified conditions. The partners aim to collect movement examples, train software and test it at work sites using the same family of arms. That would reduce changes associated with developing on one type of equipment and trying the software on another.",
+      "technical_novelty": "The approach combines actions suggested by a vision-and-language model with force control and predefined rules.",
+      "engineering_impact": "A shared arm platform reduces the number of hardware changes between development and field evaluation.",
+      "limitations": "The announcement describes plans and applications. It gives no results from the new partnership.",
+      "evidence_status": "Muso Action announced the partnership and development programme.",
+      "published_at": "2026-12-18",
+      "organization": "Muso Action / Teradyne Robotics",
+      "source_ids": [
+        "muso-action-universal-robots-announcement"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Muso Action said on December 18 that it would work with Teradyne Robotics on tasks such as selecting goods and sorting parts in factories and warehouses. Teradyne makes Universal Robots arms, industrial machines intended for work near people under specified conditions. The partners aim to collect movement examples, train software and test it at work sites using the same family of arms. That would reduce changes associated with developing on one type of equipment and trying the software on another.\n\nThe company plans to combine a vision-language-action model with other ways of controlling movement. The model uses an image and a task instruction to generate actions. Force control lets the system regulate how hard a tool presses or pulls when it touches an object. Predefined rules specify some behaviour separately from the model. The project aims to test whether the combination can meet requirements for both speed and the proportion of tasks completed correctly.\n\nThe partnership comes under a Universal Robots programme in Japan. Its stated support includes access to development and test equipment, technical help and introductions to potential trial projects. Muso Action also says that it was selected in September for GENIAC, a Japanese government-backed programme in which it is working on a model for warehouse picking, or selecting individual items. The new partnership addresses a wider group of light industrial tasks, including sorting parts.\n\nAn arm can remain the same while the packages and their arrangement change. The proposed tests are meant to show how it handles those differences when picking goods or sorting parts.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "An image shows how a soft arm has bent",
+    "summary": "Researchers tested a controller that looks at the arm’s shape and uses earlier commands to choose its next pressure changes.",
+    "implications": "The setup lets researchers investigate movement when several parts of the arm can bend together."
+  },
+  "sources": [
+    {
+      "id": "soft-vla-preprint",
+      "url": "https://arxiv.org/abs/2612.28667",
+      "domain": "arxiv.org",
+      "organization": "Nilay Kushawaha et al.",
+      "published_at": "2026-12-17",
+      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation"
+    },
+    {
+      "id": "far1-manipulation-tests",
+      "url": "https://far.amazon/blog/far-1-manipulation/",
+      "domain": "far.amazon",
+      "organization": "Amazon Frontier AI & Robotics",
+      "published_at": "2026-12-16",
+      "title": "FAR-1 Manipulation: Toward Scalable and Deployable Physical AI"
+    },
+    {
+      "id": "boston-dynamics-veho-trial",
+      "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+      "domain": "bostondynamics.com",
+      "organization": "Boston Dynamics / Veho",
+      "published_at": "2026-12-15",
+      "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery"
+    },
+    {
+      "id": "tokyo-metropolitan-robotics-pilots",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121804",
+      "domain": "www.metro.tokyo.lg.jp",
+      "organization": "Tokyo Metropolitan Government",
+      "published_at": "2026-12-18",
+      "title": "フィジカルAI実証事業 ドローン警備実証開始"
+    },
+    {
+      "id": "liberaware-tokyo-pilot",
+      "url": "https://prtimes.com/main/html/rd/p/000000211.000031759.html",
+      "domain": "prtimes.com",
+      "organization": "Liberaware",
+      "published_at": "2026-12-18",
+      "title": "Liberaware、東京都「フィジカルAI実証事業（令和8年度第1期）」に採択"
+    },
+    {
+      "id": "muso-action-universal-robots-announcement",
+      "url": "https://news.toremaga.com/computer/ai/4419353.html",
+      "domain": "news.toremaga.com",
+      "organization": "Muso Action",
+      "published_at": "2026-12-18",
+      "title": "Muso Action、ユニバーサルロボットとフィジカルAI分野でパートナーシップを開始"
+    }
+  ]
+}
