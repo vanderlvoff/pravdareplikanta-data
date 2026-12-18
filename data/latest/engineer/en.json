@@ -2,186 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-18",
-  "issue_id": "daily-2026-12-18",
+  "issue_date": "2026-12-19",
+  "issue_id": "daily-2026-12-19",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-17T21:05:33Z",
-  "title": "From factory order to robot motion",
-  "lead": "A robot at a Hyundai trial received a factory order, sorted parts and sent back its progress. Separately, X Square Robot tested whether recorded human movements could guide different machines.",
+  "generated_at": "2026-12-18T21:10:29Z",
+  "title": "Measuring progress in robot arm tests",
+  "lead": "Amazon compared five training rounds on six physical tasks. Separately, researchers tested whether a soft robotic arm could follow images of a desired movement in simulation.",
   "news": [
     {
-      "id": "atlas-hyundai-sequencing-week-trial",
-      "title": "Atlas fills parts carts from factory orders at a Hyundai test site",
-      "summary": "Boston Dynamics reported a week-long Atlas trial at Hyundai’s Georgia plant. It reported a 98 percent end-to-end completion rate for part sequencing and a 9.5 percent intervention rate.",
-      "details": "Boston Dynamics described a week-long trial of its Atlas humanoid at Hyundai Motor Group Metaplant America in Georgia. In a test area designed to reproduce factory conditions, the robot assembled parts onto a cart in the order needed by the vehicle assembly line. The jobs lasted more than twenty minutes and covered ten to twenty pieces of vehicle trim at a time. A Hyundai presentation dated December 17 explains how the trial joined the physical job to the flow of work orders.",
-      "technical_novelty": "Atlas received orders from production software, selected the parts, scanned their barcodes and reported completion.",
-      "engineering_impact": "The software separates decisions about a job from the controls for balance and motion.",
-      "limitations": "The work ran in a test environment built to resemble factory conditions. The completion rate includes cases with human assistance.",
-      "evidence_status": "Boston Dynamics published the results and Hyundai Motor Group presented the trial.",
-      "published_at": "2026-12-17",
-      "organization": "Boston Dynamics / Hyundai Motor Group",
-      "source_ids": [
-        "hyundai-atlas-tech-talk",
-        "boston-dynamics-long-jobs"
-      ],
-      "time_window": "24h",
-      "body": "Boston Dynamics described a week-long trial of its Atlas humanoid at Hyundai Motor Group Metaplant America in Georgia. In a test area designed to reproduce factory conditions, the robot assembled parts onto a cart in the order needed by the vehicle assembly line. The jobs lasted more than twenty minutes and covered ten to twenty pieces of vehicle trim at a time. A Hyundai presentation dated December 17 explains how the trial joined the physical job to the flow of work orders.\n\nThe manufacturing execution system, software that coordinates work on the factory floor, identified the next part. The robot selected the correct variant from the supplier’s container, carried it to the sequencing cart and scanned the barcode before placing it in the assigned slot. It checked completion and sent the status back to the order system. A dropped part could be picked up and taken to a discard shelf. Boston Dynamics reported 98 percent end-to-end completion and a 9.5 percent intervention rate. Most interventions used prompts in ordinary language without anyone taking direct control of the movements.\n\nJob software interpreted the order and tracked progress about once every three seconds. A separate model issued action commands for walking and two-handed work five times a second. A lower layer maintained balance and controlled the whole body fifty times a second.\n\nThose layers allow different faults to be investigated separately. An order can be interpreted correctly even when the motion that should place the part in its slot fails.",
-      "image": null
-    },
-    {
-      "id": "x-square-xrzero-g1-human-motion-capture",
-      "title": "Human demonstrations teach robots new jobs without a robot in the recording",
-      "summary": "X Square Robot described a wearable system that records walking and two-handed work with portable grippers. The company tested the transfer of learned skills to three robot platforms in 740 trials across 18 tasks.",
-      "details": "X Square Robot presented XRZero-G1, a system for recording human movements to teach robots. An operator wears a head-mounted unit and carries two portable grippers. The setup records walking, changes in height and coordinated use of both hands in the same session. The team tested whether such recordings could be used for post-training, which means adapting an already trained controller to a specific new task.",
-      "technical_novelty": "Cameras and motion sensors track the two grippers and the person’s movements together.",
-      "engineering_impact": "The recordings support adaptation to a target task using demonstrations supplied by people.",
-      "limitations": "The no-robot-demonstration condition applies to target-task adaptation. Each physical platform still needs calibration.",
-      "evidence_status": "X Square Robot published the methods, data preview and its evaluation results.",
+      "id": "amazon-far-six-task-training-scores",
+      "title": "Amazon compares five training rounds on six physical robot tasks",
+      "summary": "Amazon’s Frontier AI & Robotics team reported a rise from 52 to 92 percent in the average score across six physical robot tasks. The team used the same tests to track progress across five rounds of pretraining.",
+      "details": "Amazon’s Frontier AI & Robotics team reported a series of tests of software for robot arms. The system removed pen caps, cleared plates and pulled packaged food out of a paper bag, among other jobs. Across six tests on physical equipment, the average score rose from 52 to 92 percent between the first and fifth rounds of pretraining. The team kept the same evaluation tasks so that it could track how performance on particular movements changed.",
+      "technical_novelty": "Smaller experiments test individual changes between large training runs.",
+      "engineering_impact": "Scoring intermediate steps shows where a robot gets to in a longer job.",
+      "limitations": "The figures are internal test scores based on progress within a time limit.",
+      "evidence_status": "Amazon Frontier AI & Robotics published the methods and measurements.",
       "published_at": "2026-12-16",
-      "organization": "X Square Robot",
+      "organization": "Amazon Frontier AI & Robotics",
       "source_ids": [
-        "x-square-g1-official",
-        "x-square-g1-repository"
+        "far1-manipulation-tests"
       ],
       "time_window": "72h",
-      "body": "X Square Robot presented XRZero-G1, a system for recording human movements to teach robots. An operator wears a head-mounted unit and carries two portable grippers. The setup records walking, changes in height and coordinated use of both hands in the same session. The team tested whether such recordings could be used for post-training, which means adapting an already trained controller to a specific new task.\n\nThe cameras estimate movement together with inertial sensors that measure acceleration and rotation. The system synchronizes images with the paths of the grippers, checks the recordings and converts their movements into commands suited to a particular machine. Some configurations also record touch or the force applied at contact. The developers released a technical report and a preview containing one hundred hours of recordings. The duration describes the material gathered for training. Separate trials measured the results on physical robots.\n\nThe team reports 740 trials on physical equipment across 18 tasks. In a set of four tasks requiring precise contact, the version with touch information completed 32 of 40 trials, an average of 80 percent. The version using vision scored 67.5 percent on the same set. A separate set of eight mobile tasks produced 51 successes in 80 trials for the method with additional training on recovery examples. The two sets test different abilities.\n\nEach physical platform still needs calibration and translation of the stored motions into its own controls. The restriction on robot demonstrations concerns adaptation to the target job, and the earlier training stage may use robot data.",
+      "body": "Amazon’s Frontier AI & Robotics team reported a series of tests of software for robot arms. The system removed pen caps, cleared plates and pulled packaged food out of a paper bag, among other jobs. Across six tests on physical equipment, the average score rose from 52 to 92 percent between the first and fifth rounds of pretraining. The team kept the same evaluation tasks so that it could track how performance on particular movements changed.\n\nThe tests awarded credit for steps completed before time ran out. A robot might earn one point for each bottle placed in a bin or each pen cap removed. Each task score was averaged across ten episodes, and every task contributed equally to the combined score. Between large training runs, the researchers tested changes individually in shorter experiments. They could alter which recordings the model learned from or how the software represented the action it was supposed to take. Results from those studies helped determine which changes to keep for the next large run.\n\nIn a separate demonstration, robots picked up products, turned them to present a barcode and placed them in destination bins. Four stations used the same software in parallel for almost four hours. Of 1,089 test barcodes, fourteen had appeared during training. Items with missing or unreadable codes could be placed in an exception bin while the station continued working.\n\nA comparison needs identical time limits and scoring rules. Amazon reports processing three trillion tokens, or units of encoded training data, in each large run and using more than one hundred thousand graphics processor hours. The short experiments help the team choose changes before committing those resources again.",
       "image": null
     },
     {
-      "id": "axis-rainbow-rby1-japan-order-rental",
-      "title": "Axis opens Japanese orders for a two-armed robot on wheels",
-      "summary": "Japan’s Axis began accepting applications to buy, rent or see a demonstration of a Rainbow Robotics research robot. The machine has seven independently controlled degrees of freedom in each arm and a choice of two wheeled bases.",
-      "details": "Japan’s Axis opened applications on December 17 to buy, rent or see a demonstration of the RB-Y1 research robot from South Korea’s Rainbow Robotics. The machine puts two arms on a single wheeled base. Each arm has seven degrees of freedom, meaning seven independent ways its mechanism can move. This gives a research team a platform on which to test how a machine approaches an object and works with either or both arms.",
-      "technical_novelty": "Customers choose sensing and gripping equipment when specifying the platform.",
-      "engineering_impact": "The same platform supports experiments that combine travel with work by both arms.",
-      "limitations": "The Japanese distributor announced availability by application. It gave no results from customer applications.",
-      "evidence_status": "Axis published the Japanese sales announcement and specifications.",
+      "id": "soft-vla-virtual-pneumatic-arm",
+      "title": "A soft robot arm follows images in a simulated test",
+      "summary": "Nilay Kushawaha and colleagues tested control of a soft pneumatic arm in the MuJoCo simulator. They reported a mean tracking error of 1.60 millimetres across six held-out shapes and 83.3 percent accuracy on a separate three-object task.",
+      "details": "Nilay Kushawaha and colleagues tested a controller for a soft arm in MuJoCo, a physics simulator. Air pressure bends two flexible modules and positions a gripper at the end. The team wanted to see whether software could follow a pictured movement and move an object according to a written instruction without getting direct readings of how far the arm had bent. They called the controller SOFT-VLA, a vision-language-action model that uses visual information and a task goal to choose robot actions.",
+      "technical_novelty": "The controller predicts pressure changes from images, a goal and earlier commands.",
+      "engineering_impact": "The design supports experiments without measuring the arm’s bend directly.",
+      "limitations": "Both evaluations took place in simulation.",
+      "evidence_status": "The researchers reported the method and results in a preprint.",
       "published_at": "2026-12-17",
-      "organization": "Axis / Rainbow Robotics",
+      "organization": "Nilay Kushawaha et al.",
       "source_ids": [
-        "axis-rby1-offer"
-      ],
-      "time_window": "24h",
-      "body": "Japan’s Axis opened applications on December 17 to buy, rent or see a demonstration of the RB-Y1 research robot from South Korea’s Rainbow Robotics. The machine puts two arms on a single wheeled base. Each arm has seven degrees of freedom, meaning seven independent ways its mechanism can move. This gives a research team a platform on which to test how a machine approaches an object and works with either or both arms.\n\nAxis lists two base configurations. The A model turns by driving its wheels at different speeds. The M model uses wheels with angled rollers that let the chassis slide sideways without first turning. The listed total masses are 131 and 170 kilograms respectively. An arm supports a nominal payload of three kilograms, and its reach to the wrist is 600 millimetres. The distributor lists two wrist versions, one for precise repeatable operations and one for remote control and learning. Cameras and laser range sensors are specified separately, and the robot provides brackets for them.\n\nAxis lists development tools for Python and C++ and drivers for ROS 2, which lets separate robot programs exchange data. It also lists compatibility with MuJoCo and NVIDIA Isaac Sim and Isaac Lab, tools for simulating motion and contact or training controllers. A physical platform lets researchers check what happens when movements developed in those environments are run on an actual machine.\n\nA comparison should specify the base, wrist and sensors. A side-step command that works on the M base cannot be used as an equivalent physical manoeuvre on the A base.",
-      "image": null
-    },
-    {
-      "id": "mantis-reflex-engine-third-party-offer",
-      "title": "Mantis offers its robot protection system to other manufacturers",
-      "summary": "US company Mantis Robotics opened its person-detection and motion-limiting system to other robot makers. Its design sends information from sensors and a nearby processor to a separate safety controller.",
-      "details": "US company Mantis Robotics announced that it will offer its robot safety system to other manufacturers, including makers of machines that travel and operate arms. The system combines sensors on the machine, a processor close to those sensors and a controller that can limit motion. The company wants robot manufacturers to fit those parts to their own machinery so they can detect an approaching person and adjust how the machine moves.",
-      "technical_novelty": "Body-mounted sensors monitor the surroundings, while a separate controller enforces protective actions.",
-      "engineering_impact": "The developer is offering the approach for robots with different physical designs.",
-      "limitations": "The release describes validation of the Mantis system. A third-party machine still needs assessment in its own configuration.",
-      "evidence_status": "Mantis published the announcement and describes the functions of its own system.",
-      "published_at": "2026-12-16",
-      "organization": "Mantis Robotics",
-      "source_ids": [
-        "mantis-reflex-engine-announcement"
+        "soft-vla-preprint"
       ],
       "time_window": "72h",
-      "body": "US company Mantis Robotics announced that it will offer its robot safety system to other manufacturers, including makers of machines that travel and operate arms. The system combines sensors on the machine, a processor close to those sensors and a controller that can limit motion. The company wants robot manufacturers to fit those parts to their own machinery so they can detect an approaching person and adjust how the machine moves.\n\nSensors mounted on the robot travel with it. The nearby processor uses their readings, and a separate controller enforces the protective response. Mantis also describes a software module that helps distinguish people from moving equipment such as carts. The developer says this software works alongside the safety controller, which retains authority over protective functions. That separation lets a test distinguish between what the software identified and what the machine actually did.\n\nMantis says the safety functions in its own system were validated to Performance Level d, or PL d, under ISO 13849 and ISO 10218. The standards concern the reliability of control functions related to safety and the requirements for industrial robots. The release identifies existing Mantis machines as the basis for the design. The company expects to announce additional deployments by other manufacturers in 2027.\n\nAn integrator will need evidence for the response of the actual machine, from detection to change in motion. The robot’s geometry and how it slows down are part of the conditions for that assessment.",
+      "body": "Nilay Kushawaha and colleagues tested a controller for a soft arm in MuJoCo, a physics simulator. Air pressure bends two flexible modules and positions a gripper at the end. The team wanted to see whether software could follow a pictured movement and move an object according to a written instruction without getting direct readings of how far the arm had bent. They called the controller SOFT-VLA, a vision-language-action model that uses visual information and a task goal to choose robot actions.\n\nIn the tracking test, images showed the desired path. The separate object-handling test used instructions in ordinary language. In both, the software predicted sequences of pressure changes from the image, the goal and previous commands. Those commands tell the controller what it already asked the arm to do. The image shows what the arm looks like now. The proposal dispenses with physical markers, built-in position sensors and an explicit mechanical model of the arm.\n\nThe team reported a mean tracking error of 1.60 millimetres on six shapes reserved for evaluation. It also reported 83.3 percent accuracy in a separate task involving three objects. When adding skills, the researchers replayed recordings of earlier demonstrations to retain what the model had already learned. They reported better results and shorter training time than two comparison methods on their simulated tasks.\n\nA replication should keep the pictured goals and the transfer scoring separate. On a physical arm, the response to pressure and changes in the camera image could affect how closely a command produces the intended bend.",
       "image": null
     },
     {
-      "id": "us-senate-nvidia-export-oversight-december-hearing",
-      "title": "US senators question enforcement of NVIDIA chip export controls",
-      "summary": "The US Senate Banking Committee heard from Commerce Secretary Howard Lutnick on December 17. Senators asked why the department took months to add Singapore-based Megaspeed to a restricted list after it came under suspicion of diverting chips.",
-      "details": "The US Senate Banking Committee questioned Commerce Secretary Howard Lutnick on December 17 about enforcement of rules governing the export of computing chips. Its questions focused on NVIDIA and Megaspeed, a Singapore-based former buyer of large quantities of NVIDIA’s artificial intelligence accelerators. Reuters reported that authorities in the United States and Singapore are investigating suspected diversion of chips to China. Megaspeed has said it conducts lawful business. The committee’s own hearing page confirms the subject and the witness.",
-      "technical_novelty": "The committee is examining export licences for accelerators and how restrictions were enforced for a particular recipient.",
-      "engineering_impact": "Buying hardware and renting computing capacity abroad depend on different arrangements.",
-      "limitations": "The investigations continue after the hearing. Reuters and AP continue to identify Jensen Huang as NVIDIA’s CEO.",
-      "evidence_status": "The Senate committee records the hearing. Reuters and the Associated Press covered the proceedings independently.",
-      "published_at": "2026-12-17",
-      "organization": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "id": "muso-action-universal-robots-shared-arm-development",
+      "title": "Muso Action pairs robot learning with a shared industrial platform",
+      "summary": "Japan’s Muso Action announced a partnership with the maker of Universal Robots arms. The companies plan to use the same industrial platform for collecting examples, training software and testing at work sites.",
+      "details": "Japan’s Muso Action said on December 18 that it would work with Teradyne Robotics on tasks such as selecting goods and sorting parts in factories and warehouses. Teradyne makes Universal Robots arms, industrial machines intended for work near people under specified conditions. The partners aim to collect movement examples, train software and test it at work sites using the same family of arms. That would reduce changes associated with developing on one type of equipment and trying the software on another.",
+      "technical_novelty": "The approach combines actions suggested by a vision-and-language model with force control and predefined rules.",
+      "engineering_impact": "A shared arm platform reduces the number of hardware changes between development and field evaluation.",
+      "limitations": "The announcement describes plans and applications. It gives no results from the new partnership.",
+      "evidence_status": "Muso Action announced the partnership and development programme.",
+      "published_at": "2026-12-18",
+      "organization": "Muso Action / Teradyne Robotics",
       "source_ids": [
-        "senate-export-hearing",
-        "reuters-lutnick-megaspeed-hearing",
-        "ap-lutnick-chip-exports-hearing"
+        "muso-action-universal-robots-announcement"
       ],
       "time_window": "24h",
-      "body": "The US Senate Banking Committee questioned Commerce Secretary Howard Lutnick on December 17 about enforcement of rules governing the export of computing chips. Its questions focused on NVIDIA and Megaspeed, a Singapore-based former buyer of large quantities of NVIDIA’s artificial intelligence accelerators. Reuters reported that authorities in the United States and Singapore are investigating suspected diversion of chips to China. Megaspeed has said it conducts lawful business. The committee’s own hearing page confirms the subject and the witness.\n\nSenators asked why the department waited until November to put Megaspeed on its list of organisations subject to restrictions on receiving US technology. Lutnick cited NVIDIA’s earlier decision to stop selling to the customer. Several senators distinguished the limits a supplier sets on its own sales from restrictions that the government can enforce. Reuters reported that committee chair Tim Scott said the panel would seek testimony from NVIDIA’s board and general counsel. Both Reuters and AP identified Jensen Huang as the company’s chief executive.\n\nRobotics teams can use this class of accelerator to train larger control models or process extensive collections of data. Export controls govern who can acquire the hardware and on what terms. AP also described discussion of rules for remote access to advanced accelerators at data centres abroad. Ordering equipment from a supplier and renting computing capacity from a service involve different recipients and delivery arrangements.\n\nA robotics team planning to train and deploy a model needs to know which hardware it can actually use at each site. The continuing inquiry concerns access to accelerators and the enforcement of existing rules.",
+      "body": "Japan’s Muso Action said on December 18 that it would work with Teradyne Robotics on tasks such as selecting goods and sorting parts in factories and warehouses. Teradyne makes Universal Robots arms, industrial machines intended for work near people under specified conditions. The partners aim to collect movement examples, train software and test it at work sites using the same family of arms. That would reduce changes associated with developing on one type of equipment and trying the software on another.\n\nThe company plans to combine a vision-language-action model with other ways of controlling movement. The model uses an image and a task instruction to generate actions. Force control lets the system regulate how hard a tool presses or pulls when it touches an object. Predefined rules specify some behaviour separately from the model. The project aims to test whether the combination can meet requirements for both speed and the proportion of tasks completed correctly.\n\nThe partnership comes under a Universal Robots programme in Japan. Its stated support includes access to development and test equipment, technical help and introductions to potential trial projects. Muso Action also says that it was selected in September for GENIAC, a Japanese government-backed programme in which it is working on a model for warehouse picking, or selecting individual items. The new partnership addresses a wider group of light industrial tasks, including sorting parts.\n\nEven with the same arm, a trial needs to record the gripper, sensors and working coordinates. A change in these conditions can affect the comparison between lab results and performance at a work site.",
+      "image": null
+    },
+    {
+      "id": "tokyo-metropolitan-government-three-robotics-pilots",
+      "title": "Tokyo names partners for three robotics trials at its government complex",
+      "summary": "The Tokyo Metropolitan Government announced partners for three robotics projects. The first, an indoor drone trial with Liberaware, is scheduled to start on December 24.",
+      "details": "The Tokyo Metropolitan Government named companies on December 18 for three robotics trials in or around the metropolitan government complex. The first is scheduled for December 24. Liberaware is to test autonomous drone flight indoors and the use of computer recognition in building security. The city also identified the companies selected to explore visitor guidance with humanoid robots and food delivery by drone from nearby businesses.",
+      "technical_novelty": "The programme separates indoor flight, guidance for visitors and food delivery into distinct trials.",
+      "engineering_impact": "A government complex gives the partners a place to test how the equipment fits everyday operations.",
+      "limitations": "Tokyo named the partners and dated the first trial. Details on the two other projects are due separately.",
+      "evidence_status": "The Tokyo Metropolitan Government announced the selections and plans.",
+      "published_at": "2026-12-18",
+      "organization": "Tokyo Metropolitan Government",
+      "source_ids": [
+        "tokyo-metropolitan-robotics-pilots",
+        "liberaware-tokyo-pilot"
+      ],
+      "time_window": "24h",
+      "body": "The Tokyo Metropolitan Government named companies on December 18 for three robotics trials in or around the metropolitan government complex. The first is scheduled for December 24. Liberaware is to test autonomous drone flight indoors and the use of computer recognition in building security. The city also identified the companies selected to explore visitor guidance with humanoid robots and food delivery by drone from nearby businesses.\n\nTokyo named AVITA and Highlanders for the visitor guidance programme. Officials said that they would release the details later. The announcement therefore leaves open what visitors might ask, how far a robot would accompany a person and when a human member of staff would take over. A separate company, MCD3, was picked for the food project. Its trial concerns getting meals and drinks from businesses around the government complex, which is a different use of a flying machine from the indoor trial.\n\nThe government is using its own buildings as a place to examine how equipment fits daily work. The programme calls for investigation of technical, operational and institutional issues. Liberaware says the first project is scheduled to run through the end of March 2027. Tokyo’s announcement gives the date for that indoor test and leaves a later announcement for the other projects.\n\nA visitor guidance test could count questions answered and referrals to a staff member. For delivery the teams could measure the time from request to handover. Tokyo has yet to publish the actual criteria for those two trials.",
+      "image": null
+    },
+    {
+      "id": "micron-fy2027-q1-memory-demand-outlook",
+      "title": "Micron reports higher revenue and flags pressure on part of memory demand",
+      "summary": "US memory maker Micron reported $63.61 billion in revenue for the first quarter of fiscal 2027. Management cited export licensing, data centre regulation and weak Chinese consumer demand as factors affecting its outlook.",
+      "details": "US memory maker Micron published results on December 17 for the first quarter of its fiscal 2027, which ended on December 3. Revenue reached $63.61 billion, up from $54.23 billion in the previous quarter. Micron supplies memory for a range of equipment, from data centres to computers that process information on the machine itself. Management gave a forecast for the following quarter and discussed factors affecting demand in some markets.",
+      "technical_novelty": "The report puts realised memory sales alongside the next quarter’s forecast.",
+      "engineering_impact": "The conditions for acquiring memory and computing equipment vary by market and type of system.",
+      "limitations": "The quarterly figures aggregate multiple markets. They give no equipment prices or delivery dates for robotics projects.",
+      "evidence_status": "Micron published its results. Reuters independently covered management’s comments.",
+      "published_at": "2026-12-17",
+      "organization": "Micron Technology",
+      "source_ids": [
+        "micron-fy27-q1-results",
+        "reuters-micron-export-demand"
+      ],
+      "time_window": "24h",
+      "body": "US memory maker Micron published results on December 17 for the first quarter of its fiscal 2027, which ended on December 3. Revenue reached $63.61 billion, up from $54.23 billion in the previous quarter. Micron supplies memory for a range of equipment, from data centres to computers that process information on the machine itself. Management gave a forecast for the following quarter and discussed factors affecting demand in some markets.\n\nThe company forecasts $68 billion of revenue, plus or minus $1.5 billion. Reuters reported that management pointed to export licensing, data centre rules and financing, and weak consumer demand in China. Chief executive Sanjay Mehrotra estimated the combined effect of those factors at a single-digit percentage of the total potential industry market in 2027 and 2028. The public figures give no estimate of how much of that effect comes from each factor.\n\nA robotics project can draw on different memory products at different stages. Training a large control model can use data centre servers whose accelerators and memory are bought together. A computer that processes camera images and runs a control loop on the robot can use differently specified parts. Micron’s financial statement combines sales across markets, so it gives a view of the supplier’s position without resolving those procurement choices.\n\nAn engineering team needs separate lists for training servers and equipment on the robot. Lead times depend on the particular components selected and are outside this quarter’s forecast.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Three rates of control on the factory floor",
-    "summary": "In the Atlas trial, the software updated the next goal about once every three seconds, issued five motion commands a second and adjusted body control fifty times a second.",
-    "implications": "An evaluation can trace a fault to the choice of part, the movement into its slot or the adjustment that keeps the body balanced."
+    "title": "A task score counts completed steps",
+    "summary": "Amazon measured how much each robot finished within a time limit, with credit for individual pen caps removed or bottles placed in a bin.",
+    "implications": "Keeping the scoring rules fixed makes it possible to compare training runs and see which operations improved."
   },
   "sources": [
     {
-      "id": "hyundai-atlas-tech-talk",
-      "published_at": "2026-12-17",
-      "url": "https://www.hyundaimotorgroup.com/en/tv/atlas-robot-hmgma-end-to-end-task-evolution",
-      "domain": "www.hyundaimotorgroup.com",
-      "organization": "Hyundai Motor Group",
-      "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics"
-    },
-    {
-      "id": "boston-dynamics-long-jobs",
+      "id": "far1-manipulation-tests",
+      "url": "https://far.amazon/blog/far-1-manipulation/",
+      "domain": "far.amazon",
+      "organization": "Amazon Frontier AI & Robotics",
       "published_at": "2026-12-16",
-      "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics",
-      "title": "Actions and Agents for Long-Horizon Work"
+      "title": "FAR-1 Manipulation: Toward Scalable and Deployable Physical AI"
     },
     {
-      "id": "x-square-g1-official",
-      "published_at": "2026-12-16",
-      "url": "https://x2robot.com/en/pages/xrzero-g1",
-      "domain": "x2robot.com",
-      "organization": "X Square Robot",
-      "title": "XRZero-G1"
-    },
-    {
-      "id": "x-square-g1-repository",
-      "published_at": "2026-12-14",
-      "url": "https://github.com/X-Square-Robot/XRZero-G1",
-      "domain": "github.com",
-      "organization": "X Square Robot",
-      "title": "XRZero-G1: Cross-Embodiment Whole-Body Loco-Manipulation from Robot-Free Data"
-    },
-    {
-      "id": "axis-rby1-offer",
+      "id": "soft-vla-preprint",
+      "url": "https://arxiv.org/abs/2612.28667",
+      "domain": "arxiv.org",
+      "organization": "Nilay Kushawaha et al.",
       "published_at": "2026-12-17",
-      "url": "https://prtimes.jp/main/html/rd/p/000000039.000063795.html",
-      "domain": "prtimes.jp",
-      "organization": "Axis",
-      "title": "アクシス、韓国Rainbow Robotics社のモバイル双腕ロボット「RB-Y1」の販売・レンタル・実機デモ受付を開始"
+      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation"
     },
     {
-      "id": "mantis-reflex-engine-announcement",
-      "published_at": "2026-12-16",
-      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
-      "domain": "www.prnewswire.com",
-      "organization": "Mantis Robotics",
-      "title": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids"
+      "id": "muso-action-universal-robots-announcement",
+      "url": "https://news.toremaga.com/computer/ai/4419353.html",
+      "domain": "news.toremaga.com",
+      "organization": "Muso Action",
+      "published_at": "2026-12-18",
+      "title": "Muso Action、ユニバーサルロボットとフィジカルAI分野でパートナーシップを開始"
     },
     {
-      "id": "senate-export-hearing",
+      "id": "tokyo-metropolitan-robotics-pilots",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121804",
+      "domain": "www.metro.tokyo.lg.jp",
+      "organization": "Tokyo Metropolitan Government",
+      "published_at": "2026-12-18",
+      "title": "フィジカルAI実証事業 ドローン警備実証開始"
+    },
+    {
+      "id": "liberaware-tokyo-pilot",
+      "url": "https://prtimes.com/main/html/rd/p/000000211.000031759.html",
+      "domain": "prtimes.com",
+      "organization": "Liberaware",
+      "published_at": "2026-12-18",
+      "title": "Liberaware、東京都「フィジカルAI実証事業（令和8年度第1期）」に採択"
+    },
+    {
+      "id": "micron-fy27-q1-results",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "domain": "investors.micron.com",
+      "organization": "Micron Technology",
       "published_at": "2026-12-17",
-      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
-      "domain": "www.banking.senate.gov",
-      "organization": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
-      "title": "Oversight of U.S. Export Controls"
+      "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027"
     },
     {
-      "id": "reuters-lutnick-megaspeed-hearing",
-      "published_at": "2026-12-17",
-      "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+      "id": "reuters-micron-export-demand",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
       "domain": "www.reuters.com",
       "organization": "Reuters",
-      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal"
-    },
-    {
-      "id": "ap-lutnick-chip-exports-hearing",
       "published_at": "2026-12-17",
-      "url": "https://apnews.com/article/84cbf14c570a3165ab23866abc760a57",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing"
+      "title": "Micron flags pressure on chip demand from export controls, China weakness"
     }
   ]
 }
