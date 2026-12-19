@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-20",
+  "issue_id": "daily-2026-12-20",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-19T21:10:23Z",
+  "title": "How a robot verifies its grasp",
+  "lead": "Researchers at Sharpa Robotics and Nanyang Technological University test finger movements in simulation and save the results as programs. Their experiments show what information about a robot hand and its contact with an object can guide the code.",
+  "news": [
+    {
+      "id": "grimodex-bench2dex-simulated-grasp-programs",
+      "title": "GrimoDex writes grasping programs for simulated robots with different hands",
+      "summary": "Researchers from Sharpa Robotics and Nanyang Technological University tested programs that use hand geometry and touch readings to choose a grasp. They report an 80.3% trial success rate on Bench2Dex, a simulation benchmark with 26 tasks across 12 arm-and-hand configurations.",
+      "details": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.",
+      "technical_novelty": "A coding agent explores with knowledge of each hand, then a fixed program runs the evaluation.",
+      "engineering_impact": "Robot-specific geometry and reusable commands are kept separate from the sequence for grasping a particular object.",
+      "limitations": "The result comes from simulation with computed tactile readings.",
+      "evidence_status": "The authors reported the result in a preprint. Bench2Dex documentation describes the virtual test setup.",
+      "published_at": "2026-12-17",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "source_ids": [
+        "grimodex-paper",
+        "bench2dex-paper"
+      ],
+      "time_window": "72h",
+      "body": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.\n\nThe agent begins with a description of a robot’s mechanics, including how far its joints move, which fingers can close against one another and where the simulated touch sensors sit. During exploration the agent can observe when fingertips make contact and when joints fall short of commanded positions under load. Those signals can help it tell how a hand is holding an object when a camera cannot see the points of contact.\n\nThe researchers froze each program before evaluation. The program then ran with no further calls to the language model that helped write it. Each task had 50 trials in each of four settings. They varied the geometry, changed visual conditions, combined the two or left the scene unchanged. TouchWAM-preview, another leaderboard entry, recorded a 69.3% success rate on the same benchmark. A third method ranked first for efficiency on successful trials.\n\nSome shared commands carried over between hands, while the authors explored object-specific grasps again. Their final contact checks depend on the geometry and sensor behavior available in the simulator. Physical testing would need to establish how well the same checks work with the readings and joint behavior of the real hardware.",
+      "image": null
+    },
+    {
+      "id": "abb-omnicore-robotdriver-launch",
+      "title": "ABB gives external software a route to command OmniCore robots",
+      "summary": "ABB Robotics released OmniCore RobotDriver for industrial robots using its OmniCore controller. The library lets outside applications stream motion commands and receive live position feedback.",
+      "details": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.",
+      "technical_novelty": "C++, Python and ROS 2 interfaces use the same client library to communicate with the controller.",
+      "engineering_impact": "Developers can record commanded and actual robot motion when collecting training data.",
+      "limitations": "The controller needs the EGMC option. ABB has not published independently measured factory results for the driver.",
+      "evidence_status": "ABB’s announcement and product documentation establish the features and requirements.",
+      "published_at": "2026-12-15",
+      "organization": "ABB Robotics",
+      "source_ids": [
+        "abb-launch"
+      ],
+      "time_window": "7d",
+      "body": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.\n\nABB documents two ways to issue instructions. In Command Stream, an application sends motion commands similar to those in RAPID, ABB’s robot programming language. The controller buffers commands and plans and follows the path. In Position Guidance, an application repeatedly sends joint or pose references, which say where the joints or tool should be. That mode bypasses the controller’s path planner. Choosing a mode therefore also means deciding where the motion planning belongs.\n\nOne use ABB identifies is recording movements while an operator controls the robot remotely. Software can gather examples of the robot’s motion to prepare data for training a model that can later generate its own commands. ABB lists supported OmniCore robots with the controller option enabled and suitably configured virtual controllers in RobotStudio, its environment for simulating robot setups.\n\nThe Externally Guided Motion and Command option, abbreviated EGMC, must be enabled on the controller. ABB’s product documentation limits Position Guidance to six-axis robots and four-axis palletizers. Those requirements affect whether software developed against one OmniCore installation can move to another.",
+      "image": null
+    },
+    {
+      "id": "orboh-shibuya-humanoid-logistics-challenge",
+      "title": "Tokyo teams tackle three warehouse tasks with humanoid robots",
+      "summary": "Organizer Orboh scheduled a December 19–20 development contest at GMO’s lab in Shibuya. Six teams will prepare humanoid robots for jobs involving sorting, packing or checking labels on boxes.",
+      "details": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.",
+      "technical_novelty": "The organizer turned problems collected from logistics operators into observable stages for a live demonstration.",
+      "engineering_impact": "The rules let teams explore how much of an individual handling job a robot can do on its own.",
+      "limitations": "The team and robot counts are planned figures. Judging results have yet to be published.",
+      "evidence_status": "The date refers to the opening day in Orboh’s official program. Its schedule and registration page describe the format and tasks.",
+      "published_at": "2026-12-19",
+      "organization": "Orboh",
+      "source_ids": [
+        "orboh-program",
+        "orboh-tasks"
+      ],
+      "time_window": "24h",
+      "body": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.\n\nOrboh drew three assignments from discussions with logistics operators. The first asks teams to distinguish mock mobile devices, pack them by type and move a filled box to the next table. In the second, the robot takes goods from a basket and places them in a bin whose number appears on a display. In the third, it must turn a box, read labels on all its sides and select a shipping label. If the labels disagree, the team must reject the box.\n\nTeams can use remote control to record training data, but the rules bar it during the judged demonstration. Teams can still design a division of work between people and machines. Judges will consider how far the live run gets, the degree of autonomy and the practicality of each approach. The three machines are planned to have two Unitree grippers and one made by Manmaru AI, with teams allowed to attach their own tools.\n\nThe combination of task and gripper affects how to interpret what occurs. A team can progress from identifying the correct item to grasping it and then to placing it in the correct box. The announced scoring scheme lets observers distinguish those milestones when a run stops before the whole assignment is complete.",
+      "image": null
+    },
+    {
+      "id": "noetra-frontia-first-language-model-weight-applications",
+      "title": "Japan’s FRONTia robotics initiative opens applications for two language models",
+      "summary": "Noetra and Japan’s NEDO unveiled two language models and opened access applications on December 18. They are the first output of FRONTia, a program that plans to add image, video and audio processing for future robotics applications.",
+      "details": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.",
+      "technical_novelty": "The two models use different network designs and were evaluated on instruction following and software-tool use.",
+      "engineering_impact": "Eligible Japanese organizations can apply to evaluate the models in their own computing environments.",
+      "limitations": "Access is initially limited to noncommercial use within Japan. The release contains no robot-control trials.",
+      "evidence_status": "Noetra and NEDO issued a joint announcement. The developers reported the model evaluations.",
+      "published_at": "2026-12-18",
+      "organization": "Noetra and NEDO",
+      "source_ids": [
+        "noetra-nedo-release"
+      ],
+      "time_window": "72h",
+      "body": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.\n\nThe smaller model has 110 billion parameters, the numerical values set in training. Noetra reports good results on following instructions in Japanese and on questions about Japanese culture. The second has 226 billion parameters and uses a mixture-of-experts design, which selects parts of the network to process an input. The developer assessed it on instructions in Japanese and English and on tasks that involved using external software tools.\n\nApplications for the trained weights opened on December 18. With those weights, an organization can run the models in its own computing environment. The initial access terms cover eligible Japanese organizations for research, development and other noncommercial work within Japan. Applicants must agree to the terms of use. NEDO and Japan’s Ministry of Economy, Trade and Industry scheduled an online progress briefing for December 22.\n\nThe reported evaluations concern language and the use of software tools. They offer no measurements for the timing or accuracy of a physical actuator. Future evaluation of a robot that uses these models would also have to establish how the surrounding software interprets sensor readings and turns an instruction into commands to the machine.",
+      "image": null
+    },
+    {
+      "id": "koerber-infios-global-solutions-acquisition-agreement",
+      "title": "Körber agrees to buy Infios’s warehouse software integration business",
+      "summary": "Germany’s Körber signed a binding agreement to acquire Global Solutions from Infios. The unit employs about 600 people in Europe and sells software and integration services for highly automated warehouses.",
+      "details": "German technology group Körber said on December 16 that it had signed a binding agreement to buy Global Solutions from Infios. The unit builds and integrates software for complex automated warehouses and employs about 600 people across Europe. It was once part of Körber’s warehouse software portfolio. It became part of what is now Infios after Körber formed a joint venture with investment firm KKR in 2022.",
+      "technical_novelty": "The agreement would put specialized warehouse management and equipment control software alongside Körber’s automation and integration services.",
+      "engineering_impact": "Operators can examine responsibility for the handoff between inventory systems and physical equipment.",
+      "limitations": "Closing remains subject to customary conditions including antitrust clearance. The announcement gave neither a price nor a closing date.",
+      "evidence_status": "The parties announced a signed agreement. Austria’s competition authority confirmed it received a merger notification.",
+      "published_at": "2026-12-16",
+      "organization": "Körber and Infios",
+      "source_ids": [
+        "koerber-agreement",
+        "bwb-notification"
+      ],
+      "time_window": "7d",
+      "body": "German technology group Körber said on December 16 that it had signed a binding agreement to buy Global Solutions from Infios. The unit builds and integrates software for complex automated warehouses and employs about 600 people across Europe. It was once part of Körber’s warehouse software portfolio. It became part of what is now Infios after Körber formed a joint venture with investment firm KKR in 2022.\n\nThe software covers two different warehouse jobs. A warehouse management system keeps track of stock and assigns work such as collecting an order. A warehouse control system coordinates the equipment that carries out that work. When different devices move goods through a building, the second system needs to know what the machinery is doing and pass that information back to the rest of the operation. Global Solutions specializes in adapting these systems to individual sites.\n\nKörber plans to bring the unit’s software together with its automation, design and long-term service business. Infios plans to concentrate investment on standardized software delivered as an online service. Its remaining offerings still include warehouse management products and tools for autonomous mobile robots, which move loads around a site. Körber says Global Solutions will stay open to equipment from different manufacturers and keep serving existing customers and third-party partners.\n\nFor an integration team, the line between management and control matters when tracing a problem. An order may have generated the right assignment even if a conveyor or other machine cannot carry it out. Körber’s statement preserves the unit’s commitment to support different hardware, but the parties have yet to enumerate specific equipment interfaces or message formats.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Grasp checks combine touch and finger position",
+    "summary": "In GrimoDex, simulated touch readings and joint positions help the program verify how an object sits in a robot hand.",
+    "implications": "Using the same checks on physical hardware would require measuring the behavior of the real sensors and joints."
+  },
+  "sources": [
+    {
+      "id": "grimodex-paper",
+      "url": "https://arxiv.org/html/2612.28344v1",
+      "domain": "arxiv.org",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "published_at": "2026-12-17",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "id": "bench2dex-paper",
+      "url": "https://arxiv.org/abs/2609.15726",
+      "domain": "arxiv.org",
+      "organization": "Bench2Dex authors",
+      "published_at": "2026-09-14",
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
+    },
+    {
+      "id": "abb-launch",
+      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+      "domain": "www.abb.com",
+      "organization": "ABB Robotics",
+      "published_at": "2026-12-15",
+      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
+    },
+    {
+      "id": "orboh-program",
+      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
+      "domain": "www.orboh.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "orboh-tasks",
+      "url": "https://luma.com/929bbo10",
+      "domain": "luma.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "noetra-nedo-release",
+      "url": "https://www.noetra.co.jp/news/press/20261218_01/",
+      "domain": "www.noetra.co.jp",
+      "organization": "Noetra and NEDO",
+      "published_at": "2026-12-18",
+      "title": "AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩として、大規模言語モデルを開発"
+    },
+    {
+      "id": "koerber-agreement",
+      "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+      "domain": "www.koerber.com",
+      "organization": "Körber and Infios",
+      "published_at": "2026-12-16",
+      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies"
+    },
+    {
+      "id": "bwb-notification",
+      "url": "https://www.bwb.gv.at/en/merger-control/2026/7643",
+      "domain": "www.bwb.gv.at",
+      "organization": "Austrian Federal Competition Authority",
+      "published_at": "2026-12-15",
+      "title": "Körber AG; Warehouse management and warehouse control business of the Infios Group"
+    }
+  ]
+}

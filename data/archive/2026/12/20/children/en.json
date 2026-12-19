@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-20",
+  "issue_id": "daily-2026-12-20",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-19T21:10:23Z",
+  "title": "A robot at the information desk",
+  "lead": "Two robots have different jobs in an Osaka store. One tells people where to go and the other explains what some of the products do.",
+  "news": [
+    {
+      "id": "edion-namba-two-humanoid-store-trial",
+      "title": "Two store robots answer different questions",
+      "summary": "Electronics retailer Edion planned a trial of two human-shaped robots in its Osaka store. Starting December 19, one is meant to explain products and the other to tell shoppers what is on each floor.",
+      "details": "Edion set December 19 as the start of a trial with two robots in its electronics store in the Namba district of Osaka. Both look roughly like people, so they are called humanoids. They are assigned to the same floor, but they have different jobs. One gives directions at the information desk. The other tells visitors about a few items in a new display area.",
+      "technical_novelty": "The machines have separate jobs at the display area and the information counter.",
+      "engineering_impact": "Visitors can ask about products they see or places they want to find.",
+      "limitations": "Edion has not said how often the robots answer correctly or need help.",
+      "evidence_status": "The store described its plan. The results are still pending.",
+      "published_at": "2026-12-18",
+      "organization": "Edion",
+      "source_ids": [
+        "edion-release",
+        "edion-ryutsuu"
+      ],
+      "time_window": "72h",
+      "body": "Edion set December 19 as the start of a trial with two robots in its electronics store in the Namba district of Osaka. Both look roughly like people, so they are called humanoids. They are assigned to the same floor, but they have different jobs. One gives directions at the information desk. The other tells visitors about a few items in a new display area.\n\nImagine asking where to find the televisions. The information desk can help by naming a floor. When you stand next to a device that plays Go, a board game, you might want to know what the device does. The robot in the display area is there to explain it. Visitors can also try playing the game against the device itself.\n\nEdion wants to improve the answers robots give and increase the number of products they can explain. Visitors can ask questions in their own words. The store has yet to report how well the robots answer or when a member of staff needs to join the conversation.",
+      "image": null
+    },
+    {
+      "id": "grimodex-bench2dex-simulated-grasp-programs",
+      "title": "How can robot fingers tell if they’re holding a puzzle piece?",
+      "summary": "A team from Sharpa Robotics and Nanyang Technological University tested how programs move robot fingers in a computer model. The programs used touch signals to choose how to hold things and succeeded in 80.3% of trials across a set of tasks.",
+      "details": "Engineers at Sharpa Robotics and Nanyang Technological University wanted to find out how a robot could hold things securely with different hands. Their software tried different movements with computer models of robot fingers. The team then checked how well the programs handled jobs that use both hands, such as putting puzzle pieces together or placing cans on a tray.",
+      "technical_novelty": "For the puzzle task, the program used both touch and the height of the fingertips.",
+      "engineering_impact": "The trials let the researchers see which combinations of finger movements held on to objects.",
+      "limitations": "The experiments used simulated hands, objects and touch readings.",
+      "evidence_status": "The researchers reported their results and described how they ran the test.",
+      "published_at": "2026-12-17",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "source_ids": [
+        "grimodex-paper",
+        "bench2dex-paper"
+      ],
+      "time_window": "72h",
+      "body": "Engineers at Sharpa Robotics and Nanyang Technological University wanted to find out how a robot could hold things securely with different hands. Their software tried different movements with computer models of robot fingers. The team then checked how well the programs handled jobs that use both hands, such as putting puzzle pieces together or placing cans on a tray.\n\nImagine lifting a puzzle piece by pinching its sides. A finger pressed against the top can also feel the piece, but it cannot help hold the sides. That was a problem for the program in the puzzle test. It checked the height of the ring and little fingertips. If the fingers stayed too high, the program decided the hand had not picked up the piece as intended.\n\nThe team kept its finished programs the same throughout the final test. There were 26 tasks across 12 combinations of robot arms and hands. The programs finished 80.3% of trials successfully. The computer calculated what each finger was touching, so the test could compare movements under different conditions in the virtual workshop.",
+      "image": null
+    },
+    {
+      "id": "orboh-shibuya-humanoid-logistics-challenge",
+      "title": "Tokyo teams teach robots to sort goods and check boxes",
+      "summary": "Orboh scheduled a robot-building contest for December 19 and 20 in Tokyo’s Shibuya district. Teams will work with real robots on tasks such as sorting objects or checking the labels on a box.",
+      "details": "Orboh planned a two-day contest in Tokyo’s Shibuya district starting December 19. The teams will teach robots to try some of the work people do in warehouses. The plan gives six teams three robots to share. On the first day they start building. On the second day they show what their programs can do.",
+      "technical_novelty": "The organizer based the assignments on jobs people do in warehouses.",
+      "engineering_impact": "Spectators can see which parts of a job each robot finishes during the demonstration.",
+      "limitations": "The results are due after the teams demonstrate what they built.",
+      "evidence_status": "The organizer’s program gives the start date and lists the assignments.",
+      "published_at": "2026-12-19",
+      "organization": "Orboh",
+      "source_ids": [
+        "orboh-program",
+        "orboh-tasks"
+      ],
+      "time_window": "24h",
+      "body": "Orboh planned a two-day contest in Tokyo’s Shibuya district starting December 19. The teams will teach robots to try some of the work people do in warehouses. The plan gives six teams three robots to share. On the first day they start building. On the second day they show what their programs can do.\n\nOne job starts with pretend phones of several kinds on a table. The robot has to tell them apart and put them in the right boxes. In another job, a display gives the number of the box that should receive an item from a basket. For the third job, teams have to turn a box to check the labels on its sides.\n\nTeams can record movements while a person controls the robot from a distance during practice. When the judges watch the demonstration, the rules do not allow that kind of control. Judges will look at how far each team gets and what part of the work its robot does by itself.",
+      "image": null
+    },
+    {
+      "id": "abb-omnicore-robotdriver-launch",
+      "title": "Who decides how a robot arm gets there?",
+      "summary": "ABB released software that lets a separate computer send instructions to certain industrial robots. The computer can leave the route to the robot’s controller or send a series of positions for it to follow.",
+      "details": "ABB has released a new way to connect a separate computer to some of its industrial robots. Each robot has a controller, a box that manages its movements. The new software lets the computer send movement instructions to the controller and get messages back about where the robot’s arm is. A developer can save those readings for later.",
+      "technical_novelty": "The connection carries instructions to the robot and reports how the arm moved.",
+      "engineering_impact": "Developers can record a person’s remote operation and use the motion as examples for training software.",
+      "limitations": "The connection requires a compatible controller and permission to use one of its features.",
+      "evidence_status": "ABB described how the software works. It did not report results from factory trials in the announcement.",
+      "published_at": "2026-12-15",
+      "organization": "ABB Robotics",
+      "source_ids": [
+        "abb-launch"
+      ],
+      "time_window": "7d",
+      "body": "ABB has released a new way to connect a separate computer to some of its industrial robots. Each robot has a controller, a box that manages its movements. The new software lets the computer send movement instructions to the controller and get messages back about where the robot’s arm is. A developer can save those readings for later.\n\nSuppose there is a part on a workbench and the robot needs to bring a tool near it. In one mode, the computer can name a destination and let the controller work out the path. In the other mode, the computer keeps sending new positions. This time the path depends on the sequence of instructions coming from outside the robot.\n\nDevelopers can also use the connection to record the arm’s motion while a person operates the robot from a distance. A developer can use the record as an example when training another program to produce movements. The robot’s controller needs a special feature for the connection, and the exact options depend on the robot model.",
+      "image": null
+    },
+    {
+      "id": "koerber-infios-global-solutions-acquisition-agreement",
+      "title": "Who sends the machines in a warehouse their work?",
+      "summary": "German company Körber agreed to buy a team from Infios that builds warehouse software. One kind of program keeps track of stock while another tells machines how to carry out jobs.",
+      "details": "German company Körber signed a deal to buy part of a software company called Infios. About 600 people in Europe work in the part it wants to buy. They make programs for warehouses where machines move lots of goods. If the deal goes through, Körber plans to offer those programs alongside its work installing and looking after equipment.",
+      "technical_novelty": "About 600 people in Europe work in the part of Infios that builds and connects these programs.",
+      "engineering_impact": "If the deal is approved, one company can offer both the software and services for the warehouse equipment.",
+      "limitations": "The deal still needs approval from the relevant authorities.",
+      "evidence_status": "Both companies announced the agreement. Austria’s competition authority confirmed it received a notice.",
+      "published_at": "2026-12-16",
+      "organization": "Körber and Infios",
+      "source_ids": [
+        "koerber-agreement",
+        "bwb-notification"
+      ],
+      "time_window": "7d",
+      "body": "German company Körber signed a deal to buy part of a software company called Infios. About 600 people in Europe work in the part it wants to buy. They make programs for warehouses where machines move lots of goods. If the deal goes through, Körber plans to offer those programs alongside its work installing and looking after equipment.\n\nImagine a store orders several cartons from a large warehouse. First a program needs to know how many cartons are available and which shelves hold them. Then another program can direct the machines that take the cartons to the place where orders go out. These jobs have to fit together for an order to leave on time.\n\nThe difference matters if a carton does not arrive. A program may be looking on the wrong shelf, or a machine may never have received its instructions. Körber says the team will keep working with equipment from different makers. Austria’s competition authority has received notice of the planned purchase, and the deal still requires approvals.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Different questions go to different robots",
+    "summary": "At Edion, one robot works near the information desk and the other works near products people can try.",
+    "implications": "Shoppers looking for a department can ask at the desk. If they want to know how a device works, they can ask in the display area."
+  },
+  "sources": [
+    {
+      "id": "edion-release",
+      "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261218_pr_2.pdf",
+      "domain": "www.edion.co.jp",
+      "organization": "Edion",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始"
+    },
+    {
+      "id": "edion-ryutsuu",
+      "url": "https://www.ryutsuu.biz/store/s121876.html",
+      "domain": "www.ryutsuu.biz",
+      "organization": "Ryutsu News",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店／人型ロボットが商品説明など行う実証実験12月19日開始"
+    },
+    {
+      "id": "grimodex-paper",
+      "url": "https://arxiv.org/html/2612.28344v1",
+      "domain": "arxiv.org",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "published_at": "2026-12-17",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "id": "bench2dex-paper",
+      "url": "https://arxiv.org/abs/2609.15726",
+      "domain": "arxiv.org",
+      "organization": "Bench2Dex authors",
+      "published_at": "2026-09-14",
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
+    },
+    {
+      "id": "orboh-program",
+      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
+      "domain": "www.orboh.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "orboh-tasks",
+      "url": "https://luma.com/929bbo10",
+      "domain": "luma.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "abb-launch",
+      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+      "domain": "www.abb.com",
+      "organization": "ABB Robotics",
+      "published_at": "2026-12-15",
+      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
+    },
+    {
+      "id": "koerber-agreement",
+      "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+      "domain": "www.koerber.com",
+      "organization": "Körber and Infios",
+      "published_at": "2026-12-16",
+      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies"
+    },
+    {
+      "id": "bwb-notification",
+      "url": "https://www.bwb.gv.at/en/merger-control/2026/7643",
+      "domain": "www.bwb.gv.at",
+      "organization": "Austrian Federal Competition Authority",
+      "published_at": "2026-12-15",
+      "title": "Körber AG; Warehouse management and warehouse control business of the Infios Group"
+    }
+  ]
+}

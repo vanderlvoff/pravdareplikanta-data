@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-20",
+  "issue_id": "daily-2026-12-20",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-19T21:10:23Z",
+  "title": "What can a robot do with a box?",
+  "lead": "Teams in Shibuya are preparing robots for tasks familiar to warehouse workers. A job that sounds as simple as checking a label involves motions and decisions the audience can watch one by one.",
+  "news": [
+    {
+      "id": "orboh-shibuya-humanoid-logistics-challenge",
+      "title": "Tokyo teams tackle three warehouse tasks with humanoid robots",
+      "summary": "Organizer Orboh scheduled a December 19–20 development contest at GMO’s lab in Shibuya. Six teams will prepare humanoid robots for jobs involving sorting, packing or checking labels on boxes.",
+      "details": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.",
+      "technical_novelty": "The organizer turned problems collected from logistics operators into observable stages for a live demonstration.",
+      "engineering_impact": "The rules let teams explore how much of an individual handling job a robot can do on its own.",
+      "limitations": "The team and robot counts are planned figures. Judging results have yet to be published.",
+      "evidence_status": "The date refers to the opening day in Orboh’s official program. Its schedule and registration page describe the format and tasks.",
+      "published_at": "2026-12-19",
+      "organization": "Orboh",
+      "source_ids": [
+        "orboh-program",
+        "orboh-tasks"
+      ],
+      "time_window": "24h",
+      "body": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.\n\nOrboh drew three assignments from discussions with logistics operators. The first asks teams to distinguish mock mobile devices, pack them by type and move a filled box to the next table. In the second, the robot takes goods from a basket and places them in a bin whose number appears on a display. In the third, it must turn a box, read labels on all its sides and select a shipping label. If the labels disagree, the team must reject the box.\n\nTeams can use remote control to record training data, but the rules bar it during the judged demonstration. Teams can still design a division of work between people and machines. Judges will consider how far the live run gets, the degree of autonomy and the practicality of each approach. The three machines are planned to have two Unitree grippers and one made by Manmaru AI, with teams allowed to attach their own tools.\n\nBox checking brings together skills that are easy to watch separately. Reading a label only helps if the robot first turns the box to reveal it. The team must also compare what the labels say and set aside any box with conflicting information. The rules make that exception part of the task.",
+      "image": null
+    },
+    {
+      "id": "grimodex-bench2dex-simulated-grasp-programs",
+      "title": "Testing how simulated robot fingers hold on to things",
+      "summary": "Sharpa Robotics and Nanyang Technological University tested programs that check how their virtual robot fingers touch and hold objects. The programs succeeded in 80.3% of trials on a benchmark covering 26 tasks and 12 arm-and-hand configurations.",
+      "details": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.",
+      "technical_novelty": "A coding agent explores with knowledge of each hand, then a fixed program runs the evaluation.",
+      "engineering_impact": "Robot-specific geometry and reusable commands are kept separate from the sequence for grasping a particular object.",
+      "limitations": "The result comes from simulation with computed tactile readings.",
+      "evidence_status": "The authors reported the result in a preprint. Bench2Dex documentation describes the virtual test setup.",
+      "published_at": "2026-12-17",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "source_ids": [
+        "grimodex-paper",
+        "bench2dex-paper"
+      ],
+      "time_window": "72h",
+      "body": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.\n\nThe agent begins with a description of a robot’s mechanics, including how far its joints move, which fingers can close against one another and where the simulated touch sensors sit. During exploration the agent can observe when fingertips make contact and when joints fall short of commanded positions under load. Those signals can help it tell how a hand is holding an object when a camera cannot see the points of contact.\n\nThe researchers froze each program before evaluation. The program then ran with no further calls to the language model that helped write it. Each task had 50 trials in each of four settings. They varied the geometry, changed visual conditions, combined the two or left the scene unchanged. TouchWAM-preview, another leaderboard entry, recorded a 69.3% success rate on the same benchmark. A third method ranked first for efficiency on successful trials.\n\nOne signal that a fingertip touched an object was not sufficient for the puzzle program. It also checked how high the ring finger and little finger were. A fingertip can touch the top even when it was supposed to close around the side. The program rejected the grasp if those fingers stayed too high. Writing the behavior as code lets the authors point to the rule behind that decision.",
+      "image": null
+    },
+    {
+      "id": "edion-namba-two-humanoid-store-trial",
+      "title": "Two humanoid robots have different jobs in an Osaka electronics store",
+      "summary": "Edion scheduled a two-robot trial at its Namba flagship for December 19. One humanoid will explain selected products in a demonstration area, while the other will answer questions about the store’s floors at the information counter.",
+      "details": "Japanese electronics retailer Edion announced a trial of two humanoid robots at its flagship store in Osaka’s Namba district, scheduled to begin on December 19. Both robots are assigned to the first floor. One will explain selected devices where shoppers can try them. The second will take questions near the information counter about what visitors can find on the building’s different floors.",
+      "technical_novelty": "The retailer assigned different kinds of customer questions to two robots on the same floor.",
+      "engineering_impact": "The store can refine building directions and product explanations as separate services.",
+      "limitations": "Edion has not published accuracy figures, the trial duration or details of how the robots are controlled.",
+      "evidence_status": "Edion announced the trial and retail outlet Ryutsu News covered the plan. Results are pending.",
+      "published_at": "2026-12-18",
+      "organization": "Edion",
+      "source_ids": [
+        "edion-release",
+        "edion-ryutsuu"
+      ],
+      "time_window": "72h",
+      "body": "Japanese electronics retailer Edion announced a trial of two humanoid robots at its flagship store in Osaka’s Namba district, scheduled to begin on December 19. Both robots are assigned to the first floor. One will explain selected devices where shoppers can try them. The second will take questions near the information counter about what visitors can find on the building’s different floors.\n\nAmong the products the first robot is due to explain is a machine that plays Go. Shoppers can try a game against that device in the dedicated demonstration area. The same area brings together products such as communication robots, educational toys and televisions with AI features. Edion says that the lineup can change. A robot giving product explanations will therefore have a defined set of devices to cover at any given time.\n\nCustomers can ask about a product they are looking at, or about a department elsewhere in the store. Those interactions have different reference material. Directions can be checked against a floor plan, while a product answer depends on the features of a particular device. Edion identified the accuracy of its guidance and the number of products the robot can explain as areas for improvement.\n\nThe interesting comparison begins with the questions people ask. Finding a floor calls for a reliable reference to the building. Learning how a Go-playing device works calls for information about that particular model. The retailer has specified where to ask each robot. It has yet to say how the conversations went.",
+      "image": null
+    },
+    {
+      "id": "abb-omnicore-robotdriver-launch",
+      "title": "ABB gives outside software two ways to direct a robot arm",
+      "summary": "ABB Robotics released a library that connects outside computers to robots with OmniCore controllers. An application can send a movement command or provide the arm with a running series of position targets.",
+      "details": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.",
+      "technical_novelty": "C++, Python and ROS 2 interfaces use the same client library to communicate with the controller.",
+      "engineering_impact": "Developers can record commanded and actual robot motion when collecting training data.",
+      "limitations": "The controller needs the EGMC option. ABB has not published independently measured factory results for the driver.",
+      "evidence_status": "ABB’s announcement and product documentation establish the features and requirements.",
+      "published_at": "2026-12-15",
+      "organization": "ABB Robotics",
+      "source_ids": [
+        "abb-launch"
+      ],
+      "time_window": "7d",
+      "body": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.\n\nABB documents two ways to issue instructions. In Command Stream, an application sends motion commands similar to those in RAPID, ABB’s robot programming language. The controller buffers commands and plans and follows the path. In Position Guidance, an application repeatedly sends joint or pose references, which say where the joints or tool should be. That mode bypasses the controller’s path planner. Choosing a mode therefore also means deciding where the motion planning belongs.\n\nOne use ABB identifies is recording movements while an operator controls the robot remotely. Software can gather examples of the robot’s motion to prepare data for training a model that can later generate its own commands. ABB lists supported OmniCore robots with the controller option enabled and suitably configured virtual controllers in RobotStudio, its environment for simulating robot setups.\n\nAn outside program can tell the robot where to go and leave the controller to work out the path. It can also send a running series of position targets. That is closer to supplying the route itself. Both options use the same controller, but they ask the software developer to provide different information.",
+      "image": null
+    },
+    {
+      "id": "noetra-frontia-first-language-model-weight-applications",
+      "title": "Japan’s FRONTia robotics initiative opens applications for two language models",
+      "summary": "Noetra and Japan’s NEDO unveiled two language models and opened access applications on December 18. They are the first output of FRONTia, a program that plans to add image, video and audio processing for future robotics applications.",
+      "details": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.",
+      "technical_novelty": "The two models use different network designs and were evaluated on instruction following and software-tool use.",
+      "engineering_impact": "Eligible Japanese organizations can apply to evaluate the models in their own computing environments.",
+      "limitations": "Access is initially limited to noncommercial use within Japan. The release contains no robot-control trials.",
+      "evidence_status": "Noetra and NEDO issued a joint announcement. The developers reported the model evaluations.",
+      "published_at": "2026-12-18",
+      "organization": "Noetra and NEDO",
+      "source_ids": [
+        "noetra-nedo-release"
+      ],
+      "time_window": "72h",
+      "body": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.\n\nThe smaller model has 110 billion parameters, the numerical values set in training. Noetra reports good results on following instructions in Japanese and on questions about Japanese culture. The second has 226 billion parameters and uses a mixture-of-experts design, which selects parts of the network to process an input. The developer assessed it on instructions in Japanese and English and on tasks that involved using external software tools.\n\nApplications for the trained weights opened on December 18. With those weights, an organization can run the models in its own computing environment. The initial access terms cover eligible Japanese organizations for research, development and other noncommercial work within Japan. Applicants must agree to the terms of use. NEDO and Japan’s Ministry of Economy, Trade and Industry scheduled an online progress briefing for December 22.\n\nIt is already possible to ask whether the models follow a written instruction in Japanese. For a robot, it would also matter whether the words can be connected to what is visible in front of the machine. Noetra names work on images, audio and video as part of the next stage.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Warehouse tasks give judges visible milestones",
+    "summary": "At Orboh’s event, robots will sort objects, find the right bins or check shipping labels. Judges consider how far each run gets and what the machine does on its own.",
+    "implications": "Spectators can watch for what the robot recognizes, where it moves an item and how it handles a box with conflicting labels."
+  },
+  "sources": [
+    {
+      "id": "orboh-program",
+      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
+      "domain": "www.orboh.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "orboh-tasks",
+      "url": "https://luma.com/929bbo10",
+      "domain": "luma.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "grimodex-paper",
+      "url": "https://arxiv.org/html/2612.28344v1",
+      "domain": "arxiv.org",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "published_at": "2026-12-17",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "id": "bench2dex-paper",
+      "url": "https://arxiv.org/abs/2609.15726",
+      "domain": "arxiv.org",
+      "organization": "Bench2Dex authors",
+      "published_at": "2026-09-14",
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
+    },
+    {
+      "id": "edion-release",
+      "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261218_pr_2.pdf",
+      "domain": "www.edion.co.jp",
+      "organization": "Edion",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始"
+    },
+    {
+      "id": "edion-ryutsuu",
+      "url": "https://www.ryutsuu.biz/store/s121876.html",
+      "domain": "www.ryutsuu.biz",
+      "organization": "Ryutsu News",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店／人型ロボットが商品説明など行う実証実験12月19日開始"
+    },
+    {
+      "id": "abb-launch",
+      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+      "domain": "www.abb.com",
+      "organization": "ABB Robotics",
+      "published_at": "2026-12-15",
+      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
+    },
+    {
+      "id": "noetra-nedo-release",
+      "url": "https://www.noetra.co.jp/news/press/20261218_01/",
+      "domain": "www.noetra.co.jp",
+      "organization": "Noetra and NEDO",
+      "published_at": "2026-12-18",
+      "title": "AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩として、大規模言語モデルを開発"
+    }
+  ]
+}

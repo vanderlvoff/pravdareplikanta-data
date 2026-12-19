@@ -2,159 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-19",
-  "issue_id": "daily-2026-12-19",
+  "issue_date": "2026-12-20",
+  "issue_id": "daily-2026-12-20",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-18T21:10:29Z",
-  "title": "Getting a parcel to the doorstep",
-  "lead": "Near Boston, a four-legged robot is being tested on deliveries. A person first maps where it should walk from the vehicle to the door.",
+  "generated_at": "2026-12-19T21:10:23Z",
+  "title": "A robot at the information desk",
+  "lead": "Two robots have different jobs in an Osaka store. One tells people where to go and the other explains what some of the products do.",
   "news": [
     {
-      "id": "boston-dynamics-veho-doorstep-trial",
-      "title": "Who carries the parcel from the van to the door?",
-      "summary": "Companies are testing a four-legged delivery robot near Boston. It walks to the door along a path a person has mapped first.",
-      "details": "Two companies are testing a four-legged robot that carries parcels in neighbourhoods around Boston. Its part of the delivery starts at the van and ends at the door. The teams want to see if the driver can bring one box to a home while the machine carries another.",
-      "technical_novelty": "A person shows the robot which paths to use.",
-      "engineering_impact": "The driver and the robot can take different parcels at the same time.",
-      "limitations": "The companies have not published how many deliveries were completed.",
-      "evidence_status": "Boston Dynamics and Veho announced the trial.",
-      "published_at": "2026-12-15",
-      "organization": "Boston Dynamics / Veho",
+      "id": "edion-namba-two-humanoid-store-trial",
+      "title": "Two store robots answer different questions",
+      "summary": "Electronics retailer Edion planned a trial of two human-shaped robots in its Osaka store. Starting December 19, one is meant to explain products and the other to tell shoppers what is on each floor.",
+      "details": "Edion set December 19 as the start of a trial with two robots in its electronics store in the Namba district of Osaka. Both look roughly like people, so they are called humanoids. They are assigned to the same floor, but they have different jobs. One gives directions at the information desk. The other tells visitors about a few items in a new display area.",
+      "technical_novelty": "The machines have separate jobs at the display area and the information counter.",
+      "engineering_impact": "Visitors can ask about products they see or places they want to find.",
+      "limitations": "Edion has not said how often the robots answer correctly or need help.",
+      "evidence_status": "The store described its plan. The results are still pending.",
+      "published_at": "2026-12-18",
+      "organization": "Edion",
       "source_ids": [
-        "boston-dynamics-veho-trial"
+        "edion-release",
+        "edion-ryutsuu"
+      ],
+      "time_window": "72h",
+      "body": "Edion set December 19 as the start of a trial with two robots in its electronics store in the Namba district of Osaka. Both look roughly like people, so they are called humanoids. They are assigned to the same floor, but they have different jobs. One gives directions at the information desk. The other tells visitors about a few items in a new display area.\n\nImagine asking where to find the televisions. The information desk can help by naming a floor. When you stand next to a device that plays Go, a board game, you might want to know what the device does. The robot in the display area is there to explain it. Visitors can also try playing the game against the device itself.\n\nEdion wants to improve the answers robots give and increase the number of products they can explain. Visitors can ask questions in their own words. The store has yet to report how well the robots answer or when a member of staff needs to join the conversation.",
+      "image": null
+    },
+    {
+      "id": "grimodex-bench2dex-simulated-grasp-programs",
+      "title": "How can robot fingers tell if they’re holding a puzzle piece?",
+      "summary": "A team from Sharpa Robotics and Nanyang Technological University tested how programs move robot fingers in a computer model. The programs used touch signals to choose how to hold things and succeeded in 80.3% of trials across a set of tasks.",
+      "details": "Engineers at Sharpa Robotics and Nanyang Technological University wanted to find out how a robot could hold things securely with different hands. Their software tried different movements with computer models of robot fingers. The team then checked how well the programs handled jobs that use both hands, such as putting puzzle pieces together or placing cans on a tray.",
+      "technical_novelty": "For the puzzle task, the program used both touch and the height of the fingertips.",
+      "engineering_impact": "The trials let the researchers see which combinations of finger movements held on to objects.",
+      "limitations": "The experiments used simulated hands, objects and touch readings.",
+      "evidence_status": "The researchers reported their results and described how they ran the test.",
+      "published_at": "2026-12-17",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "source_ids": [
+        "grimodex-paper",
+        "bench2dex-paper"
+      ],
+      "time_window": "72h",
+      "body": "Engineers at Sharpa Robotics and Nanyang Technological University wanted to find out how a robot could hold things securely with different hands. Their software tried different movements with computer models of robot fingers. The team then checked how well the programs handled jobs that use both hands, such as putting puzzle pieces together or placing cans on a tray.\n\nImagine lifting a puzzle piece by pinching its sides. A finger pressed against the top can also feel the piece, but it cannot help hold the sides. That was a problem for the program in the puzzle test. It checked the height of the ring and little fingertips. If the fingers stayed too high, the program decided the hand had not picked up the piece as intended.\n\nThe team kept its finished programs the same throughout the final test. There were 26 tasks across 12 combinations of robot arms and hands. The programs finished 80.3% of trials successfully. The computer calculated what each finger was touching, so the test could compare movements under different conditions in the virtual workshop.",
+      "image": null
+    },
+    {
+      "id": "orboh-shibuya-humanoid-logistics-challenge",
+      "title": "Tokyo teams teach robots to sort goods and check boxes",
+      "summary": "Orboh scheduled a robot-building contest for December 19 and 20 in Tokyo’s Shibuya district. Teams will work with real robots on tasks such as sorting objects or checking the labels on a box.",
+      "details": "Orboh planned a two-day contest in Tokyo’s Shibuya district starting December 19. The teams will teach robots to try some of the work people do in warehouses. The plan gives six teams three robots to share. On the first day they start building. On the second day they show what their programs can do.",
+      "technical_novelty": "The organizer based the assignments on jobs people do in warehouses.",
+      "engineering_impact": "Spectators can see which parts of a job each robot finishes during the demonstration.",
+      "limitations": "The results are due after the teams demonstrate what they built.",
+      "evidence_status": "The organizer’s program gives the start date and lists the assignments.",
+      "published_at": "2026-12-19",
+      "organization": "Orboh",
+      "source_ids": [
+        "orboh-program",
+        "orboh-tasks"
+      ],
+      "time_window": "24h",
+      "body": "Orboh planned a two-day contest in Tokyo’s Shibuya district starting December 19. The teams will teach robots to try some of the work people do in warehouses. The plan gives six teams three robots to share. On the first day they start building. On the second day they show what their programs can do.\n\nOne job starts with pretend phones of several kinds on a table. The robot has to tell them apart and put them in the right boxes. In another job, a display gives the number of the box that should receive an item from a basket. For the third job, teams have to turn a box to check the labels on its sides.\n\nTeams can record movements while a person controls the robot from a distance during practice. When the judges watch the demonstration, the rules do not allow that kind of control. Judges will look at how far each team gets and what part of the work its robot does by itself.",
+      "image": null
+    },
+    {
+      "id": "abb-omnicore-robotdriver-launch",
+      "title": "Who decides how a robot arm gets there?",
+      "summary": "ABB released software that lets a separate computer send instructions to certain industrial robots. The computer can leave the route to the robot’s controller or send a series of positions for it to follow.",
+      "details": "ABB has released a new way to connect a separate computer to some of its industrial robots. Each robot has a controller, a box that manages its movements. The new software lets the computer send movement instructions to the controller and get messages back about where the robot’s arm is. A developer can save those readings for later.",
+      "technical_novelty": "The connection carries instructions to the robot and reports how the arm moved.",
+      "engineering_impact": "Developers can record a person’s remote operation and use the motion as examples for training software.",
+      "limitations": "The connection requires a compatible controller and permission to use one of its features.",
+      "evidence_status": "ABB described how the software works. It did not report results from factory trials in the announcement.",
+      "published_at": "2026-12-15",
+      "organization": "ABB Robotics",
+      "source_ids": [
+        "abb-launch"
       ],
       "time_window": "7d",
-      "body": "Two companies are testing a four-legged robot that carries parcels in neighbourhoods around Boston. Its part of the delivery starts at the van and ends at the door. The teams want to see if the driver can bring one box to a home while the machine carries another.\n\nImagine a narrow path that goes around a flowerbed. Walking straight to the door would be quicker, but you would step on the flowers. A person first maps a path for the robot to follow. The route can have steps, and someone might leave a toy or a bin on the way. The test takes place near real homes.\n\nCustomers can ask where their parcels should go or request a human delivery. The companies expect to start training drivers early in 2027. They have yet to say how many boxes reached the right place. That figure would help show which addresses a robot could help with.",
+      "body": "ABB has released a new way to connect a separate computer to some of its industrial robots. Each robot has a controller, a box that manages its movements. The new software lets the computer send movement instructions to the controller and get messages back about where the robot’s arm is. A developer can save those readings for later.\n\nSuppose there is a part on a workbench and the robot needs to bring a tool near it. In one mode, the computer can name a destination and let the controller work out the path. In the other mode, the computer keeps sending new positions. This time the path depends on the sequence of instructions coming from outside the robot.\n\nDevelopers can also use the connection to record the arm’s motion while a person operates the robot from a distance. A developer can use the record as an example when training another program to produce movements. The robot’s controller needs a special feature for the connection, and the exact options depend on the robot model.",
       "image": null
     },
     {
-      "id": "soft-vla-virtual-pneumatic-arm",
-      "title": "Can a picture guide a bendy arm?",
-      "summary": "Researchers tested a simulated arm that bends when air pressure changes. The program looked at pictures to decide how it should move.",
-      "details": "Researchers built a model of a bendy robot arm inside a computer. Changing the air pressure made the arm bend. The team wanted to see if a program could guide its gripping tool by looking at a picture. In a separate test it used the setup to pick up and move objects.",
-      "technical_novelty": "The camera view shows the shape of the flexible arm.",
-      "engineering_impact": "The program uses the picture and the commands it has sent.",
-      "limitations": "Both tests took place in a computer simulation.",
-      "evidence_status": "The researchers reported how they tested the arm.",
-      "published_at": "2026-12-17",
-      "organization": "Nilay Kushawaha et al.",
-      "source_ids": [
-        "soft-vla-preprint"
-      ],
-      "time_window": "72h",
-      "body": "Researchers built a model of a bendy robot arm inside a computer. Changing the air pressure made the arm bend. The team wanted to see if a program could guide its gripping tool by looking at a picture. In a separate test it used the setup to pick up and move objects.\n\nImagine trying to move the end of a soft tube close to a pencil. As you push one end, several parts of the tube can bend at once. In the test, the program looked at its camera picture and pictures of where the arm should go. It also remembered the pressure commands it had already sent. For the second task, a written instruction told the arm which object to move.\n\nThe team tried six shapes set aside for testing. The average error was 1.60 millimetres. Both tasks took place inside the computer. Testing a real arm would mean checking how quickly the air makes it bend.",
-      "image": null
-    },
-    {
-      "id": "amazon-far-six-task-training-scores",
-      "title": "One point for every bottle that reaches the bin",
-      "summary": "In Amazon’s tests a robot removed pen caps and cleared plates. The researchers counted completed steps before time ran out.",
-      "details": "Amazon engineers tested how robots clear plates, remove pen caps and carry out other jobs. They wanted to see which movements got better after each new round of training. To find out, they used real objects and gave the robots points for each step they completed.",
-      "technical_novelty": "A robot gets credit for individual steps in a longer job.",
-      "engineering_impact": "The scores show which movements have improved after training.",
-      "limitations": "The result comes from six tasks selected by the team.",
-      "evidence_status": "Amazon’s robotics team published the measurements.",
+      "id": "koerber-infios-global-solutions-acquisition-agreement",
+      "title": "Who sends the machines in a warehouse their work?",
+      "summary": "German company Körber agreed to buy a team from Infios that builds warehouse software. One kind of program keeps track of stock while another tells machines how to carry out jobs.",
+      "details": "German company Körber signed a deal to buy part of a software company called Infios. About 600 people in Europe work in the part it wants to buy. They make programs for warehouses where machines move lots of goods. If the deal goes through, Körber plans to offer those programs alongside its work installing and looking after equipment.",
+      "technical_novelty": "About 600 people in Europe work in the part of Infios that builds and connects these programs.",
+      "engineering_impact": "If the deal is approved, one company can offer both the software and services for the warehouse equipment.",
+      "limitations": "The deal still needs approval from the relevant authorities.",
+      "evidence_status": "Both companies announced the agreement. Austria’s competition authority confirmed it received a notice.",
       "published_at": "2026-12-16",
-      "organization": "Amazon Frontier AI & Robotics",
+      "organization": "Körber and Infios",
       "source_ids": [
-        "far1-manipulation-tests"
+        "koerber-agreement",
+        "bwb-notification"
       ],
-      "time_window": "72h",
-      "body": "Amazon engineers tested how robots clear plates, remove pen caps and carry out other jobs. They wanted to see which movements got better after each new round of training. To find out, they used real objects and gave the robots points for each step they completed.\n\nImagine having one minute to put several bottles in a bin. If the machine only moves some of the bottles, it gets one point for each bottle that goes in. In another test, removing a pen cap earned a point. The engineers repeated each test ten times and took the average. They gave each of the six jobs equal weight in the overall score.\n\nThe average rose from 52 to 92 percent between the first and fifth rounds of training. In a separate test, robots turned packages until a scanner could read the barcode. When the machine could not get a reading, it could set the package aside and move on to the next one.",
-      "image": null
-    },
-    {
-      "id": "tokyo-metropolitan-government-three-robotics-pilots",
-      "title": "Tokyo picks teams to test robots at its government buildings",
-      "summary": "Tokyo has chosen companies for trials with robots and drones. The projects include helping visitors find their way and bringing food from nearby shops.",
-      "details": "Tokyo’s metropolitan government has chosen companies to try out robots in and near its buildings. One company plans to start testing a drone indoors on December 24. A drone is a small flying machine with nobody on board. The building’s security team is the focus of that first trial. Other teams will work on different jobs.",
-      "technical_novelty": "The first indoor flight trial is scheduled for December 24.",
-      "engineering_impact": "Robots that help visitors are part of a different project.",
-      "limitations": "Tokyo will announce more details about visitor guidance later.",
-      "evidence_status": "The Tokyo Metropolitan Government published the selections.",
-      "published_at": "2026-12-18",
-      "organization": "Tokyo Metropolitan Government",
-      "source_ids": [
-        "tokyo-metropolitan-robotics-pilots",
-        "liberaware-tokyo-pilot"
-      ],
-      "time_window": "24h",
-      "body": "Tokyo’s metropolitan government has chosen companies to try out robots in and near its buildings. One company plans to start testing a drone indoors on December 24. A drone is a small flying machine with nobody on board. The building’s security team is the focus of that first trial. Other teams will work on different jobs.\n\nImagine walking into a big public building and finding the right staircase but the wrong floor. Usually you can ask someone where to go. Tokyo wants to try using human-shaped robots to help visitors find their way. The city will explain later exactly how those robots will help people reach the right place.\n\nAnother team will test carrying food and drinks by drone from businesses nearby. There is no published start date for that project yet. The date of December 24 belongs to the separate test inside the building.",
-      "image": null
-    },
-    {
-      "id": "muso-action-universal-robots-shared-arm-development",
-      "title": "Why teach a robot with the kind of arm it will use at work?",
-      "summary": "A Japanese company plans to teach robots on the same kind of arms that will be tested in warehouses. It wants to try jobs such as picking goods and sorting parts.",
-      "details": "Japan’s Muso Action is working with a maker of mechanical arms for factories and warehouses. The companies plan to record movements, teach the software and test it using arms from the same family. They want to find out how well the machines can pick different goods or put parts into groups.",
-      "technical_novelty": "The team plans to use the same family of robot arms for recording movements and testing them.",
-      "engineering_impact": "The program needs to choose a movement and control how hard the tool presses.",
-      "limitations": "The partnership has announced plans for tests.",
-      "evidence_status": "Muso Action announced the joint work.",
-      "published_at": "2026-12-18",
-      "organization": "Muso Action / Teradyne Robotics",
-      "source_ids": [
-        "muso-action-universal-robots-announcement"
-      ],
-      "time_window": "24h",
-      "body": "Japan’s Muso Action is working with a maker of mechanical arms for factories and warehouses. The companies plan to record movements, teach the software and test it using arms from the same family. They want to find out how well the machines can pick different goods or put parts into groups.\n\nIf you learn to lift something with long tongs, the same movement may be harder with shorter tongs. Changing the length or shape of a robot’s arm can make a difference too. The companies want their equipment to be similar at each step. The program still needs to figure out which object to pick and how hard to press when it grips it.\n\nThe companies are planning tests at work sites. They have yet to say how quickly the robot can sort parts or how many times it can pick up goods of different shapes. A table of those results would tell a warehouse what kinds of items the machine can handle.",
+      "time_window": "7d",
+      "body": "German company Körber signed a deal to buy part of a software company called Infios. About 600 people in Europe work in the part it wants to buy. They make programs for warehouses where machines move lots of goods. If the deal goes through, Körber plans to offer those programs alongside its work installing and looking after equipment.\n\nImagine a store orders several cartons from a large warehouse. First a program needs to know how many cartons are available and which shelves hold them. Then another program can direct the machines that take the cartons to the place where orders go out. These jobs have to fit together for an order to leave on time.\n\nThe difference matters if a carton does not arrive. A program may be looking on the wrong shelf, or a machine may never have received its instructions. Körber says the team will keep working with equipment from different makers. Austria’s competition authority has received notice of the planned purchase, and the deal still requires approvals.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A person shows the robot which path to use",
-    "summary": "A person picks a path around gardens, and the robot carries the parcel along it.",
-    "implications": "Which path to take also depends on where the customer wants the box left."
+    "title": "Different questions go to different robots",
+    "summary": "At Edion, one robot works near the information desk and the other works near products people can try.",
+    "implications": "Shoppers looking for a department can ask at the desk. If they want to know how a device works, they can ask in the display area."
   },
   "sources": [
     {
-      "id": "boston-dynamics-veho-trial",
-      "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
-      "domain": "bostondynamics.com",
-      "organization": "Boston Dynamics / Veho",
-      "published_at": "2026-12-15",
-      "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery"
+      "id": "edion-release",
+      "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261218_pr_2.pdf",
+      "domain": "www.edion.co.jp",
+      "organization": "Edion",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始"
     },
     {
-      "id": "soft-vla-preprint",
-      "url": "https://arxiv.org/abs/2612.28667",
+      "id": "edion-ryutsuu",
+      "url": "https://www.ryutsuu.biz/store/s121876.html",
+      "domain": "www.ryutsuu.biz",
+      "organization": "Ryutsu News",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店／人型ロボットが商品説明など行う実証実験12月19日開始"
+    },
+    {
+      "id": "grimodex-paper",
+      "url": "https://arxiv.org/html/2612.28344v1",
       "domain": "arxiv.org",
-      "organization": "Nilay Kushawaha et al.",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
       "published_at": "2026-12-17",
-      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation"
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
     },
     {
-      "id": "far1-manipulation-tests",
-      "url": "https://far.amazon/blog/far-1-manipulation/",
-      "domain": "far.amazon",
-      "organization": "Amazon Frontier AI & Robotics",
+      "id": "bench2dex-paper",
+      "url": "https://arxiv.org/abs/2609.15726",
+      "domain": "arxiv.org",
+      "organization": "Bench2Dex authors",
+      "published_at": "2026-09-14",
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
+    },
+    {
+      "id": "orboh-program",
+      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
+      "domain": "www.orboh.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "orboh-tasks",
+      "url": "https://luma.com/929bbo10",
+      "domain": "luma.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "abb-launch",
+      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+      "domain": "www.abb.com",
+      "organization": "ABB Robotics",
+      "published_at": "2026-12-15",
+      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
+    },
+    {
+      "id": "koerber-agreement",
+      "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+      "domain": "www.koerber.com",
+      "organization": "Körber and Infios",
       "published_at": "2026-12-16",
-      "title": "FAR-1 Manipulation: Toward Scalable and Deployable Physical AI"
+      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies"
     },
     {
-      "id": "tokyo-metropolitan-robotics-pilots",
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121804",
-      "domain": "www.metro.tokyo.lg.jp",
-      "organization": "Tokyo Metropolitan Government",
-      "published_at": "2026-12-18",
-      "title": "フィジカルAI実証事業 ドローン警備実証開始"
-    },
-    {
-      "id": "liberaware-tokyo-pilot",
-      "url": "https://prtimes.com/main/html/rd/p/000000211.000031759.html",
-      "domain": "prtimes.com",
-      "organization": "Liberaware",
-      "published_at": "2026-12-18",
-      "title": "Liberaware、東京都「フィジカルAI実証事業（令和8年度第1期）」に採択"
-    },
-    {
-      "id": "muso-action-universal-robots-announcement",
-      "url": "https://news.toremaga.com/computer/ai/4419353.html",
-      "domain": "news.toremaga.com",
-      "organization": "Muso Action",
-      "published_at": "2026-12-18",
-      "title": "Muso Action、ユニバーサルロボットとフィジカルAI分野でパートナーシップを開始"
+      "id": "bwb-notification",
+      "url": "https://www.bwb.gv.at/en/merger-control/2026/7643",
+      "domain": "www.bwb.gv.at",
+      "organization": "Austrian Federal Competition Authority",
+      "published_at": "2026-12-15",
+      "title": "Körber AG; Warehouse management and warehouse control business of the Infios Group"
     }
   ]
 }

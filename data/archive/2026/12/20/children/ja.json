@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-20",
+  "issue_id": "daily-2026-12-20",
+  "edition": "children",
+  "language": "ja",
+  "generated_at": "2026-12-19T21:10:23Z",
+  "title": "お店でロボットに何を聞く？",
+  "lead": "大阪の家電店では、2体のロボットが別々の仕事をする。1体は売り場の場所を教え、もう1体は商品について説明する。",
+  "news": [
+    {
+      "id": "edion-namba-two-humanoid-store-trial",
+      "title": "お店のロボット2体、売り場と商品を別々に案内",
+      "summary": "大阪の家電店エディオンは、12月19日から人の形をしたロボット2体を試すと発表した。1体は何がどの階にあるかを案内し、もう1体は売り場で商品の説明をする。",
+      "details": "大阪のなんばにある家電店、エディオンは、12月19日からロボット2体を使ってお客さんの案内を試すと発表した。どちらも体が人に似た形をしている。置くのは店の1階だ。1体は案内カウンターでどの階に何があるかを教え、もう1体は新しい売り場で商品の使い方などを説明する。",
+      "technical_novelty": "商品の説明をする場所と、売り場を案内する場所を分けた。",
+      "engineering_impact": "お客さんは知りたいことを、自分の言葉でロボットにたずねられる。",
+      "limitations": "どれくらい正しく答えられたかは、店からまだ発表されていない。",
+      "evidence_status": "お店が発表した実験の予定。実験結果はまだ出ていない。",
+      "published_at": "2026-12-18",
+      "organization": "Edion",
+      "source_ids": [
+        "edion-release",
+        "edion-ryutsuu"
+      ],
+      "time_window": "72h",
+      "body": "大阪のなんばにある家電店、エディオンは、12月19日からロボット2体を使ってお客さんの案内を試すと発表した。どちらも体が人に似た形をしている。置くのは店の1階だ。1体は案内カウンターでどの階に何があるかを教え、もう1体は新しい売り場で商品の使い方などを説明する。\n\nたとえば「テレビは何階ですか」と聞かれたら、知りたいのは行き先だ。商品の前では「これはどうやって遊ぶのですか」と聞かれるかもしれない。新しい売り場には囲碁（いご）というゲームの相手をする機械があり、お客さんは実際に遊べる。売り場のロボットは、その機械について説明する役目だ。\n\n同じものを見ていても、人によって質問の仕方は変わる。商品の名前を言う人もいれば、「この機械」とだけ言う人もいるだろう。店はお客さんへの案内や説明を試しながら、答えをもっと正しくし、説明できる商品を増やしたいという。ロボットがその場の質問にどれくらいうまく答えたのか、店の人がどんなときに助けに入るのかは、これからの報告を待とう。",
+      "image": null
+    },
+    {
+      "id": "grimodex-bench2dex-simulated-grasp-programs",
+      "title": "ロボットは、パズルのピースをはさんだとどうやって分かる？",
+      "summary": "シャーパ・ロボティクスと南洋理工大学の研究チームは、コンピューターの中でロボットの指を動かして、物をつかむ方法を試した。指が物にふれたときの情報を使うプログラムは、いろいろな課題を合わせて80.3％の試みで成功した。",
+      "details": "シャーパ・ロボティクスと南洋理工大学の研究チームは、ロボットの手がちがっても物をうまく持てるように、コンピューターの中で指の動かし方を試した。手や物の形を画面の中で再現し、プログラムで指を曲げたり伸ばしたりする。両手を使う課題には、パズルを組み立てたり、缶（かん）をトレーに並べたりする作業があった。",
+      "technical_novelty": "パズルをつかむときに、指がふれたかどうかと指先の高さを調べた。",
+      "engineering_impact": "試してうまくいった指の動かし方を、コンピューターが実行できる形で残した。",
+      "limitations": "指と物がふれたときの情報は、コンピューターの中で計算して作った。",
+      "evidence_status": "研究チームが発表した論文に、試験の方法と結果が書かれている。",
+      "published_at": "2026-12-17",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "source_ids": [
+        "grimodex-paper",
+        "bench2dex-paper"
+      ],
+      "time_window": "72h",
+      "body": "シャーパ・ロボティクスと南洋理工大学の研究チームは、ロボットの手がちがっても物をうまく持てるように、コンピューターの中で指の動かし方を試した。手や物の形を画面の中で再現し、プログラムで指を曲げたり伸ばしたりする。両手を使う課題には、パズルを組み立てたり、缶（かん）をトレーに並べたりする作業があった。\n\nパズルのピースを横からはさんで持ち上げるとしよう。指を上から当てても、ピースにふれたことは分かる。でも、それでは横からはさんだことにはならない。そこでプログラムは、薬指と小指の先がどの高さにあるかも調べた。指先が予定より高ければ、横からうまく持てたとは決めなかった。\n\n最後のテストでは、途中でプログラムを書きかえず、出来上がったものを使った。腕と手の組み合わせは12種類、課題は26種類で、全体では80.3％の試みが成功した。ただし、このときの指やピースはコンピューターで作ったものだ。物にふれたときの情報もコンピューターが計算しており、研究チームはその条件でどの動きが役に立つかを調べた。",
+      "image": null
+    },
+    {
+      "id": "orboh-shibuya-humanoid-logistics-challenge",
+      "title": "東京でロボットが荷物の仕分けに挑戦",
+      "summary": "オルボーという会社は、12月19日と20日に東京・渋谷で開発会を開くと発表した。集まったチームが本物のロボットを使い、物を箱に分けたり、荷物のラベルを調べたりする。",
+      "details": "オルボーという会社が、東京の渋谷で12月19日と20日にロボットの開発会を開く予定を発表した。参加するチームは、荷物をしまったり送り出したりする場所の仕事を、ロボットにやらせる方法を考える。使うロボットは3台で、6チームで分けて使う。初日に作業を始め、二日目に何ができるようになったかを見せる予定だ。",
+      "technical_novelty": "荷物を保管して運ぶ仕事をする人たちの話から、三つのお題を選んだ。",
+      "engineering_impact": "発表では、ロボットが仕事のどこまでできたかを見る。",
+      "limitations": "どのチームがどこまでできたかは、実演（じつえん）の後に分かる。",
+      "evidence_status": "主催者（しゅさいしゃ）の案内に、開発会の初日とお題が書かれている。",
+      "published_at": "2026-12-19",
+      "organization": "Orboh",
+      "source_ids": [
+        "orboh-program",
+        "orboh-tasks"
+      ],
+      "time_window": "24h",
+      "body": "オルボーという会社が、東京の渋谷で12月19日と20日にロボットの開発会を開く予定を発表した。参加するチームは、荷物をしまったり送り出したりする場所の仕事を、ロボットにやらせる方法を考える。使うロボットは3台で、6チームで分けて使う。初日に作業を始め、二日目に何ができるようになったかを見せる予定だ。\n\n一つのお題では、台に置いた何種類かの携帯（けいたい）端末の模型を見分けて、種類ごとに箱へ入れる。別のお題では、かごから品物を取り出し、画面に出た番号の箱へ入れる。荷物のラベルを調べるお題もある。箱を回していくつかの面を見て、ラベルに書かれた内容をたしかめる。\n\n動き方を教える練習では、手元の装置でロボットをはなれた所から動かし、その様子を記録してよい。ただし、審査（しんさ）のために動きを見せるときは、その操作をしてはいけない。見る人は、箱に入れ終わったかだけでなく、品物を見分けたりつかんだりするところまで進めたかもたしかめる。",
+      "image": null
+    },
+    {
+      "id": "abb-omnicore-robotdriver-launch",
+      "title": "ロボットの腕が通る道は、だれが決める？",
+      "summary": "ABBという会社が、工場のロボットに外のコンピューターから指示を送るソフトを発表した。どこへ動くかだけを送る方法と、次に動く位置を続けて送る方法がある。",
+      "details": "ABBという会社は、工場で使うロボットを別のコンピューターにつなぐ新しいソフトを発表した。ロボットの腕を動かす装置を「制御装置（せいぎょそうち）」という。新しいソフトを使うと、外のコンピューターからこの装置に指示を送れる。腕が実際にどこを通ったのかも受け取って記録できる。",
+      "technical_novelty": "ロボットに指示を送り、実際に腕が通った位置を受け取ることができる。",
+      "engineering_impact": "人がはなれた場所からロボットを動かしたときの記録を、プログラムを教える例に使える。",
+      "limitations": "つなぐには、ロボットを動かす装置に専用（せんよう）の機能が必要だ。",
+      "evidence_status": "会社がソフトの働きと使う条件を発表した。",
+      "published_at": "2026-12-15",
+      "organization": "ABB Robotics",
+      "source_ids": [
+        "abb-launch"
+      ],
+      "time_window": "7d",
+      "body": "ABBという会社は、工場で使うロボットを別のコンピューターにつなぐ新しいソフトを発表した。ロボットの腕を動かす装置を「制御装置（せいぎょそうち）」という。新しいソフトを使うと、外のコンピューターからこの装置に指示を送れる。腕が実際にどこを通ったのかも受け取って記録できる。\n\n作業台の上に部品があり、ロボットが工具をそこまで動かす場面を考えよう。一つの方法では、コンピューターは「この場所へ」と指示する。するとロボットの制御装置が、どの道を通ればよいかを計算する。もう一つの方法では、コンピューターが次に取るべき位置を何度も送るので、その送り方が腕の通る道を決める。\n\n人がはなれた場所からロボットを動かすこともある。そのときに腕がどう動いたかを記録すれば、後でプログラムに動きを教えるときの例にできる。ABBの案内によると、このつなぎ方を使うには制御装置に専用の機能を付ける必要がある。使える指示の種類も、ロボットの機種によって変わる。",
+      "image": null
+    },
+    {
+      "id": "koerber-infios-global-solutions-acquisition-agreement",
+      "title": "倉庫の機械は、何を運ぶかどうやって分かる？",
+      "summary": "ドイツのケルバーという会社は、インフィオスから倉庫のプログラムを作る部門を買う契約を結んだ。倉庫の品物がどこにあるかを調べる仕事と、機械に荷物を運ばせる仕事を支える部門だ。",
+      "details": "ドイツのケルバーは、倉庫（そうこ）で使うプログラムを作るインフィオスの部門を買う契約を結んだ。この部門ではヨーロッパでおよそ600人が働く。手続きが終われば、ケルバーは荷物を運ぶ機械を取り付けたり点検したりする仕事と、プログラムを組み合わせる仕事の両方を引き受けられるようにしたいという。",
+      "technical_novelty": "この部門には、ヨーロッパでおよそ600人が働いている。",
+      "engineering_impact": "買収（ばいしゅう）が決まれば、ケルバーは機械の取り付けや点検と、プログラムの仕事をまとめて引き受けられるようにする。",
+      "limitations": "買収をすませるには、関係する役所の承認（しょうにん）などが必要だ。",
+      "evidence_status": "両社が契約を発表し、オーストリアの役所が知らせを受け取ったことを公表した。",
+      "published_at": "2026-12-16",
+      "organization": "Körber and Infios",
+      "source_ids": [
+        "koerber-agreement",
+        "bwb-notification"
+      ],
+      "time_window": "7d",
+      "body": "ドイツのケルバーは、倉庫（そうこ）で使うプログラムを作るインフィオスの部門を買う契約を結んだ。この部門ではヨーロッパでおよそ600人が働く。手続きが終われば、ケルバーは荷物を運ぶ機械を取り付けたり点検したりする仕事と、プログラムを組み合わせる仕事の両方を引き受けられるようにしたいという。\n\nお店から「同じ商品を何箱か送ってほしい」と頼まれた倉庫を考えよう。はじめに、品物が何箱残っていて、どの棚（たな）にあるかを調べる。それから、たなから出した箱をどこへ運ぶかを機械に伝える。大きな倉庫では、品物の数や場所を記録するプログラムと、機械に動きを指示するプログラムを使うことがある。\n\nもし箱がとどかなかったら、品物の記録がまちがっていたのか、機械に指示がとどかなかったのかを調べる。使っている機械が何種類もあれば、その一つ一つとどうやり取りするかも大切だ。ケルバーは、買う予定の部門がこれからも、いろいろな会社の機械を使う倉庫を助けると説明した。オーストリアの役所には計画が知らされており、買うための手続きは続いている。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "聞きたいことによって、ロボットがいる場所がちがう",
+    "summary": "エディオンでは、売り場の場所を教えるロボットは案内カウンターに、商品の説明をするロボットは体験コーナーにいる。",
+    "implications": "行きたい階を知りたいときはカウンターへ行く。商品の使い方が気になったら、その商品を試せる場所で聞ける。"
+  },
+  "sources": [
+    {
+      "id": "edion-release",
+      "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261218_pr_2.pdf",
+      "domain": "www.edion.co.jp",
+      "organization": "Edion",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始"
+    },
+    {
+      "id": "edion-ryutsuu",
+      "url": "https://www.ryutsuu.biz/store/s121876.html",
+      "domain": "www.ryutsuu.biz",
+      "organization": "Ryutsu News",
+      "published_at": "2026-12-18",
+      "title": "エディオンなんば本店／人型ロボットが商品説明など行う実証実験12月19日開始"
+    },
+    {
+      "id": "grimodex-paper",
+      "url": "https://arxiv.org/html/2612.28344v1",
+      "domain": "arxiv.org",
+      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "published_at": "2026-12-17",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "id": "bench2dex-paper",
+      "url": "https://arxiv.org/abs/2609.15726",
+      "domain": "arxiv.org",
+      "organization": "Bench2Dex authors",
+      "published_at": "2026-09-14",
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
+    },
+    {
+      "id": "orboh-program",
+      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
+      "domain": "www.orboh.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "orboh-tasks",
+      "url": "https://luma.com/929bbo10",
+      "domain": "luma.com",
+      "organization": "Orboh",
+      "published_at": "2026-12-19",
+      "title": "Humanoid Hack Tokyo 3"
+    },
+    {
+      "id": "abb-launch",
+      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
+      "domain": "www.abb.com",
+      "organization": "ABB Robotics",
+      "published_at": "2026-12-15",
+      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
+    },
+    {
+      "id": "koerber-agreement",
+      "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
+      "domain": "www.koerber.com",
+      "organization": "Körber and Infios",
+      "published_at": "2026-12-16",
+      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies"
+    },
+    {
+      "id": "bwb-notification",
+      "url": "https://www.bwb.gv.at/en/merger-control/2026/7643",
+      "domain": "www.bwb.gv.at",
+      "organization": "Austrian Federal Competition Authority",
+      "published_at": "2026-12-15",
+      "title": "Körber AG; Warehouse management and warehouse control business of the Infios Group"
+    }
+  ]
+}
