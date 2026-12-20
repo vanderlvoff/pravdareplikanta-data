@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-21",
+  "issue_id": "daily-2026-12-21",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-20T21:10:20Z",
+  "title": "What would the robot’s camera see next?",
+  "lead": "A Beijing research team used a model to generate video from instructions for a robot’s movements. One test asks whether frames from several viewpoints depict the same change.",
+  "news": [
+    {
+      "id": "pelican-sim-2-robot-action-video-benchmark",
+      "title": "How do you tell if three robot videos show the same action?",
+      "summary": "Researchers at Beijing’s humanoid robotics innovation center made a program that creates video from an instruction to a robot. In one test they check whether the scene changes consistently across three viewpoints.",
+      "details": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.",
+      "technical_novelty": "Separate visual representations for travel and arm movements can be combined.",
+      "engineering_impact": "The video output lets researchers compare a specified action with the changes shown from several viewpoints.",
+      "limitations": "The reported scores concern generated video and performance on video benchmark tasks.",
+      "evidence_status": "The authors describe the method and results in an arXiv preprint.",
+      "published_at": "2026-12-17",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "source_ids": [
+        "pelican-sim-2-preprint"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.\n\nThe model receives information about the robot’s route separately from information about what the arm does. The route can be represented as a sequence of positions. The pose of a tool or gripper can be supplied as another visual guide. Three streams in the model link these inputs to the output frames. It uses diffusion, a process that builds frames by refining noise while taking the commands and observations into account. For a longer sequence, the model can also retrieve earlier images of a relevant object or place.\n\nOn the TriWorldBench test, the team reports scores of 87.68 for agreement across three views and 87.65 for alignment with the requested action. The first measure asks whether the generated views agree about the scene. The second concerns whether the visible changes fit the task. The arXiv preprint is dated December 17. The authors said they planned to release the training code and model weights, the numerical values set during training.\n\nIf a robot picks up an object, the change should be visible from more than one side. Each camera can have a different picture without implying that a different object moved. The test checks how well the model maintains that agreement and depicts the requested action.",
+      "image": null
+    },
+    {
+      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
+      "title": "A JFE robot takes on repeated bolt tightening on steel bridges",
+      "summary": "Japan’s transport ministry recognized a JFE Engineering system that tightens high-strength bolts on steel bridges. A camera and other sensors help the robot locate the fasteners that workers have inserted.",
+      "details": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.",
+      "technical_novelty": "The worker prepares the next section while the robot tightens bolts in the current one.",
+      "engineering_impact": "The pace of installation depends on the shared workflow, including setup, inspection and repositioning.",
+      "limitations": "JFE measured labor savings of up to 67% on selected operations in its own experiment. Site conditions affect the result.",
+      "evidence_status": "The ministry published the award. JFE supplied the labor figures and details of use on construction projects.",
+      "published_at": "2026-12-18",
+      "organization": "JFE Engineering",
+      "source_ids": [
+        "jfe-cobolt-release",
+        "mlit-dx-awards"
+      ],
+      "time_window": "7d",
+      "body": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.\n\nJFE says a steel bridge project can require from ten thousand to more than one hundred thousand high-strength bolts. The specialized wrench weighs about ten kilograms. Workers repeat steps including initial tightening, marking, final tightening and checking the work, sometimes at height or in confined spaces. In JFE’s system, called Cobolt, the wrench sits on a robot arm. A camera and other sensors find the bolts. A mechanism developed by JFE helps seat the tool on the nut. A worker can insert bolts and prepare the next section while the robot tightens those on the current section.\n\nJFE reported a reduction in labor requirements of up to 67% in its own comparison with manual work. The measured operations included fastening, marking, inspection and keeping installation records. The company says the benefit depends on construction conditions. Japan’s ministry announced the award recipients on December 17. JFE says it began introducing the robot on construction jobs during the current fiscal year.\n\nThe operator and the robot work on different parts of the same joint. The worker can get the next fasteners ready while the wrench runs. That overlap is a reason to study what happens between bolts as well as during tightening.",
+      "image": null
+    },
+    {
+      "id": "isaac-lab-310-simulation-release",
+      "title": "Isaac Lab 3.1 speeds up selected simulation tasks and camera workloads",
+      "summary": "The Isaac Lab team released version 3.1 of its open robot-learning software. It adds an experimental way to execute task rules and a faster way to render images for some virtual camera setups.",
+      "details": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.",
+      "technical_novelty": "The release measures task execution and rendering separately, with each result tied to its test configuration.",
+      "engineering_impact": "Teams can use the changes to test whether task logic or synthetic sensor input limits their experiment throughput.",
+      "limitations": "The reported speedups are specific to the configurations tested by the developers.",
+      "evidence_status": "The release notes document the changes and report the project’s own benchmarks.",
+      "published_at": "2026-12-19",
+      "organization": "Isaac Lab project",
+      "source_ids": [
+        "isaac-lab-310-release"
+      ],
+      "time_window": "72h",
+      "body": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.\n\nThe experimental task execution system, MDP2, describes available actions, readings supplied to the robot, rewards and the conditions that end an attempt. It compiles calculations for these rules into combined programs for the graphics processor. With supported versions of the Newton physics engine, the entire environment step can replay as a prepared sequence of operations, including the physics. The developers describe task execution speedups of up to 13 times for the experimental system in the configurations they tested.\n\nA different component produces the virtual camera images. In scenes with 64-by-64-pixel color frames, the developers report that Newton OptiX rendered 7.3 to 14 times as many frames per unit of time as Newton Warp, depending on the scene. The release also introduces ways to simulate touch and cameras that devote more detail to a selected part of the image. That can concentrate the detail where the robot is looking for information.\n\nThe software has to work out where things move and then build the picture the camera sees. The release measures the second job separately. Its result for a small camera frame tells you how quickly that test produced pictures, while a training run has other work to do.",
+      "image": null
+    },
+    {
+      "id": "xyz-robotics-ac-systems-aarschot-inbound-warehouse",
+      "title": "Why the last turn of a box matters in a Belgian warehouse",
+      "summary": "At A&C Systems’ warehouse in Aarschot, XYZ Robotics machines unload and sort cartons with help from a barcode scanner. The stacking robot puts each box down with its label facing out.",
+      "details": "Two XYZ Robotics machines are handling inbound goods at an A&C Systems warehouse in Aarschot, Belgium. One takes cartons out of a shipping container and the other stacks them onto pallets for storage. A scanning station sits between them. The system handles a mix of packages, including boxes containing fragile consumer electronics. Some cartons in the receiving operation weigh up to 27 kilograms, according to the supplier.",
+      "technical_novelty": "A scanner reads five sides of a carton, then the stacking robot keeps its barcode visible from outside the pallet.",
+      "engineering_impact": "Receiving capacity depends on coordination between unloading, stacking and the people who replace pallets.",
+      "limitations": "The supplier’s sub-two-hour run for a 40-foot container took place under optimal conditions.",
+      "evidence_status": "The supplier announced the installation and reported its figures, with a customer comment in the release.",
+      "published_at": "2026-12-15",
+      "organization": "XYZ Robotics and A&C Systems",
+      "source_ids": [
+        "xyz-aarschot-deployment"
+      ],
+      "time_window": "7d",
+      "body": "Two XYZ Robotics machines are handling inbound goods at an A&C Systems warehouse in Aarschot, Belgium. One takes cartons out of a shipping container and the other stacks them onto pallets for storage. A scanning station sits between them. The system handles a mix of packages, including boxes containing fragile consumer electronics. Some cartons in the receiving operation weigh up to 27 kilograms, according to the supplier.\n\nThe unloading machine, RockyOne, brings cartons to a scanner that can read barcodes on five sides. The code helps the system sort each carton. A second machine, RockyOne SE, stacks boxes in the required pattern with their labels facing out. That makes the barcodes accessible for later checks without pulling apart the stack. Warehouse staff supervise the process, swap completed pallets for empty ones and wrap the stacked cartons to secure them for handling.\n\nXYZ Robotics announced the installation on December 15. It says the system unloaded and stacked the contents of a full 40-foot container in under two hours without operator intervention during the automated work, under optimal conditions. It put the typical duration of the same workflow at two to three hours. The release gives no distribution of times across different loads or figures for how often staff handle an exception.\n\nOnce another carton blocks a barcode, the next scanner may have no view of it. The stacking robot therefore has to orient the box before it puts it down. In this warehouse, how the robot builds the pile helps determine how easily people can check it afterward.",
+      "image": null
+    },
+    {
+      "id": "us-senate-december-export-controls-package",
+      "title": "US Senate approves tighter controls on advanced AI chip exports",
+      "summary": "The US Senate approved an export-control package on December 20. It would tighten restrictions on advanced chip shipments, add checks on where exported chips end up and align controls on manufacturing equipment with US allies.",
+      "details": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.",
+      "technical_novelty": "The package combines oversight of chip exports, verification after shipment and coordination on equipment used to make chips.",
+      "engineering_impact": "If enacted, the measure could make access to advanced computing hardware more dependent on the product and its destination.",
+      "limitations": "The Senate approved the package. The House was expected to consider it on Monday.",
+      "evidence_status": "Senate officials, Reuters and the Associated Press confirmed the vote.",
+      "published_at": "2026-12-20",
+      "organization": "United States Senate",
+      "source_ids": [
+        "senate-warren-passage",
+        "reuters-senate-export-package",
+        "ap-senate-export-package",
+        "nvidia-sec-ceo-reinstatement"
+      ],
+      "time_window": "24h",
+      "body": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.\n\nThe Senate package draws on three proposals. The AI Overwatch Act addresses advanced chip exports and the role of Congress in overseeing them. The Chip Security Act calls for mechanisms to verify where exported chips are and identify when they have been diverted. The MATCH Act concerns alignment with allies on controls over manufacturing equipment. Reuters cited ASML’s immersion lithography equipment, used to transfer patterns onto semiconductor wafers, as an example of machinery affected by that effort.\n\nThe vote followed Senate hearings on the enforcement of existing restrictions involving NVIDIA chips. Reuters and the Associated Press identify Jensen Huang as the company’s current chief executive. NVIDIA’s regulatory filing says its board reinstated him on November 22. The new development is the Senate’s approval, following its questioning of Commerce Secretary Howard Lutnick. Both news agencies reported that the House was expected to consider the package on Monday, December 21, in the United States.\n\nThink of two points in the supply chain: the machine that prints tiny patterns at a factory and the finished processor that a computing center buys. The proposed rules address both because each gives a different kind of access to advanced computing.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Three viewpoints test one imagined movement",
+    "summary": "Researchers in Beijing checked whether three views generated by a model agree about what changed after a specified robot movement.",
+    "implications": "If generated views disagree on which object moved, the model’s forecast is inconsistent even when each view looks plausible in isolation."
+  },
+  "sources": [
+    {
+      "id": "pelican-sim-2-preprint",
+      "url": "https://arxiv.org/html/2612.28983v1",
+      "domain": "arxiv.org",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "published_at": "2026-12-17",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+    },
+    {
+      "id": "jfe-cobolt-release",
+      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
+      "domain": "www.jfe-eng.co.jp",
+      "organization": "JFE Engineering",
+      "published_at": "2026-12-18",
+      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
+    },
+    {
+      "id": "mlit-dx-awards",
+      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+      "domain": "www.mlit.go.jp",
+      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+      "published_at": "2026-12-17",
+      "title": "インフラDXに関する優れた取組を行った35団体を発表"
+    },
+    {
+      "id": "isaac-lab-310-release",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "domain": "github.com",
+      "organization": "Isaac Lab project",
+      "published_at": "2026-12-19",
+      "title": "Release v3.1.0"
+    },
+    {
+      "id": "xyz-aarschot-deployment",
+      "url": "https://www.xyzrobotics.com/news/inbound-automation-consumer-electronics-ac-systems",
+      "domain": "www.xyzrobotics.com",
+      "organization": "XYZ Robotics",
+      "published_at": "2026-12-15",
+      "title": "XYZ Robotics and A&C Systems Advance Warehouse Automation with Integrated Robotic Solution in Belgium"
+    },
+    {
+      "id": "senate-warren-passage",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "domain": "www.banking.senate.gov",
+      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "published_at": "2026-12-20",
+      "title": "Warren Statement on Passage of Export Control Bills"
+    },
+    {
+      "id": "reuters-senate-export-package",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-20",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns"
+    },
+    {
+      "id": "ap-senate-export-package",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-20",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+    },
+    {
+      "id": "nvidia-sec-ceo-reinstatement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
+    }
+  ]
+}

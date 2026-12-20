@@ -2,177 +2,195 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-20",
-  "issue_id": "daily-2026-12-20",
+  "issue_date": "2026-12-21",
+  "issue_id": "daily-2026-12-21",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-19T21:10:23Z",
-  "title": "How a robot verifies its grasp",
-  "lead": "Researchers at Sharpa Robotics and Nanyang Technological University test finger movements in simulation and save the results as programs. Their experiments show what information about a robot hand and its contact with an object can guide the code.",
+  "generated_at": "2026-12-20T21:10:20Z",
+  "title": "Where robot simulation got faster",
+  "lead": "The Isaac Lab team used two different tests to measure task execution and camera rendering in version 3.1. The reported gains depend on the configuration used for each operation.",
   "news": [
     {
-      "id": "grimodex-bench2dex-simulated-grasp-programs",
-      "title": "GrimoDex writes grasping programs for simulated robots with different hands",
-      "summary": "Researchers from Sharpa Robotics and Nanyang Technological University tested programs that use hand geometry and touch readings to choose a grasp. They report an 80.3% trial success rate on Bench2Dex, a simulation benchmark with 26 tasks across 12 arm-and-hand configurations.",
-      "details": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.",
-      "technical_novelty": "A coding agent explores with knowledge of each hand, then a fixed program runs the evaluation.",
-      "engineering_impact": "Robot-specific geometry and reusable commands are kept separate from the sequence for grasping a particular object.",
-      "limitations": "The result comes from simulation with computed tactile readings.",
-      "evidence_status": "The authors reported the result in a preprint. Bench2Dex documentation describes the virtual test setup.",
-      "published_at": "2026-12-17",
-      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "id": "isaac-lab-310-simulation-release",
+      "title": "Isaac Lab 3.1 speeds up selected simulation tasks and camera workloads",
+      "summary": "The Isaac Lab team released version 3.1 of its open robot-learning software. It adds an experimental way to execute task rules and a faster way to render images for some virtual camera setups.",
+      "details": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.",
+      "technical_novelty": "The release measures task execution and rendering separately, with each result tied to its test configuration.",
+      "engineering_impact": "Teams can use the changes to test whether task logic or synthetic sensor input limits their experiment throughput.",
+      "limitations": "The reported speedups are specific to the configurations tested by the developers.",
+      "evidence_status": "The release notes document the changes and report the project’s own benchmarks.",
+      "published_at": "2026-12-19",
+      "organization": "Isaac Lab project",
       "source_ids": [
-        "grimodex-paper",
-        "bench2dex-paper"
+        "isaac-lab-310-release"
       ],
       "time_window": "72h",
-      "body": "Sharpa Robotics and Nanyang Technological University researchers asked whether a coding agent could write programs for a simulated two-handed robot by testing and revising its own instructions. They call the method GrimoDex. They evaluated the resulting programs on Bench2Dex, a test suite with 26 tasks across 12 arm-and-hand configurations. The benchmark is built on Isaac Lab, an environment for simulating robot experiments. Tasks include placing food items, assembling puzzle pieces and pouring liquids. The programs succeeded in 80.3% of evaluation trials overall.\n\nThe agent begins with a description of a robot’s mechanics, including how far its joints move, which fingers can close against one another and where the simulated touch sensors sit. During exploration the agent can observe when fingertips make contact and when joints fall short of commanded positions under load. Those signals can help it tell how a hand is holding an object when a camera cannot see the points of contact.\n\nThe researchers froze each program before evaluation. The program then ran with no further calls to the language model that helped write it. Each task had 50 trials in each of four settings. They varied the geometry, changed visual conditions, combined the two or left the scene unchanged. TouchWAM-preview, another leaderboard entry, recorded a 69.3% success rate on the same benchmark. A third method ranked first for efficiency on successful trials.\n\nSome shared commands carried over between hands, while the authors explored object-specific grasps again. Their final contact checks depend on the geometry and sensor behavior available in the simulator. Physical testing would need to establish how well the same checks work with the readings and joint behavior of the real hardware.",
+      "body": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.\n\nThe experimental task execution system, MDP2, describes available actions, readings supplied to the robot, rewards and the conditions that end an attempt. It compiles calculations for these rules into combined programs for the graphics processor. With supported versions of the Newton physics engine, the entire environment step can replay as a prepared sequence of operations, including the physics. The developers describe task execution speedups of up to 13 times for the experimental system in the configurations they tested.\n\nA different component produces the virtual camera images. In scenes with 64-by-64-pixel color frames, the developers report that Newton OptiX rendered 7.3 to 14 times as many frames per unit of time as Newton Warp, depending on the scene. The release also introduces ways to simulate touch and cameras that devote more detail to a selected part of the image. That can concentrate the detail where the robot is looking for information.\n\nThe two speed figures describe different operations. A new sensor, a larger camera frame or a different contact scene can shift the bottleneck. A comparison of end-to-end training should hold the scenario and sensor settings constant between releases.",
       "image": null
     },
     {
-      "id": "abb-omnicore-robotdriver-launch",
-      "title": "ABB gives external software a route to command OmniCore robots",
-      "summary": "ABB Robotics released OmniCore RobotDriver for industrial robots using its OmniCore controller. The library lets outside applications stream motion commands and receive live position feedback.",
-      "details": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.",
-      "technical_novelty": "C++, Python and ROS 2 interfaces use the same client library to communicate with the controller.",
-      "engineering_impact": "Developers can record commanded and actual robot motion when collecting training data.",
-      "limitations": "The controller needs the EGMC option. ABB has not published independently measured factory results for the driver.",
-      "evidence_status": "ABB’s announcement and product documentation establish the features and requirements.",
-      "published_at": "2026-12-15",
-      "organization": "ABB Robotics",
+      "id": "pelican-sim-2-robot-action-video-benchmark",
+      "title": "Pelican-Sim predicts what cameras see after a robot moves",
+      "summary": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented a model that generates video of what may follow a specified action. It accounts for movement through a space and movement of a robot arm near an object.",
+      "details": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.",
+      "technical_novelty": "Separate visual representations for travel and arm movements can be combined.",
+      "engineering_impact": "The video output lets researchers compare a specified action with the changes shown from several viewpoints.",
+      "limitations": "The reported scores concern generated video and performance on video benchmark tasks.",
+      "evidence_status": "The authors describe the method and results in an arXiv preprint.",
+      "published_at": "2026-12-17",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
       "source_ids": [
-        "abb-launch"
+        "pelican-sim-2-preprint"
       ],
       "time_window": "7d",
-      "body": "On December 15, ABB Robotics introduced OmniCore RobotDriver, a library that connects industrial robots to software running outside their motion controller. It offers interfaces for C++ and Python and an official driver for ROS 2, a set of software tools and communication conventions used in robotics. An external application can send commands and receive a stream of position readings that describe how the machine actually moved.\n\nABB documents two ways to issue instructions. In Command Stream, an application sends motion commands similar to those in RAPID, ABB’s robot programming language. The controller buffers commands and plans and follows the path. In Position Guidance, an application repeatedly sends joint or pose references, which say where the joints or tool should be. That mode bypasses the controller’s path planner. Choosing a mode therefore also means deciding where the motion planning belongs.\n\nOne use ABB identifies is recording movements while an operator controls the robot remotely. Software can gather examples of the robot’s motion to prepare data for training a model that can later generate its own commands. ABB lists supported OmniCore robots with the controller option enabled and suitably configured virtual controllers in RobotStudio, its environment for simulating robot setups.\n\nThe Externally Guided Motion and Command option, abbreviated EGMC, must be enabled on the controller. ABB’s product documentation limits Position Guidance to six-axis robots and four-axis palletizers. Those requirements affect whether software developed against one OmniCore installation can move to another.",
+      "body": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.\n\nThe model receives information about the robot’s route separately from information about what the arm does. The route can be represented as a sequence of positions. The pose of a tool or gripper can be supplied as another visual guide. Three streams in the model link these inputs to the output frames. It uses diffusion, a process that builds frames by refining noise while taking the commands and observations into account. For a longer sequence, the model can also retrieve earlier images of a relevant object or place.\n\nOn the TriWorldBench test, the team reports scores of 87.68 for agreement across three views and 87.65 for alignment with the requested action. The first measure asks whether the generated views agree about the scene. The second concerns whether the visible changes fit the task. The arXiv preprint is dated December 17. The authors said they planned to release the training code and model weights, the numerical values set during training.\n\nAgreement across views gives a way to test the generated images. Estimating contact forces or verifying a controller for physical hardware would require measurements beyond the reported video scores. The choice matters when deciding how to use the model in a simulation workflow.",
       "image": null
     },
     {
-      "id": "orboh-shibuya-humanoid-logistics-challenge",
-      "title": "Tokyo teams tackle three warehouse tasks with humanoid robots",
-      "summary": "Organizer Orboh scheduled a December 19–20 development contest at GMO’s lab in Shibuya. Six teams will prepare humanoid robots for jobs involving sorting, packing or checking labels on boxes.",
-      "details": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.",
-      "technical_novelty": "The organizer turned problems collected from logistics operators into observable stages for a live demonstration.",
-      "engineering_impact": "The rules let teams explore how much of an individual handling job a robot can do on its own.",
-      "limitations": "The team and robot counts are planned figures. Judging results have yet to be published.",
-      "evidence_status": "The date refers to the opening day in Orboh’s official program. Its schedule and registration page describe the format and tasks.",
-      "published_at": "2026-12-19",
-      "organization": "Orboh",
+      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
+      "title": "A JFE robot takes on repeated bolt tightening on steel bridges",
+      "summary": "Japan’s transport ministry recognized a JFE Engineering system that tightens high-strength bolts on steel bridges. A camera and other sensors help the robot locate the fasteners that workers have inserted.",
+      "details": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.",
+      "technical_novelty": "The worker prepares the next section while the robot tightens bolts in the current one.",
+      "engineering_impact": "The pace of installation depends on the shared workflow, including setup, inspection and repositioning.",
+      "limitations": "JFE measured labor savings of up to 67% on selected operations in its own experiment. Site conditions affect the result.",
+      "evidence_status": "The ministry published the award. JFE supplied the labor figures and details of use on construction projects.",
+      "published_at": "2026-12-18",
+      "organization": "JFE Engineering",
       "source_ids": [
-        "orboh-program",
-        "orboh-tasks"
+        "jfe-cobolt-release",
+        "mlit-dx-awards"
+      ],
+      "time_window": "7d",
+      "body": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.\n\nJFE says a steel bridge project can require from ten thousand to more than one hundred thousand high-strength bolts. The specialized wrench weighs about ten kilograms. Workers repeat steps including initial tightening, marking, final tightening and checking the work, sometimes at height or in confined spaces. In JFE’s system, called Cobolt, the wrench sits on a robot arm. A camera and other sensors find the bolts. A mechanism developed by JFE helps seat the tool on the nut. A worker can insert bolts and prepare the next section while the robot tightens those on the current section.\n\nJFE reported a reduction in labor requirements of up to 67% in its own comparison with manual work. The measured operations included fastening, marking, inspection and keeping installation records. The company says the benefit depends on construction conditions. Japan’s ministry announced the award recipients on December 17. JFE says it began introducing the robot on construction jobs during the current fiscal year.\n\nJFE is still developing a mobile cart to extend the range of continuous work. On a long joint, recognizing a row of fasteners and seating the wrench are only part of the operation. The robot also needs to be positioned for the next group of bolts.",
+      "image": null
+    },
+    {
+      "id": "fuji-soft-advantech-oriental-motor-tote-transfer",
+      "title": "Three companies in Japan test moving factory bins with a robot arm on wheels",
+      "summary": "Fuji Soft, Advantech and Oriental Motor are assembling a mobile robot with an arm in Nagoya for factory and warehouse work. The team is checking how it can approach reusable containers, pick them up and move them.",
+      "details": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.",
+      "technical_novelty": "The prototype combines a control computer, wheeled platform components and a robotic arm in one machine.",
+      "engineering_impact": "Transport tests can inform a reference design and help teams assess it before a customer-site trial.",
+      "limitations": "The companies are assembling and testing the system. They have published neither productivity figures nor pricing.",
+      "evidence_status": "Fuji Soft and Advantech announced the partnership and described the state of development.",
+      "published_at": "2026-12-17",
+      "organization": "Fuji Soft, Advantech and Oriental Motor",
+      "source_ids": [
+        "fujisoft-nagoya-announcement",
+        "advantech-nagoya-announcement"
+      ],
+      "time_window": "7d",
+      "body": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.\n\nThe base uses drive components from Oriental Motor and a control computer for mobile robots from Advantech. The partners are fitting an articulated arm built mainly to move horizontally. Handling a container requires the base to stop in a position the arm can work from. The arm then has to reach the container and grasp it. Trying the whole transfer with a reusable container gives the partners a way to check how the two movements work together.\n\nThe collaboration is linked to a Fuji Soft project with Japan’s New Energy and Industrial Technology Development Organization, NEDO. The companies aim to complete a reference model of the system by the end of Japan’s 2026 fiscal year. They plan to show it at a smart factory exhibition at Tokyo Big Sight on February 17–19 and are considering further checks at their own facilities and customer sites.\n\nThe position where the base stops has to fall within the arm’s useful reach and alignment range. That handoff between driving and grasping is particularly visible with containers set down in slightly different positions. Fuji Soft did not publish measured stopping or grasping accuracy.",
+      "image": null
+    },
+    {
+      "id": "us-senate-december-export-controls-package",
+      "title": "US Senate approves tighter controls on advanced AI chip exports",
+      "summary": "The US Senate approved an export-control package on December 20. It would tighten restrictions on advanced chip shipments, add checks on where exported chips end up and align controls on manufacturing equipment with US allies.",
+      "details": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.",
+      "technical_novelty": "The package combines oversight of chip exports, verification after shipment and coordination on equipment used to make chips.",
+      "engineering_impact": "If enacted, the measure could make access to advanced computing hardware more dependent on the product and its destination.",
+      "limitations": "The Senate approved the package. The House was expected to consider it on Monday.",
+      "evidence_status": "Senate officials, Reuters and the Associated Press confirmed the vote.",
+      "published_at": "2026-12-20",
+      "organization": "United States Senate",
+      "source_ids": [
+        "senate-warren-passage",
+        "reuters-senate-export-package",
+        "ap-senate-export-package",
+        "nvidia-sec-ceo-reinstatement"
       ],
       "time_window": "24h",
-      "body": "Orboh scheduled the first day of Humanoid Hack Tokyo 3 for December 19 at GMO’s robotics lab in Shibuya. The program calls for teams to work with the machines on the first day and demonstrate what they built on December 20. Six teams are allocated three Unitree G1 humanoids. Each pair of teams working on the same assignment shares one of the robots.\n\nOrboh drew three assignments from discussions with logistics operators. The first asks teams to distinguish mock mobile devices, pack them by type and move a filled box to the next table. In the second, the robot takes goods from a basket and places them in a bin whose number appears on a display. In the third, it must turn a box, read labels on all its sides and select a shipping label. If the labels disagree, the team must reject the box.\n\nTeams can use remote control to record training data, but the rules bar it during the judged demonstration. Teams can still design a division of work between people and machines. Judges will consider how far the live run gets, the degree of autonomy and the practicality of each approach. The three machines are planned to have two Unitree grippers and one made by Manmaru AI, with teams allowed to attach their own tools.\n\nThe combination of task and gripper affects how to interpret what occurs. A team can progress from identifying the correct item to grasping it and then to placing it in the correct box. The announced scoring scheme lets observers distinguish those milestones when a run stops before the whole assignment is complete.",
-      "image": null
-    },
-    {
-      "id": "noetra-frontia-first-language-model-weight-applications",
-      "title": "Japan’s FRONTia robotics initiative opens applications for two language models",
-      "summary": "Noetra and Japan’s NEDO unveiled two language models and opened access applications on December 18. They are the first output of FRONTia, a program that plans to add image, video and audio processing for future robotics applications.",
-      "details": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.",
-      "technical_novelty": "The two models use different network designs and were evaluated on instruction following and software-tool use.",
-      "engineering_impact": "Eligible Japanese organizations can apply to evaluate the models in their own computing environments.",
-      "limitations": "Access is initially limited to noncommercial use within Japan. The release contains no robot-control trials.",
-      "evidence_status": "Noetra and NEDO issued a joint announcement. The developers reported the model evaluations.",
-      "published_at": "2026-12-18",
-      "organization": "Noetra and NEDO",
-      "source_ids": [
-        "noetra-nedo-release"
-      ],
-      "time_window": "72h",
-      "body": "Japanese developer Noetra and Japan’s New Energy and Industrial Technology Development Organization (NEDO) presented two language models on December 18 under the FRONTia program. A language model processes text to produce responses and, in some applications, to instruct other software. FRONTia aims to develop a foundation model that can handle several kinds of information. For robotics, the long-term question is how the text of an instruction can be interpreted alongside information from cameras and other sensors.\n\nThe smaller model has 110 billion parameters, the numerical values set in training. Noetra reports good results on following instructions in Japanese and on questions about Japanese culture. The second has 226 billion parameters and uses a mixture-of-experts design, which selects parts of the network to process an input. The developer assessed it on instructions in Japanese and English and on tasks that involved using external software tools.\n\nApplications for the trained weights opened on December 18. With those weights, an organization can run the models in its own computing environment. The initial access terms cover eligible Japanese organizations for research, development and other noncommercial work within Japan. Applicants must agree to the terms of use. NEDO and Japan’s Ministry of Economy, Trade and Industry scheduled an online progress briefing for December 22.\n\nThe reported evaluations concern language and the use of software tools. They offer no measurements for the timing or accuracy of a physical actuator. Future evaluation of a robot that uses these models would also have to establish how the surrounding software interprets sensor readings and turns an instruction into commands to the machine.",
-      "image": null
-    },
-    {
-      "id": "koerber-infios-global-solutions-acquisition-agreement",
-      "title": "Körber agrees to buy Infios’s warehouse software integration business",
-      "summary": "Germany’s Körber signed a binding agreement to acquire Global Solutions from Infios. The unit employs about 600 people in Europe and sells software and integration services for highly automated warehouses.",
-      "details": "German technology group Körber said on December 16 that it had signed a binding agreement to buy Global Solutions from Infios. The unit builds and integrates software for complex automated warehouses and employs about 600 people across Europe. It was once part of Körber’s warehouse software portfolio. It became part of what is now Infios after Körber formed a joint venture with investment firm KKR in 2022.",
-      "technical_novelty": "The agreement would put specialized warehouse management and equipment control software alongside Körber’s automation and integration services.",
-      "engineering_impact": "Operators can examine responsibility for the handoff between inventory systems and physical equipment.",
-      "limitations": "Closing remains subject to customary conditions including antitrust clearance. The announcement gave neither a price nor a closing date.",
-      "evidence_status": "The parties announced a signed agreement. Austria’s competition authority confirmed it received a merger notification.",
-      "published_at": "2026-12-16",
-      "organization": "Körber and Infios",
-      "source_ids": [
-        "koerber-agreement",
-        "bwb-notification"
-      ],
-      "time_window": "7d",
-      "body": "German technology group Körber said on December 16 that it had signed a binding agreement to buy Global Solutions from Infios. The unit builds and integrates software for complex automated warehouses and employs about 600 people across Europe. It was once part of Körber’s warehouse software portfolio. It became part of what is now Infios after Körber formed a joint venture with investment firm KKR in 2022.\n\nThe software covers two different warehouse jobs. A warehouse management system keeps track of stock and assigns work such as collecting an order. A warehouse control system coordinates the equipment that carries out that work. When different devices move goods through a building, the second system needs to know what the machinery is doing and pass that information back to the rest of the operation. Global Solutions specializes in adapting these systems to individual sites.\n\nKörber plans to bring the unit’s software together with its automation, design and long-term service business. Infios plans to concentrate investment on standardized software delivered as an online service. Its remaining offerings still include warehouse management products and tools for autonomous mobile robots, which move loads around a site. Körber says Global Solutions will stay open to equipment from different manufacturers and keep serving existing customers and third-party partners.\n\nFor an integration team, the line between management and control matters when tracing a problem. An order may have generated the right assignment even if a conveyor or other machine cannot carry it out. Körber’s statement preserves the unit’s commitment to support different hardware, but the parties have yet to enumerate specific equipment interfaces or message formats.",
+      "body": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.\n\nThe Senate package draws on three proposals. The AI Overwatch Act addresses advanced chip exports and the role of Congress in overseeing them. The Chip Security Act calls for mechanisms to verify where exported chips are and identify when they have been diverted. The MATCH Act concerns alignment with allies on controls over manufacturing equipment. Reuters cited ASML’s immersion lithography equipment, used to transfer patterns onto semiconductor wafers, as an example of machinery affected by that effort.\n\nThe vote followed Senate hearings on the enforcement of existing restrictions involving NVIDIA chips. Reuters and the Associated Press identify Jensen Huang as the company’s current chief executive. NVIDIA’s regulatory filing says its board reinstated him on November 22. The new development is the Senate’s approval, following its questioning of Commerce Secretary Howard Lutnick. Both news agencies reported that the House was expected to consider the package on Monday, December 21, in the United States.\n\nHardware for training a model and hardware that runs it on a robot have different purchasing requirements. The package concerns advanced chips and manufacturing tools. Hardware teams can identify which products in their plans fall into the categories covered by the final text once Congress completes its work.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Grasp checks combine touch and finger position",
-    "summary": "In GrimoDex, simulated touch readings and joint positions help the program verify how an object sits in a robot hand.",
-    "implications": "Using the same checks on physical hardware would require measuring the behavior of the real sensors and joints."
+    "title": "Isaac Lab measures task execution and rendering separately",
+    "summary": "Isaac Lab 3.1 reports the speed of computing experimental task rules and, in a separate test, the speed of rendering small color frames.",
+    "implications": "Estimating training time in Isaac Lab 3.1 requires measuring a full run with the intended task and camera settings."
   },
   "sources": [
     {
-      "id": "grimodex-paper",
-      "url": "https://arxiv.org/html/2612.28344v1",
+      "id": "isaac-lab-310-release",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "domain": "github.com",
+      "organization": "Isaac Lab project",
+      "published_at": "2026-12-19",
+      "title": "Release v3.1.0"
+    },
+    {
+      "id": "pelican-sim-2-preprint",
+      "url": "https://arxiv.org/html/2612.28983v1",
       "domain": "arxiv.org",
-      "organization": "Sharpa Robotics and Nanyang Technological University",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
       "published_at": "2026-12-17",
-      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
     },
     {
-      "id": "bench2dex-paper",
-      "url": "https://arxiv.org/abs/2609.15726",
-      "domain": "arxiv.org",
-      "organization": "Bench2Dex authors",
-      "published_at": "2026-09-14",
-      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands"
-    },
-    {
-      "id": "abb-launch",
-      "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
-      "domain": "www.abb.com",
-      "organization": "ABB Robotics",
-      "published_at": "2026-12-15",
-      "title": "ABB Robotics launches OmniCore RobotDriver, expanding access for physical AI developers"
-    },
-    {
-      "id": "orboh-program",
-      "url": "https://www.orboh.com/ja/humanoidhack/hackathon",
-      "domain": "www.orboh.com",
-      "organization": "Orboh",
-      "published_at": "2026-12-19",
-      "title": "ハッカソン概要 — ヒューマノイドハッカソン Humanoid Hack Tokyo 3"
-    },
-    {
-      "id": "orboh-tasks",
-      "url": "https://luma.com/929bbo10",
-      "domain": "luma.com",
-      "organization": "Orboh",
-      "published_at": "2026-12-19",
-      "title": "Humanoid Hack Tokyo 3"
-    },
-    {
-      "id": "noetra-nedo-release",
-      "url": "https://www.noetra.co.jp/news/press/20261218_01/",
-      "domain": "www.noetra.co.jp",
-      "organization": "Noetra and NEDO",
+      "id": "jfe-cobolt-release",
+      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
+      "domain": "www.jfe-eng.co.jp",
+      "organization": "JFE Engineering",
       "published_at": "2026-12-18",
-      "title": "AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩として、大規模言語モデルを開発"
+      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
     },
     {
-      "id": "koerber-agreement",
-      "url": "https://www.koerber.com/en/about-us/news-and-press/acquisition-infios-global-solutions-business",
-      "domain": "www.koerber.com",
-      "organization": "Körber and Infios",
-      "published_at": "2026-12-16",
-      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies"
+      "id": "mlit-dx-awards",
+      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+      "domain": "www.mlit.go.jp",
+      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+      "published_at": "2026-12-17",
+      "title": "インフラDXに関する優れた取組を行った35団体を発表"
     },
     {
-      "id": "bwb-notification",
-      "url": "https://www.bwb.gv.at/en/merger-control/2026/7643",
-      "domain": "www.bwb.gv.at",
-      "organization": "Austrian Federal Competition Authority",
-      "published_at": "2026-12-15",
-      "title": "Körber AG; Warehouse management and warehouse control business of the Infios Group"
+      "id": "fujisoft-nagoya-announcement",
+      "url": "https://www.fsi.co.jp/company/news/20261217.html",
+      "domain": "www.fsi.co.jp",
+      "organization": "Fuji Soft",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "advantech-nagoya-announcement",
+      "url": "https://www.advantech.com/ja-jp/resources/news/fujisoft-advantech-orientalmotor",
+      "domain": "www.advantech.com",
+      "organization": "Advantech",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "senate-warren-passage",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "domain": "www.banking.senate.gov",
+      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "published_at": "2026-12-20",
+      "title": "Warren Statement on Passage of Export Control Bills"
+    },
+    {
+      "id": "reuters-senate-export-package",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-20",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns"
+    },
+    {
+      "id": "ap-senate-export-package",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-20",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+    },
+    {
+      "id": "nvidia-sec-ceo-reinstatement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
     }
   ]
 }
