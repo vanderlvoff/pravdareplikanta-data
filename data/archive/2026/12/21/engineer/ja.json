@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-21",
+  "issue_id": "daily-2026-12-21",
+  "edition": "engineer",
+  "language": "ja",
+  "generated_at": "2026-12-20T21:10:20Z",
+  "title": "ロボットの仮想実験はどこが速くなったか",
+  "lead": "Isaac Lab 3.1の開発チームは、仮想実験で課題を進める処理と、カメラ画像を作る処理を別々に測った。どちらも使用した設定によって結果が変わる。",
+  "news": [
+    {
+      "id": "isaac-lab-310-simulation-release",
+      "title": "ロボット学習用のIsaac Lab 3.1、課題の処理とカメラ描画を高速化",
+      "summary": "ロボットを仮想環境で学習させるソフトウェア、Isaac Labの開発チームがバージョン3.1を公開した。課題のルールを実行する実験的な仕組みと、一部のカメラ設定で画像を速く作る方式を加えた。",
+      "details": "仮想環境でロボットを学習させるソフトウェア、Isaac Labの開発チームは、GitHubでバージョン3.1を公開した。机の上で腕を動かす動作や、足のある機体の歩き方を、条件を変えながら繰り返して試せる。今回は、課題を進めるルールの計算をまとめて実行する実験的な仕組みと、仮想カメラの画像を速く作る別の方式を追加した。Isaac Simを使う構成は、同シミュレーターの6.3に対応する。",
+      "technical_novelty": "課題のルールを処理する計算と、画像を作る計算の速さを、異なる設定でそれぞれ測った。",
+      "engineering_impact": "チームは自分の実験で、課題の処理と仮想センサーの画像生成のどちらが時間を使うかを調べられる。",
+      "limitations": "高速化の数値は、開発チームが示した環境と設定での比較だ。",
+      "evidence_status": "変更点と性能測定は、開発チームが公開したリリースノートに基づく。",
+      "published_at": "2026-12-19",
+      "organization": "Isaac Lab project",
+      "source_ids": [
+        "isaac-lab-310-release"
+      ],
+      "time_window": "72h",
+      "body": "仮想環境でロボットを学習させるソフトウェア、Isaac Labの開発チームは、GitHubでバージョン3.1を公開した。机の上で腕を動かす動作や、足のある機体の歩き方を、条件を変えながら繰り返して試せる。今回は、課題を進めるルールの計算をまとめて実行する実験的な仕組みと、仮想カメラの画像を速く作る別の方式を追加した。Isaac Simを使う構成は、同シミュレーターの6.3に対応する。\n\n課題処理の新方式はMDP2と呼ばれる。ロボットが何を見たり受け取ったりするか、どの動作を選べるか、どのような結果に点を与え、いつ試行を終えるかを設定する。これらの計算をまとめ、画像処理などに使われる演算装置で実行できる形にする。物体の動きを計算するNewtonの対応構成では、物理計算を含む一回分の処理を事前に定めた順番で再実行できる。開発チームは試験した設定で課題処理が最大13倍速くなったと報告した。\n\n仮想カメラの画像は別の機能で作る。縦横64画素のカラー画像を使った比較では、Newton OptiXが従来の比較対象Newton Warpに対して、同じ時間で7.3〜14倍の画像を生成したと開発チームは報告した。倍率は場面によって異なる。更新では触覚を再現する新しい仕組みや、画像の特定の範囲を細かく描くカメラも加わった。\n\n課題処理と描画の倍率は、それぞれ別の処理を測った値だ。センサーを増やしたり、画像を大きくしたり、物がぶつかる場面を変えたりすれば、最も時間がかかる処理も変わり得る。学習全体の比較には、課題とセンサー設定をそろえて測る必要がある。さらに、動作を選ぶ規則を学習中に更新する計算の時間も記録すると、画像生成や課題の処理を速めたとき、学習全体にどれだけ効果があるかを判断しやすい。",
+      "image": null
+    },
+    {
+      "id": "pelican-sim-2-robot-action-video-benchmark",
+      "title": "移動や腕の操作の後に何が見えるか、ロボットの映像を予測",
+      "summary": "北京で人型ロボットを開発する研究機関のチームは、指示した動作の後にロボットからどう見えるかを映像にするモデルを発表した。ロボットが場所を移る動きと、腕で物を扱う動きを組み合わせて扱える。",
+      "details": "北京で人型ロボットを開発する研究機関のチームは、ロボットに動作を指示したとき、カメラに次に何が映るかを動画で予測するPelican-Sim 2.0を発表した。作業台まで移動するとカメラの向きや位置が変わり、腕で物に触れると物の置かれ方が変わる。チームは、そのどちらか一方を含む場面と、二つの動きが続けて起きる場面を、同じモデルで扱えるようにした。",
+      "technical_novelty": "移動経路と手先の動きを別々の視覚情報として入力し、必要に応じて組み合わせる。",
+      "engineering_impact": "複数の視点から作った映像を比べ、指示に沿った変化が見えるかを調べられる。",
+      "limitations": "成績は生成映像を評価する試験で得たもので、実機を動かして測った値ではない。",
+      "evidence_status": "研究チームが査読前の論文をarXivで公開した。",
+      "published_at": "2026-12-17",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "source_ids": [
+        "pelican-sim-2-preprint"
+      ],
+      "time_window": "7d",
+      "body": "北京で人型ロボットを開発する研究機関のチームは、ロボットに動作を指示したとき、カメラに次に何が映るかを動画で予測するPelican-Sim 2.0を発表した。作業台まで移動するとカメラの向きや位置が変わり、腕で物に触れると物の置かれ方が変わる。チームは、そのどちらか一方を含む場面と、二つの動きが続けて起きる場面を、同じモデルで扱えるようにした。\n\n入力ではロボット全体の移動と、腕の先で行う操作の情報を分ける。移動する経路は位置の列で渡し、腕の先の器具の位置や向きは別の視覚情報で示す。モデルの内部では、移動経路を表す画像の列、手先の操作を表す画像の列、予測する映像の三つを関連づけて処理する。ここでは、乱れた画像を少しずつ整え、指定された動きに沿う映像にしていく拡散モデルを使った。長い場面では、直前の映像だけでなく、関連する物や場所が映った過去の画像を探して、続きを作る手掛かりにできる。\n\n評価用のTriWorldBenchで、研究チームは三つの視点に映る内容の整合性で87.68点、指示された作業との一致度で87.65点だったと報告した。前者は、別々の方向から見た場面に食い違いがないかを調べる。後者は、映像の中の変化が与えられた作業の条件と合うかを見る。arXivの論文は12月17日付で、チームは開発に使った学習のコードと、学習で決まった重みを今後公開するとしている。\n\n複数の映像が同じ動きを示せば、見た目の矛盾を見つけやすい。一方、映像からロボットの制御を確かめる場合、接触点にどのくらいの力がかかったかなど、映像とは別の物理量も必要になる。今回示された数値は映像を評価したものだ。指示に沿う映像を作れても、その動作のとおりに実機を動かせるかは、機体や制御装置を使った別の試験で確かめる必要がある。",
+      "image": null
+    },
+    {
+      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
+      "title": "鋼橋のボルト締め、作業員が次を準備する間にロボットが担当",
+      "summary": "国土交通省は、鋼橋の高力ボルトを自動で締めるJFEエンジニアリングの取り組みをインフラDX大賞の優秀賞に選んだ。ロボットはカメラやセンサーで、作業員が差し込んだボルトの位置を見つける。",
+      "details": "JFEエンジニアリングは12月18日、鋼橋の高力ボルトを締めるロボットシステムで、国土交通省のインフラDX大賞の優秀賞を受けたと発表した。橋を支える鋼材同士は、大きな力をかけて締める高力ボルトでつなぐ。ロボットの役目は、作業員が差し込んだボルトを見つけ、専用工具で繰り返し締め付けることだ。",
+      "technical_novelty": "作業員が次の施工箇所を準備している間に、ロボットが手前の区画を締め付ける。",
+      "engineering_impact": "現場の作業時間には、締め付けの速さに加え、準備、確認、機材の移設にかかる時間も影響する。",
+      "limitations": "最大67％の作業人工削減は、JFEが対象作業を限定して行った実験の値で、施工条件によって変わる。",
+      "evidence_status": "受賞は国土交通省が公表した。実工事への導入や作業人工の数値はJFEの発表に基づく。",
+      "published_at": "2026-12-18",
+      "organization": "JFE Engineering",
+      "source_ids": [
+        "jfe-cobolt-release",
+        "mlit-dx-awards"
+      ],
+      "time_window": "7d",
+      "body": "JFEエンジニアリングは12月18日、鋼橋の高力ボルトを締めるロボットシステムで、国土交通省のインフラDX大賞の優秀賞を受けたと発表した。橋を支える鋼材同士は、大きな力をかけて締める高力ボルトでつなぐ。ロボットの役目は、作業員が差し込んだボルトを見つけ、専用工具で繰り返し締め付けることだ。\n\nJFEによると、一つの工事で使う高力ボルトは1万本から10万本以上に及ぶ。人が作業するときは約10キロの専用工具を持ち、高い所や狭い場所で仮締めや印付け、本締め、確認などを繰り返す。JFEのシステム「コボルト」は、ロボットの腕に専用工具を取り付け、カメラやセンサーでボルトの並びを把握する。同社が開発した機構で、工具をナットに安定してはめる。作業員は、ロボットが手前の箇所を締めている間に、続く箇所でボルトを差し込んだり作業の準備をしたりできる。\n\n同社の実験では、締結、印付け、検査、施工記録に関わる作業に必要な人手を、従来の方法と比べて最大67％減らせた。ここでいう作業人工は、作業に必要な人数と時間を合わせた労力の指標だ。JFEは、削減の程度が施工条件によって変わると説明している。国土交通省は12月17日に受賞者を公表した。JFEは今年度から、実際に進行する工事へ順次導入しているという。\n\n同社は、ロボットを広い範囲で連続して使うために移動式の台車を開発している。器具をボルトの位置に合わせられても、別の列を締めるにはロボットの腕が届く位置まで装置を移し、据え付ける必要がある。工事に合わせた移設手順も開発課題に挙がっている。JFEは、適用する現場を増やすのと並行して、施工手順の標準化と、締め付け位置を認識する技術の改良を進める。",
+      "image": null
+    },
+    {
+      "id": "fuji-soft-advantech-oriental-motor-tote-transfer",
+      "title": "工場の通い箱を運ぶ腕付き移動ロボット、名古屋で3社が検証",
+      "summary": "富士ソフト、アドバンテック、オリエンタルモーターは、工場や倉庫向けの腕付き移動ロボットを名古屋で組み立てている。繰り返し使う通い箱の場所まで移動し、箱を扱って運ぶ仕組みを検証する。",
+      "details": "富士ソフト、アドバンテック、オリエンタルモーターは12月17日、工場や倉庫で使う腕付きの移動ロボットを共同で構築し、動作を確かめると発表した。富士ソフトの名古屋の開発拠点では、工場で部品を運ぶ通い箱を使って検証している。通い箱は、部品を届けた後も空の箱を戻して何度も使う容器だ。自分で走る台車にロボットの腕を載せ、箱を扱う場所まで移動できるようにする。",
+      "technical_novelty": "制御用コンピューター、台車の走行部品、物を扱うロボットの腕を同じ機体に組み合わせる。",
+      "engineering_impact": "通い箱の搬送を通じて、顧客の現場で試す前に、構成や動作の条件を確かめられる。",
+      "limitations": "機体を組み立てて検証する段階で、処理能力や価格は発表されていない。",
+      "evidence_status": "協業の開始と開発の状況は富士ソフトとアドバンテックの発表に基づく。",
+      "published_at": "2026-12-17",
+      "organization": "Fuji Soft, Advantech and Oriental Motor",
+      "source_ids": [
+        "fujisoft-nagoya-announcement",
+        "advantech-nagoya-announcement"
+      ],
+      "time_window": "7d",
+      "body": "富士ソフト、アドバンテック、オリエンタルモーターは12月17日、工場や倉庫で使う腕付きの移動ロボットを共同で構築し、動作を確かめると発表した。富士ソフトの名古屋の開発拠点では、工場で部品を運ぶ通い箱を使って検証している。通い箱は、部品を届けた後も空の箱を戻して何度も使う容器だ。自分で走る台車にロボットの腕を載せ、箱を扱う場所まで移動できるようにする。\n\n台車にはオリエンタルモーター製の走行部品と、アドバンテック製の移動ロボット向け制御コンピューターを使う。上に載せる腕は、水平方向を中心に複数の関節を動かす。通い箱を取り上げるには、台車が腕の届く場所に止まり、それから腕の先にある器具を箱まで動かす必要がある。箱を載せて運ぶ一連の動作を試すことで、台車の移動と腕の操作がどのようにつながるかを確認できる。\n\nこの取り組みは、富士ソフトが新エネルギー・産業技術総合開発機構（NEDO）の事業で進める研究開発を出発点とする。3社は今の年度内に、他の現場で構成を検討する際の手本となる機体を完成させたいとしている。2月17日から19日まで東京ビッグサイトで開かれる工場向けの展示会で紹介する予定だ。各社の拠点や顧客の現場で実証することも検討している。\n\n箱をつかめるかは、腕の位置決めだけでなく、台車がどこに止まるかにも左右される。箱の置き方が少し変わっても腕が届き、器具を合わせられる範囲があるかが、通い箱を使う検証の着眼点になる。停止や把持の精度は発表されていない。今回の事業では、別々のメーカーの移動ロボットや周辺設備を一緒に動かすソフトウェアも組み合わせる。設備の状態を受け取ってから搬送を始めるなど、既存の工程につなぐときに必要になる機能だ。",
+      "image": null
+    },
+    {
+      "id": "us-senate-december-export-controls-package",
+      "title": "米上院、先端AI半導体の輸出管理を強める法案を可決",
+      "summary": "米上院は12月20日、先端の人工知能向け半導体の輸出を管理する法案を可決した。対象国への輸出制限に加え、出荷後の所在の確認と、製造装置に関する同盟国との規制の調整を盛り込んだ。",
+      "details": "米上院は12月20日、中国などへの先端AI半導体の輸出管理を強める法案を可決した。対象となるような半導体は多くの計算を同時に進めるために使われ、ロボットの動きを記録した大量のデータなどからモデルを学習させる際にも利用される。法案は輸出の審査に加え、出荷後に機器がどこにあるかを確かめる仕組みと、半導体を作る装置について関係国で規制の足並みをそろえることを盛り込んだ。",
+      "technical_novelty": "半導体の輸出審査、出荷後の確認、製造装置の規制を一つの法案にまとめた。",
+      "engineering_impact": "成立すれば、先端の計算機器を調達できるかどうかに、製品の区分や仕向け先がいっそう関わる。",
+      "limitations": "可決したのは上院で、下院での審議はこれからだと報じられた。",
+      "evidence_status": "上院側の発表に加え、ロイターとAP通信が可決を報じた。",
+      "published_at": "2026-12-20",
+      "organization": "United States Senate",
+      "source_ids": [
+        "senate-warren-passage",
+        "reuters-senate-export-package",
+        "ap-senate-export-package",
+        "nvidia-sec-ceo-reinstatement"
+      ],
+      "time_window": "24h",
+      "body": "米上院は12月20日、中国などへの先端AI半導体の輸出管理を強める法案を可決した。対象となるような半導体は多くの計算を同時に進めるために使われ、ロボットの動きを記録した大量のデータなどからモデルを学習させる際にも利用される。法案は輸出の審査に加え、出荷後に機器がどこにあるかを確かめる仕組みと、半導体を作る装置について関係国で規制の足並みをそろえることを盛り込んだ。\n\n法案には三つの提案の内容が入った。AI Overwatch Actは先端半導体の輸出制限と議会の関与に関するものだ。Chip Security Actは、輸出した半導体の所在を確かめ、予定と違う場所に回った場合に把握しやすくする仕組みを求める。MATCH Actは半導体の製造装置などについて、米国と同盟国の輸出規制を調整する。ロイターは対象となる装置の例として、半導体の基板に回路の模様を転写するASMLの液浸露光装置を挙げた。\n\n採決に先立ち、上院ではエヌビディア製半導体をめぐって、既存の規制がどう守られてきたかが問われた。ロイターとAP通信は、ジェンスン・フアン氏を現在の最高経営責任者として報じている。同社が米当局に提出した文書には、取締役会が11月22日付で同氏を復職させたと記されている。今回の動きは、ラトニック商務長官が出席した公聴会に続き、上院が法案を可決したことだ。両通信社によると、下院は米国時間の21日月曜日に審議する見通しだった。\n\nモデルの学習に使う計算機と、現場のロボットに載せる計算機では調達の条件が異なる。今回の法案が扱うのは先端半導体と製造装置だ。計算機の構成を見直す場合は、法案の手続きが進んだ後に、具体的にどの製品区分が対象になるかを確認する必要がある。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Isaac Lab、課題処理とカメラ描画を別々に測定",
+    "summary": "Isaac Lab 3.1では、課題のルールを計算する試験と、小さなカラー画像を生成する試験で、それぞれ処理の速さを比べた。",
+    "implications": "Isaac Lab 3.1で学習にかかる時間を見積もるには、実際に使う課題やカメラの設定で、全体を動かして測る必要がある。"
+  },
+  "sources": [
+    {
+      "id": "isaac-lab-310-release",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "domain": "github.com",
+      "organization": "Isaac Lab project",
+      "published_at": "2026-12-19",
+      "title": "Release v3.1.0"
+    },
+    {
+      "id": "pelican-sim-2-preprint",
+      "url": "https://arxiv.org/html/2612.28983v1",
+      "domain": "arxiv.org",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "published_at": "2026-12-17",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+    },
+    {
+      "id": "jfe-cobolt-release",
+      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
+      "domain": "www.jfe-eng.co.jp",
+      "organization": "JFE Engineering",
+      "published_at": "2026-12-18",
+      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
+    },
+    {
+      "id": "mlit-dx-awards",
+      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+      "domain": "www.mlit.go.jp",
+      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+      "published_at": "2026-12-17",
+      "title": "インフラDXに関する優れた取組を行った35団体を発表"
+    },
+    {
+      "id": "fujisoft-nagoya-announcement",
+      "url": "https://www.fsi.co.jp/company/news/20261217.html",
+      "domain": "www.fsi.co.jp",
+      "organization": "Fuji Soft",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "advantech-nagoya-announcement",
+      "url": "https://www.advantech.com/ja-jp/resources/news/fujisoft-advantech-orientalmotor",
+      "domain": "www.advantech.com",
+      "organization": "Advantech",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "senate-warren-passage",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "domain": "www.banking.senate.gov",
+      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "published_at": "2026-12-20",
+      "title": "Warren Statement on Passage of Export Control Bills"
+    },
+    {
+      "id": "reuters-senate-export-package",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-20",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns"
+    },
+    {
+      "id": "ap-senate-export-package",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-20",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+    },
+    {
+      "id": "nvidia-sec-ceo-reinstatement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
+    }
+  ]
+}

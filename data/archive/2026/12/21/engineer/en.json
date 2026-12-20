@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-21",
+  "issue_id": "daily-2026-12-21",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-20T21:10:20Z",
+  "title": "Where robot simulation got faster",
+  "lead": "The Isaac Lab team used two different tests to measure task execution and camera rendering in version 3.1. The reported gains depend on the configuration used for each operation.",
+  "news": [
+    {
+      "id": "isaac-lab-310-simulation-release",
+      "title": "Isaac Lab 3.1 speeds up selected simulation tasks and camera workloads",
+      "summary": "The Isaac Lab team released version 3.1 of its open robot-learning software. It adds an experimental way to execute task rules and a faster way to render images for some virtual camera setups.",
+      "details": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.",
+      "technical_novelty": "The release measures task execution and rendering separately, with each result tied to its test configuration.",
+      "engineering_impact": "Teams can use the changes to test whether task logic or synthetic sensor input limits their experiment throughput.",
+      "limitations": "The reported speedups are specific to the configurations tested by the developers.",
+      "evidence_status": "The release notes document the changes and report the project’s own benchmarks.",
+      "published_at": "2026-12-19",
+      "organization": "Isaac Lab project",
+      "source_ids": [
+        "isaac-lab-310-release"
+      ],
+      "time_window": "72h",
+      "body": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.\n\nThe experimental task execution system, MDP2, describes available actions, readings supplied to the robot, rewards and the conditions that end an attempt. It compiles calculations for these rules into combined programs for the graphics processor. With supported versions of the Newton physics engine, the entire environment step can replay as a prepared sequence of operations, including the physics. The developers describe task execution speedups of up to 13 times for the experimental system in the configurations they tested.\n\nA different component produces the virtual camera images. In scenes with 64-by-64-pixel color frames, the developers report that Newton OptiX rendered 7.3 to 14 times as many frames per unit of time as Newton Warp, depending on the scene. The release also introduces ways to simulate touch and cameras that devote more detail to a selected part of the image. That can concentrate the detail where the robot is looking for information.\n\nThe two speed figures describe different operations. A new sensor, a larger camera frame or a different contact scene can shift the bottleneck. A comparison of end-to-end training should hold the scenario and sensor settings constant between releases.",
+      "image": null
+    },
+    {
+      "id": "pelican-sim-2-robot-action-video-benchmark",
+      "title": "Pelican-Sim predicts what cameras see after a robot moves",
+      "summary": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented a model that generates video of what may follow a specified action. It accounts for movement through a space and movement of a robot arm near an object.",
+      "details": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.",
+      "technical_novelty": "Separate visual representations for travel and arm movements can be combined.",
+      "engineering_impact": "The video output lets researchers compare a specified action with the changes shown from several viewpoints.",
+      "limitations": "The reported scores concern generated video and performance on video benchmark tasks.",
+      "evidence_status": "The authors describe the method and results in an arXiv preprint.",
+      "published_at": "2026-12-17",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "source_ids": [
+        "pelican-sim-2-preprint"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at the Beijing Innovation Center of Humanoid Robotics presented Pelican-Sim 2.0, a model that builds video of what a robot might see after a given action. For example, the view might change as a machine drives up to a work surface, then change again as its arm moves an object. The researchers wanted one model that could handle movement, object handling and tasks that require both in the same sequence.\n\nThe model receives information about the robot’s route separately from information about what the arm does. The route can be represented as a sequence of positions. The pose of a tool or gripper can be supplied as another visual guide. Three streams in the model link these inputs to the output frames. It uses diffusion, a process that builds frames by refining noise while taking the commands and observations into account. For a longer sequence, the model can also retrieve earlier images of a relevant object or place.\n\nOn the TriWorldBench test, the team reports scores of 87.68 for agreement across three views and 87.65 for alignment with the requested action. The first measure asks whether the generated views agree about the scene. The second concerns whether the visible changes fit the task. The arXiv preprint is dated December 17. The authors said they planned to release the training code and model weights, the numerical values set during training.\n\nAgreement across views gives a way to test the generated images. Estimating contact forces or verifying a controller for physical hardware would require measurements beyond the reported video scores. The choice matters when deciding how to use the model in a simulation workflow.",
+      "image": null
+    },
+    {
+      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
+      "title": "A JFE robot takes on repeated bolt tightening on steel bridges",
+      "summary": "Japan’s transport ministry recognized a JFE Engineering system that tightens high-strength bolts on steel bridges. A camera and other sensors help the robot locate the fasteners that workers have inserted.",
+      "details": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.",
+      "technical_novelty": "The worker prepares the next section while the robot tightens bolts in the current one.",
+      "engineering_impact": "The pace of installation depends on the shared workflow, including setup, inspection and repositioning.",
+      "limitations": "JFE measured labor savings of up to 67% on selected operations in its own experiment. Site conditions affect the result.",
+      "evidence_status": "The ministry published the award. JFE supplied the labor figures and details of use on construction projects.",
+      "published_at": "2026-12-18",
+      "organization": "JFE Engineering",
+      "source_ids": [
+        "jfe-cobolt-release",
+        "mlit-dx-awards"
+      ],
+      "time_window": "7d",
+      "body": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.\n\nJFE says a steel bridge project can require from ten thousand to more than one hundred thousand high-strength bolts. The specialized wrench weighs about ten kilograms. Workers repeat steps including initial tightening, marking, final tightening and checking the work, sometimes at height or in confined spaces. In JFE’s system, called Cobolt, the wrench sits on a robot arm. A camera and other sensors find the bolts. A mechanism developed by JFE helps seat the tool on the nut. A worker can insert bolts and prepare the next section while the robot tightens those on the current section.\n\nJFE reported a reduction in labor requirements of up to 67% in its own comparison with manual work. The measured operations included fastening, marking, inspection and keeping installation records. The company says the benefit depends on construction conditions. Japan’s ministry announced the award recipients on December 17. JFE says it began introducing the robot on construction jobs during the current fiscal year.\n\nJFE is still developing a mobile cart to extend the range of continuous work. On a long joint, recognizing a row of fasteners and seating the wrench are only part of the operation. The robot also needs to be positioned for the next group of bolts.",
+      "image": null
+    },
+    {
+      "id": "fuji-soft-advantech-oriental-motor-tote-transfer",
+      "title": "Three companies in Japan test moving factory bins with a robot arm on wheels",
+      "summary": "Fuji Soft, Advantech and Oriental Motor are assembling a mobile robot with an arm in Nagoya for factory and warehouse work. The team is checking how it can approach reusable containers, pick them up and move them.",
+      "details": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.",
+      "technical_novelty": "The prototype combines a control computer, wheeled platform components and a robotic arm in one machine.",
+      "engineering_impact": "Transport tests can inform a reference design and help teams assess it before a customer-site trial.",
+      "limitations": "The companies are assembling and testing the system. They have published neither productivity figures nor pricing.",
+      "evidence_status": "Fuji Soft and Advantech announced the partnership and described the state of development.",
+      "published_at": "2026-12-17",
+      "organization": "Fuji Soft, Advantech and Oriental Motor",
+      "source_ids": [
+        "fujisoft-nagoya-announcement",
+        "advantech-nagoya-announcement"
+      ],
+      "time_window": "7d",
+      "body": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.\n\nThe base uses drive components from Oriental Motor and a control computer for mobile robots from Advantech. The partners are fitting an articulated arm built mainly to move horizontally. Handling a container requires the base to stop in a position the arm can work from. The arm then has to reach the container and grasp it. Trying the whole transfer with a reusable container gives the partners a way to check how the two movements work together.\n\nThe collaboration is linked to a Fuji Soft project with Japan’s New Energy and Industrial Technology Development Organization, NEDO. The companies aim to complete a reference model of the system by the end of Japan’s 2026 fiscal year. They plan to show it at a smart factory exhibition at Tokyo Big Sight on February 17–19 and are considering further checks at their own facilities and customer sites.\n\nThe position where the base stops has to fall within the arm’s useful reach and alignment range. That handoff between driving and grasping is particularly visible with containers set down in slightly different positions. Fuji Soft did not publish measured stopping or grasping accuracy.",
+      "image": null
+    },
+    {
+      "id": "us-senate-december-export-controls-package",
+      "title": "US Senate approves tighter controls on advanced AI chip exports",
+      "summary": "The US Senate approved an export-control package on December 20. It would tighten restrictions on advanced chip shipments, add checks on where exported chips end up and align controls on manufacturing equipment with US allies.",
+      "details": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.",
+      "technical_novelty": "The package combines oversight of chip exports, verification after shipment and coordination on equipment used to make chips.",
+      "engineering_impact": "If enacted, the measure could make access to advanced computing hardware more dependent on the product and its destination.",
+      "limitations": "The Senate approved the package. The House was expected to consider it on Monday.",
+      "evidence_status": "Senate officials, Reuters and the Associated Press confirmed the vote.",
+      "published_at": "2026-12-20",
+      "organization": "United States Senate",
+      "source_ids": [
+        "senate-warren-passage",
+        "reuters-senate-export-package",
+        "ap-senate-export-package",
+        "nvidia-sec-ceo-reinstatement"
+      ],
+      "time_window": "24h",
+      "body": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.\n\nThe Senate package draws on three proposals. The AI Overwatch Act addresses advanced chip exports and the role of Congress in overseeing them. The Chip Security Act calls for mechanisms to verify where exported chips are and identify when they have been diverted. The MATCH Act concerns alignment with allies on controls over manufacturing equipment. Reuters cited ASML’s immersion lithography equipment, used to transfer patterns onto semiconductor wafers, as an example of machinery affected by that effort.\n\nThe vote followed Senate hearings on the enforcement of existing restrictions involving NVIDIA chips. Reuters and the Associated Press identify Jensen Huang as the company’s current chief executive. NVIDIA’s regulatory filing says its board reinstated him on November 22. The new development is the Senate’s approval, following its questioning of Commerce Secretary Howard Lutnick. Both news agencies reported that the House was expected to consider the package on Monday, December 21, in the United States.\n\nHardware for training a model and hardware that runs it on a robot have different purchasing requirements. The package concerns advanced chips and manufacturing tools. Hardware teams can identify which products in their plans fall into the categories covered by the final text once Congress completes its work.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Isaac Lab measures task execution and rendering separately",
+    "summary": "Isaac Lab 3.1 reports the speed of computing experimental task rules and, in a separate test, the speed of rendering small color frames.",
+    "implications": "Estimating training time in Isaac Lab 3.1 requires measuring a full run with the intended task and camera settings."
+  },
+  "sources": [
+    {
+      "id": "isaac-lab-310-release",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "domain": "github.com",
+      "organization": "Isaac Lab project",
+      "published_at": "2026-12-19",
+      "title": "Release v3.1.0"
+    },
+    {
+      "id": "pelican-sim-2-preprint",
+      "url": "https://arxiv.org/html/2612.28983v1",
+      "domain": "arxiv.org",
+      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "published_at": "2026-12-17",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+    },
+    {
+      "id": "jfe-cobolt-release",
+      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
+      "domain": "www.jfe-eng.co.jp",
+      "organization": "JFE Engineering",
+      "published_at": "2026-12-18",
+      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
+    },
+    {
+      "id": "mlit-dx-awards",
+      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+      "domain": "www.mlit.go.jp",
+      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
+      "published_at": "2026-12-17",
+      "title": "インフラDXに関する優れた取組を行った35団体を発表"
+    },
+    {
+      "id": "fujisoft-nagoya-announcement",
+      "url": "https://www.fsi.co.jp/company/news/20261217.html",
+      "domain": "www.fsi.co.jp",
+      "organization": "Fuji Soft",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "advantech-nagoya-announcement",
+      "url": "https://www.advantech.com/ja-jp/resources/news/fujisoft-advantech-orientalmotor",
+      "domain": "www.advantech.com",
+      "organization": "Advantech",
+      "published_at": "2026-12-17",
+      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
+    },
+    {
+      "id": "senate-warren-passage",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "domain": "www.banking.senate.gov",
+      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "published_at": "2026-12-20",
+      "title": "Warren Statement on Passage of Export Control Bills"
+    },
+    {
+      "id": "reuters-senate-export-package",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-20",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns"
+    },
+    {
+      "id": "ap-senate-export-package",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-20",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+    },
+    {
+      "id": "nvidia-sec-ceo-reinstatement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "domain": "www.sec.gov",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
+    }
+  ]
+}
