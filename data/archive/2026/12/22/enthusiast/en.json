@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-22",
+  "issue_id": "daily-2026-12-22",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-21T21:14:12Z",
+  "title": "Where the ball will be when the robot reaches",
+  "lead": "In Irvine, researchers first taught a program how a ball flies and then trained a robot arm to catch it. A team at the Kitakyushu contest linked observation to action differently, checking parts against instructions and sending a robot for the right box.",
+  "news": [
+    {
+      "id": "exodyn-hyper-dynamic-robot-manipulation",
+      "title": "The robot studies the throw before practicing the catch",
+      "summary": "At the University of California, Irvine, a program watched recorded throws and a robot arm practiced the catch on a computer. The physical arm then caught 65 percent of balls thrown from about six meters away.",
+      "details": "Researchers at the University of California, Irvine showed how they trained a robot arm to catch balls thrown by a person from about six meters away. In the physical test the arm caught 65 balls on 100 throws. It used a plate covered with a hook-and-loop fastener to hold the ball on contact. The program had roughly two-thirds of a second after release to detect the ball and bring the plate to meet it.",
+      "technical_novelty": "Recordings describe how the object moves before contact. The robot learns how to move its own arm in a virtual environment.",
+      "engineering_impact": "Teams can examine the quality of throw recordings separately from the program’s control of the joints.",
+      "limitations": "The success rate applies to one arm with a catching plate under the experiment’s throwing conditions.",
+      "evidence_status": "The authors reported the method and hardware results in a preprint.",
+      "published_at": "2026-12-17",
+      "organization": "University of California, Irvine",
+      "source_ids": [
+        "exodyn-arxiv-v1"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at the University of California, Irvine showed how they trained a robot arm to catch balls thrown by a person from about six meters away. In the physical test the arm caught 65 balls on 100 throws. It used a plate covered with a hook-and-loop fastener to hold the ball on contact. The program had roughly two-thirds of a second after release to detect the ball and bring the plate to meet it.\n\nThe method, ExoDyn, starts with recordings of moving objects made without a robot in the scene. A model learns from the recordings and produces new examples of plausible throws. In the simulator the ball follows a selected path until contact, when the physics simulation takes over. A training program can try different arm movements and receive a reward for successful catches. That process is called reinforcement learning.\n\nThe team transferred the finished program to the physical arm without further training on it. During a throw the program could use recent observations of the ball to adjust the arm as the ball approached. In another experiment in the same paper, the arm successfully took a bottle from a walking person on 94% of 50 attempts. Those figures come from the authors’ physical tests. The team posted its preprint on December 17.\n\nAn early guess about where the ball is heading can change as the robot sees more of its flight. In these tests the controller had that opportunity while the arm was already moving. A tool that catches a ball in a different way would change what has to happen at the moment of contact.",
+      "image": null
+    },
+    {
+      "id": "kitakyushu-physical-ai-hackathon-results",
+      "title": "How a robot tells that the wrong parts box is on the bench",
+      "summary": "A Kitakyushu report describes a November contest in which six teams worked with humanoid robots. The winners paired a camera view with assembly instructions to flag the wrong box and bring the right one.",
+      "details": "On December 21, the Japanese city of Kitakyushu published a report on its first physical AI hackathon, a short event where teams build and demonstrate prototypes. It took place on November 28 and 29 at the Kyushu Institute of Technology’s Tobata campus. Thirty-five people worked in six teams using three Unitree G1 humanoid robots. The city and industrial company Ryosan Ryoyo supplied assignments drawn from manufacturing and infrastructure work.",
+      "technical_novelty": "One prototype matched the box in view against assembly instructions, and another read a gauge.",
+      "engineering_impact": "The inspection team proposed measuring route time and reading errors in a future trial.",
+      "limitations": "The awards reflect event demonstrations. The city gave no results from extended operation at a facility.",
+      "evidence_status": "The organizer published the judging results and descriptions of the demonstrations.",
+      "published_at": "2026-12-21",
+      "organization": "City of Kitakyushu",
+      "source_ids": [
+        "kitakyushu-hackathon-report"
+      ],
+      "time_window": "24h",
+      "body": "On December 21, the Japanese city of Kitakyushu published a report on its first physical AI hackathon, a short event where teams build and demonstrate prototypes. It took place on November 28 and 29 at the Kyushu Institute of Technology’s Tobata campus. Thirty-five people worked in six teams using three Unitree G1 humanoid robots. The city and industrial company Ryosan Ryoyo supplied assignments drawn from manufacturing and infrastructure work.\n\nThe winning team tackled the preparation needed when an assembly station switches to a different product. Its program compared a robot camera view with the assembly instructions. In the demonstration the robot warned when someone placed the wrong parts box and showed how it would fetch the correct one. The runner-up demonstrated reading a gauge for inspection work at a sewer facility. The team proposed starting with one facility and judging the trial by the time needed for a route and the number of reading errors.\n\nFive judges assessed technical implementation, originality, practical prospects and the presentation. Other teams tried checking part numbers before shipping and detecting objects left in the wrong places. For the part-number demonstration the team suspended the robot for safety. The second of these designs compared pictures from two trips along the same route and processed them on a local computer. The city presented the contest as part of its effort to train people who can apply robotics in local industry.\n\nA camera can see a box on the workbench, but it has no way to tell that it belongs to yesterday’s job without information about today’s assembly. Connecting the camera view to the instructions is what lets the prototype flag that mismatch.",
+      "image": null
+    },
+    {
+      "id": "ulupia-orbi-ces-2027-showcase",
+      "title": "Ulupia plans to show a helium-lift robot at CES",
+      "summary": "Ulupia plans to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas on January 6–9, 2027. A helium-filled body provides lift and moving wings help steer it.",
+      "details": "Ulupia is preparing to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas. Robotics & Automation News reported on December 20 that the company plans to be at the January 6–9 show and intends to demonstrate flight if venue conditions allow. According to Ulupia’s product page, the robot gets lift from a helium-filled body and changes direction with moving wings.",
+      "technical_novelty": "Ulupia uses a gas-filled body for lift and moving wings to direct the robot in flight.",
+      "engineering_impact": "A live exhibit could show how the robot responds to steering and detects an object in front of it.",
+      "limitations": "The maker targets over one hour of mixed use, with time spent flying and resting. Final pricing and delivery details remain open.",
+      "evidence_status": "Robotics & Automation News reported the planned showcase. Ulupia describes the device and its operating-time target on its own website.",
+      "published_at": "2026-12-20",
+      "organization": "Ulupia",
+      "source_ids": [
+        "robotics-automation-news-orbi",
+        "ainewscove-orbi-festival-demonstration"
+      ],
+      "time_window": "72h",
+      "body": "Ulupia is preparing to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas. Robotics & Automation News reported on December 20 that the company plans to be at the January 6–9 show and intends to demonstrate flight if venue conditions allow. According to Ulupia’s product page, the robot gets lift from a helium-filled body and changes direction with moving wings.\n\nHelium is lighter than air. With a sufficiently light enclosure and equipment, the gas can help hold the whole device up, leaving the moving wings to direct its travel. The company also describes voice responses and a forward-facing obstacle sensor. An indoor demonstration could show how the device behaves when someone speaks nearby or when an object moves into its path. The available description gives the direction of the sensor, which matters in a room someone is sharing with the device.\n\nUlupia specifies a target of over one hour of mixed use, including periods of flight and rest. The share of that time available for continuous flight is unspecified. The company is still finalizing details about shipping. Those details matter for a device designed for interaction in enclosed rooms with people and objects nearby.\n\nWatch separately for hovering and turning in a demonstration. The first shows what the lightweight body contributes, while the second makes the job of the wings easier to see.",
+      "image": null
+    },
+    {
+      "id": "frontiers-world-models-manipulation-survey",
+      "title": "A new review maps how robots use predictions of their own actions",
+      "summary": "Researchers from Canada, India and the United Arab Emirates reviewed 58 papers in Frontiers in Artificial Intelligence. They identified 45 core studies of object handling and distinguished several ways to use predictions during training and control.",
+      "details": "On December 21, Frontiers in Artificial Intelligence published a review of how robot programs predict what might happen after an action. The researchers, based in Canada, India and the United Arab Emirates, reviewed 58 papers. They placed 45 in a core group on manipulation, or acting on objects. These studies had to identify a component that predicts an outcome of an action, use or evaluate it for a decision-making purpose, and include a quantitative evaluation.",
+      "technical_novelty": "The review distinguishes prediction used before execution, during planning and when evaluating a proposed action.",
+      "engineering_impact": "Its comparisons help readers find out whether a claim was evaluated in simulation or on physical equipment.",
+      "limitations": "The literature search ended on June 30, 2026. The review does not run a common test across all systems.",
+      "evidence_status": "The journal published the review with its inclusion and classification methods.",
+      "published_at": "2026-12-21",
+      "organization": "Feisal Alaswad et al.",
+      "source_ids": [
+        "frontiers-world-models-survey"
+      ],
+      "time_window": "72h",
+      "body": "On December 21, Frontiers in Artificial Intelligence published a review of how robot programs predict what might happen after an action. The researchers, based in Canada, India and the United Arab Emirates, reviewed 58 papers. They placed 45 in a core group on manipulation, or acting on objects. These studies had to identify a component that predicts an outcome of an action, use or evaluate it for a decision-making purpose, and include a quantitative evaluation.\n\nSome studies involve vision-language-action models, which use images and written instructions to produce commands that a robot can execute. A prediction can add a representation of what an action may cause. The review distinguishes methods that plan a sequence using predicted states from methods that use predictions to choose among actions already proposed. It also discusses using predictions during training, where a robot may run the finished controller without making those predictions again for every move.\n\nThe literature search ended on June 30, 2026. The authors describe how they searched and how they decided what belonged in the central group. Ten papers address related uses and three sit on the boundary of the inclusion criteria. Publication in December makes the synthesis newly available, and its coverage reflects the papers assembled by the end of June. The review discusses the difficulty of comparing results gathered under different conditions.\n\nA model can use a forecast to practice in a virtual scene or to choose a move just before the robot acts. In both cases someone might say that the robot uses prediction. The review helps readers see where the forecast enters the process and what a test actually measures.",
+      "image": null
+    },
+    {
+      "id": "nishimatsu-donut-construction-robotics-agreement",
+      "title": "What a robot could learn from watching an excavator operator",
+      "summary": "Nishimatsu Construction and Donut Robotics signed an agreement to develop robots for construction. They plan to use video and records of operators’ actions as training material for a robot that would work an excavator.",
+      "details": "On December 21, Japanese contractor Nishimatsu Construction announced a capital and business alliance with Donut Robotics. The first project is to develop a humanoid that can operate an existing excavator to load soil into a dump truck. The companies will also work on using robots to inspect construction sites and pass what they find to the people responsible for the work.",
+      "technical_novelty": "The contractor will provide test sites, work records and safety requirements. The robotics company will adapt the robot and its control model.",
+      "engineering_impact": "The partners plan to measure operating accuracy, work time, repeatability and safe stopping.",
+      "limitations": "The deployment targets are for Japan’s 2027 fiscal year. The deal value and autonomous operation results have yet to be disclosed.",
+      "evidence_status": "Both companies confirmed the agreement and described their roles.",
+      "published_at": "2026-12-21",
+      "organization": "Nishimatsu Construction / Donut Robotics",
+      "source_ids": [
+        "nishimatsu-construction-agreement",
+        "donut-robotics-agreement",
+        "kensetsunews-nishimatsu-donut"
+      ],
+      "time_window": "24h",
+      "body": "On December 21, Japanese contractor Nishimatsu Construction announced a capital and business alliance with Donut Robotics. The first project is to develop a humanoid that can operate an existing excavator to load soil into a dump truck. The companies will also work on using robots to inspect construction sites and pass what they find to the people responsible for the work.\n\nNishimatsu will provide construction facilities for tests, records of work and experience in managing site safety. Donut Robotics will develop and adapt the robot and its control model. The partners plan to observe excavator operations on site first and define the requirements. They will use video and logs of the operators’ actions as training material. The excavator project calls for trials under limited conditions before further checks with physical equipment at a test site.\n\nThe companies announced the start of an earlier excavator trial with a humanoid called cinnamon 2 on December 2. The new agreement defines their responsibilities and adds a workstream for inspections and patrols. Nishimatsu aims to introduce inspection use early in fiscal 2027 and excavator operation during that fiscal year. It listed safe stopping, operating accuracy, work time and repeatability among the checks it plans to carry out.\n\nWork recordings can show a model what an operator did, but an inspection or a safe stop happens in the current scene. The companies’ plan calls for checking those actions on the machine after training. It also lets them start with inspections while the more involved excavator work is still being developed.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Learning how the ball moves helps the arm get there in time",
+    "summary": "The University of California, Irvine team taught its program to predict an object’s motion from observations. The arm practiced catching on a computer, then caught 65 percent of the balls in a physical test.",
+    "implications": "The gripper has to be in position early. Predicting where the ball is going lets the arm start moving before the ball arrives."
+  },
+  "sources": [
+    {
+      "id": "exodyn-arxiv-v1",
+      "url": "https://arxiv.org/html/2612.29536v1",
+      "domain": "arxiv.org",
+      "organization": "University of California, Irvine",
+      "published_at": "2026-12-17",
+      "title": "Hyper-Dynamic Robot Manipulation"
+    },
+    {
+      "id": "kitakyushu-hackathon-report",
+      "url": "https://prtimes.com/main/html/rd/p/000000737.000076777.html",
+      "domain": "prtimes.com",
+      "organization": "City of Kitakyushu",
+      "published_at": "2026-12-21",
+      "title": "下水道の点検も、クレーンの合図も、人型ロボットで。35名が2日間で挑んだ「北九州フィジカルAIハッカソン2026」開催レポート"
+    },
+    {
+      "id": "robotics-automation-news-orbi",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/",
+      "domain": "roboticsandautomationnews.com",
+      "organization": "Robotics & Automation News",
+      "published_at": "2026-12-20",
+      "title": "Ulupia to unveil flying robotic companion at CES 2027"
+    },
+    {
+      "id": "ainewscove-orbi-festival-demonstration",
+      "url": "https://ainewscove.com/news/19895/",
+      "domain": "ainewscove.com",
+      "organization": "AI NewsCove",
+      "published_at": "2026-12-18",
+      "title": "While Everyone Else Is Building AI Assistants, He Built a Flying Pet Robot"
+    },
+    {
+      "id": "frontiers-world-models-survey",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1992762/full",
+      "domain": "www.frontiersin.org",
+      "organization": "Frontiers in Artificial Intelligence",
+      "published_at": "2026-12-21",
+      "title": "World models for embodied AI: a comprehensive survey of Vision-Language-Action systems"
+    },
+    {
+      "id": "nishimatsu-construction-agreement",
+      "url": "https://www.nishimatsu.co.jp/news/2026/ai_2.html",
+      "domain": "www.nishimatsu.co.jp",
+      "organization": "Nishimatsu Construction",
+      "published_at": "2026-12-21",
+      "title": "日本の建設現場に適したフィジカルAIの実現に向け ドーナッツロボティクス株式会社と資本業務提携契約を締結"
+    },
+    {
+      "id": "donut-robotics-agreement",
+      "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html",
+      "domain": "prtimes.com",
+      "organization": "Donut Robotics",
+      "published_at": "2026-12-21",
+      "title": "「建設重機をヒューマノイドが運転。」ドーナッツ ロボティクスが西松建設と資本業務提携。新たな建設現場フィジカルAIモデルを開発。"
+    },
+    {
+      "id": "kensetsunews-nishimatsu-donut",
+      "url": "https://www.kensetsunews.com/sokuho/1325005",
+      "domain": "www.kensetsunews.com",
+      "organization": "Kensetsu Tsushin Shimbun",
+      "published_at": "2026-12-21",
+      "title": "西松建設、ヒューマノイドを来年度にも現場実装"
+    }
+  ]
+}

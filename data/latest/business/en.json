@@ -2,195 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-21",
-  "issue_id": "daily-2026-12-21",
+  "issue_date": "2026-12-22",
+  "issue_id": "daily-2026-12-22",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-20T21:10:20Z",
-  "title": "Chip suppliers face closer scrutiny",
-  "lead": "The US Senate passed a package that would tighten oversight of advanced computing hardware. The vote makes responsibility after shipment a concrete question for suppliers and buyers planning international projects.",
+  "generated_at": "2026-12-21T21:14:12Z",
+  "title": "A Japanese builder teams up with a robot maker",
+  "lead": "Nishimatsu Construction and Donut Robotics have agreed to develop robots for construction sites together. The builder will provide a test location and help set safety procedures, while the developer adapts the robot to the jobs.",
   "news": [
     {
-      "id": "us-senate-december-export-controls-package",
-      "title": "US Senate approves tighter controls on advanced AI chip exports",
-      "summary": "The US Senate approved an export-control package on December 20. It would tighten restrictions on advanced chip shipments, add checks on where exported chips end up and align controls on manufacturing equipment with US allies.",
-      "details": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.",
-      "technical_novelty": "The package combines oversight of chip exports, verification after shipment and coordination on equipment used to make chips.",
-      "engineering_impact": "If enacted, the measure could make access to advanced computing hardware more dependent on the product and its destination.",
-      "limitations": "The Senate approved the package. The House was expected to consider it on Monday.",
-      "evidence_status": "Senate officials, Reuters and the Associated Press confirmed the vote.",
-      "published_at": "2026-12-20",
-      "organization": "United States Senate",
+      "id": "nishimatsu-donut-construction-robotics-agreement",
+      "title": "Nishimatsu and Donut Robotics set a schedule for construction trials",
+      "summary": "Japan’s Nishimatsu Construction and Donut Robotics signed a capital and business alliance covering work on construction sites. They aim to introduce inspection use early in fiscal 2027 and test robot control of an excavator during the same fiscal year.",
+      "details": "On December 21, Japanese contractor Nishimatsu Construction announced a capital and business alliance with Donut Robotics. The first project is to develop a humanoid that can operate an existing excavator to load soil into a dump truck. The companies will also work on using robots to inspect construction sites and pass what they find to the people responsible for the work.",
+      "technical_novelty": "The contractor will provide test sites, work records and safety requirements. The robotics company will adapt the robot and its control model.",
+      "engineering_impact": "The partners plan to measure operating accuracy, work time, repeatability and safe stopping.",
+      "limitations": "The deployment targets are for Japan’s 2027 fiscal year. The deal value and autonomous operation results have yet to be disclosed.",
+      "evidence_status": "Both companies confirmed the agreement and described their roles.",
+      "published_at": "2026-12-21",
+      "organization": "Nishimatsu Construction / Donut Robotics",
       "source_ids": [
-        "senate-warren-passage",
-        "reuters-senate-export-package",
-        "ap-senate-export-package",
-        "nvidia-sec-ceo-reinstatement"
+        "nishimatsu-construction-agreement",
+        "donut-robotics-agreement",
+        "kensetsunews-nishimatsu-donut"
       ],
       "time_window": "24h",
-      "body": "On December 20, the US Senate approved a package that would restrict exports of advanced artificial intelligence chips to China and certain other countries. The chips are accelerators, processors that handle many calculations at once. They are used to train models on large sets of material, such as robot motion recordings. The package would also strengthen oversight after chips have been shipped and seek closer coordination with other countries that make chip manufacturing equipment.\n\nThe Senate package draws on three proposals. The AI Overwatch Act addresses advanced chip exports and the role of Congress in overseeing them. The Chip Security Act calls for mechanisms to verify where exported chips are and identify when they have been diverted. The MATCH Act concerns alignment with allies on controls over manufacturing equipment. Reuters cited ASML’s immersion lithography equipment, used to transfer patterns onto semiconductor wafers, as an example of machinery affected by that effort.\n\nThe vote followed Senate hearings on the enforcement of existing restrictions involving NVIDIA chips. Reuters and the Associated Press identify Jensen Huang as the company’s current chief executive. NVIDIA’s regulatory filing says its board reinstated him on November 22. The new development is the Senate’s approval, following its questioning of Commerce Secretary Howard Lutnick. Both news agencies reported that the House was expected to consider the package on Monday, December 21, in the United States.\n\nA buyer planning an international computing project will need to know who verifies the equipment’s destination and use if the package becomes law. Senate approval makes those possible requirements more concrete. House action was still ahead at the time of publication.",
+      "body": "On December 21, Japanese contractor Nishimatsu Construction announced a capital and business alliance with Donut Robotics. The first project is to develop a humanoid that can operate an existing excavator to load soil into a dump truck. The companies will also work on using robots to inspect construction sites and pass what they find to the people responsible for the work.\n\nNishimatsu will provide construction facilities for tests, records of work and experience in managing site safety. Donut Robotics will develop and adapt the robot and its control model. The partners plan to observe excavator operations on site first and define the requirements. They will use video and logs of the operators’ actions as training material. The excavator project calls for trials under limited conditions before further checks with physical equipment at a test site.\n\nThe companies announced the start of an earlier excavator trial with a humanoid called cinnamon 2 on December 2. The new agreement defines their responsibilities and adds a workstream for inspections and patrols. Nishimatsu aims to introduce inspection use early in fiscal 2027 and excavator operation during that fiscal year. It listed safe stopping, operating accuracy, work time and repeatability among the checks it plans to carry out.\n\nThe contractor has assigned responsibility for site access and safety requirements, and the startup will adapt the machine. That division matters to firms considering a trial with equipment already installed. Neither a deal value nor the cost of running the robot on a site was disclosed.",
       "image": null
     },
     {
-      "id": "xyz-robotics-ac-systems-aarschot-inbound-warehouse",
-      "title": "A Belgian warehouse links unloading and pallet preparation",
-      "summary": "A&C Systems uses two XYZ Robotics machines and a scanner between them at its Aarschot warehouse. The system unloads and stacks cartons with labels facing out, while staff exchange pallets and wrap the finished loads.",
-      "details": "Two XYZ Robotics machines are handling inbound goods at an A&C Systems warehouse in Aarschot, Belgium. One takes cartons out of a shipping container and the other stacks them onto pallets for storage. A scanning station sits between them. The system handles a mix of packages, including boxes containing fragile consumer electronics. Some cartons in the receiving operation weigh up to 27 kilograms, according to the supplier.",
-      "technical_novelty": "A scanner reads five sides of a carton, then the stacking robot keeps its barcode visible from outside the pallet.",
-      "engineering_impact": "Receiving capacity depends on coordination between unloading, stacking and the people who replace pallets.",
-      "limitations": "The supplier’s sub-two-hour run for a 40-foot container took place under optimal conditions.",
-      "evidence_status": "The supplier announced the installation and reported its figures, with a customer comment in the release.",
-      "published_at": "2026-12-15",
-      "organization": "XYZ Robotics and A&C Systems",
+      "id": "rlwrld-japan-ai-policy-delegation-seoul",
+      "title": "RLWRLD shows Japanese officials a humanoid robot in Seoul",
+      "summary": "Robotics company RLWRLD says Japanese artificial intelligence policy officials visited its Seoul office and saw a humanoid robot running the company’s model. The group discussed possible uses in manufacturing, logistics and retail.",
+      "details": "Robotics company RLWRLD reported on December 21 that Japanese artificial intelligence policy officials visited its Seoul office. The company showed a humanoid robot running its model. The meeting also covered uses in manufacturing, logistics and retail, alongside ways public agencies and companies might collaborate. The supplier’s release does not give the date of the visit or publish measurements from the demonstration.",
+      "technical_novelty": "RLWRLD designed its RLDX-1 control model for robotic hands with five fingers.",
+      "engineering_impact": "A prospective user can assess a particular operation using the objects, timing and error conditions of the workplace.",
+      "limitations": "The supplier gave no date for the visit, published no measurements from the demonstration and announced no new contract.",
+      "evidence_status": "RLWRLD described the meeting and the demonstration in a December 21 release.",
+      "published_at": "2026-12-21",
+      "organization": "RLWRLD",
       "source_ids": [
-        "xyz-aarschot-deployment"
+        "rlwrld-japan-policy-visit"
       ],
-      "time_window": "7d",
-      "body": "Two XYZ Robotics machines are handling inbound goods at an A&C Systems warehouse in Aarschot, Belgium. One takes cartons out of a shipping container and the other stacks them onto pallets for storage. A scanning station sits between them. The system handles a mix of packages, including boxes containing fragile consumer electronics. Some cartons in the receiving operation weigh up to 27 kilograms, according to the supplier.\n\nThe unloading machine, RockyOne, brings cartons to a scanner that can read barcodes on five sides. The code helps the system sort each carton. A second machine, RockyOne SE, stacks boxes in the required pattern with their labels facing out. That makes the barcodes accessible for later checks without pulling apart the stack. Warehouse staff supervise the process, swap completed pallets for empty ones and wrap the stacked cartons to secure them for handling.\n\nXYZ Robotics announced the installation on December 15. It says the system unloaded and stacked the contents of a full 40-foot container in under two hours without operator intervention during the automated work, under optimal conditions. It put the typical duration of the same workflow at two to three hours. The release gives no distribution of times across different loads or figures for how often staff handle an exception.\n\nThe reported run offers a reference for a favorable load. A warehouse planning shifts around the equipment would still need to know how long staff spend replacing and wrapping pallets and how frequently unusual cartons interrupt the line.",
+      "time_window": "24h",
+      "body": "Robotics company RLWRLD reported on December 21 that Japanese artificial intelligence policy officials visited its Seoul office. The company showed a humanoid robot running its model. The meeting also covered uses in manufacturing, logistics and retail, alongside ways public agencies and companies might collaborate. The supplier’s release does not give the date of the visit or publish measurements from the demonstration.\n\nRLWRLD designed its RLDX-1 model to control a robotic hand with five fingers. The number of fingers expands the ways the hand can touch a part, and the choice of contact matters. Imagine lifting a box and then pulling up its narrow flap. The two actions involve different finger positions, even though both use the same object. In a factory task, the part’s angle and the space around it can also vary between attempts. A test can make those differences explicit so that the outcome tells the factory something it can use.\n\nAs background to the meeting, the company pointed to joint research with Japanese telecom operator KDDI and work involving Mitsubishi Estate and TMIP, a Japanese industry collaboration program. The brief account of the meeting does not specify which task a Japanese site would test. Any such evaluation would need to identify the objects, the conditions of each grasp and the way errors are counted.\n\nThe cost of a mistake varies by application, from a delayed order to an interruption on a production line. To estimate the economics, a buyer would need results for its own task at its normal pace of operation.",
       "image": null
     },
     {
-      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
-      "title": "JFE measures labor savings on bridge bolting work",
-      "summary": "Japan recognized JFE Engineering’s use of a robot to tighten high-strength bolts on steel bridges. In its own test covering four operations, JFE reported labor savings of up to 67%.",
-      "details": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.",
-      "technical_novelty": "The worker prepares the next section while the robot tightens bolts in the current one.",
-      "engineering_impact": "The pace of installation depends on the shared workflow, including setup, inspection and repositioning.",
-      "limitations": "JFE measured labor savings of up to 67% on selected operations in its own experiment. Site conditions affect the result.",
-      "evidence_status": "The ministry published the award. JFE supplied the labor figures and details of use on construction projects.",
-      "published_at": "2026-12-18",
-      "organization": "JFE Engineering",
+      "id": "kitakyushu-physical-ai-hackathon-results",
+      "title": "Kitakyushu contest team proposes a one-site trial for gauge reading",
+      "summary": "Kitakyushu’s report on its November robotics contest documents demonstrations for assembly and equipment inspection. One team proposed a test at a sewer facility that would count gauge-reading errors and time a round.",
+      "details": "On December 21, the Japanese city of Kitakyushu published a report on its first physical AI hackathon, a short event where teams build and demonstrate prototypes. It took place on November 28 and 29 at the Kyushu Institute of Technology’s Tobata campus. Thirty-five people worked in six teams using three Unitree G1 humanoid robots. The city and industrial company Ryosan Ryoyo supplied assignments drawn from manufacturing and infrastructure work.",
+      "technical_novelty": "One prototype matched the box in view against assembly instructions, and another read a gauge.",
+      "engineering_impact": "The inspection team proposed measuring route time and reading errors in a future trial.",
+      "limitations": "The awards reflect event demonstrations. The city gave no results from extended operation at a facility.",
+      "evidence_status": "The organizer published the judging results and descriptions of the demonstrations.",
+      "published_at": "2026-12-21",
+      "organization": "City of Kitakyushu",
       "source_ids": [
-        "jfe-cobolt-release",
-        "mlit-dx-awards"
+        "kitakyushu-hackathon-report"
       ],
-      "time_window": "7d",
-      "body": "JFE Engineering said on December 18 that its system for tightening high-strength bolts on steel bridges received an award from Japan’s transport ministry for the use of digital technology in infrastructure. The robot carries the tool for a repetitive assembly task. It locates fasteners already inserted by workers and tightens them to join the steel members of a bridge.\n\nJFE says a steel bridge project can require from ten thousand to more than one hundred thousand high-strength bolts. The specialized wrench weighs about ten kilograms. Workers repeat steps including initial tightening, marking, final tightening and checking the work, sometimes at height or in confined spaces. In JFE’s system, called Cobolt, the wrench sits on a robot arm. A camera and other sensors find the bolts. A mechanism developed by JFE helps seat the tool on the nut. A worker can insert bolts and prepare the next section while the robot tightens those on the current section.\n\nJFE reported a reduction in labor requirements of up to 67% in its own comparison with manual work. The measured operations included fastening, marking, inspection and keeping installation records. The company says the benefit depends on construction conditions. Japan’s ministry announced the award recipients on December 17. JFE says it began introducing the robot on construction jobs during the current fiscal year.\n\nThe labor figure is most useful when a contractor can match the operations in JFE’s comparison to work on an actual site. Setup time and the share of joints the arm can reach remain separate inputs to a project estimate.",
+      "time_window": "24h",
+      "body": "On December 21, the Japanese city of Kitakyushu published a report on its first physical AI hackathon, a short event where teams build and demonstrate prototypes. It took place on November 28 and 29 at the Kyushu Institute of Technology’s Tobata campus. Thirty-five people worked in six teams using three Unitree G1 humanoid robots. The city and industrial company Ryosan Ryoyo supplied assignments drawn from manufacturing and infrastructure work.\n\nThe winning team tackled the preparation needed when an assembly station switches to a different product. Its program compared a robot camera view with the assembly instructions. In the demonstration the robot warned when someone placed the wrong parts box and showed how it would fetch the correct one. The runner-up demonstrated reading a gauge for inspection work at a sewer facility. The team proposed starting with one facility and judging the trial by the time needed for a route and the number of reading errors.\n\nFive judges assessed technical implementation, originality, practical prospects and the presentation. Other teams tried checking part numbers before shipping and detecting objects left in the wrong places. For the part-number demonstration the team suspended the robot for safety. The second of these designs compared pictures from two trips along the same route and processed them on a local computer. The city presented the contest as part of its effort to train people who can apply robotics in local industry.\n\nStarting with one site gives the inspection team a defined place to compare route time and reading errors with existing operations. Those measures would help a site manager decide whether expanding the trial is worth the effort.",
       "image": null
     },
     {
-      "id": "fuji-soft-advantech-oriental-motor-tote-transfer",
-      "title": "Three companies in Japan test moving factory bins with a robot arm on wheels",
-      "summary": "Fuji Soft, Advantech and Oriental Motor are assembling a mobile robot with an arm in Nagoya for factory and warehouse work. The team is checking how it can approach reusable containers, pick them up and move them.",
-      "details": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.",
-      "technical_novelty": "The prototype combines a control computer, wheeled platform components and a robotic arm in one machine.",
-      "engineering_impact": "Transport tests can inform a reference design and help teams assess it before a customer-site trial.",
-      "limitations": "The companies are assembling and testing the system. They have published neither productivity figures nor pricing.",
-      "evidence_status": "Fuji Soft and Advantech announced the partnership and described the state of development.",
-      "published_at": "2026-12-17",
-      "organization": "Fuji Soft, Advantech and Oriental Motor",
+      "id": "ulupia-orbi-ces-2027-showcase",
+      "title": "Ulupia plans to show a helium-lift robot at CES",
+      "summary": "Ulupia plans to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas on January 6–9, 2027. A helium-filled body provides lift and moving wings help steer it.",
+      "details": "Ulupia is preparing to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas. Robotics & Automation News reported on December 20 that the company plans to be at the January 6–9 show and intends to demonstrate flight if venue conditions allow. According to Ulupia’s product page, the robot gets lift from a helium-filled body and changes direction with moving wings.",
+      "technical_novelty": "Ulupia uses a gas-filled body for lift and moving wings to direct the robot in flight.",
+      "engineering_impact": "A live exhibit could show how the robot responds to steering and detects an object in front of it.",
+      "limitations": "The maker targets over one hour of mixed use, with time spent flying and resting. Final pricing and delivery details remain open.",
+      "evidence_status": "Robotics & Automation News reported the planned showcase. Ulupia describes the device and its operating-time target on its own website.",
+      "published_at": "2026-12-20",
+      "organization": "Ulupia",
       "source_ids": [
-        "fujisoft-nagoya-announcement",
-        "advantech-nagoya-announcement"
-      ],
-      "time_window": "7d",
-      "body": "Fuji Soft, Advantech and Oriental Motor announced on December 17 that they would assemble and test a robot for factory and warehouse automation. The team is working at Fuji Soft’s development lab in Nagoya, where it is testing the movement of reusable containers. Factories can use those containers to pass parts between work areas and send the empties back. The machine combines an arm with a base that can drive itself to the place where it will handle a load.\n\nThe base uses drive components from Oriental Motor and a control computer for mobile robots from Advantech. The partners are fitting an articulated arm built mainly to move horizontally. Handling a container requires the base to stop in a position the arm can work from. The arm then has to reach the container and grasp it. Trying the whole transfer with a reusable container gives the partners a way to check how the two movements work together.\n\nThe collaboration is linked to a Fuji Soft project with Japan’s New Energy and Industrial Technology Development Organization, NEDO. The companies aim to complete a reference model of the system by the end of Japan’s 2026 fiscal year. They plan to show it at a smart factory exhibition at Tokyo Big Sight on February 17–19 and are considering further checks at their own facilities and customer sites.\n\nThe announcement identifies suppliers for the computer and drive components and places assembly in Nagoya. Pricing, integration costs and results from a customer operation are still open. The partners intend to show the setup in Tokyo in February.",
-      "image": null
-    },
-    {
-      "id": "isaac-lab-310-simulation-release",
-      "title": "Isaac Lab 3.1 speeds up selected simulation tasks and camera workloads",
-      "summary": "The Isaac Lab team released version 3.1 of its open robot-learning software. It adds an experimental way to execute task rules and a faster way to render images for some virtual camera setups.",
-      "details": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.",
-      "technical_novelty": "The release measures task execution and rendering separately, with each result tied to its test configuration.",
-      "engineering_impact": "Teams can use the changes to test whether task logic or synthetic sensor input limits their experiment throughput.",
-      "limitations": "The reported speedups are specific to the configurations tested by the developers.",
-      "evidence_status": "The release notes document the changes and report the project’s own benchmarks.",
-      "published_at": "2026-12-19",
-      "organization": "Isaac Lab project",
-      "source_ids": [
-        "isaac-lab-310-release"
+        "robotics-automation-news-orbi",
+        "ainewscove-orbi-festival-demonstration"
       ],
       "time_window": "72h",
-      "body": "The Isaac Lab team published version 3.1 of its robot-learning framework on GitHub. The software lets developers repeat experiments with virtual arms or walking robots. Two changes in this release improve different parts of that work: an experimental way to execute the rules of each task and a new way to render camera images. Configurations that run with Isaac Sim target version 6.3 of that simulator.\n\nThe experimental task execution system, MDP2, describes available actions, readings supplied to the robot, rewards and the conditions that end an attempt. It compiles calculations for these rules into combined programs for the graphics processor. With supported versions of the Newton physics engine, the entire environment step can replay as a prepared sequence of operations, including the physics. The developers describe task execution speedups of up to 13 times for the experimental system in the configurations they tested.\n\nA different component produces the virtual camera images. In scenes with 64-by-64-pixel color frames, the developers report that Newton OptiX rendered 7.3 to 14 times as many frames per unit of time as Newton Warp, depending on the scene. The release also introduces ways to simulate touch and cameras that devote more detail to a selected part of the image. That can concentrate the detail where the robot is looking for information.\n\nRendering improvements could reduce a queue of experiments when camera generation is its bottleneck. A project estimate still depends on the time spent on physics, image generation and updating the learning model in the jobs a team actually runs.",
+      "body": "Ulupia is preparing to show Orbi, a flying home companion, at the CES consumer electronics show in Las Vegas. Robotics & Automation News reported on December 20 that the company plans to be at the January 6–9 show and intends to demonstrate flight if venue conditions allow. According to Ulupia’s product page, the robot gets lift from a helium-filled body and changes direction with moving wings.\n\nHelium is lighter than air. With a sufficiently light enclosure and equipment, the gas can help hold the whole device up, leaving the moving wings to direct its travel. The company also describes voice responses and a forward-facing obstacle sensor. An indoor demonstration could show how the device behaves when someone speaks nearby or when an object moves into its path. The available description gives the direction of the sensor, which matters in a room someone is sharing with the device.\n\nUlupia specifies a target of over one hour of mixed use, including periods of flight and rest. The share of that time available for continuous flight is unspecified. The company is still finalizing details about shipping. Those details matter for a device designed for interaction in enclosed rooms with people and objects nearby.\n\nA buyer comparing home products would need a separate figure for active flight and clear delivery terms. The maker’s page leaves final pricing and delivery open.",
+      "image": null
+    },
+    {
+      "id": "frontiers-world-models-manipulation-survey",
+      "title": "A review shows what to check in robot performance claims",
+      "summary": "Researchers writing in Frontiers in Artificial Intelligence reviewed 58 papers on how robots predict the effects of their actions. They identified 45 core studies on handling objects and explained why results from different tests can be hard to compare.",
+      "details": "On December 21, Frontiers in Artificial Intelligence published a review of how robot programs predict what might happen after an action. The researchers, based in Canada, India and the United Arab Emirates, reviewed 58 papers. They placed 45 in a core group on manipulation, or acting on objects. These studies had to identify a component that predicts an outcome of an action, use or evaluate it for a decision-making purpose, and include a quantitative evaluation.",
+      "technical_novelty": "The review distinguishes prediction used before execution, during planning and when evaluating a proposed action.",
+      "engineering_impact": "Its comparisons help readers find out whether a claim was evaluated in simulation or on physical equipment.",
+      "limitations": "The literature search ended on June 30, 2026. The review does not run a common test across all systems.",
+      "evidence_status": "The journal published the review with its inclusion and classification methods.",
+      "published_at": "2026-12-21",
+      "organization": "Feisal Alaswad et al.",
+      "source_ids": [
+        "frontiers-world-models-survey"
+      ],
+      "time_window": "72h",
+      "body": "On December 21, Frontiers in Artificial Intelligence published a review of how robot programs predict what might happen after an action. The researchers, based in Canada, India and the United Arab Emirates, reviewed 58 papers. They placed 45 in a core group on manipulation, or acting on objects. These studies had to identify a component that predicts an outcome of an action, use or evaluate it for a decision-making purpose, and include a quantitative evaluation.\n\nSome studies involve vision-language-action models, which use images and written instructions to produce commands that a robot can execute. A prediction can add a representation of what an action may cause. The review distinguishes methods that plan a sequence using predicted states from methods that use predictions to choose among actions already proposed. It also discusses using predictions during training, where a robot may run the finished controller without making those predictions again for every move.\n\nThe literature search ended on June 30, 2026. The authors describe how they searched and how they decided what belonged in the central group. Ten papers address related uses and three sit on the boundary of the inclusion criteria. Publication in December makes the synthesis newly available, and its coverage reflects the papers assembled by the end of June. The review discusses the difficulty of comparing results gathered under different conditions.\n\nFor a purchasing team, the review suggests checking the site and the definition of success behind any published result. A percentage from a simulated task gives different information from a measurement on a customer’s line. The cutoff also leaves later supplier demonstrations for a separate check.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "US Senate backs checks on chip destinations",
-    "summary": "The package the Senate passed on December 20 would strengthen checks on where some advanced chips end up after export.",
-    "implications": "Suppliers and buyers planning international projects will need to know who verifies the destination and use of covered equipment if the package becomes law."
+    "title": "A builder and a developer divide responsibility for site trials",
+    "summary": "Nishimatsu Construction and Donut Robotics are working together on site inspections and control of existing construction equipment. The planned checks include accuracy, time, repeatability and safe stopping.",
+    "implications": "The trial criteria give the partners a way to see whether the system fits the pace of a site and what implementation would require."
   },
   "sources": [
     {
-      "id": "senate-warren-passage",
-      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
-      "domain": "www.banking.senate.gov",
-      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "id": "nishimatsu-construction-agreement",
+      "url": "https://www.nishimatsu.co.jp/news/2026/ai_2.html",
+      "domain": "www.nishimatsu.co.jp",
+      "organization": "Nishimatsu Construction",
+      "published_at": "2026-12-21",
+      "title": "日本の建設現場に適したフィジカルAIの実現に向け ドーナッツロボティクス株式会社と資本業務提携契約を締結"
+    },
+    {
+      "id": "donut-robotics-agreement",
+      "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html",
+      "domain": "prtimes.com",
+      "organization": "Donut Robotics",
+      "published_at": "2026-12-21",
+      "title": "「建設重機をヒューマノイドが運転。」ドーナッツ ロボティクスが西松建設と資本業務提携。新たな建設現場フィジカルAIモデルを開発。"
+    },
+    {
+      "id": "kensetsunews-nishimatsu-donut",
+      "url": "https://www.kensetsunews.com/sokuho/1325005",
+      "domain": "www.kensetsunews.com",
+      "organization": "Kensetsu Tsushin Shimbun",
+      "published_at": "2026-12-21",
+      "title": "西松建設、ヒューマノイドを来年度にも現場実装"
+    },
+    {
+      "id": "rlwrld-japan-policy-visit",
+      "url": "https://prtimes.com/main/html/rd/p/000000010.000183256.html",
+      "domain": "prtimes.com",
+      "organization": "RLWRLD",
+      "published_at": "2026-12-21",
+      "title": "リアルワールド（RLWRLD）、日本政府のAI政策担当者と日本の産業現場におけるフィジカルAIの社会実装に向けた意見交換を実施"
+    },
+    {
+      "id": "kitakyushu-hackathon-report",
+      "url": "https://prtimes.com/main/html/rd/p/000000737.000076777.html",
+      "domain": "prtimes.com",
+      "organization": "City of Kitakyushu",
+      "published_at": "2026-12-21",
+      "title": "下水道の点検も、クレーンの合図も、人型ロボットで。35名が2日間で挑んだ「北九州フィジカルAIハッカソン2026」開催レポート"
+    },
+    {
+      "id": "robotics-automation-news-orbi",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/",
+      "domain": "roboticsandautomationnews.com",
+      "organization": "Robotics & Automation News",
       "published_at": "2026-12-20",
-      "title": "Warren Statement on Passage of Export Control Bills"
+      "title": "Ulupia to unveil flying robotic companion at CES 2027"
     },
     {
-      "id": "reuters-senate-export-package",
-      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-20",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns"
-    },
-    {
-      "id": "ap-senate-export-package",
-      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-20",
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
-    },
-    {
-      "id": "nvidia-sec-ceo-reinstatement",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA",
-      "published_at": "2026-11-23",
-      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
-    },
-    {
-      "id": "xyz-aarschot-deployment",
-      "url": "https://www.xyzrobotics.com/news/inbound-automation-consumer-electronics-ac-systems",
-      "domain": "www.xyzrobotics.com",
-      "organization": "XYZ Robotics",
-      "published_at": "2026-12-15",
-      "title": "XYZ Robotics and A&C Systems Advance Warehouse Automation with Integrated Robotic Solution in Belgium"
-    },
-    {
-      "id": "jfe-cobolt-release",
-      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
-      "domain": "www.jfe-eng.co.jp",
-      "organization": "JFE Engineering",
+      "id": "ainewscove-orbi-festival-demonstration",
+      "url": "https://ainewscove.com/news/19895/",
+      "domain": "ainewscove.com",
+      "organization": "AI NewsCove",
       "published_at": "2026-12-18",
-      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
+      "title": "While Everyone Else Is Building AI Assistants, He Built a Flying Pet Robot"
     },
     {
-      "id": "mlit-dx-awards",
-      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
-      "domain": "www.mlit.go.jp",
-      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
-      "published_at": "2026-12-17",
-      "title": "インフラDXに関する優れた取組を行った35団体を発表"
-    },
-    {
-      "id": "fujisoft-nagoya-announcement",
-      "url": "https://www.fsi.co.jp/company/news/20261217.html",
-      "domain": "www.fsi.co.jp",
-      "organization": "Fuji Soft",
-      "published_at": "2026-12-17",
-      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
-    },
-    {
-      "id": "advantech-nagoya-announcement",
-      "url": "https://www.advantech.com/ja-jp/resources/news/fujisoft-advantech-orientalmotor",
-      "domain": "www.advantech.com",
-      "organization": "Advantech",
-      "published_at": "2026-12-17",
-      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
-    },
-    {
-      "id": "isaac-lab-310-release",
-      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
-      "domain": "github.com",
-      "organization": "Isaac Lab project",
-      "published_at": "2026-12-19",
-      "title": "Release v3.1.0"
+      "id": "frontiers-world-models-survey",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1992762/full",
+      "domain": "www.frontiersin.org",
+      "organization": "Frontiers in Artificial Intelligence",
+      "published_at": "2026-12-21",
+      "title": "World models for embodied AI: a comprehensive survey of Vision-Language-Action systems"
     }
   ]
 }

@@ -2,195 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-21",
-  "issue_id": "daily-2026-12-21",
+  "issue_date": "2026-12-22",
+  "issue_id": "daily-2026-12-22",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-20T21:10:20Z",
-  "title": "A robot lends an arm on a bridge",
-  "lead": "On a steel bridge, workers put bolts into place and a robot helps tighten them. Japan’s JFE Engineering won an award for this way of sharing the work.",
+  "generated_at": "2026-12-21T21:14:12Z",
+  "title": "Catch the ball before it flies past",
+  "lead": "A team in California taught a robot arm to reach into a flying ball’s path. At a contest in Kitakyushu, Japan, a team built a system that sends a robot for a box of parts someone needs.",
   "news": [
     {
-      "id": "jfe-cobolt-bridge-bolting-infrastructure-award",
-      "title": "Who tightens all the bolts on a bridge?",
-      "summary": "Japan’s JFE Engineering won an award for a robot designed to help build steel bridges. Workers insert the bolts, then a camera helps the machine find them so it can tighten them.",
-      "details": "Japan’s JFE Engineering won an award for a robot that tightens bolts on steel bridges. A bolt and nut hold steel parts together. A single bridge may need tens of thousands of these connections. The robot’s job is to find a bolt a worker has already inserted and turn the nut with a special wrench.",
-      "technical_novelty": "A tool on the robot’s arm lines up with each fastener with help from a camera and sensors.",
-      "engineering_impact": "A worker can prepare the next bolts while the robot tightens the previous ones.",
-      "limitations": "JFE measured labor for selected steps. The savings depend on conditions at each site.",
-      "evidence_status": "Japan’s transport ministry announced the award. JFE reported its experiment.",
-      "published_at": "2026-12-18",
-      "organization": "JFE Engineering",
-      "source_ids": [
-        "jfe-cobolt-release",
-        "mlit-dx-awards"
-      ],
-      "time_window": "7d",
-      "body": "Japan’s JFE Engineering won an award for a robot that tightens bolts on steel bridges. A bolt and nut hold steel parts together. A single bridge may need tens of thousands of these connections. The robot’s job is to find a bolt a worker has already inserted and turn the nut with a special wrench.\n\nImagine putting together a large metal building kit. It can help to put several bolts through their holes before going back to tighten them. At the bridge site, the worker can start preparing the next set of bolts while the robot tightens the last set. A camera and other sensors tell the robot where the fasteners are. The wrench weighs about ten kilograms and sits on a moving arm.\n\nJFE counted the labor for tightening, marking, checking and recording the work. In its experiment, those jobs took up to about two-thirds less labor than doing them by hand. The result on a bridge depends on site conditions, including how the robot can be moved along the steel.",
-      "image": null
-    },
-    {
-      "id": "xyz-robotics-ac-systems-aarschot-inbound-warehouse",
-      "title": "Why does the robot turn each box label out?",
-      "summary": "Two robots help receive cartons at a warehouse in Aarschot, Belgium. One unloads them and the other stacks them so their barcodes are still visible afterward.",
-      "details": "Two robots help receive boxes from a large shipping container at the A&C Systems warehouse in Aarschot, Belgium. One robot takes the boxes to a scanner, and the other stacks them on a pallet, a low platform used to move a load. Some boxes weigh up to 27 kilograms, according to the equipment supplier, XYZ Robotics.",
-      "technical_novelty": "A scanner between the two machines can read labels on five sides of a box.",
-      "engineering_impact": "The direction each box faces makes the completed stack easier to check.",
-      "limitations": "The supplier measured the reported time under favorable conditions.",
-      "evidence_status": "XYZ Robotics described its installation at A&C Systems.",
-      "published_at": "2026-12-15",
-      "organization": "XYZ Robotics and A&C Systems",
-      "source_ids": [
-        "xyz-aarschot-deployment"
-      ],
-      "time_window": "7d",
-      "body": "Two robots help receive boxes from a large shipping container at the A&C Systems warehouse in Aarschot, Belgium. One robot takes the boxes to a scanner, and the other stacks them on a pallet, a low platform used to move a load. Some boxes weigh up to 27 kilograms, according to the equipment supplier, XYZ Robotics.\n\nEach box has a barcode, a pattern of lines that lets a computer identify the package. The machine between the robots can look for the barcode on five sides of a box. The stacking robot then turns the label toward the outside. If another box blocks the label, it is harder to check what is in the stack later.\n\nPeople watch the equipment, exchange empty pallets for full ones and wrap the finished piles in plastic film. The supplier says a full container 40 feet long took under two hours to unload and stack in good conditions. It has not reported how often a delivery includes boxes that a person needs to handle.",
-      "image": null
-    },
-    {
-      "id": "fuji-soft-advantech-oriental-motor-tote-transfer",
-      "title": "A robot on wheels tries picking up boxes",
-      "summary": "Three companies are building a robot in Nagoya that can drive up to a box and reach for it with an arm. They are testing how the machine can move reusable containers that carry factory parts.",
-      "details": "Three companies in Nagoya, Japan, are building a robot that can drive up to a box and pick it up with an arm. At a factory, workers can use boxes like these to take parts from one work area to another. An empty box can go back and carry something else. Fuji Soft and its partners are using reusable containers like these to test their robot.",
-      "technical_novelty": "The team is joining a control computer, a wheeled base and a moving arm.",
-      "engineering_impact": "The robot must stop in a place where its arm can reach the container.",
-      "limitations": "The companies are working on a prototype and plan to show it at an exhibition.",
-      "evidence_status": "Fuji Soft, one of the three companies, described the work.",
+      "id": "exodyn-hyper-dynamic-robot-manipulation",
+      "title": "A robot arm catches balls thrown from six meters away",
+      "summary": "Researchers at the University of California, Irvine taught a robot arm to catch balls. It caught 65 percent in a test with throws from about six meters away.",
+      "details": "Researchers at the University of California, Irvine tested whether a robot arm could catch balls thrown from about six meters away. The robot caught 65 balls out of 100 throws. Its program had to work out where the ball would be a fraction of a second later, then move the arm into its path.",
+      "technical_novelty": "The team taught the robot how objects move and then let its arm practice catching in a computer model.",
+      "engineering_impact": "Practicing with varied throws lets the robot learn where to move its gripper to meet the ball.",
+      "limitations": "The catch rate comes from the team’s own setup and test conditions.",
+      "evidence_status": "The researchers report results from a physical robot in a paper shared ahead of scientific review.",
       "published_at": "2026-12-17",
-      "organization": "Fuji Soft, Advantech and Oriental Motor",
+      "organization": "University of California, Irvine",
       "source_ids": [
-        "fujisoft-nagoya-announcement",
-        "advantech-nagoya-announcement"
+        "exodyn-arxiv-v1"
       ],
       "time_window": "7d",
-      "body": "Three companies in Nagoya, Japan, are building a robot that can drive up to a box and pick it up with an arm. At a factory, workers can use boxes like these to take parts from one work area to another. An empty box can go back and carry something else. Fuji Soft and its partners are using reusable containers like these to test their robot.\n\nImagine a little cart that carries a box. With just wheels, the cart needs someone to put the load on it first. The engineers in Nagoya are adding a moving arm to their cart. A computer controls the machine. When it drives up to a container it has to stop close enough for its arm to reach.\n\nThe team is still testing how the parts work together. The companies want to build a reference machine they can use as a model for similar setups. They plan to show it in Tokyo in February. They have yet to say how many boxes it could move in an hour at a factory.",
+      "body": "Researchers at the University of California, Irvine tested whether a robot arm could catch balls thrown from about six meters away. The robot caught 65 balls out of 100 throws. Its program had to work out where the ball would be a fraction of a second later, then move the arm into its path.\n\nThink of a friend throwing you a ball. You see where it is going and move your hand to meet it. The team split its training into those two jobs. First the program studied how objects move before the robot touches them. Then the arm practiced moving its gripper in a computer model. The team could repeat throws there and vary their direction.\n\nThe researchers tried a second task in which a walking person handed the robot a bottle. The robot took it 47 times in 50 tries. A person holds the bottle during the approach, while a thrown ball is already in the air. The team counted the results for each task separately.",
       "image": null
     },
     {
-      "id": "pelican-sim-2-robot-action-video-benchmark",
-      "title": "What would a robot’s next move look like on video?",
-      "summary": "Researchers in Beijing showed a program that makes a video from instructions for a robot’s movements. It can show how the view might change as a robot drives to a table or moves an arm near an object.",
-      "details": "Researchers at the Beijing Innovation Center of Humanoid Robotics showed a program that makes videos from instructions for a robot. The instructions may give it a route to a table and tell it to move an arm near an object. The program shows what that might look like to a camera. The team checked whether the view changed in the way the instructions asked it to.",
-      "technical_novelty": "The program takes separate instructions for where to drive and how to move the arm.",
-      "engineering_impact": "Videos from different viewpoints can reveal whether the imagined motion stays consistent.",
-      "limitations": "The team tested videos created by the program in this experiment.",
-      "evidence_status": "The research team described the method and tests in a paper.",
-      "published_at": "2026-12-17",
-      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "id": "kitakyushu-physical-ai-hackathon-results",
+      "title": "A robot brings the box with the right parts",
+      "summary": "Six teams in Kitakyushu, Japan, spent two days devising jobs for humanoid robots. A new city report describes how the winning team used a camera and instructions to spot an assembly mistake and bring the right parts box.",
+      "details": "The City of Kitakyushu described what teams built at a robotics contest held on November 28 and 29 at a university campus in Tobata, Japan. Thirty-five people took part. Six teams worked with three humanoid robots and tried tasks that someone might do in a factory or when checking equipment.",
+      "technical_novelty": "The winning team combined a camera image with the instructions for building an item.",
+      "engineering_impact": "The system could give someone a prompt right where they are putting an item together.",
+      "limitations": "The teams tried their ideas at the event. Everyday use in a workplace would require a separate evaluation.",
+      "evidence_status": "The City of Kitakyushu organized the event and published the results report on December 21.",
+      "published_at": "2026-12-21",
+      "organization": "City of Kitakyushu",
       "source_ids": [
-        "pelican-sim-2-preprint"
-      ],
-      "time_window": "7d",
-      "body": "Researchers at the Beijing Innovation Center of Humanoid Robotics showed a program that makes videos from instructions for a robot. The instructions may give it a route to a table and tell it to move an arm near an object. The program shows what that might look like to a camera. The team checked whether the view changed in the way the instructions asked it to.\n\nImagine a toy car carrying a camera. As the car rolls toward a table, the objects in view get larger. If a robot arm turns or slides an object, the picture changes again. The program needs a way to represent both changes, where the robot goes and what the arm does once it gets there.\n\nThe researchers compared pictures of the same imaginary action from several directions. If an object appears to slide in one view, it should change places in the others too, even though each camera sees a different side. The test checked whether those pictures agreed and showed the requested action.",
-      "image": null
-    },
-    {
-      "id": "us-senate-december-export-controls-package",
-      "title": "The US Senate votes for tighter rules on selling powerful chips abroad",
-      "summary": "On December 20, one of the two chambers of the US Congress approved new rules for exporting advanced computer chips. If the rules become law, companies would have to make more checks on where some chips end up after a sale.",
-      "details": "On December 20, the US Senate, one of the two parts of Congress, approved a plan to tighten rules on selling powerful computer chips abroad. These chips can do many calculations at once. For example, they can help sort through many recordings of movement when developers train a program for a robot. The senators want more checks on where some chips go after they are sold.",
-      "technical_novelty": "The proposal covers both finished chips and some of the machines that help make them.",
-      "engineering_impact": "Some developers who need powerful computers could face different purchasing rules.",
-      "limitations": "The House of Representatives still had to consider the package.",
-      "evidence_status": "Senate officials and two independent news agencies confirmed the vote.",
-      "published_at": "2026-12-20",
-      "organization": "United States Senate",
-      "source_ids": [
-        "senate-warren-passage",
-        "reuters-senate-export-package",
-        "ap-senate-export-package",
-        "nvidia-sec-ceo-reinstatement"
+        "kitakyushu-hackathon-report"
       ],
       "time_window": "24h",
-      "body": "On December 20, the US Senate, one of the two parts of Congress, approved a plan to tighten rules on selling powerful computer chips abroad. These chips can do many calculations at once. For example, they can help sort through many recordings of movement when developers train a program for a robot. The senators want more checks on where some chips go after they are sold.\n\nOne part of the plan is about which countries can receive advanced chips from the United States. Another is about checking where the exported chips are. A third is about countries working together on rules for selling the machines used to make chips. In a factory, some of those machines help put tiny patterns onto the material that will become a chip.\n\nThe Senate vote was one step. The other chamber, the House of Representatives, was expected to take up the proposals on December 21 in the United States. Companies still had to follow the rules already in force while Congress considered the changes.",
+      "body": "The City of Kitakyushu described what teams built at a robotics contest held on November 28 and 29 at a university campus in Tobata, Japan. Thirty-five people took part. Six teams worked with three humanoid robots and tried tasks that someone might do in a factory or when checking equipment.\n\nThe winning team picked an assembly task. Its program used a camera image and checked the assembly instructions. If the image showed the wrong parts box, the system could warn the person doing the work. The robot could also bring a box with the right parts. In a school workshop, this would be like getting a reminder about what piece comes next while both of your hands are busy.\n\nAnother team worked with gauges that show a reading. It demonstrated how the system reads gauges and proposed trying the idea at one work site. That test could record how long it takes to make the rounds and how often the system reads a value incorrectly.",
+      "image": null
+    },
+    {
+      "id": "nishimatsu-donut-construction-robotics-agreement",
+      "title": "Builders plan to test a robot at a construction site",
+      "summary": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. They plan to test jobs including site inspection and operating an excavator to load soil into a truck.",
+      "details": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. The builder will provide a place to test and help apply site safety rules. The robotics company will adapt its robot to the work. The companies named site inspection and loading soil with an excavator among the proposed jobs.",
+      "technical_novelty": "The builder provides a test site and safety expertise. The robotics company adapts the robot and its program to the work.",
+      "engineering_impact": "The partners want to check how accurately the robot repeats a move and whether it can stop promptly when needed.",
+      "limitations": "The companies published their plans. The results of tests for those jobs have yet to be reported.",
+      "evidence_status": "Both companies announced the agreement on December 21.",
+      "published_at": "2026-12-21",
+      "organization": "Nishimatsu Construction / Donut Robotics",
+      "source_ids": [
+        "nishimatsu-construction-agreement",
+        "donut-robotics-agreement",
+        "kensetsunews-nishimatsu-donut"
+      ],
+      "time_window": "24h",
+      "body": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. The builder will provide a place to test and help apply site safety rules. The robotics company will adapt its robot to the work. The companies named site inspection and loading soil with an excavator among the proposed jobs.\n\nPicture an excavator loading soil into a dump truck. It has to lift its bucket, move it over the truck and release the soil in the right spot. Something can change each time, such as where the truck stops. The two companies want to see whether a robot can repeat the work accurately. They also plan to look at how long the work takes and at stops required by safety rules.\n\nThe companies plan to start with inspections before moving on to excavator work. A robot on an inspection round can gather information about what is happening on the site. The companies named their 2027 fiscal year as a target for early use in inspections.",
+      "image": null
+    },
+    {
+      "id": "ulupia-orbi-ces-2027-showcase",
+      "title": "A robot floats with helium and steers with wings",
+      "summary": "A flying home robot is due to appear at a January show in Las Vegas. Its maker, Ulupia, says helium helps it stay up and moving wings help it change direction.",
+      "details": "Ulupia is preparing to show a flying home robot at a January event in Las Vegas. Inside its body is helium, a gas that helps it stay in the air. Moving wings help it change direction. The company plans to show it in flight if the venue conditions allow.",
+      "technical_novelty": "The helium inside the robot’s body helps lift it, while the wings guide where it goes.",
+      "engineering_impact": "The maker describes a sensor that can notice an object in front of the robot.",
+      "limitations": "The company is aiming for more than an hour when both flying and resting time are counted.",
+      "evidence_status": "A trade publication reported the plan to show the robot. The maker explains how it works.",
+      "published_at": "2026-12-20",
+      "organization": "Ulupia",
+      "source_ids": [
+        "robotics-automation-news-orbi",
+        "ainewscove-orbi-festival-demonstration"
+      ],
+      "time_window": "72h",
+      "body": "Ulupia is preparing to show a flying home robot at a January event in Las Vegas. Inside its body is helium, a gas that helps it stay in the air. Moving wings help it change direction. The company plans to show it in flight if the venue conditions allow.\n\nHold a light helium balloon by its string and you can feel it pull up. The gas inside takes up as much room as air would but weighs less. The air around it helps push the balloon upward. The same idea can lift a robot with a lightweight body and parts. This robot also has wings to turn with and, according to its maker, a sensor to notice an object in front.\n\nThe robot can spend some time flying and some time resting. The company aims for more than an hour when both kinds of time are added together. It has yet to say how long the robot can stay in flight through that session.",
+      "image": null
+    },
+    {
+      "id": "rlwrld-japan-ai-policy-delegation-seoul",
+      "title": "Visitors from Japan see a humanoid robot in Seoul",
+      "summary": "A robotics company showed a humanoid robot to visiting Japanese officials who work on artificial intelligence policy. Its program is designed for robot hands with five fingers, and the group discussed where such robots might be useful.",
+      "details": "A robotics company showed a humanoid robot in Seoul to visitors from Japan. The visitors work on policy for artificial intelligence, software that can do things such as choose actions based on data. The company reported the meeting on December 21. The group talked about jobs robots might do in factories, warehouses and stores.",
+      "technical_novelty": "The company’s program directs a robotic hand with five fingers.",
+      "engineering_impact": "The fingers can go in different places to pick up a box or lift one of its flaps.",
+      "limitations": "The company gave no measurements from the demonstration or date for the visit.",
+      "evidence_status": "The maker reported the Seoul meeting on December 21.",
+      "published_at": "2026-12-21",
+      "organization": "RLWRLD",
+      "source_ids": [
+        "rlwrld-japan-policy-visit"
+      ],
+      "time_window": "24h",
+      "body": "A robotics company showed a humanoid robot in Seoul to visitors from Japan. The visitors work on policy for artificial intelligence, software that can do things such as choose actions based on data. The company reported the meeting on December 21. The group talked about jobs robots might do in factories, warehouses and stores.\n\nThe company made a program for a robot hand with five fingers. Imagine picking up a box and then opening it. First you grip the sides. Then you catch the flap with your fingertips. The steps use different moves. With five fingers, a robot’s program can choose different places to put them as the job changes.\n\nAt work, one box might sit straight and another might face sideways. To find out whether the robot can handle both, you could give it several tries and count its mistakes. The company’s description of the visit gives no measurements from the demonstration.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A robot tightens bolts while a worker gets the next ones ready",
-    "summary": "On a steel bridge, the machine can tighten fasteners that workers have put in place while people get the next set ready.",
-    "implications": "JFE measured how much labor its bridge team needed to tighten bolts, make marks, check the work and write it down."
+    "title": "The robot’s hand has to get in the ball’s path",
+    "summary": "Researchers at the University of California, Irvine first showed a program how objects move. Then they let the robot arm practice on a computer and tested whether it could catch a real throw.",
+    "implications": "To catch a ball, the arm has to move ahead of time. Where the ball is going and how quickly the hand can get there both matter."
   },
   "sources": [
     {
-      "id": "jfe-cobolt-release",
-      "url": "https://www.jfe-eng.co.jp/news/2026/20261218.html",
-      "domain": "www.jfe-eng.co.jp",
-      "organization": "JFE Engineering",
-      "published_at": "2026-12-18",
-      "title": "高力ボルト自動締め付けロボットシステム「Cobolt™」が令和8年度インフラDX大賞 優秀賞を受賞"
-    },
-    {
-      "id": "mlit-dx-awards",
-      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
-      "domain": "www.mlit.go.jp",
-      "organization": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
-      "published_at": "2026-12-17",
-      "title": "インフラDXに関する優れた取組を行った35団体を発表"
-    },
-    {
-      "id": "xyz-aarschot-deployment",
-      "url": "https://www.xyzrobotics.com/news/inbound-automation-consumer-electronics-ac-systems",
-      "domain": "www.xyzrobotics.com",
-      "organization": "XYZ Robotics",
-      "published_at": "2026-12-15",
-      "title": "XYZ Robotics and A&C Systems Advance Warehouse Automation with Integrated Robotic Solution in Belgium"
-    },
-    {
-      "id": "fujisoft-nagoya-announcement",
-      "url": "https://www.fsi.co.jp/company/news/20261217.html",
-      "domain": "www.fsi.co.jp",
-      "organization": "Fuji Soft",
-      "published_at": "2026-12-17",
-      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
-    },
-    {
-      "id": "advantech-nagoya-announcement",
-      "url": "https://www.advantech.com/ja-jp/resources/news/fujisoft-advantech-orientalmotor",
-      "domain": "www.advantech.com",
-      "organization": "Advantech",
-      "published_at": "2026-12-17",
-      "title": "富士ソフト、アドバンテック、オリエンタルモーターがロボット分野で協業"
-    },
-    {
-      "id": "pelican-sim-2-preprint",
-      "url": "https://arxiv.org/html/2612.28983v1",
+      "id": "exodyn-arxiv-v1",
+      "url": "https://arxiv.org/html/2612.29536v1",
       "domain": "arxiv.org",
-      "organization": "Beijing Innovation Center of Humanoid Robotics",
+      "organization": "University of California, Irvine",
       "published_at": "2026-12-17",
-      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+      "title": "Hyper-Dynamic Robot Manipulation"
     },
     {
-      "id": "senate-warren-passage",
-      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
-      "domain": "www.banking.senate.gov",
-      "organization": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+      "id": "kitakyushu-hackathon-report",
+      "url": "https://prtimes.com/main/html/rd/p/000000737.000076777.html",
+      "domain": "prtimes.com",
+      "organization": "City of Kitakyushu",
+      "published_at": "2026-12-21",
+      "title": "下水道の点検も、クレーンの合図も、人型ロボットで。35名が2日間で挑んだ「北九州フィジカルAIハッカソン2026」開催レポート"
+    },
+    {
+      "id": "nishimatsu-construction-agreement",
+      "url": "https://www.nishimatsu.co.jp/news/2026/ai_2.html",
+      "domain": "www.nishimatsu.co.jp",
+      "organization": "Nishimatsu Construction",
+      "published_at": "2026-12-21",
+      "title": "日本の建設現場に適したフィジカルAIの実現に向け ドーナッツロボティクス株式会社と資本業務提携契約を締結"
+    },
+    {
+      "id": "donut-robotics-agreement",
+      "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html",
+      "domain": "prtimes.com",
+      "organization": "Donut Robotics",
+      "published_at": "2026-12-21",
+      "title": "「建設重機をヒューマノイドが運転。」ドーナッツ ロボティクスが西松建設と資本業務提携。新たな建設現場フィジカルAIモデルを開発。"
+    },
+    {
+      "id": "kensetsunews-nishimatsu-donut",
+      "url": "https://www.kensetsunews.com/sokuho/1325005",
+      "domain": "www.kensetsunews.com",
+      "organization": "Kensetsu Tsushin Shimbun",
+      "published_at": "2026-12-21",
+      "title": "西松建設、ヒューマノイドを来年度にも現場実装"
+    },
+    {
+      "id": "robotics-automation-news-orbi",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/",
+      "domain": "roboticsandautomationnews.com",
+      "organization": "Robotics & Automation News",
       "published_at": "2026-12-20",
-      "title": "Warren Statement on Passage of Export Control Bills"
+      "title": "Ulupia to unveil flying robotic companion at CES 2027"
     },
     {
-      "id": "reuters-senate-export-package",
-      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-20",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns"
+      "id": "ainewscove-orbi-festival-demonstration",
+      "url": "https://ainewscove.com/news/19895/",
+      "domain": "ainewscove.com",
+      "organization": "AI NewsCove",
+      "published_at": "2026-12-18",
+      "title": "While Everyone Else Is Building AI Assistants, He Built a Flying Pet Robot"
     },
     {
-      "id": "ap-senate-export-package",
-      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-20",
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
-    },
-    {
-      "id": "nvidia-sec-ceo-reinstatement",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-      "domain": "www.sec.gov",
-      "organization": "NVIDIA",
-      "published_at": "2026-11-23",
-      "title": "NVIDIA Form 8-K on Jensen Huang’s reinstatement"
+      "id": "rlwrld-japan-policy-visit",
+      "url": "https://prtimes.com/main/html/rd/p/000000010.000183256.html",
+      "domain": "prtimes.com",
+      "organization": "RLWRLD",
+      "published_at": "2026-12-21",
+      "title": "リアルワールド（RLWRLD）、日本政府のAI政策担当者と日本の産業現場におけるフィジカルAIの社会実装に向けた意見交換を実施"
     }
   ]
 }
