@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-23",
+  "issue_id": "daily-2026-12-23",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-22T21:16:33Z",
+  "title": "Sharpa splits task decisions from hand control",
+  "lead": "Sharpa tested a robot with two models. One chooses an action from a goal and an image. The other sends movement commands to the fingers.",
+  "news": [
+    {
+      "id": "sharpa-dexwla-hand-control-preprint",
+      "title": "Sharpa separates task decisions from the motion of a robot’s fingers",
+      "summary": "A Sharpa preprint describes a system that uses one model to choose actions from instructions and observations and another to control the robot. The authors report 65 percent success across ten tasks on a physical Sharpa North robot without task-specific fine-tuning.",
+      "details": "Sharpa’s research team presented DexWLA in a preprint about controlling movements of a robotic hand. One model interprets images and written instructions and chooses the next action. A second directs the fingers and can update their movement as new observations arrive. On a physical Sharpa North robot, the team reported 65 successful attempts out of 100 across ten tasks without training the finished model specifically on those tasks. In that evaluation the controller produced commands at 25 hertz, or 25 times per second.",
+      "technical_novelty": "DexWLA moves the fingers as they contact objects. A separate model uses images and instructions to choose the action.",
+      "engineering_impact": "The two levels allow teams to measure the speed of motion correction separately from the time needed to choose a new action.",
+      "limitations": "The ten-task result comes from the authors’ Sharpa North evaluation under its stated conditions.",
+      "evidence_status": "The manufacturer’s research team reported the method and results in a preprint.",
+      "published_at": "2026-12-21",
+      "organization": "Sharpa",
+      "source_ids": [
+        "sharpa-dexwla-arxiv"
+      ],
+      "time_window": "72h",
+      "body": "Sharpa’s research team presented DexWLA in a preprint about controlling movements of a robotic hand. One model interprets images and written instructions and chooses the next action. A second directs the fingers and can update their movement as new observations arrive. On a physical Sharpa North robot, the team reported 65 successful attempts out of 100 across ten tasks without training the finished model specifically on those tasks. In that evaluation the controller produced commands at 25 hertz, or 25 times per second.\n\nThe authors call the lower-level model Dexterous World-Language-Action. It connects what the robot sees and a goal stated in words to instructions for movement. The researchers first trained it on video recorded from the perspective of a person carrying out everyday actions. The training collection reached 32,000 hours of such video. Recordings of robot operation provided a separate link to the commands the machine can execute. The paper tested the effect of increasing the video data while keeping the subsequent training conditions the same for the models being compared.\n\nA separate experiment tested whether the system could finish a simulated sliding puzzle after a tile was displaced. The system inspected the new arrangement and could put the displaced tile back before continuing. It finished 92.1 percent of 126 trials. That experiment measured recovery from a disturbance. The ten-task result covers success without task-specific fine-tuning, under a different set of test conditions.\n\nThe 25-hertz figure describes command inference on a particular platform. A different hand or computing setup would require measuring both the control loop and the time the upper model takes to change the action.",
+      "image": null
+    },
+    {
+      "id": "t2-mitsubishi-estate-warehouse-ramp-trial",
+      "title": "A T2 truck makes an automated trip up and down warehouse ramps",
+      "summary": "T2 and Mitsubishi Estate reported an automated truck run at the Tokyo Ryutsu Center. The truck climbed to the roof of a six-story building and came down a different ramp under driver supervision.",
+      "details": "T2 and Mitsubishi Estate reported on December 22 that a truck with automated driving had traversed a six-story building at the Tokyo Ryutsu Center. The roughly 12-meter vehicle entered from an outside road, climbed the ramp, crossed the roof parking area, descended on another ramp and left the building. Trials began on December 2, and the truck completed the full route on December 9. A driver remained responsible for supervision and could intervene.",
+      "technical_novelty": "The truck located itself indoors by matching laser measurements to a three-dimensional map.",
+      "engineering_impact": "The trial examines the indoor leg of a freight journey, where satellite positioning is unreliable and the truck must negotiate tight ramps.",
+      "limitations": "The partners reported a completed route at one facility. They did not publish the number of runs or driver interventions.",
+      "evidence_status": "T2 and Mitsubishi Estate reported the demonstration in a joint announcement.",
+      "published_at": "2026-12-22",
+      "organization": "T2 / Mitsubishi Estate",
+      "source_ids": [
+        "mitsubishi-estate-t2-ramp",
+        "trucknews-t2-ramp"
+      ],
+      "time_window": "24h",
+      "body": "T2 and Mitsubishi Estate reported on December 22 that a truck with automated driving had traversed a six-story building at the Tokyo Ryutsu Center. The roughly 12-meter vehicle entered from an outside road, climbed the ramp, crossed the roof parking area, descended on another ramp and left the building. Trials began on December 2, and the truck completed the full route on December 9. A driver remained responsible for supervision and could intervene.\n\nSatellite navigation signals are difficult to receive inside the building. The truck estimated its position by matching a previously prepared three-dimensional map with readings from lidar, a sensor that measures distances using laser reflections. The partners had tested this approach on a straight stretch at the same center in 2025. For the ramp, they improved the map matching and planned a route through steep, tight bends that followed the facility’s rules on stops and slow driving.\n\nThe truck used Level 2 automation, which can control speed and steering while a driver supervises. The partners’ longer-term goal includes Level 4 operation, in which the system can drive without human intervention within specified operating conditions. They plan to connect loading bays at separate logistics centers via the highway. The December trial covered the route through one building. The partners identified guidance all the way to a loading bay as another piece of work.\n\nTo reproduce the trial, engineers would need lateral tracking errors through bends and localization performance when other vehicles enter the scene. The release gives neither set of measurements.",
+      "image": null
+    },
+    {
+      "id": "rebluetech-ritsumeikan-kusatsu-pipe-inspection",
+      "title": "A camera robot records deposits inside a 75-millimeter sewer pipe",
+      "summary": "ReBlueTech published results from a test with Ritsumeikan University in Kusatsu, Japan. A remotely operated robot traveled up to 47 meters inside an operating sewer pipe after the team stopped the pump for the inspection.",
+      "details": "On December 22, ReBlueTech released a detailed report on a sewer inspection in Kusatsu, Japan. On November 25, a Ritsumeikan University laboratory lowered a camera robot through a manhole. The longer of the two runs reached 47 meters in a pipe with an internal diameter of 75 millimeters. The robot sent back video showing deposits inside the pipe.",
+      "technical_novelty": "A self-propelled robot about 1.5 meters long carries a forward camera and is operated from the surface.",
+      "engineering_impact": "The camera records hard-to-reach parts of a narrow sewer pipe where deposits can be seen on video.",
+      "limitations": "The team lowered the water level before the test. It plans to verify defect location and improve water resistance for wetter sections.",
+      "evidence_status": "ReBlueTech, which helped organize the field trial, published its results.",
+      "published_at": "2026-12-22",
+      "organization": "ReBlueTech / Ritsumeikan University",
+      "source_ids": [
+        "rebluetech-kusatsu-results",
+        "fabscene-rebluetech-kusatsu"
+      ],
+      "time_window": "24h",
+      "body": "On December 22, ReBlueTech released a detailed report on a sewer inspection in Kusatsu, Japan. On November 25, a Ritsumeikan University laboratory lowered a camera robot through a manhole. The longer of the two runs reached 47 meters in a pipe with an internal diameter of 75 millimeters. The robot sent back video showing deposits inside the pipe.\n\nThe pipe normally uses pump pressure to move sewage. The team stopped the pump and lowered the water level before entering, though water remained in places. An operator at the surface drove the robot and watched its camera on a monitor. The robot is roughly 1.5 meters long and draws a cable from a reel as it travels. The team stopped at a bend missing from the drawings when it could no longer see ahead. When the team stopped the run, about 53 meters of the 100-meter cable remained on the reel. The robot was then retrieved.\n\nThe test documents video access to part of an operating pipe under those conditions. The team is developing ways to measure deposits and cracks from an inspection, which could support comparisons between visits. It also plans to record how far along the pipe a feature was observed and improve the robot’s water resistance. A planned trial would aim for around 100 meters in an actual pipe, including the return and recovery of the robot.\n\nVisibility around a bend ended this run. A repeatable inspection protocol would track the distance reached separately from the accuracy of the locations assigned to features in the video.",
+      "image": null
+    },
+    {
+      "id": "gaussy-dhc-kawasaki-order-sorting-results",
+      "title": "DHC reports faster sorting of less frequently shipped goods in Kawasaki",
+      "summary": "Gaussy released interviews about a multilevel sorter installed at DHC’s Kawasaki distribution center. The supplier reports that productivity in sorting items shipped less frequently rose to about 2.5 times its previous level.",
+      "details": "Warehouse automation supplier Gaussy released interviews on December 22 about sorting at DHC’s Kawasaki distribution center. The center installed an Omni Sorter, a multilevel machine that distributes items to different destinations. It handles order sorting for goods shipped relatively infrequently. Gaussy reports productivity on that step at roughly 2.5 times its previous level. The site began full operation with its wider set of automation equipment on August 5.",
+      "technical_novelty": "A multilevel layout fits 200 sorting destinations in limited floor space.",
+      "engineering_impact": "Staff can sort less frequently shipped goods by order with less reliance on personal knowledge of the product range.",
+      "limitations": "The supplier did not publish absolute throughput, the measurement period or the way labor was counted.",
+      "evidence_status": "The figures come from Gaussy’s installation report and interviews with DHC staff.",
+      "published_at": "2026-12-22",
+      "organization": "Gaussy / DHC",
+      "source_ids": [
+        "gaussy-kawasaki-dhc-interview",
+        "gaussy-dhc-full-release",
+        "logitoday-dhc-sorting"
+      ],
+      "time_window": "24h",
+      "body": "Warehouse automation supplier Gaussy released interviews on December 22 about sorting at DHC’s Kawasaki distribution center. The center installed an Omni Sorter, a multilevel machine that distributes items to different destinations. It handles order sorting for goods shipped relatively infrequently. Gaussy reports productivity on that step at roughly 2.5 times its previous level. The site began full operation with its wider set of automation equipment on August 5.\n\nStaff previously used printed lists, and sorting speed depended on how well individuals knew the assortment. Across its operations the center handles about 9,700 product lines, including cosmetics and apparel. It supplies 92 company-owned shops and serves online customers. DHC considered several sorting systems for the selected area. One attraction of the multilevel design was the ability to fit 200 sorting destinations without using a large amount of floor space.\n\nSorting by order means items can start out in a mixed batch and need to end up at their assigned destinations. The sorter handles that allocation for the selected group. The interview offers observations from an operating warehouse. A comparable unit of work is needed to apply the result to another site: Gaussy did not publish the items per hour before and after the change, the measurement period or the load under which the ratio was obtained.\n\nTwo hundred destinations describe the physical configuration. Understanding how the machine manages a backlog would require the load arriving at the sorter, use of destinations and processing time during busy shifts.",
+      "image": null
+    },
+    {
+      "id": "us-house-s6088-export-controls-vote",
+      "title": "US House passes a bill on advanced chip export controls",
+      "summary": "The US House of Representatives passed S. 6088, a bill governing access to advanced computing chips. On December 21 in Washington, 331 members voted for it and none voted against it. The Senate had already approved the bill.",
+      "details": "On December 21, the US House of Representatives approved S. 6088, a bill that would change controls on exports of certain advanced computer chips. The recorded vote was 331 in favor and zero against, with 101 members not voting. The Senate had already approved the bill. The US Government Publishing Office then published the enrolled text, the approved version prepared for submission to the president.",
+      "technical_novelty": "The bill addresses licensing for certain chips, shipment tracking and access to advanced computing equipment remotely.",
+      "engineering_impact": "Robotics teams training models on advanced hardware could see changes to hardware procurement and access to remote computers.",
+      "limitations": "The House vote is final. The bill’s entry into force had yet to be confirmed at the reporting cutoff.",
+      "evidence_status": "The Clerk of the House records the vote. The enrolled text and Associated Press reporting establish the scope and status of the bill.",
+      "published_at": "2026-12-21",
+      "organization": "U.S. House of Representatives",
+      "source_ids": [
+        "house-clerk-s6088-roll-call",
+        "govinfo-s6088-enrolled",
+        "ap-house-s6088",
+        "reuters-chip-export-vote"
+      ],
+      "time_window": "24h",
+      "body": "On December 21, the US House of Representatives approved S. 6088, a bill that would change controls on exports of certain advanced computer chips. The recorded vote was 331 in favor and zero against, with 101 members not voting. The Senate had already approved the bill. The US Government Publishing Office then published the enrolled text, the approved version prepared for submission to the president.\n\nThe bill calls for licenses for exports and some later transfers of covered chips and includes provisions to track shipments. It also addresses access to remote computing, where a customer uses hardware located elsewhere. For Japanese suppliers, the bill also raises questions about sales of semiconductor manufacturing equipment. Reuters reported that the bill includes measures aimed at getting allies to tighten restrictions on sales of certain chipmaking equipment to China. Which equipment will be covered in practice depends on the requirements and their implementation.\n\nAdvanced chips are among the tools used to train robot control programs. A company can use machines in its own lab or rent computing time on servers. Shipment of the hardware and rental of computing time are separate dependencies. Debate in Washington took place amid scrutiny over how Nvidia chips reached China. At the reporting cutoff, entry into force had not been confirmed.\n\nFor a robotics project with externally hosted training, the location of the hardware and the way the team obtains access belong in the list of deployment dependencies. The bill addresses both issues.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A new view lets the robot revise a movement",
+    "summary": "In Sharpa’s simulated puzzle, the system received fresh observations after a tile was displaced. It finished 92.1 percent of 126 trials.",
+    "implications": "Moving pieces during a trial tests whether the system can recover from a change in the scene."
+  },
+  "sources": [
+    {
+      "id": "sharpa-dexwla-arxiv",
+      "url": "https://arxiv.org/html/2612.35449v1",
+      "domain": "arxiv.org",
+      "organization": "Sharpa",
+      "published_at": "2026-12-21",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
+    },
+    {
+      "id": "mitsubishi-estate-t2-ramp",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/22_mec261222_t2mec",
+      "domain": "www.mec.co.jp",
+      "organization": "T2 / Mitsubishi Estate",
+      "published_at": "2026-12-22",
+      "title": "T2と三菱地所、自動運転トラックによる物流施設のランプウェイ走行に国内で初めて成功"
+    },
+    {
+      "id": "trucknews-t2-ramp",
+      "url": "https://www.trucknews.biz/article/s122202/",
+      "domain": "www.trucknews.biz",
+      "organization": "Truck News",
+      "published_at": "2026-12-22",
+      "title": "T2と三菱地所／自動運転トラックの物流施設ランプウェイ走行に国内初成功、バース間無人輸送実現へ"
+    },
+    {
+      "id": "rebluetech-kusatsu-results",
+      "url": "https://prtimes.com/main/html/rd/p/000000004.000192803.html",
+      "domain": "prtimes.com",
+      "organization": "ReBlueTech",
+      "published_at": "2026-12-22",
+      "title": "下水道圧送管の堆積物を映像で確認―滋賀県草津市の実証で、自走式点検ロボットが内径75mmの供用中の管を47m走行"
+    },
+    {
+      "id": "fabscene-rebluetech-kusatsu",
+      "url": "https://fabscene.com/new/news/rebluetech-xbot-75mm-sewer-pipe-inspection-robot-47m/",
+      "domain": "fabscene.com",
+      "organization": "FabScene",
+      "published_at": "2026-12-22",
+      "title": "立命館大発スタートアップ、人が入れない下水道管でロボットの47m走行を実証"
+    },
+    {
+      "id": "gaussy-kawasaki-dhc-interview",
+      "url": "https://roboware.ai/news/news_261222",
+      "domain": "roboware.ai",
+      "organization": "Gaussy",
+      "published_at": "2026-12-22",
+      "title": "DHC様の中核物流センターに「オムニソーター」が導入され、生産性は約2.5倍に向上"
+    },
+    {
+      "id": "gaussy-dhc-full-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000045.000103326.html",
+      "domain": "prtimes.com",
+      "organization": "Gaussy",
+      "published_at": "2026-12-22",
+      "title": "DHCの中核物流センターにGaussyの「オムニソーター」が導入され、生産性は約2.5倍に向上"
+    },
+    {
+      "id": "logitoday-dhc-sorting",
+      "url": "https://www.logi-today.com/1035044",
+      "domain": "www.logi-today.com",
+      "organization": "Logistics Today",
+      "published_at": "2026-12-22",
+      "title": "DHC、ロボ導入で仕分け工程生産性が2.5倍"
+    },
+    {
+      "id": "house-clerk-s6088-roll-call",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "domain": "clerk.house.gov",
+      "organization": "Clerk of the U.S. House of Representatives",
+      "published_at": "2026-12-21",
+      "title": "Roll Call 382: Export Controls Modernization Act"
+    },
+    {
+      "id": "govinfo-s6088-enrolled",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "domain": "www.govinfo.gov",
+      "organization": "U.S. Government Publishing Office",
+      "published_at": "2026-12-22",
+      "title": "Export Controls Modernization Act of 2026, S. 6088 (ENR)"
+    },
+    {
+      "id": "ap-house-s6088",
+      "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
+      "published_at": "2026-12-21",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
+    },
+    {
+      "id": "reuters-chip-export-vote",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-22",
+      "title": "Morning Bid: Congress turns up the heat on the AI trade"
+    }
+  ]
+}
