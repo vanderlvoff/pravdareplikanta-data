@@ -2,177 +2,213 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-22",
-  "issue_id": "daily-2026-12-22",
+  "issue_date": "2026-12-23",
+  "issue_id": "daily-2026-12-23",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-21T21:14:12Z",
-  "title": "Catch the ball before it flies past",
-  "lead": "A team in California taught a robot arm to reach into a flying ball’s path. At a contest in Kitakyushu, Japan, a team built a system that sends a robot for a box of parts someone needs.",
+  "generated_at": "2026-12-22T21:16:33Z",
+  "title": "A truck on the roof and a camera underground",
+  "lead": "In Tokyo, a truck with automated driving climbed to a warehouse roof and returned by a second ramp. In Kusatsu, a little camera robot showed what was deep inside a narrow pipe.",
   "news": [
     {
-      "id": "exodyn-hyper-dynamic-robot-manipulation",
-      "title": "A robot arm catches balls thrown from six meters away",
-      "summary": "Researchers at the University of California, Irvine taught a robot arm to catch balls. It caught 65 percent in a test with throws from about six meters away.",
-      "details": "Researchers at the University of California, Irvine tested whether a robot arm could catch balls thrown from about six meters away. The robot caught 65 balls out of 100 throws. Its program had to work out where the ball would be a fraction of a second later, then move the arm into its path.",
-      "technical_novelty": "The team taught the robot how objects move and then let its arm practice catching in a computer model.",
-      "engineering_impact": "Practicing with varied throws lets the robot learn where to move its gripper to meet the ball.",
-      "limitations": "The catch rate comes from the team’s own setup and test conditions.",
-      "evidence_status": "The researchers report results from a physical robot in a paper shared ahead of scientific review.",
-      "published_at": "2026-12-17",
-      "organization": "University of California, Irvine",
+      "id": "t2-mitsubishi-estate-warehouse-ramp-trial",
+      "title": "A truck makes it up the ramp to a warehouse roof",
+      "summary": "T2 and Mitsubishi Estate tested a truck with automated driving in Tokyo. It climbed to the roof of a six-story warehouse, crossed a parking area and returned on a different ramp.",
+      "details": "At the Tokyo Ryutsu Center, T2 and Mitsubishi Estate tested whether a large truck could steer itself along sloping roads inside a warehouse. On December 9 it reached the roof of the six-story building, crossed a parking area and drove down a different ramp to the ground floor. A driver watched and could take over.",
+      "technical_novelty": "The truck matched a map of the building with distances measured by laser.",
+      "engineering_impact": "The system can locate the truck indoors, where satellite signals are hard to receive.",
+      "limitations": "A driver watched the trip and could take over if needed.",
+      "evidence_status": "The two companies reported the December 9 trip.",
+      "published_at": "2026-12-22",
+      "organization": "T2 / Mitsubishi Estate",
       "source_ids": [
-        "exodyn-arxiv-v1"
-      ],
-      "time_window": "7d",
-      "body": "Researchers at the University of California, Irvine tested whether a robot arm could catch balls thrown from about six meters away. The robot caught 65 balls out of 100 throws. Its program had to work out where the ball would be a fraction of a second later, then move the arm into its path.\n\nThink of a friend throwing you a ball. You see where it is going and move your hand to meet it. The team split its training into those two jobs. First the program studied how objects move before the robot touches them. Then the arm practiced moving its gripper in a computer model. The team could repeat throws there and vary their direction.\n\nThe researchers tried a second task in which a walking person handed the robot a bottle. The robot took it 47 times in 50 tries. A person holds the bottle during the approach, while a thrown ball is already in the air. The team counted the results for each task separately.",
-      "image": null
-    },
-    {
-      "id": "kitakyushu-physical-ai-hackathon-results",
-      "title": "A robot brings the box with the right parts",
-      "summary": "Six teams in Kitakyushu, Japan, spent two days devising jobs for humanoid robots. A new city report describes how the winning team used a camera and instructions to spot an assembly mistake and bring the right parts box.",
-      "details": "The City of Kitakyushu described what teams built at a robotics contest held on November 28 and 29 at a university campus in Tobata, Japan. Thirty-five people took part. Six teams worked with three humanoid robots and tried tasks that someone might do in a factory or when checking equipment.",
-      "technical_novelty": "The winning team combined a camera image with the instructions for building an item.",
-      "engineering_impact": "The system could give someone a prompt right where they are putting an item together.",
-      "limitations": "The teams tried their ideas at the event. Everyday use in a workplace would require a separate evaluation.",
-      "evidence_status": "The City of Kitakyushu organized the event and published the results report on December 21.",
-      "published_at": "2026-12-21",
-      "organization": "City of Kitakyushu",
-      "source_ids": [
-        "kitakyushu-hackathon-report"
+        "mitsubishi-estate-t2-ramp",
+        "trucknews-t2-ramp"
       ],
       "time_window": "24h",
-      "body": "The City of Kitakyushu described what teams built at a robotics contest held on November 28 and 29 at a university campus in Tobata, Japan. Thirty-five people took part. Six teams worked with three humanoid robots and tried tasks that someone might do in a factory or when checking equipment.\n\nThe winning team picked an assembly task. Its program used a camera image and checked the assembly instructions. If the image showed the wrong parts box, the system could warn the person doing the work. The robot could also bring a box with the right parts. In a school workshop, this would be like getting a reminder about what piece comes next while both of your hands are busy.\n\nAnother team worked with gauges that show a reading. It demonstrated how the system reads gauges and proposed trying the idea at one work site. That test could record how long it takes to make the rounds and how often the system reads a value incorrectly.",
+      "body": "At the Tokyo Ryutsu Center, T2 and Mitsubishi Estate tested whether a large truck could steer itself along sloping roads inside a warehouse. On December 9 it reached the roof of the six-story building, crossed a parking area and drove down a different ramp to the ground floor. A driver watched and could take over.\n\nInside a building, satellite signals are hard for a truck to pick up. The team made a map that shows the shapes of walls and driveways. A sensor sent out laser light and measured the distance to surfaces from the reflections. The computer matched what the sensor measured with what was on the map to find the truck’s position.\n\nThe truck is about twelve meters long. On a bend, the front and the back of the vehicle both need room. A curved ramp gives the driver less space than a wide highway. The team’s next job includes guiding the truck right up to a place where goods can be loaded or unloaded.",
       "image": null
     },
     {
-      "id": "nishimatsu-donut-construction-robotics-agreement",
-      "title": "Builders plan to test a robot at a construction site",
-      "summary": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. They plan to test jobs including site inspection and operating an excavator to load soil into a truck.",
-      "details": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. The builder will provide a place to test and help apply site safety rules. The robotics company will adapt its robot to the work. The companies named site inspection and loading soil with an excavator among the proposed jobs.",
-      "technical_novelty": "The builder provides a test site and safety expertise. The robotics company adapts the robot and its program to the work.",
-      "engineering_impact": "The partners want to check how accurately the robot repeats a move and whether it can stop promptly when needed.",
-      "limitations": "The companies published their plans. The results of tests for those jobs have yet to be reported.",
-      "evidence_status": "Both companies announced the agreement on December 21.",
-      "published_at": "2026-12-21",
-      "organization": "Nishimatsu Construction / Donut Robotics",
+      "id": "rebluetech-ritsumeikan-kusatsu-pipe-inspection",
+      "title": "A robot looks inside a pipe just 7.5 centimeters wide",
+      "summary": "Ritsumeikan University and ReBlueTech tested a camera robot in a sewer in Kusatsu, Japan. It traveled up to 47 meters through a narrow pipe and showed where material had collected inside.",
+      "details": "In Kusatsu, Japan, researchers at Ritsumeikan University tested a robot carrying a camera inside a sewer pipe. ReBlueTech reported the results on December 22. The inside of the pipe is only seven and a half centimeters wide. On the longer of two runs the robot traveled 47 meters and filmed deposits, material left behind inside the pipe.",
+      "technical_novelty": "Someone at the surface drove the robot while watching its camera.",
+      "engineering_impact": "A camera on a moving robot can look deep into a pipe that is too narrow for a person to enter.",
+      "limitations": "The team stopped the pump and lowered the water level before the test.",
+      "evidence_status": "The organizers reported the November trial on December 22.",
+      "published_at": "2026-12-22",
+      "organization": "ReBlueTech / Ritsumeikan University",
       "source_ids": [
-        "nishimatsu-construction-agreement",
-        "donut-robotics-agreement",
-        "kensetsunews-nishimatsu-donut"
+        "rebluetech-kusatsu-results",
+        "fabscene-rebluetech-kusatsu"
       ],
       "time_window": "24h",
-      "body": "Japanese firms Nishimatsu Construction and Donut Robotics agreed to work together on robots for construction sites. The builder will provide a place to test and help apply site safety rules. The robotics company will adapt its robot to the work. The companies named site inspection and loading soil with an excavator among the proposed jobs.\n\nPicture an excavator loading soil into a dump truck. It has to lift its bucket, move it over the truck and release the soil in the right spot. Something can change each time, such as where the truck stops. The two companies want to see whether a robot can repeat the work accurately. They also plan to look at how long the work takes and at stops required by safety rules.\n\nThe companies plan to start with inspections before moving on to excavator work. A robot on an inspection round can gather information about what is happening on the site. The companies named their 2027 fiscal year as a target for early use in inspections.",
+      "body": "In Kusatsu, Japan, researchers at Ritsumeikan University tested a robot carrying a camera inside a sewer pipe. ReBlueTech reported the results on December 22. The inside of the pipe is only seven and a half centimeters wide. On the longer of two runs the robot traveled 47 meters and filmed deposits, material left behind inside the pipe.\n\nBefore the researchers lowered the robot through a manhole, they turned off the pump and lowered the water level. Someone at the surface drove the robot while watching the screen. Its cable unwound as the robot went farther inside. The team found a bend that was missing from the drawings. When they could no longer see the route ahead, they stopped and brought the robot out.\n\nA video can show what the deposits look like. To help someone find the same place later, the team wants to add a record of the distance the robot traveled. It also plans to try a journey of about a hundred meters in an actual pipe and retrieve the robot afterward.",
       "image": null
     },
     {
-      "id": "ulupia-orbi-ces-2027-showcase",
-      "title": "A robot floats with helium and steers with wings",
-      "summary": "A flying home robot is due to appear at a January show in Las Vegas. Its maker, Ulupia, says helium helps it stay up and moving wings help it change direction.",
-      "details": "Ulupia is preparing to show a flying home robot at a January event in Las Vegas. Inside its body is helium, a gas that helps it stay in the air. Moving wings help it change direction. The company plans to show it in flight if the venue conditions allow.",
-      "technical_novelty": "The helium inside the robot’s body helps lift it, while the wings guide where it goes.",
-      "engineering_impact": "The maker describes a sensor that can notice an object in front of the robot.",
-      "limitations": "The company is aiming for more than an hour when both flying and resting time are counted.",
-      "evidence_status": "A trade publication reported the plan to show the robot. The maker explains how it works.",
-      "published_at": "2026-12-20",
-      "organization": "Ulupia",
+      "id": "sharpa-dexwla-hand-control-preprint",
+      "title": "A program keeps a virtual puzzle going after a tile shifts",
+      "summary": "Sharpa researchers tested a program for a robot arm using a sliding puzzle on a computer. It could put a tile back into its square and continue.",
+      "details": "Researchers tested a program for moving a robot arm using a sliding puzzle on a computer. They pushed a tile away from its square in the simulated board. The program could look at the new layout and move the tile back before continuing. It finished the puzzle in 92.1 percent of 126 trials.",
+      "technical_novelty": "One part of the program chooses an action, and a second uses new observations to move the fingers.",
+      "engineering_impact": "The robot can update a movement when it sees that the piece has moved.",
+      "limitations": "The puzzle score comes from the researchers’ own setup. The team tested other jobs separately.",
+      "evidence_status": "The researchers described the experiments in a paper shared before formal scientific review.",
+      "published_at": "2026-12-21",
+      "organization": "Sharpa",
       "source_ids": [
-        "robotics-automation-news-orbi",
-        "ainewscove-orbi-festival-demonstration"
+        "sharpa-dexwla-arxiv"
       ],
       "time_window": "72h",
-      "body": "Ulupia is preparing to show a flying home robot at a January event in Las Vegas. Inside its body is helium, a gas that helps it stay in the air. Moving wings help it change direction. The company plans to show it in flight if the venue conditions allow.\n\nHold a light helium balloon by its string and you can feel it pull up. The gas inside takes up as much room as air would but weighs less. The air around it helps push the balloon upward. The same idea can lift a robot with a lightweight body and parts. This robot also has wings to turn with and, according to its maker, a sensor to notice an object in front.\n\nThe robot can spend some time flying and some time resting. The company aims for more than an hour when both kinds of time are added together. It has yet to say how long the robot can stay in flight through that session.",
+      "body": "Researchers tested a program for moving a robot arm using a sliding puzzle on a computer. They pushed a tile away from its square in the simulated board. The program could look at the new layout and move the tile back before continuing. It finished the puzzle in 92.1 percent of 126 trials.\n\nWhen you make a puzzle, you can think of two jobs. First you decide which piece to pick up. Then you move your fingers to hold and turn it. The researchers split the robot’s instructions in a similar way. One part looks at an image and chooses an action. Another moves the fingers. The team used video filmed from the point of view of a person using their hands as part of the training.\n\nThe team also tried ten different jobs on a physical robot without training it separately for each job. The robot succeeded 65 times out of 100. In the computer puzzle a tile was shifted on purpose to see if the program could clear the way for the next move. The tests asked different questions, so the researchers counted their results separately.",
       "image": null
     },
     {
-      "id": "rlwrld-japan-ai-policy-delegation-seoul",
-      "title": "Visitors from Japan see a humanoid robot in Seoul",
-      "summary": "A robotics company showed a humanoid robot to visiting Japanese officials who work on artificial intelligence policy. Its program is designed for robot hands with five fingers, and the group discussed where such robots might be useful.",
-      "details": "A robotics company showed a humanoid robot in Seoul to visitors from Japan. The visitors work on policy for artificial intelligence, software that can do things such as choose actions based on data. The company reported the meeting on December 21. The group talked about jobs robots might do in factories, warehouses and stores.",
-      "technical_novelty": "The company’s program directs a robotic hand with five fingers.",
-      "engineering_impact": "The fingers can go in different places to pick up a box or lift one of its flaps.",
-      "limitations": "The company gave no measurements from the demonstration or date for the visit.",
-      "evidence_status": "The maker reported the Seoul meeting on December 21.",
-      "published_at": "2026-12-21",
-      "organization": "RLWRLD",
+      "id": "gaussy-dhc-kawasaki-order-sorting-results",
+      "title": "A warehouse sorts orders on several levels",
+      "summary": "DHC installed a machine that sorts goods by order at its distribution center in Kawasaki, Japan. Its supplier, Gaussy, reported that the sorting rate for items shipped less often rose to about two and a half times its previous level.",
+      "details": "DHC uses a machine to sort goods by order at a warehouse in Kawasaki, Japan. On December 22 its supplier reported that productivity in the area for items shipped less often rose to about two and a half times the previous level. Productivity is a way to compare the amount of work done in a given time.",
+      "technical_novelty": "The machine has two hundred sorting destinations on several levels.",
+      "engineering_impact": "Stacking the destinations uses less floor space than putting them in one row.",
+      "limitations": "The supplier reported a result for the part of the warehouse that uses the machine.",
+      "evidence_status": "Gaussy released interviews with the warehouse staff on December 22.",
+      "published_at": "2026-12-22",
+      "organization": "Gaussy / DHC",
       "source_ids": [
-        "rlwrld-japan-policy-visit"
+        "gaussy-kawasaki-dhc-interview",
+        "gaussy-dhc-full-release",
+        "logitoday-dhc-sorting"
       ],
       "time_window": "24h",
-      "body": "A robotics company showed a humanoid robot in Seoul to visitors from Japan. The visitors work on policy for artificial intelligence, software that can do things such as choose actions based on data. The company reported the meeting on December 21. The group talked about jobs robots might do in factories, warehouses and stores.\n\nThe company made a program for a robot hand with five fingers. Imagine picking up a box and then opening it. First you grip the sides. Then you catch the flap with your fingertips. The steps use different moves. With five fingers, a robot’s program can choose different places to put them as the job changes.\n\nAt work, one box might sit straight and another might face sideways. To find out whether the robot can handle both, you could give it several tries and count its mistakes. The company’s description of the visit gives no measurements from the demonstration.",
+      "body": "DHC uses a machine to sort goods by order at a warehouse in Kawasaki, Japan. On December 22 its supplier reported that productivity in the area for items shipped less often rose to about two and a half times the previous level. Productivity is a way to compare the amount of work done in a given time.\n\nImagine a table covered with things for several parcels. One customer needs one set of things, another needs a different set. Each item has to go to the right place. The staff previously sorted goods with paper lists. The new machine directs items to their destinations. It has two hundred destinations stacked on several levels so that they fit into one area.\n\nOther parts of the warehouse do different jobs. This machine handles sorting for one group of goods. The supplier gave the ratio for that step and did not say how many items passed through it in an hour.",
+      "image": null
+    },
+    {
+      "id": "us-house-s6088-export-controls-vote",
+      "title": "US House votes for new rules on sending chips abroad",
+      "summary": "The US House of Representatives approved a bill on selling certain advanced computer chips overseas. Three hundred and thirty-one members voted for it, and none voted against it.",
+      "details": "In Washington on December 21, the US House of Representatives approved a bill about sending some advanced computer chips abroad. Three hundred and thirty-one members voted for it, and none voted against it. Another 101 members did not vote. The Senate, the other chamber of Congress, had already approved the bill.",
+      "technical_novelty": "The bill includes permits for certain chip shipments and rules for using some advanced computers from far away.",
+      "engineering_impact": "Powerful chips can help teach programs to recognize objects and control robots.",
+      "limitations": "Both chambers approved the bill. When this report was prepared, the next step was for the president to consider the bill.",
+      "evidence_status": "The US House of Representatives published the vote total.",
+      "published_at": "2026-12-21",
+      "organization": "U.S. House of Representatives",
+      "source_ids": [
+        "house-clerk-s6088-roll-call",
+        "govinfo-s6088-enrolled",
+        "ap-house-s6088",
+        "reuters-chip-export-vote"
+      ],
+      "time_window": "24h",
+      "body": "In Washington on December 21, the US House of Representatives approved a bill about sending some advanced computer chips abroad. Three hundred and thirty-one members voted for it, and none voted against it. Another 101 members did not vote. The Senate, the other chamber of Congress, had already approved the bill.\n\nComputer chips do calculations. Powerful chips can do the work needed to teach a program to spot objects in pictures, which can help a robot find what it needs to pick up. If the bill takes effect, companies would need permission to ship some advanced chips abroad. The text also includes ways to check where shipments end up.\n\nA person can use an advanced computer from another country by sending it a program over a network. The computer stays in the same place while it does the work. The bill covers some ways of getting access to computing like this. Congress has prepared the approved text for the president after both chambers voted.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "The robot’s hand has to get in the ball’s path",
-    "summary": "Researchers at the University of California, Irvine first showed a program how objects move. Then they let the robot arm practice on a computer and tested whether it could catch a real throw.",
-    "implications": "To catch a ball, the arm has to move ahead of time. Where the ball is going and how quickly the hand can get there both matter."
+    "title": "How a truck finds itself on a map of a building",
+    "summary": "Inside the Tokyo Ryutsu Center warehouse, the truck could not reliably get its position from satellite signals. It measured distances to walls with laser light and matched them to its map.",
+    "implications": "The truck could find its position indoors that way. A driver watched the test and could take over."
   },
   "sources": [
     {
-      "id": "exodyn-arxiv-v1",
-      "url": "https://arxiv.org/html/2612.29536v1",
+      "id": "mitsubishi-estate-t2-ramp",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/22_mec261222_t2mec",
+      "domain": "www.mec.co.jp",
+      "organization": "T2 / Mitsubishi Estate",
+      "published_at": "2026-12-22",
+      "title": "T2と三菱地所、自動運転トラックによる物流施設のランプウェイ走行に国内で初めて成功"
+    },
+    {
+      "id": "trucknews-t2-ramp",
+      "url": "https://www.trucknews.biz/article/s122202/",
+      "domain": "www.trucknews.biz",
+      "organization": "Truck News",
+      "published_at": "2026-12-22",
+      "title": "T2と三菱地所／自動運転トラックの物流施設ランプウェイ走行に国内初成功、バース間無人輸送実現へ"
+    },
+    {
+      "id": "rebluetech-kusatsu-results",
+      "url": "https://prtimes.com/main/html/rd/p/000000004.000192803.html",
+      "domain": "prtimes.com",
+      "organization": "ReBlueTech",
+      "published_at": "2026-12-22",
+      "title": "下水道圧送管の堆積物を映像で確認―滋賀県草津市の実証で、自走式点検ロボットが内径75mmの供用中の管を47m走行"
+    },
+    {
+      "id": "fabscene-rebluetech-kusatsu",
+      "url": "https://fabscene.com/new/news/rebluetech-xbot-75mm-sewer-pipe-inspection-robot-47m/",
+      "domain": "fabscene.com",
+      "organization": "FabScene",
+      "published_at": "2026-12-22",
+      "title": "立命館大発スタートアップ、人が入れない下水道管でロボットの47m走行を実証"
+    },
+    {
+      "id": "sharpa-dexwla-arxiv",
+      "url": "https://arxiv.org/html/2612.35449v1",
       "domain": "arxiv.org",
-      "organization": "University of California, Irvine",
-      "published_at": "2026-12-17",
-      "title": "Hyper-Dynamic Robot Manipulation"
+      "organization": "Sharpa",
+      "published_at": "2026-12-21",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
     },
     {
-      "id": "kitakyushu-hackathon-report",
-      "url": "https://prtimes.com/main/html/rd/p/000000737.000076777.html",
+      "id": "gaussy-kawasaki-dhc-interview",
+      "url": "https://roboware.ai/news/news_261222",
+      "domain": "roboware.ai",
+      "organization": "Gaussy",
+      "published_at": "2026-12-22",
+      "title": "DHC様の中核物流センターに「オムニソーター」が導入され、生産性は約2.5倍に向上"
+    },
+    {
+      "id": "gaussy-dhc-full-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000045.000103326.html",
       "domain": "prtimes.com",
-      "organization": "City of Kitakyushu",
+      "organization": "Gaussy",
+      "published_at": "2026-12-22",
+      "title": "DHCの中核物流センターにGaussyの「オムニソーター」が導入され、生産性は約2.5倍に向上"
+    },
+    {
+      "id": "logitoday-dhc-sorting",
+      "url": "https://www.logi-today.com/1035044",
+      "domain": "www.logi-today.com",
+      "organization": "Logistics Today",
+      "published_at": "2026-12-22",
+      "title": "DHC、ロボ導入で仕分け工程生産性が2.5倍"
+    },
+    {
+      "id": "house-clerk-s6088-roll-call",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "domain": "clerk.house.gov",
+      "organization": "Clerk of the U.S. House of Representatives",
       "published_at": "2026-12-21",
-      "title": "下水道の点検も、クレーンの合図も、人型ロボットで。35名が2日間で挑んだ「北九州フィジカルAIハッカソン2026」開催レポート"
+      "title": "Roll Call 382: Export Controls Modernization Act"
     },
     {
-      "id": "nishimatsu-construction-agreement",
-      "url": "https://www.nishimatsu.co.jp/news/2026/ai_2.html",
-      "domain": "www.nishimatsu.co.jp",
-      "organization": "Nishimatsu Construction",
+      "id": "govinfo-s6088-enrolled",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "domain": "www.govinfo.gov",
+      "organization": "U.S. Government Publishing Office",
+      "published_at": "2026-12-22",
+      "title": "Export Controls Modernization Act of 2026, S. 6088 (ENR)"
+    },
+    {
+      "id": "ap-house-s6088",
+      "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+      "domain": "apnews.com",
+      "organization": "Associated Press",
       "published_at": "2026-12-21",
-      "title": "日本の建設現場に適したフィジカルAIの実現に向け ドーナッツロボティクス株式会社と資本業務提携契約を締結"
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
     },
     {
-      "id": "donut-robotics-agreement",
-      "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html",
-      "domain": "prtimes.com",
-      "organization": "Donut Robotics",
-      "published_at": "2026-12-21",
-      "title": "「建設重機をヒューマノイドが運転。」ドーナッツ ロボティクスが西松建設と資本業務提携。新たな建設現場フィジカルAIモデルを開発。"
-    },
-    {
-      "id": "kensetsunews-nishimatsu-donut",
-      "url": "https://www.kensetsunews.com/sokuho/1325005",
-      "domain": "www.kensetsunews.com",
-      "organization": "Kensetsu Tsushin Shimbun",
-      "published_at": "2026-12-21",
-      "title": "西松建設、ヒューマノイドを来年度にも現場実装"
-    },
-    {
-      "id": "robotics-automation-news-orbi",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/",
-      "domain": "roboticsandautomationnews.com",
-      "organization": "Robotics & Automation News",
-      "published_at": "2026-12-20",
-      "title": "Ulupia to unveil flying robotic companion at CES 2027"
-    },
-    {
-      "id": "ainewscove-orbi-festival-demonstration",
-      "url": "https://ainewscove.com/news/19895/",
-      "domain": "ainewscove.com",
-      "organization": "AI NewsCove",
-      "published_at": "2026-12-18",
-      "title": "While Everyone Else Is Building AI Assistants, He Built a Flying Pet Robot"
-    },
-    {
-      "id": "rlwrld-japan-policy-visit",
-      "url": "https://prtimes.com/main/html/rd/p/000000010.000183256.html",
-      "domain": "prtimes.com",
-      "organization": "RLWRLD",
-      "published_at": "2026-12-21",
-      "title": "リアルワールド（RLWRLD）、日本政府のAI政策担当者と日本の産業現場におけるフィジカルAIの社会実装に向けた意見交換を実施"
+      "id": "reuters-chip-export-vote",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-22",
+      "title": "Morning Bid: Congress turns up the heat on the AI trade"
     }
   ]
 }
