@@ -2,213 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-23",
-  "issue_id": "daily-2026-12-23",
+  "issue_date": "2026-12-24",
+  "issue_id": "daily-2026-12-24",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-22T21:16:33Z",
-  "title": "A view inside a sewer and a route inside a warehouse",
-  "lead": "In Kusatsu, researchers sent a robot with a camera into a narrow sewer pipe. In Tokyo, a truck located itself using laser reflections from the warehouse around it.",
+  "generated_at": "2026-12-23T21:16:22Z",
+  "title": "What helps a robot wipe off a marker line?",
+  "lead": "Murata and ABEJA moved the whiteboard a two-armed robot had learned to wipe. Their experiment tested whether the load on the joints could tell the robot something useful about contact.",
   "news": [
     {
-      "id": "rebluetech-ritsumeikan-kusatsu-pipe-inspection",
-      "title": "A camera robot records deposits inside a 75-millimeter sewer pipe",
-      "summary": "ReBlueTech published results from a test with Ritsumeikan University in Kusatsu, Japan. A remotely operated robot traveled up to 47 meters inside an operating sewer pipe after the team stopped the pump for the inspection.",
-      "details": "On December 22, ReBlueTech released a detailed report on a sewer inspection in Kusatsu, Japan. On November 25, a Ritsumeikan University laboratory lowered a camera robot through a manhole. The longer of the two runs reached 47 meters in a pipe with an internal diameter of 75 millimeters. The robot sent back video showing deposits inside the pipe.",
-      "technical_novelty": "A self-propelled robot about 1.5 meters long carries a forward camera and is operated from the surface.",
-      "engineering_impact": "The camera records hard-to-reach parts of a narrow sewer pipe where deposits can be seen on video.",
-      "limitations": "The team lowered the water level before the test. It plans to verify defect location and improve water resistance for wetter sections.",
-      "evidence_status": "ReBlueTech, which helped organize the field trial, published its results.",
-      "published_at": "2026-12-22",
-      "organization": "ReBlueTech / Ritsumeikan University",
+      "id": "murata-abeja-whiteboard-torque",
+      "title": "What changes when a robot wipes a board at a new angle?",
+      "summary": "Murata and ABEJA tested a two-armed robot on a whiteboard that was raised or tilted from its training position. The companies say it removed marks more accurately when its program could use readings about the load on its joints.",
+      "details": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.",
+      "technical_novelty": "The model added joint torque while retaining camera images and joint angles as inputs.",
+      "engineering_impact": "The comparison isolates the potential contribution of joint load readings when the work surface moves.",
+      "limitations": "The companies reported a qualitative gain without publishing its size or the number of trials.",
+      "evidence_status": "Murata and ABEJA reported the physical robot test in their public releases.",
+      "published_at": "2026-12-23",
+      "organization": "Murata Manufacturing and ABEJA",
       "source_ids": [
-        "rebluetech-kusatsu-results",
-        "fabscene-rebluetech-kusatsu"
+        "murata-whiteboard",
+        "abeja-whiteboard"
       ],
       "time_window": "24h",
-      "body": "On December 22, ReBlueTech released a detailed report on a sewer inspection in Kusatsu, Japan. On November 25, a Ritsumeikan University laboratory lowered a camera robot through a manhole. The longer of the two runs reached 47 meters in a pipe with an internal diameter of 75 millimeters. The robot sent back video showing deposits inside the pipe.\n\nThe pipe normally uses pump pressure to move sewage. The team stopped the pump and lowered the water level before entering, though water remained in places. An operator at the surface drove the robot and watched its camera on a monitor. The robot is roughly 1.5 meters long and draws a cable from a reel as it travels. The team stopped at a bend missing from the drawings when it could no longer see ahead. When the team stopped the run, about 53 meters of the 100-meter cable remained on the reel. The robot was then retrieved.\n\nThe test documents video access to part of an operating pipe under those conditions. The team is developing ways to measure deposits and cracks from an inspection, which could support comparisons between visits. It also plans to record how far along the pipe a feature was observed and improve the robot’s water resistance. A planned trial would aim for around 100 meters in an actual pipe, including the return and recovery of the robot.\n\nThe video lets someone see the deposits from the surface. Adding a distance reading would help a crew find the same place again, especially when several stretches of pipe look alike on camera.",
+      "body": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.\n\nWhen an eraser moves along a surface, the load on the arm can change with contact. A picture can tell the robot where the board is, while torque readings provide information about what happens as the arm meets the board. This test changed the geometry of one task and compared operation with and without that extra signal. The companies did not publish the size of the improvement, the measure used to score remaining marks or how many times they repeated the comparison.\n\nThe partners also built a test environment connecting simulation and control models to a physical robot. Murata plans to try it first in its own research and design work. The company named depth, touch and temperature as other possible inputs for future tests. Those measurements may be useful for different kinds of contact, and each needs evaluation on the task where it would be used.\n\nOn a tilted board, repeating the same hand motion can change how firmly the eraser presses. The joint signal is useful because it can register that change during the stroke.",
       "image": null
     },
     {
-      "id": "sharpa-dexwla-hand-control-preprint",
-      "title": "How a robot gets a puzzle back on track after the pieces shift",
-      "summary": "Sharpa researchers displaced a tile in a simulated sliding puzzle to see whether the system could continue. It finished the puzzle in 92.1 percent of 126 simulated trials.",
-      "details": "Sharpa’s researchers displaced a tile during a simulated sliding puzzle. The system could use a fresh image of the board to decide how to put the tile back. It finished the puzzle in 92.1 percent of 126 trials. In a separate test of ten tasks, the physical Sharpa North robot achieved 65 percent success without task-specific fine-tuning, with movement commands computed 25 times a second.",
-      "technical_novelty": "DexWLA moves the fingers as they contact objects. A separate model uses images and instructions to choose the action.",
-      "engineering_impact": "The two levels allow teams to measure the speed of motion correction separately from the time needed to choose a new action.",
-      "limitations": "The ten-task result comes from the authors’ Sharpa North evaluation under its stated conditions.",
-      "evidence_status": "The manufacturer’s research team reported the method and results in a preprint.",
-      "published_at": "2026-12-21",
-      "organization": "Sharpa",
+      "id": "4dtac-camera-derived-touch",
+      "title": "Two camera views give a robot clues about touching a paper cup",
+      "summary": "Arizona State University researchers tested software that uses two camera views to estimate contact. In the paper cup task, the robot with the extra clue succeeded in 17 of 20 tries, compared with 15 for the original program.",
+      "details": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.",
+      "technical_novelty": "4DTac estimates where the fingers contact an object and the shape of that contact from camera geometry and gripper pose.",
+      "engineering_impact": "A control model can receive an approximate touch signal on a robot equipped with cameras.",
+      "limitations": "The authors report that the pooled difference between 44 and 38 successes out of 60 was not statistically significant on its own.",
+      "evidence_status": "The authors published the method, protocol and results in a preprint.",
+      "published_at": "2026-12-22",
+      "organization": "Arizona State University and collaborators",
       "source_ids": [
-        "sharpa-dexwla-arxiv"
+        "arxiv-4dtac"
       ],
       "time_window": "72h",
-      "body": "Sharpa’s researchers displaced a tile during a simulated sliding puzzle. The system could use a fresh image of the board to decide how to put the tile back. It finished the puzzle in 92.1 percent of 126 trials. In a separate test of ten tasks, the physical Sharpa North robot achieved 65 percent success without task-specific fine-tuning, with movement commands computed 25 times a second.\n\nThe authors call the lower-level model Dexterous World-Language-Action. It connects what the robot sees and a goal stated in words to instructions for movement. The researchers first trained it on video recorded from the perspective of a person carrying out everyday actions. The training collection reached 32,000 hours of such video. Recordings of robot operation provided a separate link to the commands the machine can execute. The paper tested the effect of increasing the video data while keeping the subsequent training conditions the same for the models being compared.\n\nThe team tried 42 starting layouts and displaced a tile by one quarter, one half or three quarters of a square. It compared the results with a program that replanned from the current board after every move. That program finished 55.6 percent of the same 126 trials. The two figures measure how the approaches handled interruptions in this simulated game.\n\nIn the simulated puzzle, a tile out of position could block the next move. The program could return the tile to its cell and continue from the current board.",
+      "body": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.\n\n4DTac uses that geometry to make a synthetic contact image. Its role is similar to the picture produced by a sensor that looks at the surface of a soft finger pad from within. The control model uses this computed signal along with its other inputs. The researchers trained the two versions for the hardware comparison on 2,500 successful demonstrations generated in a MuJoCo simulation of the test setup. They started from the same control model and used no additional training on the physical arm.\n\nOn the real robot each version got 20 tries at each task. The version with 4DTac succeeded in 20 versus 19 block-stacking trials, 17 versus 15 paper cup trials and seven versus four plug insertions. A trial counted if the result remained stable for three seconds after release. The combined totals were 44 versus 38 out of 60. The authors report that the pooled difference alone was not statistically significant.\n\nA paper cup can buckle under pressure, while the plug task depends on getting the angle and position right. In this test the robot stacked the cups 17 times with the contact estimate but inserted the plug only seven times, with 20 tries at each task.",
       "image": null
     },
     {
-      "id": "t2-mitsubishi-estate-warehouse-ramp-trial",
-      "title": "A truck matches warehouse walls to a map to find its position",
-      "summary": "T2 and Mitsubishi Estate tested a truck in a six-story warehouse in Tokyo. On the way to the roof and back, it used a map and laser measurements to locate itself while a driver supervised.",
-      "details": "T2 and Mitsubishi Estate asked a truck to find its way through a building in Tokyo where satellite signals are difficult to receive. On December 9 the vehicle, about twelve meters long, climbed to the roof of a six-story logistics center, crossed the parking area and returned to ground level on a different ramp. The companies reported the trip on December 22. A driver watched and could take over.",
-      "technical_novelty": "The truck located itself indoors by matching laser measurements to a three-dimensional map.",
-      "engineering_impact": "The trial examines the indoor leg of a freight journey, where satellite positioning is unreliable and the truck must negotiate tight ramps.",
-      "limitations": "The partners reported a completed route at one facility. They did not publish the number of runs or driver interventions.",
-      "evidence_status": "T2 and Mitsubishi Estate reported the demonstration in a joint announcement.",
+      "id": "fukuyama-disaster-stockpile-pilot",
+      "title": "Fukuyama tests a robot for rotating municipal emergency supplies",
+      "summary": "Fukuyama, Japan, tested which parts of replacing emergency supplies it could assign to a robot on December 22 and 23. Participants used a Unitree G1-D and examined when people needed to operate or assist it.",
+      "details": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.",
+      "technical_novelty": "The team tested a humanoid-style robot alongside a separately configured automated cart.",
+      "engineering_impact": "The city can assess labor across the whole stock rotation, including setup and operator assistance.",
+      "limitations": "The pilot covered one storehouse. The report gives no count of moves, cycle time or intervention rate.",
+      "evidence_status": "Participant GMO AIR and broadcaster FNN reported on the trial.",
+      "published_at": "2026-12-23",
+      "organization": "City of Fukuyama, SoftBank, GMO AIR and Asratec",
+      "source_ids": [
+        "gmo-fukuyama-warehouse",
+        "fnn-fukuyama-warehouse"
+      ],
+      "time_window": "24h",
+      "body": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.\n\nThe city ran the project, SoftBank coordinated it and GMO AIR loaned and configured the robot, supported the work and recorded results. Asratec set up a separate automated cart, a vehicle that can move loads along a route. The announcement describes a test of replacing and moving stored supplies. FNN showed the robot picking up a box and placing it on a pad with a sensor. It reported that the robot learned from demonstrations recorded using remote control. The partners began developing the trial in September and moved to on-site testing in December.\n\nThe savings will depend on more than how quickly a robot moves an item. Someone needs to set up the work area, supervise the operation and step in where needed. Changes to storage locations could add setup time. GMO AIR said it would help the city examine the findings. Its announcement does not say how many items were moved, what loads were tested or how the total labor compared with replacing the supplies by hand.\n\nExpiration dates explain why a stockpile that usually stays put needs moving. As a replacement date approaches, the city has to take out an older batch and bring in a new one.",
+      "image": null
+    },
+    {
+      "id": "softbank-daiwa-raised-floor-trial",
+      "title": "SoftBank and Daiwa House start testing robotics for raised-floor supports",
+      "summary": "SoftBank and Daiwa House Industry began a joint investigation into automating construction work. Their first task is to have a humanoid robot apply adhesive and place supports that hold up raised floor panels.",
+      "details": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.",
+      "technical_novelty": "The partners plan to combine rule-driven movements from simulation with records of remotely operated movements on a test rig.",
+      "engineering_impact": "The builder defines site constraints and quality criteria. The technology partner supplies the model, computing and networking.",
+      "limitations": "The companies announced the start of testing. They gave no robot model or measured success rate.",
+      "evidence_status": "SoftBank and Daiwa House Industry described the program and their roles in a joint release.",
       "published_at": "2026-12-22",
-      "organization": "T2 / Mitsubishi Estate",
+      "organization": "SoftBank and Daiwa House Industry",
       "source_ids": [
-        "mitsubishi-estate-t2-ramp",
-        "trucknews-t2-ramp"
+        "softbank-daiwa-floor"
       ],
-      "time_window": "24h",
-      "body": "T2 and Mitsubishi Estate asked a truck to find its way through a building in Tokyo where satellite signals are difficult to receive. On December 9 the vehicle, about twelve meters long, climbed to the roof of a six-story logistics center, crossed the parking area and returned to ground level on a different ramp. The companies reported the trip on December 22. A driver watched and could take over.\n\nSatellite navigation signals are difficult to receive inside the building. The truck estimated its position by matching a previously prepared three-dimensional map with readings from lidar, a sensor that measures distances using laser reflections. The partners had tested this approach on a straight stretch at the same center in 2025. For the ramp, they improved the map matching and planned a route through steep, tight bends that followed the facility’s rules on stops and slow driving.\n\nThe truck used Level 2 automation, which can control speed and steering while a driver supervises. The partners’ longer-term goal includes Level 4 operation, in which the system can drive without human intervention within specified operating conditions. They plan to connect loading bays at separate logistics centers via the highway. The December trial covered the route through one building. The partners identified guidance all the way to a loading bay as another piece of work.\n\nThe front wheels can make a bend that leaves too little space for the rest of a long truck. A route planned for this vehicle needs room for its full length around each bend.",
+      "time_window": "72h",
+      "body": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.\n\nSoftBank is responsible for computing, networking, simulation and model development. Daiwa House chooses the activity and defines safety and quality criteria and constraints on the site. The partners plan to use three-dimensional site data to recreate the work environment and robot in simulation. There they will record motions produced under preset rules. On the physical rig, they will collect motion records while operating the robot remotely. Both sets of records will be used to train the model before the tests.\n\nThe companies pointed to shortages of skilled workers and difficulty passing on installation techniques. Building sites also change as work progresses, and reliable networks are not available everywhere. A test of one operation gives the partners a place to define what data to collect and how to score the work. The announcement does not identify the robot model or report the results of installing a support. The accompanying pictures illustrate the proposed approach.\n\nA computer can rehearse the arm movement. The physical rig lets the team see where the support ends up when the tool and adhesive meet an actual surface.",
       "image": null
     },
     {
-      "id": "us-house-s6088-export-controls-vote",
-      "title": "US House passes a bill on advanced chip export controls",
-      "summary": "The US House of Representatives passed S. 6088, a bill governing access to advanced computing chips. On December 21 in Washington, 331 members voted for it and none voted against it. The Senate had already approved the bill.",
-      "details": "On December 21, the US House of Representatives approved S. 6088, a bill that would change controls on exports of certain advanced computer chips. The recorded vote was 331 in favor and zero against, with 101 members not voting. The Senate had already approved the bill. The US Government Publishing Office then published the enrolled text, the approved version prepared for submission to the president.",
-      "technical_novelty": "The bill addresses licensing for certain chips, shipment tracking and access to advanced computing equipment remotely.",
-      "engineering_impact": "Robotics teams training models on advanced hardware could see changes to hardware procurement and access to remote computers.",
-      "limitations": "The House vote is final. The bill’s entry into force had yet to be confirmed at the reporting cutoff.",
-      "evidence_status": "The Clerk of the House records the vote. The enrolled text and Associated Press reporting establish the scope and status of the bill.",
-      "published_at": "2026-12-21",
-      "organization": "U.S. House of Representatives",
+      "id": "haply-harp-force-feedback-ces",
+      "title": "How an operator can feel a robot arm meet resistance",
+      "summary": "Haply Robotics plans to show a controller in Las Vegas that pushes back when a robot touches an object. The software records the operator’s movements, including the corrections made when a task goes wrong.",
+      "details": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.",
+      "technical_novelty": "HARP combines remote control, force feedback, recording and simulation.",
+      "engineering_impact": "The company plans to show one interface for arms from three manufacturers and examples of recording an operator’s recovery from a failure.",
+      "limitations": "Haply claims support for more than 100 arm models. It gave no performance figures comparing the supported machines.",
+      "evidence_status": "Haply Robotics described the planned demonstrations in a December 23 announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Haply Robotics",
       "source_ids": [
-        "house-clerk-s6088-roll-call",
-        "govinfo-s6088-enrolled",
-        "ap-house-s6088",
-        "reuters-chip-export-vote"
+        "haply-harp-ces"
       ],
       "time_window": "24h",
-      "body": "On December 21, the US House of Representatives approved S. 6088, a bill that would change controls on exports of certain advanced computer chips. The recorded vote was 331 in favor and zero against, with 101 members not voting. The Senate had already approved the bill. The US Government Publishing Office then published the enrolled text, the approved version prepared for submission to the president.\n\nThe bill calls for licenses for exports and some later transfers of covered chips and includes provisions to track shipments. It also addresses access to remote computing, where a customer uses hardware located elsewhere. For Japanese suppliers, the bill also raises questions about sales of semiconductor manufacturing equipment. Reuters reported that the bill includes measures aimed at getting allies to tighten restrictions on sales of certain chipmaking equipment to China. Which equipment will be covered in practice depends on the requirements and their implementation.\n\nAdvanced chips are among the tools used to train robot control programs. A company can use machines in its own lab or rent computing time on servers. Shipment of the hardware and rental of computing time are separate dependencies. Debate in Washington took place amid scrutiny over how Nvidia chips reached China. At the reporting cutoff, entry into force had not been confirmed.\n\nA lab can send a program to a distant server and receive the result over a network. This is why the bill covers some ways of using chips remotely as well as sending the equipment abroad.",
-      "image": null
-    },
-    {
-      "id": "gaussy-dhc-kawasaki-order-sorting-results",
-      "title": "Why a warehouse puts its sorting destinations on several levels",
-      "summary": "DHC’s Kawasaki warehouse sorts goods it ships less often with a machine that has 200 destinations. Supplier Gaussy reports a roughly 2.5-fold rise in productivity at that step.",
-      "details": "Warehouse automation supplier Gaussy released interviews on December 22 about sorting at DHC’s Kawasaki distribution center. The center installed an Omni Sorter, a multilevel machine that distributes items to different destinations. It handles order sorting for goods shipped relatively infrequently. Gaussy reports productivity on that step at roughly 2.5 times its previous level. The site began full operation with its wider set of automation equipment on August 5.",
-      "technical_novelty": "A multilevel layout fits 200 sorting destinations in limited floor space.",
-      "engineering_impact": "Staff can sort less frequently shipped goods by order with less reliance on personal knowledge of the product range.",
-      "limitations": "The supplier did not publish absolute throughput, the measurement period or the way labor was counted.",
-      "evidence_status": "The figures come from Gaussy’s installation report and interviews with DHC staff.",
-      "published_at": "2026-12-22",
-      "organization": "Gaussy / DHC",
-      "source_ids": [
-        "gaussy-kawasaki-dhc-interview",
-        "gaussy-dhc-full-release",
-        "logitoday-dhc-sorting"
-      ],
-      "time_window": "24h",
-      "body": "Warehouse automation supplier Gaussy released interviews on December 22 about sorting at DHC’s Kawasaki distribution center. The center installed an Omni Sorter, a multilevel machine that distributes items to different destinations. It handles order sorting for goods shipped relatively infrequently. Gaussy reports productivity on that step at roughly 2.5 times its previous level. The site began full operation with its wider set of automation equipment on August 5.\n\nStaff previously used printed lists, and sorting speed depended on how well individuals knew the assortment. Across its operations the center handles about 9,700 product lines, including cosmetics and apparel. It supplies 92 company-owned shops and serves online customers. DHC considered several sorting systems for the selected area. One attraction of the multilevel design was the ability to fit 200 sorting destinations without using a large amount of floor space.\n\nSorting by order means items can start out in a mixed batch and need to end up at their assigned destinations. The sorter handles that allocation for the selected group. The interview offers observations from an operating warehouse. A comparable unit of work is needed to apply the result to another site: Gaussy did not publish the items per hour before and after the change, the measurement period or the load under which the ratio was obtained.\n\nPutting destinations on multiple levels gives a warehouse more places to send items in one room. The installation uses that arrangement for products that are ordered less often.",
+      "body": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.\n\nIn one demonstration a person is to direct robot arms from three manufacturers. The planned work includes polishing, holding a fragile object and making precise movements on a printed circuit board. In another, a robot with a pressure-sensitive gripper is to pack items into a box with cutouts. Haply says the packing program was trained in part on examples recorded when an operator stepped in to correct failures. A third demonstration is to use two controllers to move two arms at once.\n\nHaply claims that HARP supports over 100 arm models. A common interface could give operators a similar way to demonstrate an action on different equipment and record how they correct a mistake. Integration with a specific arm still depends on what can run on its own controller. The company has not published figures comparing setup time, grasp performance or failure rates across the supported equipment.\n\nWhen a part bumps the edge of a cutout, the person can feel resistance through the controller. Recording the corrected movement gives the robot program an example of what to do next.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A robot sends back video from a narrow pipe",
-    "summary": "ReBlueTech and Ritsumeikan University reported a run of up to 47 meters in a 75-millimeter pipe. An operator drove the robot from the surface and obtained video of deposits.",
-    "implications": "The team wants to record distance along with the video so a crew can later find the same place."
+    "title": "An extra clue for a whiteboard-wiping robot",
+    "summary": "Murata and ABEJA compared two sets of inputs after changing the board’s height or angle. The companies say the robot erased marks more accurately when it could use data about the load on its joints.",
+    "implications": "Wiping a surface that has moved gives the teams a concrete task for comparing the two methods. The companies did not publish the number of attempts or how much cleaner the board was."
   },
   "sources": [
     {
-      "id": "rebluetech-kusatsu-results",
-      "url": "https://prtimes.com/main/html/rd/p/000000004.000192803.html",
+      "id": "murata-whiteboard",
+      "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1223",
+      "domain": "corporate.murata.com",
+      "organization": "Murata Manufacturing",
+      "published_at": "2026-12-23",
+      "title": "力覚情報を活用したフィジカルAIで、条件変化時の作業精度向上を確認"
+    },
+    {
+      "id": "abeja-whiteboard",
+      "url": "https://prtimes.com/main/html/rd/p/000000248.000010628.html",
       "domain": "prtimes.com",
-      "organization": "ReBlueTech",
-      "published_at": "2026-12-22",
-      "title": "下水道圧送管の堆積物を映像で確認―滋賀県草津市の実証で、自走式点検ロボットが内径75mmの供用中の管を47m走行"
+      "organization": "ABEJA",
+      "published_at": "2026-12-23",
+      "title": "ABEJA、村田製作所と共同し、力覚情報を活用したフィジカルAIで条件変化時の精度向上を確認"
     },
     {
-      "id": "fabscene-rebluetech-kusatsu",
-      "url": "https://fabscene.com/new/news/rebluetech-xbot-75mm-sewer-pipe-inspection-robot-47m/",
-      "domain": "fabscene.com",
-      "organization": "FabScene",
-      "published_at": "2026-12-22",
-      "title": "立命館大発スタートアップ、人が入れない下水道管でロボットの47m走行を実証"
-    },
-    {
-      "id": "sharpa-dexwla-arxiv",
-      "url": "https://arxiv.org/html/2612.35449v1",
+      "id": "arxiv-4dtac",
+      "url": "https://arxiv.org/html/2612.36281v1",
       "domain": "arxiv.org",
-      "organization": "Sharpa",
-      "published_at": "2026-12-21",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
-    },
-    {
-      "id": "mitsubishi-estate-t2-ramp",
-      "url": "https://www.mec.co.jp/news/detail/2026/12/22_mec261222_t2mec",
-      "domain": "www.mec.co.jp",
-      "organization": "T2 / Mitsubishi Estate",
+      "organization": "Arizona State University and collaborators",
       "published_at": "2026-12-22",
-      "title": "T2と三菱地所、自動運転トラックによる物流施設のランプウェイ走行に国内で初めて成功"
+      "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation"
     },
     {
-      "id": "trucknews-t2-ramp",
-      "url": "https://www.trucknews.biz/article/s122202/",
-      "domain": "www.trucknews.biz",
-      "organization": "Truck News",
-      "published_at": "2026-12-22",
-      "title": "T2と三菱地所／自動運転トラックの物流施設ランプウェイ走行に国内初成功、バース間無人輸送実現へ"
-    },
-    {
-      "id": "house-clerk-s6088-roll-call",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "domain": "clerk.house.gov",
-      "organization": "Clerk of the U.S. House of Representatives",
-      "published_at": "2026-12-21",
-      "title": "Roll Call 382: Export Controls Modernization Act"
-    },
-    {
-      "id": "govinfo-s6088-enrolled",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-      "domain": "www.govinfo.gov",
-      "organization": "U.S. Government Publishing Office",
-      "published_at": "2026-12-22",
-      "title": "Export Controls Modernization Act of 2026, S. 6088 (ENR)"
-    },
-    {
-      "id": "ap-house-s6088",
-      "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-21",
-      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
-    },
-    {
-      "id": "reuters-chip-export-vote",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-22",
-      "title": "Morning Bid: Congress turns up the heat on the AI trade"
-    },
-    {
-      "id": "gaussy-kawasaki-dhc-interview",
-      "url": "https://roboware.ai/news/news_261222",
-      "domain": "roboware.ai",
-      "organization": "Gaussy",
-      "published_at": "2026-12-22",
-      "title": "DHC様の中核物流センターに「オムニソーター」が導入され、生産性は約2.5倍に向上"
-    },
-    {
-      "id": "gaussy-dhc-full-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000045.000103326.html",
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
       "domain": "prtimes.com",
-      "organization": "Gaussy",
-      "published_at": "2026-12-22",
-      "title": "DHCの中核物流センターにGaussyの「オムニソーター」が導入され、生産性は約2.5倍に向上"
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
     },
     {
-      "id": "logitoday-dhc-sorting",
-      "url": "https://www.logi-today.com/1035044",
-      "domain": "www.logi-today.com",
-      "organization": "Logistics Today",
+      "id": "fnn-fukuyama-warehouse",
+      "url": "https://www.fnn.jp/articles/-/1177435",
+      "domain": "www.fnn.jp",
+      "organization": "FNN",
+      "published_at": "2026-12-23",
+      "title": "なんと！ロボットが備蓄物資を自分で運搬　最新の「フィジカルＡＩ」を防災に活用する実証実験　広島・福山市"
+    },
+    {
+      "id": "softbank-daiwa-floor",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "domain": "www.softbank.jp",
+      "organization": "SoftBank and Daiwa House Industry",
       "published_at": "2026-12-22",
-      "title": "DHC、ロボ導入で仕分け工程生産性が2.5倍"
+      "title": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始"
+    },
+    {
+      "id": "haply-harp-ces",
+      "url": "https://www.haply.co/blog/haplys-harp-adds-force-context-to-robot-workcells-and-physical-ai-at-ces-2027",
+      "domain": "www.haply.co",
+      "organization": "Haply Robotics",
+      "published_at": "2026-12-23",
+      "title": "Haply’s HARP Adds Force Context to Robot Workcells and Physical AI at CES 2027"
     }
   ]
 }

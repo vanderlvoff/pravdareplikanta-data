@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-24",
+  "issue_id": "daily-2026-12-24",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-23T21:16:22Z",
+  "title": "What helps a robot wipe off a marker line?",
+  "lead": "Murata and ABEJA moved the whiteboard a two-armed robot had learned to wipe. Their experiment tested whether the load on the joints could tell the robot something useful about contact.",
+  "news": [
+    {
+      "id": "murata-abeja-whiteboard-torque",
+      "title": "What changes when a robot wipes a board at a new angle?",
+      "summary": "Murata and ABEJA tested a two-armed robot on a whiteboard that was raised or tilted from its training position. The companies say it removed marks more accurately when its program could use readings about the load on its joints.",
+      "details": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.",
+      "technical_novelty": "The model added joint torque while retaining camera images and joint angles as inputs.",
+      "engineering_impact": "The comparison isolates the potential contribution of joint load readings when the work surface moves.",
+      "limitations": "The companies reported a qualitative gain without publishing its size or the number of trials.",
+      "evidence_status": "Murata and ABEJA reported the physical robot test in their public releases.",
+      "published_at": "2026-12-23",
+      "organization": "Murata Manufacturing and ABEJA",
+      "source_ids": [
+        "murata-whiteboard",
+        "abeja-whiteboard"
+      ],
+      "time_window": "24h",
+      "body": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.\n\nWhen an eraser moves along a surface, the load on the arm can change with contact. A picture can tell the robot where the board is, while torque readings provide information about what happens as the arm meets the board. This test changed the geometry of one task and compared operation with and without that extra signal. The companies did not publish the size of the improvement, the measure used to score remaining marks or how many times they repeated the comparison.\n\nThe partners also built a test environment connecting simulation and control models to a physical robot. Murata plans to try it first in its own research and design work. The company named depth, touch and temperature as other possible inputs for future tests. Those measurements may be useful for different kinds of contact, and each needs evaluation on the task where it would be used.\n\nOn a tilted board, repeating the same hand motion can change how firmly the eraser presses. The joint signal is useful because it can register that change during the stroke.",
+      "image": null
+    },
+    {
+      "id": "4dtac-camera-derived-touch",
+      "title": "Two camera views give a robot clues about touching a paper cup",
+      "summary": "Arizona State University researchers tested software that uses two camera views to estimate contact. In the paper cup task, the robot with the extra clue succeeded in 17 of 20 tries, compared with 15 for the original program.",
+      "details": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.",
+      "technical_novelty": "4DTac estimates where the fingers contact an object and the shape of that contact from camera geometry and gripper pose.",
+      "engineering_impact": "A control model can receive an approximate touch signal on a robot equipped with cameras.",
+      "limitations": "The authors report that the pooled difference between 44 and 38 successes out of 60 was not statistically significant on its own.",
+      "evidence_status": "The authors published the method, protocol and results in a preprint.",
+      "published_at": "2026-12-22",
+      "organization": "Arizona State University and collaborators",
+      "source_ids": [
+        "arxiv-4dtac"
+      ],
+      "time_window": "72h",
+      "body": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.\n\n4DTac uses that geometry to make a synthetic contact image. Its role is similar to the picture produced by a sensor that looks at the surface of a soft finger pad from within. The control model uses this computed signal along with its other inputs. The researchers trained the two versions for the hardware comparison on 2,500 successful demonstrations generated in a MuJoCo simulation of the test setup. They started from the same control model and used no additional training on the physical arm.\n\nOn the real robot each version got 20 tries at each task. The version with 4DTac succeeded in 20 versus 19 block-stacking trials, 17 versus 15 paper cup trials and seven versus four plug insertions. A trial counted if the result remained stable for three seconds after release. The combined totals were 44 versus 38 out of 60. The authors report that the pooled difference alone was not statistically significant.\n\nA paper cup can buckle under pressure, while the plug task depends on getting the angle and position right. In this test the robot stacked the cups 17 times with the contact estimate but inserted the plug only seven times, with 20 tries at each task.",
+      "image": null
+    },
+    {
+      "id": "fukuyama-disaster-stockpile-pilot",
+      "title": "Fukuyama tests a robot for rotating municipal emergency supplies",
+      "summary": "Fukuyama, Japan, tested which parts of replacing emergency supplies it could assign to a robot on December 22 and 23. Participants used a Unitree G1-D and examined when people needed to operate or assist it.",
+      "details": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.",
+      "technical_novelty": "The team tested a humanoid-style robot alongside a separately configured automated cart.",
+      "engineering_impact": "The city can assess labor across the whole stock rotation, including setup and operator assistance.",
+      "limitations": "The pilot covered one storehouse. The report gives no count of moves, cycle time or intervention rate.",
+      "evidence_status": "Participant GMO AIR and broadcaster FNN reported on the trial.",
+      "published_at": "2026-12-23",
+      "organization": "City of Fukuyama, SoftBank, GMO AIR and Asratec",
+      "source_ids": [
+        "gmo-fukuyama-warehouse",
+        "fnn-fukuyama-warehouse"
+      ],
+      "time_window": "24h",
+      "body": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.\n\nThe city ran the project, SoftBank coordinated it and GMO AIR loaned and configured the robot, supported the work and recorded results. Asratec set up a separate automated cart, a vehicle that can move loads along a route. The announcement describes a test of replacing and moving stored supplies. FNN showed the robot picking up a box and placing it on a pad with a sensor. It reported that the robot learned from demonstrations recorded using remote control. The partners began developing the trial in September and moved to on-site testing in December.\n\nThe savings will depend on more than how quickly a robot moves an item. Someone needs to set up the work area, supervise the operation and step in where needed. Changes to storage locations could add setup time. GMO AIR said it would help the city examine the findings. Its announcement does not say how many items were moved, what loads were tested or how the total labor compared with replacing the supplies by hand.\n\nExpiration dates explain why a stockpile that usually stays put needs moving. As a replacement date approaches, the city has to take out an older batch and bring in a new one.",
+      "image": null
+    },
+    {
+      "id": "softbank-daiwa-raised-floor-trial",
+      "title": "SoftBank and Daiwa House start testing robotics for raised-floor supports",
+      "summary": "SoftBank and Daiwa House Industry began a joint investigation into automating construction work. Their first task is to have a humanoid robot apply adhesive and place supports that hold up raised floor panels.",
+      "details": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.",
+      "technical_novelty": "The partners plan to combine rule-driven movements from simulation with records of remotely operated movements on a test rig.",
+      "engineering_impact": "The builder defines site constraints and quality criteria. The technology partner supplies the model, computing and networking.",
+      "limitations": "The companies announced the start of testing. They gave no robot model or measured success rate.",
+      "evidence_status": "SoftBank and Daiwa House Industry described the program and their roles in a joint release.",
+      "published_at": "2026-12-22",
+      "organization": "SoftBank and Daiwa House Industry",
+      "source_ids": [
+        "softbank-daiwa-floor"
+      ],
+      "time_window": "72h",
+      "body": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.\n\nSoftBank is responsible for computing, networking, simulation and model development. Daiwa House chooses the activity and defines safety and quality criteria and constraints on the site. The partners plan to use three-dimensional site data to recreate the work environment and robot in simulation. There they will record motions produced under preset rules. On the physical rig, they will collect motion records while operating the robot remotely. Both sets of records will be used to train the model before the tests.\n\nThe companies pointed to shortages of skilled workers and difficulty passing on installation techniques. Building sites also change as work progresses, and reliable networks are not available everywhere. A test of one operation gives the partners a place to define what data to collect and how to score the work. The announcement does not identify the robot model or report the results of installing a support. The accompanying pictures illustrate the proposed approach.\n\nA computer can rehearse the arm movement. The physical rig lets the team see where the support ends up when the tool and adhesive meet an actual surface.",
+      "image": null
+    },
+    {
+      "id": "haply-harp-force-feedback-ces",
+      "title": "How an operator can feel a robot arm meet resistance",
+      "summary": "Haply Robotics plans to show a controller in Las Vegas that pushes back when a robot touches an object. The software records the operator’s movements, including the corrections made when a task goes wrong.",
+      "details": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.",
+      "technical_novelty": "HARP combines remote control, force feedback, recording and simulation.",
+      "engineering_impact": "The company plans to show one interface for arms from three manufacturers and examples of recording an operator’s recovery from a failure.",
+      "limitations": "Haply claims support for more than 100 arm models. It gave no performance figures comparing the supported machines.",
+      "evidence_status": "Haply Robotics described the planned demonstrations in a December 23 announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Haply Robotics",
+      "source_ids": [
+        "haply-harp-ces"
+      ],
+      "time_window": "24h",
+      "body": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.\n\nIn one demonstration a person is to direct robot arms from three manufacturers. The planned work includes polishing, holding a fragile object and making precise movements on a printed circuit board. In another, a robot with a pressure-sensitive gripper is to pack items into a box with cutouts. Haply says the packing program was trained in part on examples recorded when an operator stepped in to correct failures. A third demonstration is to use two controllers to move two arms at once.\n\nHaply claims that HARP supports over 100 arm models. A common interface could give operators a similar way to demonstrate an action on different equipment and record how they correct a mistake. Integration with a specific arm still depends on what can run on its own controller. The company has not published figures comparing setup time, grasp performance or failure rates across the supported equipment.\n\nWhen a part bumps the edge of a cutout, the person can feel resistance through the controller. Recording the corrected movement gives the robot program an example of what to do next.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "An extra clue for a whiteboard-wiping robot",
+    "summary": "Murata and ABEJA compared two sets of inputs after changing the board’s height or angle. The companies say the robot erased marks more accurately when it could use data about the load on its joints.",
+    "implications": "Wiping a surface that has moved gives the teams a concrete task for comparing the two methods. The companies did not publish the number of attempts or how much cleaner the board was."
+  },
+  "sources": [
+    {
+      "id": "murata-whiteboard",
+      "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1223",
+      "domain": "corporate.murata.com",
+      "organization": "Murata Manufacturing",
+      "published_at": "2026-12-23",
+      "title": "力覚情報を活用したフィジカルAIで、条件変化時の作業精度向上を確認"
+    },
+    {
+      "id": "abeja-whiteboard",
+      "url": "https://prtimes.com/main/html/rd/p/000000248.000010628.html",
+      "domain": "prtimes.com",
+      "organization": "ABEJA",
+      "published_at": "2026-12-23",
+      "title": "ABEJA、村田製作所と共同し、力覚情報を活用したフィジカルAIで条件変化時の精度向上を確認"
+    },
+    {
+      "id": "arxiv-4dtac",
+      "url": "https://arxiv.org/html/2612.36281v1",
+      "domain": "arxiv.org",
+      "organization": "Arizona State University and collaborators",
+      "published_at": "2026-12-22",
+      "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation"
+    },
+    {
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
+      "domain": "prtimes.com",
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
+    },
+    {
+      "id": "fnn-fukuyama-warehouse",
+      "url": "https://www.fnn.jp/articles/-/1177435",
+      "domain": "www.fnn.jp",
+      "organization": "FNN",
+      "published_at": "2026-12-23",
+      "title": "なんと！ロボットが備蓄物資を自分で運搬　最新の「フィジカルＡＩ」を防災に活用する実証実験　広島・福山市"
+    },
+    {
+      "id": "softbank-daiwa-floor",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "domain": "www.softbank.jp",
+      "organization": "SoftBank and Daiwa House Industry",
+      "published_at": "2026-12-22",
+      "title": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始"
+    },
+    {
+      "id": "haply-harp-ces",
+      "url": "https://www.haply.co/blog/haplys-harp-adds-force-context-to-robot-workcells-and-physical-ai-at-ces-2027",
+      "domain": "www.haply.co",
+      "organization": "Haply Robotics",
+      "published_at": "2026-12-23",
+      "title": "Haply’s HARP Adds Force Context to Robot Workcells and Physical AI at CES 2027"
+    }
+  ]
+}
