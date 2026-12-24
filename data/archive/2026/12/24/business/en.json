@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-24",
+  "issue_id": "daily-2026-12-24",
+  "edition": "business",
+  "language": "en",
+  "generated_at": "2026-12-23T21:16:22Z",
+  "title": "Who sets the test for a construction robot?",
+  "lead": "Daiwa House Industry and SoftBank have split the work of testing robotic installation of raised-floor supports. The builder defines quality and safety criteria, while its technology partner develops the control software and communications setup.",
+  "news": [
+    {
+      "id": "softbank-daiwa-raised-floor-trial",
+      "title": "Daiwa House and SoftBank divide up the work on a floor installation trial",
+      "summary": "Daiwa House Industry and SoftBank have started a construction automation project in Japan. The builder sets quality and safety criteria, while the technology partner develops the software for a robot that will apply adhesive and place raised-floor supports.",
+      "details": "Daiwa House Industry and SoftBank announced a joint construction automation trial on December 22. Their first task for a human-shaped robot is to apply adhesive and place the supports for raised-floor panels. The Japanese builder will decide how the operation should be judged. The partners will train the robot’s control software on virtual and physical examples and measure how often it gets the task right in a test area.",
+      "technical_novelty": "The partners plan to combine rule-driven movements from simulation with records of remotely operated movements on a test rig.",
+      "engineering_impact": "The builder defines site constraints and quality criteria. The technology partner supplies the model, computing and networking.",
+      "limitations": "The companies announced the start of testing. They gave no robot model or measured success rate.",
+      "evidence_status": "SoftBank and Daiwa House Industry described the program and their roles in a joint release.",
+      "published_at": "2026-12-22",
+      "organization": "SoftBank and Daiwa House Industry",
+      "source_ids": [
+        "softbank-daiwa-floor"
+      ],
+      "time_window": "72h",
+      "body": "Daiwa House Industry and SoftBank announced a joint construction automation trial on December 22. Their first task for a human-shaped robot is to apply adhesive and place the supports for raised-floor panels. The Japanese builder will decide how the operation should be judged. The partners will train the robot’s control software on virtual and physical examples and measure how often it gets the task right in a test area.\n\nSoftBank is responsible for computing, networking, simulation and model development. Daiwa House chooses the activity and defines safety and quality criteria and constraints on the site. The partners plan to use three-dimensional site data to recreate the work environment and robot in simulation. There they will record motions produced under preset rules. On the physical rig, they will collect motion records while operating the robot remotely. Both sets of records will be used to train the model before the tests.\n\nThe companies pointed to shortages of skilled workers and difficulty passing on installation techniques. Building sites also change as work progresses, and reliable networks are not available everywhere. A test of one operation gives the partners a place to define what data to collect and how to score the work. The announcement does not identify the robot model or report the results of installing a support. The accompanying pictures illustrate the proposed approach.\n\nThe builder’s involvement makes it possible to tie the evaluation to acceptance criteria for one installation step. Results, cycle time and implementation cost are still open.",
+      "image": null
+    },
+    {
+      "id": "fukuyama-disaster-stockpile-pilot",
+      "title": "Fukuyama asks where a robot could reduce warehouse labor",
+      "summary": "Fukuyama, Japan, and three partner companies tested a robot at a municipal emergency store on December 22 and 23. The trial looked at which box-handling steps a robot could take on and where workers still needed to intervene.",
+      "details": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.",
+      "technical_novelty": "The team tested a humanoid-style robot alongside a separately configured automated cart.",
+      "engineering_impact": "The city can assess labor across the whole stock rotation, including setup and operator assistance.",
+      "limitations": "The pilot covered one storehouse. The report gives no count of moves, cycle time or intervention rate.",
+      "evidence_status": "Participant GMO AIR and broadcaster FNN reported on the trial.",
+      "published_at": "2026-12-23",
+      "organization": "City of Fukuyama, SoftBank, GMO AIR and Asratec",
+      "source_ids": [
+        "gmo-fukuyama-warehouse",
+        "fnn-fukuyama-warehouse"
+      ],
+      "time_window": "24h",
+      "body": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.\n\nThe city ran the project, SoftBank coordinated it and GMO AIR loaned and configured the robot, supported the work and recorded results. Asratec set up a separate automated cart, a vehicle that can move loads along a route. The announcement describes a test of replacing and moving stored supplies. FNN showed the robot picking up a box and placing it on a pad with a sensor. It reported that the robot learned from demonstrations recorded using remote control. The partners began developing the trial in September and moved to on-site testing in December.\n\nThe savings will depend on more than how quickly a robot moves an item. Someone needs to set up the work area, supervise the operation and step in where needed. Changes to storage locations could add setup time. GMO AIR said it would help the city examine the findings. Its announcement does not say how many items were moved, what loads were tested or how the total labor compared with replacing the supplies by hand.\n\nA labor estimate needs the number of people and time taken for a complete rotation, including preparation. The partners have yet to report an estimate on that basis.",
+      "image": null
+    },
+    {
+      "id": "algomatic-ad-yubi-gripper-sales",
+      "title": "Algomatic Dynamics prices an assembled gripper for learning from demonstrations",
+      "summary": "Japan’s Algomatic Dynamics has started selling an assembled and adjusted two-finger gripper. It matches the finger shape of the company’s motion-recording glove, and buyers need a separate mount for the robot arm.",
+      "details": "On December 23, Japan’s Algomatic Dynamics announced that it had started selling a two-finger gripper for robot arms. Its fingers have the same design as the company’s glove for recording human movements, released in October. The idea is to make learning from demonstrations easier. A person picks up an object, the device records the action and the recording provides an example for learning how the robot should move. Matching finger geometry makes it easier to relate the recorded movement to the robot’s mechanism.",
+      "technical_novelty": "The gripper retains YUBI’s fingertip geometry, position relative to the camera and 30-millimeter distance between finger axes.",
+      "engineering_impact": "A preassembled gripper reduces setup work for collecting demonstrations. Each robot still needs a suitable mount and control connection.",
+      "limitations": "The company gave prices and specifications. It did not publish comparative training results.",
+      "evidence_status": "Algomatic Dynamics announced the hardware specifications and start of sales.",
+      "published_at": "2026-12-23",
+      "organization": "Algomatic Dynamics",
+      "source_ids": [
+        "algomatic-yubi-gripper",
+        "robotstart-yubi-gripper"
+      ],
+      "time_window": "24h",
+      "body": "On December 23, Japan’s Algomatic Dynamics announced that it had started selling a two-finger gripper for robot arms. Its fingers have the same design as the company’s glove for recording human movements, released in October. The idea is to make learning from demonstrations easier. A person picks up an object, the device records the action and the recording provides an example for learning how the robot should move. Matching finger geometry makes it easier to relate the recorded movement to the robot’s mechanism.\n\nThe gripper is delivered assembled and adjusted. Algomatic Dynamics based it on YUBI, an openly published design. It retains the fingertip shape, the location of the camera relative to the fingers and the 30-millimeter spacing between finger axes. The company lists a weight of about 244 grams without the mounting bracket. The gripper includes a wrist camera and a motor that moves the fingers. The supplier attributes the reduced weight to its own polymer gears.\n\nThe listed price is 115,000 yen before tax for either the left- or right-hand version. The mounting bracket for OpenArm 2.0 is sold separately, and the supplier plans support for more arms. The camera records the object, while the actuator can report the position of the fingers. A training setup still needs to relate both streams to the demonstration. The release contains no comparative results on how well a learned task runs on this gripper.\n\nThe gripper has a list price. Fitting it and recording examples are separate costs that depend on the customer’s robot and task. Algomatic says roughly half the parts are shared between the glove and gripper, with capacity for 200 units a month across both products. Delivery depends on stock.",
+      "image": null
+    },
+    {
+      "id": "murata-abeja-whiteboard-torque",
+      "title": "Murata prepares to test robots in its own research work",
+      "summary": "Murata and ABEJA built a test environment that connects computer simulation with a physical robot and used it to test whiteboard wiping. The companies say that joint load data helped the robot clean the board more accurately after a change in height or angle.",
+      "details": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.",
+      "technical_novelty": "The model added joint torque while retaining camera images and joint angles as inputs.",
+      "engineering_impact": "The comparison isolates the potential contribution of joint load readings when the work surface moves.",
+      "limitations": "The companies reported a qualitative gain without publishing its size or the number of trials.",
+      "evidence_status": "Murata and ABEJA reported the physical robot test in their public releases.",
+      "published_at": "2026-12-23",
+      "organization": "Murata Manufacturing and ABEJA",
+      "source_ids": [
+        "murata-whiteboard",
+        "abeja-whiteboard"
+      ],
+      "time_window": "24h",
+      "body": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.\n\nWhen an eraser moves along a surface, the load on the arm can change with contact. A picture can tell the robot where the board is, while torque readings provide information about what happens as the arm meets the board. This test changed the geometry of one task and compared operation with and without that extra signal. The companies did not publish the size of the improvement, the measure used to score remaining marks or how many times they repeated the comparison.\n\nThe partners also built a test environment connecting simulation and control models to a physical robot. Murata plans to try it first in its own research and design work. The company named depth, touch and temperature as other possible inputs for future tests. Those measurements may be useful for different kinds of contact, and each needs evaluation on the task where it would be used.\n\nThe trial suggests a way to evaluate work where a tool must stay in contact with a surface. An internal deployment would require data on how much rework an extra input saves.",
+      "image": null
+    },
+    {
+      "id": "haply-harp-force-feedback-ces",
+      "title": "Haply plans to show one controller working across three robot brands",
+      "summary": "Haply Robotics plans to demonstrate remote arm control that lets the operator feel contact at a January trade show in Las Vegas. A separate packing demo will use a robot program trained on recordings of the operator stepping in to fix failures.",
+      "details": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.",
+      "technical_novelty": "HARP combines remote control, force feedback, recording and simulation.",
+      "engineering_impact": "The company plans to show one interface for arms from three manufacturers and examples of recording an operator’s recovery from a failure.",
+      "limitations": "Haply claims support for more than 100 arm models. It gave no performance figures comparing the supported machines.",
+      "evidence_status": "Haply Robotics described the planned demonstrations in a December 23 announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Haply Robotics",
+      "source_ids": [
+        "haply-harp-ces"
+      ],
+      "time_window": "24h",
+      "body": "On December 23, Canada’s Haply Robotics announced a system it plans to demonstrate at the CES trade show in Las Vegas in January. An operator moves an Inverse3 controller, which can convey a feeling of resistance when the robot contacts an object. Haply’s HARP software records the operator’s movements together with information about the forces involved. The event runs from January 6 to 9.\n\nIn one demonstration a person is to direct robot arms from three manufacturers. The planned work includes polishing, holding a fragile object and making precise movements on a printed circuit board. In another, a robot with a pressure-sensitive gripper is to pack items into a box with cutouts. Haply says the packing program was trained in part on examples recorded when an operator stepped in to correct failures. A third demonstration is to use two controllers to move two arms at once.\n\nHaply claims that HARP supports over 100 arm models. A common interface could give operators a similar way to demonstrate an action on different equipment and record how they correct a mistake. Integration with a specific arm still depends on what can run on its own controller. The company has not published figures comparing setup time, grasp performance or failure rates across the supported equipment.\n\nAn integrator evaluating the system needs time estimates for recovering from a failure and collecting examples. The planned exhibit shows how the process is supposed to work, and costs depend on the customer’s task and hardware.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "The builder defines what a successful trial looks like",
+    "summary": "Daiwa House and SoftBank have started testing a robot for raised floors. The first trial focuses on applying adhesive and placing supports in a test environment.",
+    "implications": "Trial success rates will help the partners assess the method. Timing and human intervention data would also be needed for a cost estimate."
+  },
+  "sources": [
+    {
+      "id": "softbank-daiwa-floor",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "domain": "www.softbank.jp",
+      "organization": "SoftBank and Daiwa House Industry",
+      "published_at": "2026-12-22",
+      "title": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始"
+    },
+    {
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
+      "domain": "prtimes.com",
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
+    },
+    {
+      "id": "fnn-fukuyama-warehouse",
+      "url": "https://www.fnn.jp/articles/-/1177435",
+      "domain": "www.fnn.jp",
+      "organization": "FNN",
+      "published_at": "2026-12-23",
+      "title": "なんと！ロボットが備蓄物資を自分で運搬　最新の「フィジカルＡＩ」を防災に活用する実証実験　広島・福山市"
+    },
+    {
+      "id": "algomatic-yubi-gripper",
+      "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+      "domain": "prtimes.com",
+      "organization": "Algomatic Dynamics",
+      "published_at": "2026-12-23",
+      "title": "Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始"
+    },
+    {
+      "id": "robotstart-yubi-gripper",
+      "url": "https://robotstart.info/article/2026/12/23/382775.html",
+      "domain": "robotstart.info",
+      "organization": "RobotStart",
+      "published_at": "2026-12-23",
+      "title": "ロボットアーム用二指グリッパーを自社通販サイトで販売開始 Algomatic Dynamics"
+    },
+    {
+      "id": "murata-whiteboard",
+      "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1223",
+      "domain": "corporate.murata.com",
+      "organization": "Murata Manufacturing",
+      "published_at": "2026-12-23",
+      "title": "力覚情報を活用したフィジカルAIで、条件変化時の作業精度向上を確認"
+    },
+    {
+      "id": "abeja-whiteboard",
+      "url": "https://prtimes.com/main/html/rd/p/000000248.000010628.html",
+      "domain": "prtimes.com",
+      "organization": "ABEJA",
+      "published_at": "2026-12-23",
+      "title": "ABEJA、村田製作所と共同し、力覚情報を活用したフィジカルAIで条件変化時の精度向上を確認"
+    },
+    {
+      "id": "haply-harp-ces",
+      "url": "https://www.haply.co/blog/haplys-harp-adds-force-context-to-robot-workcells-and-physical-ai-at-ces-2027",
+      "domain": "www.haply.co",
+      "organization": "Haply Robotics",
+      "published_at": "2026-12-23",
+      "title": "Haply’s HARP Adds Force Context to Robot Workcells and Physical AI at CES 2027"
+    }
+  ]
+}

@@ -2,213 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-23",
-  "issue_id": "daily-2026-12-23",
+  "issue_date": "2026-12-24",
+  "issue_id": "daily-2026-12-24",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-22T21:16:33Z",
-  "title": "A truck on the roof and a camera underground",
-  "lead": "In Tokyo, a truck with automated driving climbed to a warehouse roof and returned by a second ramp. In Kusatsu, a little camera robot showed what was deep inside a narrow pipe.",
+  "generated_at": "2026-12-23T21:16:22Z",
+  "title": "Boxes to move in the city’s emergency store",
+  "lead": "Fukuyama, Japan, tried using a robot to move boxes of emergency supplies. A worker first showed it how to pick up a box using remote controls.",
   "news": [
     {
-      "id": "t2-mitsubishi-estate-warehouse-ramp-trial",
-      "title": "A truck makes it up the ramp to a warehouse roof",
-      "summary": "T2 and Mitsubishi Estate tested a truck with automated driving in Tokyo. It climbed to the roof of a six-story warehouse, crossed a parking area and returned on a different ramp.",
-      "details": "At the Tokyo Ryutsu Center, T2 and Mitsubishi Estate tested whether a large truck could steer itself along sloping roads inside a warehouse. On December 9 it reached the roof of the six-story building, crossed a parking area and drove down a different ramp to the ground floor. A driver watched and could take over.",
-      "technical_novelty": "The truck matched a map of the building with distances measured by laser.",
-      "engineering_impact": "The system can locate the truck indoors, where satellite signals are hard to receive.",
-      "limitations": "A driver watched the trip and could take over if needed.",
-      "evidence_status": "The two companies reported the December 9 trip.",
-      "published_at": "2026-12-22",
-      "organization": "T2 / Mitsubishi Estate",
+      "id": "fukuyama-disaster-stockpile-pilot",
+      "title": "A robot tries its hand at moving emergency supplies",
+      "summary": "Fukuyama, Japan, tested a robot that could help move boxes of emergency supplies. The team wanted to find out which moves the robot could make and when a worker would need to help.",
+      "details": "On December 22 and 23, the Japanese city of Fukuyama tested a robot in one of its emergency supply stores. The city keeps food and other goods ready for disasters. When some of the food gets close to its use-by date, workers replace it. The team wanted to see how much of the box handling a robot could do and where people would still need to step in.",
+      "technical_novelty": "A person used remote controls to show the robot how to move a box.",
+      "engineering_impact": "If the robot can take over some moves, city workers could have fewer boxes to lift when they replace supplies.",
+      "limitations": "The team did not give a count of boxes moved or times a person had to help.",
+      "evidence_status": "Project partner GMO AIR and broadcaster FNN reported on the test.",
+      "published_at": "2026-12-23",
+      "organization": "City of Fukuyama, SoftBank, GMO AIR and Asratec",
       "source_ids": [
-        "mitsubishi-estate-t2-ramp",
-        "trucknews-t2-ramp"
+        "gmo-fukuyama-warehouse",
+        "fnn-fukuyama-warehouse"
       ],
       "time_window": "24h",
-      "body": "At the Tokyo Ryutsu Center, T2 and Mitsubishi Estate tested whether a large truck could steer itself along sloping roads inside a warehouse. On December 9 it reached the roof of the six-story building, crossed a parking area and drove down a different ramp to the ground floor. A driver watched and could take over.\n\nInside a building, satellite signals are hard for a truck to pick up. The team made a map that shows the shapes of walls and driveways. A sensor sent out laser light and measured the distance to surfaces from the reflections. The computer matched what the sensor measured with what was on the map to find the truck’s position.\n\nThe truck is about twelve meters long. On a bend, the front and the back of the vehicle both need room. A curved ramp gives the driver less space than a wide highway. The team’s next job includes guiding the truck right up to a place where goods can be loaded or unloaded.",
+      "body": "On December 22 and 23, the Japanese city of Fukuyama tested a robot in one of its emergency supply stores. The city keeps food and other goods ready for disasters. When some of the food gets close to its use-by date, workers replace it. The team wanted to see how much of the box handling a robot could do and where people would still need to step in.\n\nJapanese broadcaster FNN showed the robot picking up a box and setting it on a pad with a sensor. A person had shown it the move using remote controls so the program could learn from the recorded motion. The team also prepared a separate cart for carrying loads.\n\nMoving one box on camera shows how a step works. When the city replaces a batch of supplies, the same step may come up again and again. The reports give no total for boxes moved, time per move, or how often a worker had to help.",
       "image": null
     },
     {
-      "id": "rebluetech-ritsumeikan-kusatsu-pipe-inspection",
-      "title": "A robot looks inside a pipe just 7.5 centimeters wide",
-      "summary": "Ritsumeikan University and ReBlueTech tested a camera robot in a sewer in Kusatsu, Japan. It traveled up to 47 meters through a narrow pipe and showed where material had collected inside.",
-      "details": "In Kusatsu, Japan, researchers at Ritsumeikan University tested a robot carrying a camera inside a sewer pipe. ReBlueTech reported the results on December 22. The inside of the pipe is only seven and a half centimeters wide. On the longer of two runs the robot traveled 47 meters and filmed deposits, material left behind inside the pipe.",
-      "technical_novelty": "Someone at the surface drove the robot while watching its camera.",
-      "engineering_impact": "A camera on a moving robot can look deep into a pipe that is too narrow for a person to enter.",
-      "limitations": "The team stopped the pump and lowered the water level before the test.",
-      "evidence_status": "The organizers reported the November trial on December 22.",
-      "published_at": "2026-12-22",
-      "organization": "ReBlueTech / Ritsumeikan University",
+      "id": "murata-abeja-whiteboard-torque",
+      "title": "Can a robot wipe a board after it tilts?",
+      "summary": "Japanese companies Murata and ABEJA tested a two-armed robot that wiped writing off a whiteboard. It did a better job with the board in a new position when its program took the turning effort at its joints into account.",
+      "details": "If an eraser barely touches a board, some of the writing stays put. Japanese companies Murata and ABEJA asked a two-armed robot to wipe off words and patterns, then checked what happened when the board was higher or sat at a different angle than before. They say the robot erased more accurately when its program knew about the load on its joints.",
+      "technical_novelty": "The program received pictures, joint angles and, in one version, a measure of how hard the joints were turning.",
+      "engineering_impact": "The extra numbers give the program another clue about what is happening as the eraser touches the board.",
+      "limitations": "The teams reported cleaner erasing but did not say how big the improvement was.",
+      "evidence_status": "Murata and ABEJA described an experiment that they ran together.",
+      "published_at": "2026-12-23",
+      "organization": "Murata Manufacturing and ABEJA",
       "source_ids": [
-        "rebluetech-kusatsu-results",
-        "fabscene-rebluetech-kusatsu"
+        "murata-whiteboard",
+        "abeja-whiteboard"
       ],
       "time_window": "24h",
-      "body": "In Kusatsu, Japan, researchers at Ritsumeikan University tested a robot carrying a camera inside a sewer pipe. ReBlueTech reported the results on December 22. The inside of the pipe is only seven and a half centimeters wide. On the longer of two runs the robot traveled 47 meters and filmed deposits, material left behind inside the pipe.\n\nBefore the researchers lowered the robot through a manhole, they turned off the pump and lowered the water level. Someone at the surface drove the robot while watching the screen. Its cable unwound as the robot went farther inside. The team found a bend that was missing from the drawings. When they could no longer see the route ahead, they stopped and brought the robot out.\n\nA video can show what the deposits look like. To help someone find the same place later, the team wants to add a record of the distance the robot traveled. It also plans to try a journey of about a hundred meters in an actual pipe and retrieve the robot afterward.",
+      "body": "If an eraser barely touches a board, some of the writing stays put. Japanese companies Murata and ABEJA asked a two-armed robot to wipe off words and patterns, then checked what happened when the board was higher or sat at a different angle than before. They say the robot erased more accurately when its program knew about the load on its joints.\n\nIn one version, the program got camera pictures and the angles at which the joints were bent. In the other, it also got numbers for torque, which measures the turning effect of a force. Think of pushing down on a door handle. Watching the handle move and knowing the turning effort on it tell you different things about the same motion.\n\nThe companies showed one erasing run on video. They did not give the number of tries or say how much ink was left on the board in each version. Those details would show how often the extra clue made a difference.",
       "image": null
     },
     {
-      "id": "sharpa-dexwla-hand-control-preprint",
-      "title": "A program keeps a virtual puzzle going after a tile shifts",
-      "summary": "Sharpa researchers tested a program for a robot arm using a sliding puzzle on a computer. It could put a tile back into its square and continue.",
-      "details": "Researchers tested a program for moving a robot arm using a sliding puzzle on a computer. They pushed a tile away from its square in the simulated board. The program could look at the new layout and move the tile back before continuing. It finished the puzzle in 92.1 percent of 126 trials.",
-      "technical_novelty": "One part of the program chooses an action, and a second uses new observations to move the fingers.",
-      "engineering_impact": "The robot can update a movement when it sees that the piece has moved.",
-      "limitations": "The puzzle score comes from the researchers’ own setup. The team tested other jobs separately.",
-      "evidence_status": "The researchers described the experiments in a paper shared before formal scientific review.",
-      "published_at": "2026-12-21",
-      "organization": "Sharpa",
+      "id": "algomatic-ad-yubi-gripper-sales",
+      "title": "The teaching glove and the robot have matching fingers",
+      "summary": "Japan’s Algomatic Dynamics started selling a two-finger tool for robot arms. Its fingers match those on a glove that records how a person picks things up.",
+      "details": "On December 23, Japan’s Algomatic Dynamics started selling a tool that gives a robot arm two fingers for picking things up. The same company makes a glove that records hand movements. An instructor wearing it can show how to pick up an object. A computer can then use the recording to teach the robot arm.",
+      "technical_novelty": "The glove and the robot tool have fingers of the same shape set the same distance apart.",
+      "engineering_impact": "A person can record an example move with the glove for the robot to learn from later.",
+      "limitations": "The maker has not reported how often the robot can repeat a recorded move successfully.",
+      "evidence_status": "Algomatic Dynamics announced the sale and gave a price and dimensions.",
+      "published_at": "2026-12-23",
+      "organization": "Algomatic Dynamics",
       "source_ids": [
-        "sharpa-dexwla-arxiv"
+        "algomatic-yubi-gripper",
+        "robotstart-yubi-gripper"
+      ],
+      "time_window": "24h",
+      "body": "On December 23, Japan’s Algomatic Dynamics started selling a tool that gives a robot arm two fingers for picking things up. The same company makes a glove that records hand movements. An instructor wearing it can show how to pick up an object. A computer can then use the recording to teach the robot arm.\n\nImagine showing a friend how you grab something with a pair of kitchen tongs. If the ends of their tongs are wider, they may have to make a different move to reach the same spot. That is why the company matched the shape and layout of the fingers on the teaching glove and the robot tool. Even the points the fingers turn around are the same distance apart, 30 millimeters.\n\nThe tool comes assembled. The piece needed to attach it to one arm the company supports is sold separately. The company has not shared a test comparing how well the matching fingers learn a task with how well a tool of a different shape learns it.",
+      "image": null
+    },
+    {
+      "id": "softbank-daiwa-raised-floor-trial",
+      "title": "Teaching a robot to fit the supports under a floor",
+      "summary": "Japanese companies Daiwa House and SoftBank have started a joint test. They plan to teach a robot to apply glue and place the supports that hold up raised floor panels.",
+      "details": "Some floors are built a little above the surface below them. The panels rest on small supports, and there is room for cables underneath. Japanese companies Daiwa House and SoftBank have started a project to see if a human-shaped robot can apply glue and place those supports. They plan to count how often it succeeds in a test area.",
+      "technical_novelty": "The teams will collect examples in a computer copy of the workplace and on a physical test rig.",
+      "engineering_impact": "The builder will decide how to judge the work, while the technology company develops the robot’s program.",
+      "limitations": "The partners have not yet said how often the robot can place a support correctly.",
+      "evidence_status": "Daiwa House and SoftBank announced the start of the project and set out their test plan.",
+      "published_at": "2026-12-22",
+      "organization": "SoftBank and Daiwa House Industry",
+      "source_ids": [
+        "softbank-daiwa-floor"
       ],
       "time_window": "72h",
-      "body": "Researchers tested a program for moving a robot arm using a sliding puzzle on a computer. They pushed a tile away from its square in the simulated board. The program could look at the new layout and move the tile back before continuing. It finished the puzzle in 92.1 percent of 126 trials.\n\nWhen you make a puzzle, you can think of two jobs. First you decide which piece to pick up. Then you move your fingers to hold and turn it. The researchers split the robot’s instructions in a similar way. One part looks at an image and chooses an action. Another moves the fingers. The team used video filmed from the point of view of a person using their hands as part of the training.\n\nThe team also tried ten different jobs on a physical robot without training it separately for each job. The robot succeeded 65 times out of 100. In the computer puzzle a tile was shifted on purpose to see if the program could clear the way for the next move. The tests asked different questions, so the researchers counted their results separately.",
+      "body": "Some floors are built a little above the surface below them. The panels rest on small supports, and there is room for cables underneath. Japanese companies Daiwa House and SoftBank have started a project to see if a human-shaped robot can apply glue and place those supports. They plan to count how often it succeeds in a test area.\n\nThe teams will record sample moves in two ways. In a computer model of the work area, a robot follows rules the developers set ahead of time. On a physical test rig, someone operates the robot from a distance and records its moves. The teams will use both sets of recordings to train the program that directs the robot.\n\nDaiwa House will decide how to judge the quality and safety of the work. SoftBank will build the computer environment and develop the program. Materials can move around as a building goes up, so the companies have started with a test area and a specific job: glue and place the floor supports.",
       "image": null
     },
     {
-      "id": "gaussy-dhc-kawasaki-order-sorting-results",
-      "title": "A warehouse sorts orders on several levels",
-      "summary": "DHC installed a machine that sorts goods by order at its distribution center in Kawasaki, Japan. Its supplier, Gaussy, reported that the sorting rate for items shipped less often rose to about two and a half times its previous level.",
-      "details": "DHC uses a machine to sort goods by order at a warehouse in Kawasaki, Japan. On December 22 its supplier reported that productivity in the area for items shipped less often rose to about two and a half times the previous level. Productivity is a way to compare the amount of work done in a given time.",
-      "technical_novelty": "The machine has two hundred sorting destinations on several levels.",
-      "engineering_impact": "Stacking the destinations uses less floor space than putting them in one row.",
-      "limitations": "The supplier reported a result for the part of the warehouse that uses the machine.",
-      "evidence_status": "Gaussy released interviews with the warehouse staff on December 22.",
+      "id": "4dtac-camera-derived-touch",
+      "title": "A robot uses cameras for clues about touch",
+      "summary": "Researchers at Arizona State University and their colleagues tested a robot that used two cameras to work out where its fingers touched an object. It succeeded on 44 of 60 tries across three tasks, compared with 38 for the original program.",
+      "details": "A paper cup can crumple if you pinch it too hard. Researchers at Arizona State University and their colleagues wanted to see whether a robot could work out where its fingers touched an object using two cameras. The program with that extra clue succeeded 44 times in 60 tries across three tasks. The original program succeeded 38 times in 60 tries.",
+      "technical_novelty": "The computer estimated where the fingers touched by using the shape of the object and the position of the robot’s fingers.",
+      "engineering_impact": "The extra clue gives the computer information as the robot picks up or releases an object.",
+      "limitations": "The researchers say the gap of six successes alone does not give a firm answer about which version is better.",
+      "evidence_status": "The researchers published their measurements in a paper that has yet to be peer reviewed.",
       "published_at": "2026-12-22",
-      "organization": "Gaussy / DHC",
+      "organization": "Arizona State University and collaborators",
       "source_ids": [
-        "gaussy-kawasaki-dhc-interview",
-        "gaussy-dhc-full-release",
-        "logitoday-dhc-sorting"
+        "arxiv-4dtac"
       ],
-      "time_window": "24h",
-      "body": "DHC uses a machine to sort goods by order at a warehouse in Kawasaki, Japan. On December 22 its supplier reported that productivity in the area for items shipped less often rose to about two and a half times the previous level. Productivity is a way to compare the amount of work done in a given time.\n\nImagine a table covered with things for several parcels. One customer needs one set of things, another needs a different set. Each item has to go to the right place. The staff previously sorted goods with paper lists. The new machine directs items to their destinations. It has two hundred destinations stacked on several levels so that they fit into one area.\n\nOther parts of the warehouse do different jobs. This machine handles sorting for one group of goods. The supplier gave the ratio for that step and did not say how many items passed through it in an hour.",
-      "image": null
-    },
-    {
-      "id": "us-house-s6088-export-controls-vote",
-      "title": "US House votes for new rules on sending chips abroad",
-      "summary": "The US House of Representatives approved a bill on selling certain advanced computer chips overseas. Three hundred and thirty-one members voted for it, and none voted against it.",
-      "details": "In Washington on December 21, the US House of Representatives approved a bill about sending some advanced computer chips abroad. Three hundred and thirty-one members voted for it, and none voted against it. Another 101 members did not vote. The Senate, the other chamber of Congress, had already approved the bill.",
-      "technical_novelty": "The bill includes permits for certain chip shipments and rules for using some advanced computers from far away.",
-      "engineering_impact": "Powerful chips can help teach programs to recognize objects and control robots.",
-      "limitations": "Both chambers approved the bill. When this report was prepared, the next step was for the president to consider the bill.",
-      "evidence_status": "The US House of Representatives published the vote total.",
-      "published_at": "2026-12-21",
-      "organization": "U.S. House of Representatives",
-      "source_ids": [
-        "house-clerk-s6088-roll-call",
-        "govinfo-s6088-enrolled",
-        "ap-house-s6088",
-        "reuters-chip-export-vote"
-      ],
-      "time_window": "24h",
-      "body": "In Washington on December 21, the US House of Representatives approved a bill about sending some advanced computer chips abroad. Three hundred and thirty-one members voted for it, and none voted against it. Another 101 members did not vote. The Senate, the other chamber of Congress, had already approved the bill.\n\nComputer chips do calculations. Powerful chips can do the work needed to teach a program to spot objects in pictures, which can help a robot find what it needs to pick up. If the bill takes effect, companies would need permission to ship some advanced chips abroad. The text also includes ways to check where shipments end up.\n\nA person can use an advanced computer from another country by sending it a program over a network. The computer stays in the same place while it does the work. The bill covers some ways of getting access to computing like this. Congress has prepared the approved text for the president after both chambers voted.",
+      "time_window": "72h",
+      "body": "A paper cup can crumple if you pinch it too hard. Researchers at Arizona State University and their colleagues wanted to see whether a robot could work out where its fingers touched an object using two cameras. The program with that extra clue succeeded 44 times in 60 tries across three tasks. The original program succeeded 38 times in 60 tries.\n\nThe cameras showed the work area from different viewpoints. The computer used the pictures to estimate the object’s shape and work out which part might be touching each finger. The team trained both programs with 2,500 examples of successful moves made in a computer copy of the work area. Then they tried the programs with a real robot.\n\nIn the paper cup task, the program with the clue succeeded 17 times in 20 tries. The original program succeeded 15 times. For a try to count, the objects had to stay in place for three seconds after the robot let go. The researchers say the overall gap is still too small, for the number of tries, to draw a firm conclusion.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "How a truck finds itself on a map of a building",
-    "summary": "Inside the Tokyo Ryutsu Center warehouse, the truck could not reliably get its position from satellite signals. It measured distances to walls with laser light and matched them to its map.",
-    "implications": "The truck could find its position indoors that way. A driver watched the test and could take over."
+    "title": "Showing a robot how to move a box",
+    "summary": "At the Fukuyama supply store, a person used remote controls to move the robot. The computer learned from a recording of those movements so it could try picking up and moving a box on its own.",
+    "implications": "Once the robot can move a box, workers can ask how often it needs their help when there are many boxes to move."
   },
   "sources": [
     {
-      "id": "mitsubishi-estate-t2-ramp",
-      "url": "https://www.mec.co.jp/news/detail/2026/12/22_mec261222_t2mec",
-      "domain": "www.mec.co.jp",
-      "organization": "T2 / Mitsubishi Estate",
-      "published_at": "2026-12-22",
-      "title": "T2と三菱地所、自動運転トラックによる物流施設のランプウェイ走行に国内で初めて成功"
-    },
-    {
-      "id": "trucknews-t2-ramp",
-      "url": "https://www.trucknews.biz/article/s122202/",
-      "domain": "www.trucknews.biz",
-      "organization": "Truck News",
-      "published_at": "2026-12-22",
-      "title": "T2と三菱地所／自動運転トラックの物流施設ランプウェイ走行に国内初成功、バース間無人輸送実現へ"
-    },
-    {
-      "id": "rebluetech-kusatsu-results",
-      "url": "https://prtimes.com/main/html/rd/p/000000004.000192803.html",
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
       "domain": "prtimes.com",
-      "organization": "ReBlueTech",
-      "published_at": "2026-12-22",
-      "title": "下水道圧送管の堆積物を映像で確認―滋賀県草津市の実証で、自走式点検ロボットが内径75mmの供用中の管を47m走行"
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
     },
     {
-      "id": "fabscene-rebluetech-kusatsu",
-      "url": "https://fabscene.com/new/news/rebluetech-xbot-75mm-sewer-pipe-inspection-robot-47m/",
-      "domain": "fabscene.com",
-      "organization": "FabScene",
-      "published_at": "2026-12-22",
-      "title": "立命館大発スタートアップ、人が入れない下水道管でロボットの47m走行を実証"
+      "id": "fnn-fukuyama-warehouse",
+      "url": "https://www.fnn.jp/articles/-/1177435",
+      "domain": "www.fnn.jp",
+      "organization": "FNN",
+      "published_at": "2026-12-23",
+      "title": "なんと！ロボットが備蓄物資を自分で運搬　最新の「フィジカルＡＩ」を防災に活用する実証実験　広島・福山市"
     },
     {
-      "id": "sharpa-dexwla-arxiv",
-      "url": "https://arxiv.org/html/2612.35449v1",
+      "id": "murata-whiteboard",
+      "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1223",
+      "domain": "corporate.murata.com",
+      "organization": "Murata Manufacturing",
+      "published_at": "2026-12-23",
+      "title": "力覚情報を活用したフィジカルAIで、条件変化時の作業精度向上を確認"
+    },
+    {
+      "id": "abeja-whiteboard",
+      "url": "https://prtimes.com/main/html/rd/p/000000248.000010628.html",
+      "domain": "prtimes.com",
+      "organization": "ABEJA",
+      "published_at": "2026-12-23",
+      "title": "ABEJA、村田製作所と共同し、力覚情報を活用したフィジカルAIで条件変化時の精度向上を確認"
+    },
+    {
+      "id": "algomatic-yubi-gripper",
+      "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+      "domain": "prtimes.com",
+      "organization": "Algomatic Dynamics",
+      "published_at": "2026-12-23",
+      "title": "Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始"
+    },
+    {
+      "id": "robotstart-yubi-gripper",
+      "url": "https://robotstart.info/article/2026/12/23/382775.html",
+      "domain": "robotstart.info",
+      "organization": "RobotStart",
+      "published_at": "2026-12-23",
+      "title": "ロボットアーム用二指グリッパーを自社通販サイトで販売開始 Algomatic Dynamics"
+    },
+    {
+      "id": "softbank-daiwa-floor",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "domain": "www.softbank.jp",
+      "organization": "SoftBank and Daiwa House Industry",
+      "published_at": "2026-12-22",
+      "title": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始"
+    },
+    {
+      "id": "arxiv-4dtac",
+      "url": "https://arxiv.org/html/2612.36281v1",
       "domain": "arxiv.org",
-      "organization": "Sharpa",
-      "published_at": "2026-12-21",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
-    },
-    {
-      "id": "gaussy-kawasaki-dhc-interview",
-      "url": "https://roboware.ai/news/news_261222",
-      "domain": "roboware.ai",
-      "organization": "Gaussy",
+      "organization": "Arizona State University and collaborators",
       "published_at": "2026-12-22",
-      "title": "DHC様の中核物流センターに「オムニソーター」が導入され、生産性は約2.5倍に向上"
-    },
-    {
-      "id": "gaussy-dhc-full-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000045.000103326.html",
-      "domain": "prtimes.com",
-      "organization": "Gaussy",
-      "published_at": "2026-12-22",
-      "title": "DHCの中核物流センターにGaussyの「オムニソーター」が導入され、生産性は約2.5倍に向上"
-    },
-    {
-      "id": "logitoday-dhc-sorting",
-      "url": "https://www.logi-today.com/1035044",
-      "domain": "www.logi-today.com",
-      "organization": "Logistics Today",
-      "published_at": "2026-12-22",
-      "title": "DHC、ロボ導入で仕分け工程生産性が2.5倍"
-    },
-    {
-      "id": "house-clerk-s6088-roll-call",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "domain": "clerk.house.gov",
-      "organization": "Clerk of the U.S. House of Representatives",
-      "published_at": "2026-12-21",
-      "title": "Roll Call 382: Export Controls Modernization Act"
-    },
-    {
-      "id": "govinfo-s6088-enrolled",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-      "domain": "www.govinfo.gov",
-      "organization": "U.S. Government Publishing Office",
-      "published_at": "2026-12-22",
-      "title": "Export Controls Modernization Act of 2026, S. 6088 (ENR)"
-    },
-    {
-      "id": "ap-house-s6088",
-      "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-21",
-      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
-    },
-    {
-      "id": "reuters-chip-export-vote",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-22",
-      "title": "Morning Bid: Congress turns up the heat on the AI trade"
+      "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation"
     }
   ]
 }
