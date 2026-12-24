@@ -2,177 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-24",
-  "issue_id": "daily-2026-12-24",
+  "issue_date": "2026-12-25",
+  "issue_id": "daily-2026-12-25",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-23T21:16:22Z",
-  "title": "Two ways to give a robot clues about contact",
-  "lead": "Arizona State researchers estimated touch from two cameras and tested the approach on a physical arm. Murata and ABEJA supplied joint torque data to a robot wiping a board whose height or angle had changed.",
+  "generated_at": "2026-12-24T21:13:14Z",
+  "title": "A model picks the pose. A planner moves the arm.",
+  "lead": "Peking University and Maincode Research separated the choice of a gripper’s next pose from the task of finding its path. They tested the approach in simulation and on a physical arm.",
   "news": [
     {
-      "id": "4dtac-camera-derived-touch",
-      "title": "Two cameras helped a robot estimate touch without sensors on its fingers",
-      "summary": "Arizona State University researchers and colleagues tested a way to estimate finger contact from camera images. On a physical robot stacking blocks and paper cups and inserting a plug, the version with estimated touch succeeded in 44 of 60 trials, compared with 38 for the original model.",
-      "details": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.",
-      "technical_novelty": "4DTac estimates where the fingers contact an object and the shape of that contact from camera geometry and gripper pose.",
-      "engineering_impact": "A control model can receive an approximate touch signal on a robot equipped with cameras.",
-      "limitations": "The authors report that the pooled difference between 44 and 38 successes out of 60 was not statistically significant on its own.",
-      "evidence_status": "The authors published the method, protocol and results in a preprint.",
-      "published_at": "2026-12-22",
-      "organization": "Arizona State University and collaborators",
+      "id": "jevbot-one-pass-keyframe-decisions",
+      "title": "Eight decisions give a robot arm its next pose in one model pass",
+      "summary": "Peking University and Maincode Research presented JevBot, software that selects a robot arm’s next pose from an instruction and camera images. After training in simulation, it succeeded in 100 of 120 attempts to pick up four objects on a physical arm.",
+      "details": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.",
+      "technical_novelty": "The model selects eight parts of the next target pose in one evaluation, without generating text.",
+      "engineering_impact": "A separate motion planner finds a path to the target, and the model makes its next decision from fresh observations.",
+      "limitations": "The physical result covers lifting four objects. The 0.331-second figure is decision time on an A800 accelerator.",
+      "evidence_status": "The authors reported their method and test results in a preprint.",
+      "published_at": "2026-12-23",
+      "organization": "Peking University and Maincode Research",
       "source_ids": [
-        "arxiv-4dtac"
+        "arxiv-jevbot"
       ],
       "time_window": "72h",
-      "body": "Arizona State University researchers and colleagues presented 4DTac, a method for estimating what a robot gripper touches from camera images. They tested it on a physical UR5 arm fitted with a two-finger gripper and no tactile sensor. One camera sits at the wrist and another looks at the work area from outside. The software estimates depth from the color images and works out the shape of the nearby object relative to the gripper pads.\n\n4DTac uses that geometry to make a synthetic contact image. Its role is similar to the picture produced by a sensor that looks at the surface of a soft finger pad from within. The control model uses this computed signal along with its other inputs. The researchers trained the two versions for the hardware comparison on 2,500 successful demonstrations generated in a MuJoCo simulation of the test setup. They started from the same control model and used no additional training on the physical arm.\n\nOn the real robot each version got 20 tries at each task. The version with 4DTac succeeded in 20 versus 19 block-stacking trials, 17 versus 15 paper cup trials and seven versus four plug insertions. A trial counted if the result remained stable for three seconds after release. The combined totals were 44 versus 38 out of 60. The authors report that the pooled difference alone was not statistically significant.\n\nCamera placement and the quality of the depth estimate matter for reproducing the result. Geometry errors near the pads can carry through to the estimated contact image.",
+      "body": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.\n\nThe model gives its answer by making eight choices in a single evaluation. These include three coordinates for the gripper’s position, three angles for its orientation and whether the gripper should be open or closed. Together, the choices describe what the researchers call a keyframe, a particular state the arm is meant to reach. A separate motion planner searches for a path to that state. If the planner finds no path, the arm stays in place and the system moves on to a fresh observation.\n\nFirst the researchers trained the model with keyframes selected from demonstrations in simulation. Then it learned from its own simulated attempts, with a reward for finishing the task. Before the physical tests, the researchers adapted the system in a digital model of the RM75. They used no recordings from the physical arm to train it. Each of the four objects got 30 real trials. In the computational comparison, one decision round took 0.331 seconds on an NVIDIA A800 accelerator.\n\nThe average across 18 simulated tasks hides substantial differences. JevBot recorded 100 percent for sweeping into a dustpan and zero for stacking cups. The authors point to close alignment and selecting among similar objects as conditions that remain difficult.",
       "image": null
     },
     {
-      "id": "murata-abeja-whiteboard-torque",
-      "title": "Joint torque helped a robot wipe a repositioned whiteboard",
-      "summary": "Murata and ABEJA changed the height or angle of a whiteboard and compared two ways of controlling a dual-arm robot. The companies say it erased marks more accurately when the model used joint torque alongside images and joint angles.",
-      "details": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.",
-      "technical_novelty": "The model added joint torque while retaining camera images and joint angles as inputs.",
-      "engineering_impact": "The comparison isolates the potential contribution of joint load readings when the work surface moves.",
-      "limitations": "The companies reported a qualitative gain without publishing its size or the number of trials.",
-      "evidence_status": "Murata and ABEJA reported the physical robot test in their public releases.",
+      "id": "printtac-printed-magnetic-fingertips",
+      "title": "A printed touch sensor helps a robot pick up a thin chip",
+      "summary": "Researchers at Westlake University in China presented PrintTac, a robotic fingertip that detects contact through changes in a magnetic field. A real robot picked up a chip in all ten trials with the sensor and in two trials out of ten with vision alone.",
+      "details": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.",
+      "technical_novelty": "Moving magnets and a one-piece printed spring structure replace a cast elastic pad.",
+      "engineering_impact": "The team tested whether a force estimator could move from one printed sensor to a second unit.",
+      "limitations": "The sensor transfer test used two units, and the robot task comparisons used ten trials per task and version.",
+      "evidence_status": "The researchers reported the design and physical trials in a preprint.",
       "published_at": "2026-12-23",
-      "organization": "Murata Manufacturing and ABEJA",
+      "organization": "Westlake University",
       "source_ids": [
-        "murata-whiteboard",
-        "abeja-whiteboard"
-      ],
-      "time_window": "24h",
-      "body": "Murata and ABEJA reported on December 23 that they had tested OpenArm, a dual-arm robot, on wiping letters and patterns off a whiteboard. They changed the height or angle of the board from the setup used in training. One version of the model received camera images and joint angles. The other also received joint torque, a measure of how strongly a drive twists a joint. The companies said the robot erased marks more accurately with that extra input.\n\nWhen an eraser moves along a surface, the load on the arm can change with contact. A picture can tell the robot where the board is, while torque readings provide information about what happens as the arm meets the board. This test changed the geometry of one task and compared operation with and without that extra signal. The companies did not publish the size of the improvement, the measure used to score remaining marks or how many times they repeated the comparison.\n\nThe partners also built a test environment connecting simulation and control models to a physical robot. Murata plans to try it first in its own research and design work. The company named depth, touch and temperature as other possible inputs for future tests. Those measurements may be useful for different kinds of contact, and each needs evaluation on the task where it would be used.\n\nFor a reproduction, the images, angles, joint torques and changed board poses would all be useful. Holding the pose set constant would support a comparison of remaining marks across the two input configurations.",
-      "image": null
-    },
-    {
-      "id": "algomatic-ad-yubi-gripper-sales",
-      "title": "Algomatic Dynamics starts selling a gripper that matches a data glove",
-      "summary": "Japan’s Algomatic Dynamics started selling an assembled two-finger gripper for robot arms. Its fingers match the shape of the company’s glove for recording human movements as robot training examples.",
-      "details": "On December 23, Japan’s Algomatic Dynamics announced that it had started selling a two-finger gripper for robot arms. Its fingers have the same design as the company’s glove for recording human movements, released in October. The idea is to make learning from demonstrations easier. A person picks up an object, the device records the action and the recording provides an example for learning how the robot should move. Matching finger geometry makes it easier to relate the recorded movement to the robot’s mechanism.",
-      "technical_novelty": "The gripper retains YUBI’s fingertip geometry, position relative to the camera and 30-millimeter distance between finger axes.",
-      "engineering_impact": "A preassembled gripper reduces setup work for collecting demonstrations. Each robot still needs a suitable mount and control connection.",
-      "limitations": "The company gave prices and specifications. It did not publish comparative training results.",
-      "evidence_status": "Algomatic Dynamics announced the hardware specifications and start of sales.",
-      "published_at": "2026-12-23",
-      "organization": "Algomatic Dynamics",
-      "source_ids": [
-        "algomatic-yubi-gripper",
-        "robotstart-yubi-gripper"
-      ],
-      "time_window": "24h",
-      "body": "On December 23, Japan’s Algomatic Dynamics announced that it had started selling a two-finger gripper for robot arms. Its fingers have the same design as the company’s glove for recording human movements, released in October. The idea is to make learning from demonstrations easier. A person picks up an object, the device records the action and the recording provides an example for learning how the robot should move. Matching finger geometry makes it easier to relate the recorded movement to the robot’s mechanism.\n\nThe gripper is delivered assembled and adjusted. Algomatic Dynamics based it on YUBI, an openly published design. It retains the fingertip shape, the location of the camera relative to the fingers and the 30-millimeter spacing between finger axes. The company lists a weight of about 244 grams without the mounting bracket. The gripper includes a wrist camera and a motor that moves the fingers. The supplier attributes the reduced weight to its own polymer gears.\n\nThe listed price is 115,000 yen before tax for either the left- or right-hand version. The mounting bracket for OpenArm 2.0 is sold separately, and the supplier plans support for more arms. The camera records the object, while the actuator can report the position of the fingers. A training setup still needs to relate both streams to the demonstration. The release contains no comparative results on how well a learned task runs on this gripper.\n\nThe glove records video at up to 120 frames per second and finger opening at 100 samples per second, so the streams need to be aligned in time. The gripper drive has a 12-bit magnetic position encoder, and the package includes a USB interface board. The gripper uses a 12-volt DC supply.",
-      "image": null
-    },
-    {
-      "id": "softbank-daiwa-raised-floor-trial",
-      "title": "SoftBank and Daiwa House start testing robotics for raised-floor supports",
-      "summary": "SoftBank and Daiwa House Industry began a joint investigation into automating construction work. Their first task is to have a humanoid robot apply adhesive and place supports that hold up raised floor panels.",
-      "details": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.",
-      "technical_novelty": "The partners plan to combine rule-driven movements from simulation with records of remotely operated movements on a test rig.",
-      "engineering_impact": "The builder defines site constraints and quality criteria. The technology partner supplies the model, computing and networking.",
-      "limitations": "The companies announced the start of testing. They gave no robot model or measured success rate.",
-      "evidence_status": "SoftBank and Daiwa House Industry described the program and their roles in a joint release.",
-      "published_at": "2026-12-22",
-      "organization": "SoftBank and Daiwa House Industry",
-      "source_ids": [
-        "softbank-daiwa-floor"
+        "arxiv-printtac"
       ],
       "time_window": "72h",
-      "body": "SoftBank and Japanese builder Daiwa House Industry announced on December 22 that they had begun a joint study of construction automation. They selected the installation of supports for raised floor panels as their first task. A robot is to apply adhesive and set each support in place. The partners plan to train a model using records from a computer simulation and a physical test rig, then measure how often it completes the task on the rig.\n\nSoftBank is responsible for computing, networking, simulation and model development. Daiwa House chooses the activity and defines safety and quality criteria and constraints on the site. The partners plan to use three-dimensional site data to recreate the work environment and robot in simulation. There they will record motions produced under preset rules. On the physical rig, they will collect motion records while operating the robot remotely. Both sets of records will be used to train the model before the tests.\n\nThe companies pointed to shortages of skilled workers and difficulty passing on installation techniques. Building sites also change as work progresses, and reliable networks are not available everywhere. A test of one operation gives the partners a place to define what data to collect and how to score the work. The announcement does not identify the robot model or report the results of installing a support. The accompanying pictures illustrate the proposed approach.\n\nA shared description of tool and support positions would make it easier to combine records from both environments. The partners plan to define what data to collect and how to score placement on the physical rig, then refine the test as the work progresses.",
+      "body": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.\n\nContact bends a spring structure printed as a single piece and shifts magnets attached to a small plate. Five three-axis magnetic sensors record the change in field. A separate program estimates force from those readings. The team attached the contact surface separately so it could be replaced in under a minute, according to the paper. It trained the force estimator on one sensor and applied it to a separately fabricated second unit without recalibrating or retraining. Mean absolute error for force pressing straight into the pad rose from 0.345 to 0.705 newtons in a measured range up to 25 newtons.\n\nThe robot tests compared ten trials per version for each task under matched starting conditions. The system with touch succeeded nine times versus four for plug insertion and nine versus three for whiteboard wiping. The controller learned from recorded demonstrations. It used a diffusion policy, a model that iteratively refines a candidate motion. In operation it proposed a short sequence of movements, carried out the first part and took another sensor reading before planning the next part. That arrangement lets the controller revise its movements as contact changes.\n\nThe two axes of force showed different transfer behavior. Mean absolute error for force along the pad moved from 0.196 to 0.202 newtons between the two specimens. A reproduction should compare the errors for pressing and sliding separately.",
       "image": null
     },
     {
-      "id": "fukuyama-disaster-stockpile-pilot",
-      "title": "Fukuyama tests a robot for rotating municipal emergency supplies",
-      "summary": "Fukuyama, Japan, tested which parts of replacing emergency supplies it could assign to a robot on December 22 and 23. Participants used a Unitree G1-D and examined when people needed to operate or assist it.",
-      "details": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.",
-      "technical_novelty": "The team tested a humanoid-style robot alongside a separately configured automated cart.",
-      "engineering_impact": "The city can assess labor across the whole stock rotation, including setup and operator assistance.",
-      "limitations": "The pilot covered one storehouse. The report gives no count of moves, cycle time or intervention rate.",
-      "evidence_status": "Participant GMO AIR and broadcaster FNN reported on the trial.",
-      "published_at": "2026-12-23",
-      "organization": "City of Fukuyama, SoftBank, GMO AIR and Asratec",
+      "id": "mabuchi-ir-b5bza-transport-drive",
+      "title": "Mabuchi starts selling a 640-watt motor for transport robots",
+      "summary": "Japan’s Mabuchi Motor started selling the IR-B5BZA brushless motor and two versions of its controller. It designed the drive for transport vehicles that need to start smoothly and move slowly in factories and warehouses.",
+      "details": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.",
+      "technical_novelty": "An electromagnetic rotor angle sensor lets the controller track the shaft at low speed.",
+      "engineering_impact": "The controller takes speed commands over a shared communications line and reports current and rotation readings.",
+      "limitations": "The supplier published drive specifications. It gave no stopping error for a loaded vehicle or price for the package.",
+      "evidence_status": "Mabuchi announced the launch and the specifications. Trade outlet FabScene also reported the release.",
+      "published_at": "2026-12-24",
+      "organization": "Mabuchi Motor",
       "source_ids": [
-        "gmo-fukuyama-warehouse",
-        "fnn-fukuyama-warehouse"
+        "mabuchi-ir-b5bza-release",
+        "fabscene-mabuchi-640w"
       ],
       "time_window": "24h",
-      "body": "Fukuyama, in Japan’s Hiroshima Prefecture, tested whether a robot could help move municipal emergency supplies around a storehouse. Food and other supplies have to be replaced as expiration dates approach. On December 22 and 23, at a storage site in the Rose Arena complex, participants checked which moves a robot could handle and when a person needed to operate or help it. They used a Unitree G1-D, a machine with a humanoid upper body.\n\nThe city ran the project, SoftBank coordinated it and GMO AIR loaned and configured the robot, supported the work and recorded results. Asratec set up a separate automated cart, a vehicle that can move loads along a route. The announcement describes a test of replacing and moving stored supplies. FNN showed the robot picking up a box and placing it on a pad with a sensor. It reported that the robot learned from demonstrations recorded using remote control. The partners began developing the trial in September and moved to on-site testing in December.\n\nThe savings will depend on more than how quickly a robot moves an item. Someone needs to set up the work area, supervise the operation and step in where needed. Changes to storage locations could add setup time. GMO AIR said it would help the city examine the findings. Its announcement does not say how many items were moved, what loads were tested or how the total labor compared with replacing the supplies by hand.\n\nSeparate logs for the robot, cart and human interventions would give a better basis for measuring sustained throughput. FNN reported that the team considered the effect of low light in the storehouse. To judge continuous operation, it would also be useful to know how many boxes the team could handle in sequence.",
+      "body": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.\n\nIn a brushless motor, electronics switch current through the windings. Mabuchi uses a resolver, an electromagnetic sensor that reads the angle of the turning motor shaft. The supplier lists 15-bit-equivalent angle resolution, roughly 32,000 distinguishable positions in one revolution. That specification describes how finely the sensor divides a turn. Mabuchi says the motor can be controlled from a standstill and can turn smoothly at low speeds. Its announcement does not report the stopping error of a loaded transport robot.\n\nThe DR-60FC1 and DR-60FC3 controllers both connect over CAN, a communications link used by devices inside machines. They can receive speed commands and report readings such as current and motor speed. One version includes a resistor for terminating the communications line and the other does not. The current product offers speed control. Controls for turning force and shaft position are listed as in preparation. The company also plans to offer a gearbox and an electromagnetic brake as options.\n\nMabuchi directs teams developing their own controller to contact it about processing the resolver signal. It lists splash resistance equivalent to IPX4 for the motor and the matching controllers. Mabuchi also says the pair complies with Class B of CISPR 32, a standard limiting electromagnetic emissions.",
+      "image": null
+    },
+    {
+      "id": "renesas-atom-humanoid-chip-agreement",
+      "title": "Renesas and Atom agree to develop chips for human-shaped robots",
+      "summary": "Japan’s Renesas Electronics and Atom signed a framework agreement to work on semiconductor components for humanoid robots. Renesas will also explore using Atom’s robots at its chip manufacturing sites.",
+      "details": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.",
+      "technical_novelty": "Atom will pass on robot requirements and evaluation results as an early user of the components.",
+      "engineering_impact": "The companies intend to measure control delay, power use and heat on an integrated robot.",
+      "limitations": "The announcement gives no chip model, manufacturing schedule or factory test results.",
+      "evidence_status": "Both companies announced the agreement. Reuters reported the announcement separately.",
+      "published_at": "2026-12-24",
+      "organization": "Renesas Electronics and Atom",
+      "source_ids": [
+        "renesas-atom-mou",
+        "reuters-renesas-atom"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.\n\nThe agreement covers chips for running the software that chooses actions, driving motors, processing sensor readings, communicating and managing power. Those functions have different demands even when they share a robot. The motor drives need power while the computer is processing fresh sensor readings and choosing a movement. For an integrated machine the companies propose checking how quickly it responds to commands, how much power it draws, how much heat it produces, how safely it operates and how long it can run continuously. Product quality and the ability to supply parts are separate questions for a potential production program.\n\nThe factory side of the project starts with possible jobs such as transporting components and inspecting equipment. Some sites use cleanrooms, spaces where airborne particles are kept under tight control. The agreement explicitly calls for checking cleanliness, static electricity and safe operation near people. Renesas says it would decide whether to introduce robots in stages based on test results, safety and cost. The announcement names no factory, specific chip or order quantity.\n\nA chip’s benchmark and the delay of a complete robot measure different things. The latter includes the time from a sensor reading to a motor response. The published plan places that measurement after chips and control software are integrated on the machine.",
+      "image": null
+    },
+    {
+      "id": "booster-t2-skydive-ring-placement",
+      "title": "Four cameras show a humanoid sliding rings onto a post",
+      "summary": "Booster Robotics showed its T2 humanoid picking up colored rings and sliding them onto a wooden post. A control screen shows four camera views and separate controls for small gripper movements and turns.",
+      "details": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.",
+      "technical_novelty": "The console combines views from the head, body and both wrists.",
+      "engineering_impact": "The views put the whole work area and the gripper’s approach to a ring on the same screen.",
+      "limitations": "The video gives no trial success rate or measure of how much control a person exercised.",
+      "evidence_status": "Booster Robotics published the demonstration, and RobotStart independently described what it showed.",
+      "published_at": "2026-12-23",
+      "organization": "Booster Robotics",
+      "source_ids": [
+        "booster-ring-demo",
+        "robotstart-booster-ring"
+      ],
+      "time_window": "72h",
+      "body": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.\n\nTo thread a ring, the gripper needs to bring the ring’s opening over the post and lower it at the right angle. A ring can catch even when its center is close to the right place if the rim is tilted. The console has separate buttons to move along three directions or turn the gripper. It shows three pairs of settings for step size: one centimeter and five degrees, three centimeters and ten degrees, or six centimeters and twenty degrees. The console also reports differences between commanded and observed motion.\n\nIn one movement highlighted by RobotStart, the screen showed a deviation of 0.6 centimeters forward and 0.1 centimeters down when the arm was told to lower the ring. That display refers to one movement in the recording. The wrist views have markers for a reference point at the end of the tool. Another readout can show the distance to a point selected on the screen.\n\nCommand and movement data are particularly relevant near contact, when the opening has little room to clear the post. The demonstration shows the interface. It does not disclose how the deviation is calculated or how many placements this setup attempted.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Contact estimates meet physical robot tests",
-    "summary": "The Arizona team inferred where a gripper touched from geometry. Murata and ABEJA used joint torque readings to help a robot wipe a board in a new position.",
-    "implications": "The Arizona team published trial counts and found that the six-success gap out of 60 was inconclusive on its own. Murata and ABEJA reported the direction of improvement without giving the size of the effect."
+    "title": "JevBot makes a single model pass per arm decision",
+    "summary": "The decision model picks the next target for the gripper. A separate planner determines the path, and the system then takes a fresh look at the workspace.",
+    "implications": "A model round took 0.331 seconds on an NVIDIA A800. To time a complete operation, a team would also need to measure path planning and physical movement."
   },
   "sources": [
     {
-      "id": "arxiv-4dtac",
-      "url": "https://arxiv.org/html/2612.36281v1",
+      "id": "arxiv-jevbot",
+      "url": "https://arxiv.org/html/2612.38446v1",
       "domain": "arxiv.org",
-      "organization": "Arizona State University and collaborators",
-      "published_at": "2026-12-22",
-      "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation"
-    },
-    {
-      "id": "murata-whiteboard",
-      "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1223",
-      "domain": "corporate.murata.com",
-      "organization": "Murata Manufacturing",
+      "organization": "Peking University and Maincode Research",
       "published_at": "2026-12-23",
-      "title": "力覚情報を活用したフィジカルAIで、条件変化時の作業精度向上を確認"
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
     },
     {
-      "id": "abeja-whiteboard",
-      "url": "https://prtimes.com/main/html/rd/p/000000248.000010628.html",
-      "domain": "prtimes.com",
-      "organization": "ABEJA",
+      "id": "arxiv-printtac",
+      "url": "https://arxiv.org/html/2612.39576v1",
+      "domain": "arxiv.org",
+      "organization": "Westlake University",
       "published_at": "2026-12-23",
-      "title": "ABEJA、村田製作所と共同し、力覚情報を活用したフィジカルAIで条件変化時の精度向上を確認"
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning"
     },
     {
-      "id": "algomatic-yubi-gripper",
-      "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
-      "domain": "prtimes.com",
-      "organization": "Algomatic Dynamics",
+      "id": "mabuchi-ir-b5bza-release",
+      "url": "https://ssl4.eir-parts.net/doc/6592/ir_material3/295682/00.pdf",
+      "domain": "ssl4.eir-parts.net",
+      "organization": "Mabuchi Motor",
+      "published_at": "2026-12-24",
+      "title": "高出力ブラシレスモーター「IR-B5BZA」と専用コントローラー「DR-60FC1/DR-60FC3」の販売を開始"
+    },
+    {
+      "id": "fabscene-mabuchi-640w",
+      "url": "https://fabscene.com/new/news/mabuchi-ir-b5bza-brushless-motor/",
+      "domain": "fabscene.com",
+      "organization": "FabScene",
+      "published_at": "2026-12-24",
+      "title": "マブチモーター、搬送ロボット向けに定格640Wのモーターを発売"
+    },
+    {
+      "id": "renesas-atom-mou",
+      "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+      "domain": "www.renesas.com",
+      "organization": "Renesas Electronics and Atom",
+      "published_at": "2026-12-24",
+      "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業"
+    },
+    {
+      "id": "reuters-renesas-atom",
+      "url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-24",
+      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips"
+    },
+    {
+      "id": "booster-ring-demo",
+      "url": "https://www.youtube.com/watch?v=bLSgZPLNvGE",
+      "domain": "www.youtube.com",
+      "organization": "Booster Robotics",
       "published_at": "2026-12-23",
-      "title": "Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始"
+      "title": "Ring Toss Challenge"
     },
     {
-      "id": "robotstart-yubi-gripper",
-      "url": "https://robotstart.info/article/2026/12/23/382775.html",
+      "id": "robotstart-booster-ring",
+      "url": "https://robotstart.info/article/2026/12/24/382779.html",
       "domain": "robotstart.info",
       "organization": "RobotStart",
-      "published_at": "2026-12-23",
-      "title": "ロボットアーム用二指グリッパーを自社通販サイトで販売開始 Algomatic Dynamics"
-    },
-    {
-      "id": "softbank-daiwa-floor",
-      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
-      "domain": "www.softbank.jp",
-      "organization": "SoftBank and Daiwa House Industry",
-      "published_at": "2026-12-22",
-      "title": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始"
-    },
-    {
-      "id": "gmo-fukuyama-warehouse",
-      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
-      "domain": "prtimes.com",
-      "organization": "GMO AIR",
-      "published_at": "2026-12-23",
-      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
-    },
-    {
-      "id": "fnn-fukuyama-warehouse",
-      "url": "https://www.fnn.jp/articles/-/1177435",
-      "domain": "www.fnn.jp",
-      "organization": "FNN",
-      "published_at": "2026-12-23",
-      "title": "なんと！ロボットが備蓄物資を自分で運搬　最新の「フィジカルＡＩ」を防災に活用する実証実験　広島・福山市"
+      "published_at": "2026-12-24",
+      "title": "ヒューマノイド「Booster T2」がSkydiveを活用し輪投げに挑戦　4つのカメラ映像を見ながらリングを支柱へ"
     }
   ]
 }

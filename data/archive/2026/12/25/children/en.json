@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-25",
+  "issue_id": "daily-2026-12-25",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-24T21:13:14Z",
+  "title": "How to get a ring onto a post",
+  "lead": "A robot in a new demonstration picks up colored rings and slides them onto a wooden post. Its screen shows the work from four places, including both wrists.",
+  "news": [
+    {
+      "id": "booster-t2-skydive-ring-placement",
+      "title": "Getting a ring onto a post takes a good view",
+      "summary": "Booster Robotics showed a robot picking up colored rings and putting them on a wooden post. Its screen showed four camera views, including one from each wrist.",
+      "details": "Booster Robotics showed a robot standing at a table with colored rings and a wooden post. The robot picked up a ring with a tool at the end of one arm, moved it over the post and lowered it into place. Four camera views on the control screen showed what was happening from different sides.",
+      "technical_novelty": "Cameras on the robot’s head, body and wrists show the same workspace from four places.",
+      "engineering_impact": "A wide view shows where the post is, while an image from the wrist shows the gap beside the ring.",
+      "limitations": "The recording does not tell us how many tries there were or when a person helped.",
+      "evidence_status": "The maker published the video, and RobotStart described the actions and readouts.",
+      "published_at": "2026-12-23",
+      "organization": "Booster Robotics",
+      "source_ids": [
+        "booster-ring-demo",
+        "robotstart-booster-ring"
+      ],
+      "time_window": "72h",
+      "body": "Booster Robotics showed a robot standing at a table with colored rings and a wooden post. The robot picked up a ring with a tool at the end of one arm, moved it over the post and lowered it into place. Four camera views on the control screen showed what was happening from different sides.\n\nImagine looking straight down at the ring. Its hole might look as though it is right above the post. From the side you might see that the ring is tilted and that its edge could hit the wood. Two cameras on the robot’s wrists show the work close to its hands, and two farther away show more of the table.\n\nThe screen also has buttons for asking the robot to move or turn a little at a time. It can show how far the real movement differed from the one asked for. The video leaves open how many rings the robot could place in a row and how often a person would have to help.",
+      "image": null
+    },
+    {
+      "id": "printtac-printed-magnetic-fingertips",
+      "title": "Magnets give a robot finger a clue when it touches something",
+      "summary": "Westlake University researchers in China printed a spring for a robot finger and added magnets. With this touch sensor a robot lifted a thin chip in ten tries out of ten, compared with two using camera pictures alone.",
+      "details": "Researchers at China’s Westlake University wanted a robot to pick up a thin chip. The edge can be easy for a gripper to miss. The team made a robot finger that tells the computer when it touches the chip by measuring how magnets move inside the finger.",
+      "technical_novelty": "When an object presses on the finger, the spring bends and the magnets move.",
+      "engineering_impact": "The robot can use the extra clue when it chooses how to move after touching an object.",
+      "limitations": "The researchers ran ten attempts for each version of the chip task.",
+      "evidence_status": "The team reported its experiments in a paper that has yet to be reviewed by other scientists.",
+      "published_at": "2026-12-23",
+      "organization": "Westlake University",
+      "source_ids": [
+        "arxiv-printtac"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at China’s Westlake University wanted a robot to pick up a thin chip. The edge can be easy for a gripper to miss. The team made a robot finger that tells the computer when it touches the chip by measuring how magnets move inside the finger.\n\nThink of a button that moves down when you press it and springs back when you let go. An object pushes on a plate in the robot finger, bending a small spring made with a 3D printer. Magnets attached to that plate move along with it. Other parts measure the change around the magnets so the computer can work out how hard the object is pressing.\n\nThe robot lifted the chip in ten tries out of ten with the extra touch clue. Using pictures alone, it managed two out of ten. In a separate whiteboard task the scores were nine and three. These are results from small sets of tests. The team could change the surface of the finger separately when it needed a different tip.",
+      "image": null
+    },
+    {
+      "id": "jevbot-one-pass-keyframe-decisions",
+      "title": "The robot chooses where to put its hand first",
+      "summary": "Peking University and Maincode Research tested software that chooses where a robot’s hand should go next. The physical robot lifted and held its target in 100 of 120 tries.",
+      "details": "Researchers from Peking University and Maincode Research tested a program for a robot arm that picks up objects. On a real robot, they asked it to grab and lift one of four things. The robot picked up and held the right object in 100 of 120 tries. The team used each object 30 times.",
+      "technical_novelty": "One program chooses where the fingers should go, and another works out a path to that spot.",
+      "engineering_impact": "After moving, the robot can use a fresh picture to choose where to put its hand next.",
+      "limitations": "The physical test used four objects, with 30 tries for each.",
+      "evidence_status": "The researchers published how they trained the program and what happened in the tests.",
+      "published_at": "2026-12-23",
+      "organization": "Peking University and Maincode Research",
+      "source_ids": [
+        "arxiv-jevbot"
+      ],
+      "time_window": "72h",
+      "body": "Researchers from Peking University and Maincode Research tested a program for a robot arm that picks up objects. On a real robot, they asked it to grab and lift one of four things. The robot picked up and held the right object in 100 of 120 tries. The team used each object 30 times.\n\nImagine reaching for a cup with a plate in front of it. First you choose where your fingers need to go to hold the cup. Then you move your hand along a path that gets there. The team gave those jobs to two programs. One uses pictures and an instruction to choose where to put the fingers. The other plans a path.\n\nThe team first collected examples in a computer model and let the program practice there. Then they ran it on the real arm. The separate computer tests showed that the program managed the dustpan task, while it scored no successes at stacking cups.",
+      "image": null
+    },
+    {
+      "id": "mabuchi-ir-b5bza-transport-drive",
+      "title": "A motor helps a warehouse cart ease away from a stop",
+      "summary": "Japan’s Mabuchi Motor started selling a motor for carts that carry loads around warehouses. A sensor can spot even a small turn of the motor’s axle. That helps the cart move slowly.",
+      "details": "Japan’s Mabuchi Motor started selling a motor for carts that move supplies around warehouses and factories. A cart may have to move very slowly when it comes up to a shelf or leaves a loading spot. The motor has a sensor that tells the controller whether its turning shaft has moved, even when it starts with a tiny turn.",
+      "technical_novelty": "The motor’s controller gets a reading of how far the shaft has turned.",
+      "engineering_impact": "Even a small turn can tell the controller that the cart is starting to move.",
+      "limitations": "The company gave details of the motor and gave no stopping measurements for a loaded cart.",
+      "evidence_status": "The manufacturer announced the launch, and Japanese trade outlet FabScene explained the design.",
+      "published_at": "2026-12-24",
+      "organization": "Mabuchi Motor",
+      "source_ids": [
+        "mabuchi-ir-b5bza-release",
+        "fabscene-mabuchi-640w"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Mabuchi Motor started selling a motor for carts that move supplies around warehouses and factories. A cart may have to move very slowly when it comes up to a shelf or leaves a loading spot. The motor has a sensor that tells the controller whether its turning shaft has moved, even when it starts with a tiny turn.\n\nImagine the hand of a clock moving between two marks. You might be able to see that it has moved long before it reaches the next mark. The new motor’s sensor can divide a whole turn into many small steps. A controller reads those steps and can tell the motor to turn a little faster or slower.\n\nThe motor is rated at 640 watts. Watts describe how much work it can do over time. To learn how smoothly an actual cart carrying a load starts and where it stops, a team would have to test the whole vehicle. The company has not published those measurements.",
+      "image": null
+    },
+    {
+      "id": "renesas-atom-humanoid-chip-agreement",
+      "title": "A chip maker and a robot builder plan a factory test",
+      "summary": "Japan’s Renesas and Atom agreed to work on chips for robots. They also plan to see whether a human-shaped robot can carry parts or check equipment at a chip factory.",
+      "details": "Two Japanese companies agreed to work together on chips for a human-shaped robot and see what the machine might do in a factory. Atom builds the robot, and Renesas makes chips. Carrying parts and checking equipment are two possible jobs. The companies have shared the plan and haven’t reported results from those jobs.",
+      "technical_novelty": "The robot builder will tell the chip maker what each part needs to do.",
+      "engineering_impact": "The factory can see whether a robot might help carry parts or check machines.",
+      "limitations": "The companies announced possible jobs to test and have yet to report results.",
+      "evidence_status": "Both companies announced the agreement, which Reuters also reported.",
+      "published_at": "2026-12-24",
+      "organization": "Renesas Electronics and Atom",
+      "source_ids": [
+        "renesas-atom-mou",
+        "reuters-renesas-atom"
+      ],
+      "time_window": "24h",
+      "body": "Two Japanese companies agreed to work together on chips for a human-shaped robot and see what the machine might do in a factory. Atom builds the robot, and Renesas makes chips. Carrying parts and checking equipment are two possible jobs. The companies have shared the plan and haven’t reported results from those jobs.\n\nA chip is a small part with electrical circuits inside it. Some chips help a computer choose a movement. Others pass along a reading from a sensor or control the motors. Atom will tell Renesas what the robot needs. The two companies will check how much electricity the machine uses and how much heat it gives off with the chips fitted.\n\nSome factories have rooms that keep tiny specks of dust out of the air. A robot that works there must meet rules for cleanliness and move safely around people. Renesas plans to use test results and costs to decide where it makes sense to try the robots next.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Wrist cameras show where a ring might catch",
+    "summary": "The robot in Booster Robotics’ video picks up a ring from a table. Its wrist cameras show the gap between the ring and the post.",
+    "implications": "A tilted ring can catch on the wood. A view from the side helps show the tilt before the ring comes down."
+  },
+  "sources": [
+    {
+      "id": "booster-ring-demo",
+      "url": "https://www.youtube.com/watch?v=bLSgZPLNvGE",
+      "domain": "www.youtube.com",
+      "organization": "Booster Robotics",
+      "published_at": "2026-12-23",
+      "title": "Ring Toss Challenge"
+    },
+    {
+      "id": "robotstart-booster-ring",
+      "url": "https://robotstart.info/article/2026/12/24/382779.html",
+      "domain": "robotstart.info",
+      "organization": "RobotStart",
+      "published_at": "2026-12-24",
+      "title": "ヒューマノイド「Booster T2」がSkydiveを活用し輪投げに挑戦　4つのカメラ映像を見ながらリングを支柱へ"
+    },
+    {
+      "id": "arxiv-printtac",
+      "url": "https://arxiv.org/html/2612.39576v1",
+      "domain": "arxiv.org",
+      "organization": "Westlake University",
+      "published_at": "2026-12-23",
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning"
+    },
+    {
+      "id": "arxiv-jevbot",
+      "url": "https://arxiv.org/html/2612.38446v1",
+      "domain": "arxiv.org",
+      "organization": "Peking University and Maincode Research",
+      "published_at": "2026-12-23",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+    },
+    {
+      "id": "mabuchi-ir-b5bza-release",
+      "url": "https://ssl4.eir-parts.net/doc/6592/ir_material3/295682/00.pdf",
+      "domain": "ssl4.eir-parts.net",
+      "organization": "Mabuchi Motor",
+      "published_at": "2026-12-24",
+      "title": "高出力ブラシレスモーター「IR-B5BZA」と専用コントローラー「DR-60FC1/DR-60FC3」の販売を開始"
+    },
+    {
+      "id": "fabscene-mabuchi-640w",
+      "url": "https://fabscene.com/new/news/mabuchi-ir-b5bza-brushless-motor/",
+      "domain": "fabscene.com",
+      "organization": "FabScene",
+      "published_at": "2026-12-24",
+      "title": "マブチモーター、搬送ロボット向けに定格640Wのモーターを発売"
+    },
+    {
+      "id": "renesas-atom-mou",
+      "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+      "domain": "www.renesas.com",
+      "organization": "Renesas Electronics and Atom",
+      "published_at": "2026-12-24",
+      "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業"
+    },
+    {
+      "id": "reuters-renesas-atom",
+      "url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-24",
+      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips"
+    }
+  ]
+}

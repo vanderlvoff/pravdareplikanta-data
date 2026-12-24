@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-25",
+  "issue_id": "daily-2026-12-25",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-24T21:13:14Z",
+  "title": "When a magnet gives a robot a sense of touch",
+  "lead": "Westlake University researchers built a fingertip that measures how magnets shift under pressure. They tried a physical robot with and without that extra input.",
+  "news": [
+    {
+      "id": "printtac-printed-magnetic-fingertips",
+      "title": "A moving magnet tells a robot finger when it has touched something",
+      "summary": "Westlake University researchers made a fingertip in which the pressure from an object shifts magnets. They tested whether those readings helped a robot lift a thin chip and wipe a board.",
+      "details": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.",
+      "technical_novelty": "Moving magnets and a one-piece printed spring structure replace a cast elastic pad.",
+      "engineering_impact": "The team tested whether a force estimator could move from one printed sensor to a second unit.",
+      "limitations": "The sensor transfer test used two units, and the robot task comparisons used ten trials per task and version.",
+      "evidence_status": "The researchers reported the design and physical trials in a preprint.",
+      "published_at": "2026-12-23",
+      "organization": "Westlake University",
+      "source_ids": [
+        "arxiv-printtac"
+      ],
+      "time_window": "72h",
+      "body": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.\n\nContact bends a spring structure printed as a single piece and shifts magnets attached to a small plate. Five three-axis magnetic sensors record the change in field. A separate program estimates force from those readings. The team attached the contact surface separately so it could be replaced in under a minute, according to the paper. It trained the force estimator on one sensor and applied it to a separately fabricated second unit without recalibrating or retraining. Mean absolute error for force pressing straight into the pad rose from 0.345 to 0.705 newtons in a measured range up to 25 newtons.\n\nThe robot tests compared ten trials per version for each task under matched starting conditions. The system with touch succeeded nine times versus four for plug insertion and nine versus three for whiteboard wiping. The controller learned from recorded demonstrations. It used a diffusion policy, a model that iteratively refines a candidate motion. In operation it proposed a short sequence of movements, carried out the first part and took another sensor reading before planning the next part. That arrangement lets the controller revise its movements as contact changes.\n\nTo count a whiteboard attempt as a success, the robot had to clear more than 90 percent of the visible marks within 45 seconds. That gives the nine-versus-three comparison a concrete meaning beyond what the movement looks like in a video.",
+      "image": null
+    },
+    {
+      "id": "booster-t2-skydive-ring-placement",
+      "title": "Four cameras show a humanoid sliding rings onto a post",
+      "summary": "Booster Robotics showed its T2 humanoid picking up colored rings and sliding them onto a wooden post. A control screen shows four camera views and separate controls for small gripper movements and turns.",
+      "details": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.",
+      "technical_novelty": "The console combines views from the head, body and both wrists.",
+      "engineering_impact": "The views put the whole work area and the gripper’s approach to a ring on the same screen.",
+      "limitations": "The video gives no trial success rate or measure of how much control a person exercised.",
+      "evidence_status": "Booster Robotics published the demonstration, and RobotStart independently described what it showed.",
+      "published_at": "2026-12-23",
+      "organization": "Booster Robotics",
+      "source_ids": [
+        "booster-ring-demo",
+        "robotstart-booster-ring"
+      ],
+      "time_window": "72h",
+      "body": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.\n\nTo thread a ring, the gripper needs to bring the ring’s opening over the post and lower it at the right angle. A ring can catch even when its center is close to the right place if the rim is tilted. The console has separate buttons to move along three directions or turn the gripper. It shows three pairs of settings for step size: one centimeter and five degrees, three centimeters and ten degrees, or six centimeters and twenty degrees. The console also reports differences between commanded and observed motion.\n\nIn one movement highlighted by RobotStart, the screen showed a deviation of 0.6 centimeters forward and 0.1 centimeters down when the arm was told to lower the ring. That display refers to one movement in the recording. The wrist views have markers for a reference point at the end of the tool. Another readout can show the distance to a point selected on the screen.\n\nThe camera far from the gripper can show where the post is, while the wrist camera can reveal the small gap between the post and the inside of the ring just before it slides into place.",
+      "image": null
+    },
+    {
+      "id": "jevbot-one-pass-keyframe-decisions",
+      "title": "Pick a place for the gripper, then find the route",
+      "summary": "Peking University and Maincode Research split the job of choosing a gripper’s next position from finding a path to it. The physical robot lifted and held the correct object in 100 of 120 attempts.",
+      "details": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.",
+      "technical_novelty": "The model selects eight parts of the next target pose in one evaluation, without generating text.",
+      "engineering_impact": "A separate motion planner finds a path to the target, and the model makes its next decision from fresh observations.",
+      "limitations": "The physical result covers lifting four objects. The 0.331-second figure is decision time on an A800 accelerator.",
+      "evidence_status": "The authors reported their method and test results in a preprint.",
+      "published_at": "2026-12-23",
+      "organization": "Peking University and Maincode Research",
+      "source_ids": [
+        "arxiv-jevbot"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.\n\nThe model gives its answer by making eight choices in a single evaluation. These include three coordinates for the gripper’s position, three angles for its orientation and whether the gripper should be open or closed. Together, the choices describe what the researchers call a keyframe, a particular state the arm is meant to reach. A separate motion planner searches for a path to that state. If the planner finds no path, the arm stays in place and the system moves on to a fresh observation.\n\nFirst the researchers trained the model with keyframes selected from demonstrations in simulation. Then it learned from its own simulated attempts, with a reward for finishing the task. Before the physical tests, the researchers adapted the system in a digital model of the RM75. They used no recordings from the physical arm to train it. Each of the four objects got 30 real trials. In the computational comparison, one decision round took 0.331 seconds on an NVIDIA A800 accelerator.\n\nThe division of work is easiest to see when a path is blocked. The model can pick a promising place to put the gripper, but the arm stays still if the separate planner cannot find a path there.",
+      "image": null
+    },
+    {
+      "id": "renesas-atom-humanoid-chip-agreement",
+      "title": "Renesas and Atom agree to develop chips for human-shaped robots",
+      "summary": "Japan’s Renesas Electronics and Atom signed a framework agreement to work on semiconductor components for humanoid robots. Renesas will also explore using Atom’s robots at its chip manufacturing sites.",
+      "details": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.",
+      "technical_novelty": "Atom will pass on robot requirements and evaluation results as an early user of the components.",
+      "engineering_impact": "The companies intend to measure control delay, power use and heat on an integrated robot.",
+      "limitations": "The announcement gives no chip model, manufacturing schedule or factory test results.",
+      "evidence_status": "Both companies announced the agreement. Reuters reported the announcement separately.",
+      "published_at": "2026-12-24",
+      "organization": "Renesas Electronics and Atom",
+      "source_ids": [
+        "renesas-atom-mou",
+        "reuters-renesas-atom"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.\n\nThe agreement covers chips for running the software that chooses actions, driving motors, processing sensor readings, communicating and managing power. Those functions have different demands even when they share a robot. The motor drives need power while the computer is processing fresh sensor readings and choosing a movement. For an integrated machine the companies propose checking how quickly it responds to commands, how much power it draws, how much heat it produces, how safely it operates and how long it can run continuously. Product quality and the ability to supply parts are separate questions for a potential production program.\n\nThe factory side of the project starts with possible jobs such as transporting components and inspecting equipment. Some sites use cleanrooms, spaces where airborne particles are kept under tight control. The agreement explicitly calls for checking cleanliness, static electricity and safe operation near people. Renesas says it would decide whether to introduce robots in stages based on test results, safety and cost. The announcement names no factory, specific chip or order quantity.\n\nThe arrangement gives the chip maker a chance to put its components in a robot and then see what the whole machine can do in a workplace it knows. The chip tests and the factory tests answer two different parts of that question.",
+      "image": null
+    },
+    {
+      "id": "mabuchi-ir-b5bza-transport-drive",
+      "title": "Mabuchi starts selling a 640-watt motor for transport robots",
+      "summary": "Japan’s Mabuchi Motor started selling the IR-B5BZA brushless motor and two versions of its controller. It designed the drive for transport vehicles that need to start smoothly and move slowly in factories and warehouses.",
+      "details": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.",
+      "technical_novelty": "An electromagnetic rotor angle sensor lets the controller track the shaft at low speed.",
+      "engineering_impact": "The controller takes speed commands over a shared communications line and reports current and rotation readings.",
+      "limitations": "The supplier published drive specifications. It gave no stopping error for a loaded vehicle or price for the package.",
+      "evidence_status": "Mabuchi announced the launch and the specifications. Trade outlet FabScene also reported the release.",
+      "published_at": "2026-12-24",
+      "organization": "Mabuchi Motor",
+      "source_ids": [
+        "mabuchi-ir-b5bza-release",
+        "fabscene-mabuchi-640w"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.\n\nIn a brushless motor, electronics switch current through the windings. Mabuchi uses a resolver, an electromagnetic sensor that reads the angle of the turning motor shaft. The supplier lists 15-bit-equivalent angle resolution, roughly 32,000 distinguishable positions in one revolution. That specification describes how finely the sensor divides a turn. Mabuchi says the motor can be controlled from a standstill and can turn smoothly at low speeds. Its announcement does not report the stopping error of a loaded transport robot.\n\nThe DR-60FC1 and DR-60FC3 controllers both connect over CAN, a communications link used by devices inside machines. They can receive speed commands and report readings such as current and motor speed. One version includes a resistor for terminating the communications line and the other does not. The current product offers speed control. Controls for turning force and shaft position are listed as in preparation. The company also plans to offer a gearbox and an electromagnetic brake as options.\n\nA fine angle reading can tell the controller that the shaft has just started to turn. How accurately the whole cart stops also depends on the load and how the wheels grip the floor.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A printed finger tracks a magnet to estimate force",
+    "summary": "When an object presses on the fingertip, a printed spring bends. The Westlake University team uses the resulting change in the magnetic field to estimate the force.",
+    "implications": "The physical robot picked up a chip in ten of ten attempts with touch readings, compared with two out of ten with pictures alone."
+  },
+  "sources": [
+    {
+      "id": "arxiv-printtac",
+      "url": "https://arxiv.org/html/2612.39576v1",
+      "domain": "arxiv.org",
+      "organization": "Westlake University",
+      "published_at": "2026-12-23",
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning"
+    },
+    {
+      "id": "booster-ring-demo",
+      "url": "https://www.youtube.com/watch?v=bLSgZPLNvGE",
+      "domain": "www.youtube.com",
+      "organization": "Booster Robotics",
+      "published_at": "2026-12-23",
+      "title": "Ring Toss Challenge"
+    },
+    {
+      "id": "robotstart-booster-ring",
+      "url": "https://robotstart.info/article/2026/12/24/382779.html",
+      "domain": "robotstart.info",
+      "organization": "RobotStart",
+      "published_at": "2026-12-24",
+      "title": "ヒューマノイド「Booster T2」がSkydiveを活用し輪投げに挑戦　4つのカメラ映像を見ながらリングを支柱へ"
+    },
+    {
+      "id": "arxiv-jevbot",
+      "url": "https://arxiv.org/html/2612.38446v1",
+      "domain": "arxiv.org",
+      "organization": "Peking University and Maincode Research",
+      "published_at": "2026-12-23",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+    },
+    {
+      "id": "renesas-atom-mou",
+      "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+      "domain": "www.renesas.com",
+      "organization": "Renesas Electronics and Atom",
+      "published_at": "2026-12-24",
+      "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業"
+    },
+    {
+      "id": "reuters-renesas-atom",
+      "url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-24",
+      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips"
+    },
+    {
+      "id": "mabuchi-ir-b5bza-release",
+      "url": "https://ssl4.eir-parts.net/doc/6592/ir_material3/295682/00.pdf",
+      "domain": "ssl4.eir-parts.net",
+      "organization": "Mabuchi Motor",
+      "published_at": "2026-12-24",
+      "title": "高出力ブラシレスモーター「IR-B5BZA」と専用コントローラー「DR-60FC1/DR-60FC3」の販売を開始"
+    },
+    {
+      "id": "fabscene-mabuchi-640w",
+      "url": "https://fabscene.com/new/news/mabuchi-ir-b5bza-brushless-motor/",
+      "domain": "fabscene.com",
+      "organization": "FabScene",
+      "published_at": "2026-12-24",
+      "title": "マブチモーター、搬送ロボット向けに定格640Wのモーターを発売"
+    }
+  ]
+}
