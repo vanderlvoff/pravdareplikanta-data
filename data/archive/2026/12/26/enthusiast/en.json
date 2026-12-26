@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-26",
+  "issue_id": "daily-2026-12-26",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-25T21:16:41Z",
+  "title": "When a gripper’s fingers do the carrying",
+  "lead": "Researchers in Mississippi and Alabama fitted a robot gripper with moving belts. The belts can turn an apple and pass it along, sparing the arm a return trip to the drop-off point after each pick.",
+  "news": [
+    {
+      "id": "mississippi-alabama-belt-fruit-gripper",
+      "title": "Moving belts pass an apple out of a robot gripper",
+      "summary": "Researchers from Mississippi State University and the University of Alabama tested a two-finger gripper with moving belts. In the lab, collecting five apples took 35 percent less time on average when the belts passed fruit along without a return trip to a drop-off point after each pick.",
+      "details": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.",
+      "technical_novelty": "Moving belts let the fingers hold, turn and hand off fruit.",
+      "engineering_impact": "The arm can avoid returning to the same drop-off position after each apple.",
+      "limitations": "The team compared five layouts on a laboratory rig. Field trials in an orchard were outside the study.",
+      "evidence_status": "The researchers published the mechanism and test results in a preprint.",
+      "published_at": "2026-12-24",
+      "organization": "Mississippi State University and University of Alabama",
+      "source_ids": [
+        "arxiv-fruit-belts"
+      ],
+      "time_window": "72h",
+      "body": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.\n\nWhen the contact surfaces travel in opposite directions, they can turn a fruit between the fingers. Moving them in the same direction carries the fruit out. The researchers fitted the tool to an arm that moves along three straight axes. They designed the opening for fruit 51 to 95 millimeters across. In a separate grip test they tried 42 apples and tomatoes of six types. Once held at a stable angle, all remained in the gripper through detachment and transfer.\n\nThe continuous mode picked 24 of 25 apples in the branch tests. The mode that returned to the drop-off point picked 23 of 25. In all three misses the gripper touched a neighboring branch as it turned the apple to detach it. A camera helped locate the fruit, while space around it still mattered for the detachment motion. The preprint describes tests on a rig in a laboratory.\n\nWith the belts doing the handoff, the arm can move toward the next apple without another run to the drop-off point. A nearby branch can still block the turning motion before the belts have anything to carry.",
+      "image": null
+    },
+    {
+      "id": "figure-the-loop-fleet-learning",
+      "title": "What can 400 robots learn from doing the dishes?",
+      "summary": "Figure AI unveiled The Loop, a facility where humanoid robots wash dishes and load dishwashers. The company says 400 robots send in records of successes and failures every five minutes, giving researchers examples to learn from.",
+      "details": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.",
+      "technical_novelty": "The system pools successful and failed attempts for further training and sends updated software back to the fleet.",
+      "engineering_impact": "Figure wants to compare learning methods on groups of robots working under similar conditions.",
+      "limitations": "The company has not published improvement rates, trial counts or operating costs.",
+      "evidence_status": "Figure reported the facility’s scale and procedure. Trade outlet RobotStart also covered the announcement.",
+      "published_at": "2026-12-22",
+      "organization": "Figure AI",
+      "source_ids": [
+        "figure-the-loop",
+        "robotstart-figure-loop"
+      ],
+      "time_window": "7d",
+      "body": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.\n\nAccording to Figure, all 400 robots send records of successes and failures to a shared destination every five minutes. The company uses that experience for additional training of the models that control the machines and sends updated software back wirelessly. The stated interval applies to collecting experience. Figure did not specify how long the additional training runs or how often an update sets off a new round on the robots.\n\nFigure says it can divide the fleet into groups, keep their surroundings similar and change the reward used for a particular behavior. Learning by trying actions and using a score for the outcome is called reinforcement learning. Groups could then be compared under the same conditions. The announcement gives no counts of completed or failed runs, scores for individual groups or results in kitchens that differ from the research stations.\n\nWhen a robot puts a plate in the wrong place, the resulting record can go into the same collection as successful moves. That gives the researchers examples of what happened when the robot went off course.",
+      "image": null
+    },
+    {
+      "id": "yanling-contact-humanoid-learning",
+      "title": "A humanoid learns where to make contact with a pedal bin",
+      "summary": "ForgeAI and university researchers presented YanLing, a method for adapting human demonstrations to a humanoid robot. In simulation, after a four-centimeter shift of a pedal bin, the robot raised the lid far more often when its controller received feedback about the bin.",
+      "details": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.",
+      "technical_novelty": "The system records where the hands or feet touch moving parts of an object.",
+      "engineering_impact": "A recorded demonstration can be adapted to different object positions and approaches.",
+      "limitations": "The 98.0 and 21.6 percent figures are from simulation. The paper separately describes physical demonstrations.",
+      "evidence_status": "ForgeAI and university researchers presented the method and trials in a preprint.",
+      "published_at": "2026-12-24",
+      "organization": "ForgeAI and university collaborators",
+      "source_ids": [
+        "arxiv-yanling"
+      ],
+      "time_window": "72h",
+      "body": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.\n\nThe team identifies points and moments in a human demonstration when a hand or foot touches part of an object. Those contacts become targets when adapting the motion to the robot’s body. A robot can have different proportions, so matching how it needs to make contact leaves room to change where its arms and feet start. The researchers also varied starting layouts and checked whether the resulting motion could be replayed with an unrestrained robot base in simulation.\n\nThe displaced-bin comparison used 204 paired trials in simulation. An opening beyond one radian, about 57 degrees, met the threshold. The team also showed a physical Unitree G1 opening a refrigerator to retrieve a can and carrying out a paper disposal task. The matched numerical comparison applies to the simulated pedal bin. The researchers did not report an equivalent set of repeated trials for those physical demonstrations.\n\nMoving the bin changes where the foot needs to land. Once it is there, seeing whether the lid opens gives the program another clue about what to do. The comparison tests the value of getting that clue while the task is underway.",
+      "image": null
+    },
+    {
+      "id": "fukuyama-asratec-load-triggered-cart",
+      "title": "Asratec explains how a cart carried Fukuyama’s emergency supplies",
+      "summary": "Japan’s Asratec described the link between a robot loading supplies and a cart taking them to a truck outside a city storehouse. The cart detected its load and traveled on its own. It was set up to return to the pickup point after delivery.",
+      "details": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.",
+      "technical_novelty": "Detecting a load on the platform links the loading operation to the cart’s departure.",
+      "engineering_impact": "One machine loads the cart, and the cart handles the trip between the storehouse and the truck.",
+      "limitations": "Asratec did not give total cycle times, trip counts or intervention rates.",
+      "evidence_status": "Asratec described the route. Trial participant GMO AIR had previously confirmed the use of two machines.",
+      "published_at": "2026-12-25",
+      "organization": "Asratec and City of Fukuyama",
+      "source_ids": [
+        "asratec-fukuyama-cart",
+        "gmo-fukuyama-warehouse"
+      ],
+      "time_window": "24h",
+      "body": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.\n\nAsratec helped set up three functions on the transport robot. It detected a load on the platform, drove itself to the destination and returned to the pickup point after delivery. GMO AI & Robotics Trading, also known as GMO AIR, helped develop the picking and loading motions. Different machines therefore handled the work at the storage point and the trip to the vehicle. Asratec’s description does not specify how the cart determined that unloading was complete at the truck.\n\nThe city rotates emergency food and other supplies as their dates approach. For a labor comparison, teams would need to time the loading queue, the drive and the handoff at the truck. The new account explains what triggered the cart’s departure and where it was set to return. It gives no full cycle time or count of trips completed without help from a person.\n\nThe cart takes over when the first robot has put down its load. In the public demonstration, the new part of the story is where the cart went next: out of the storehouse to a waiting truck.",
+      "image": null
+    },
+    {
+      "id": "tesla-emag-german-merger-clearance",
+      "title": "Why Tesla’s German deal starts with the machines that make parts",
+      "summary": "Germany’s competition regulator cleared Tesla to buy some assets of machine tool maker EMAG. The deal covers metalworking equipment, related intellectual property and staff, all part of making components for products such as humanoid robots.",
+      "details": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.",
+      "technical_novelty": "The assets include systems for electrochemical and laser processing of metal parts.",
+      "engineering_impact": "The regulator considered whether competitors would still have access to machines or finished parts from other suppliers.",
+      "limitations": "The clearance notice gives no price, closing date or robot production plan.",
+      "evidence_status": "Germany’s Federal Cartel Office announced the clearance. Financial media published the announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Bundeskartellamt, Tesla and EMAG",
+      "source_ids": [
+        "bundeskartellamt-tesla-emag",
+        "finanznachrichten-tesla-emag",
+        "ecomento-tesla-emag"
+      ],
+      "time_window": "72h",
+      "body": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.\n\nElectrochemical machining removes material from a metal workpiece using an electric current in a conductive medium. Laser processing uses a focused beam to work on the material. Both are tools for making parts to defined dimensions. The competition office says Tesla uses machines of this kind for several products, including components for humanoid robots. The purchase covers technologies used further upstream than the finished robot, at the stage where manufacturers make its parts.\n\nThe regulator describes Tesla and EMAG as operating at different stages of the supply chain. Tesla uses the equipment, while EMAG supplies it. The office examined whether competing manufacturers would still be able to get suitable machines or source parts from companies that already have them. It concluded that other suppliers remained available. The clearance does not name a transaction closing date or list the robot components Tesla plans to produce with the assets.\n\nA drawing gives a metal part its intended shape. The machine and the people who run it determine how that shape is made. The proposed deal includes equipment, technology rights and the staff who work with them.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A gripper passes fruit along with moving belts",
+    "summary": "Two US university teams tested two ways of collecting apples on one laboratory rig. Passing the fruit along with the belts cut the time for five apples by 35 percent on average.",
+    "implications": "In three misses a nearby branch blocked the gripper during detachment. The belt design still needs room to turn around the fruit."
+  },
+  "sources": [
+    {
+      "id": "arxiv-fruit-belts",
+      "url": "https://arxiv.org/html/2612.41306v1",
+      "domain": "arxiv.org",
+      "organization": "Mississippi State University and University of Alabama",
+      "published_at": "2026-12-24",
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept"
+    },
+    {
+      "id": "figure-the-loop",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "domain": "www.figure.ai",
+      "organization": "Figure AI",
+      "published_at": "2026-12-22",
+      "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale"
+    },
+    {
+      "id": "robotstart-figure-loop",
+      "url": "https://robotstart.info/article/2026/12/23/382771.html",
+      "domain": "robotstart.info",
+      "organization": "RobotStart",
+      "published_at": "2026-12-23",
+      "title": "ヒューマノイド400台の経験を集約して強化学習を行うFigureの研究施設とは"
+    },
+    {
+      "id": "arxiv-yanling",
+      "url": "https://arxiv.org/html/2612.41243v1",
+      "domain": "arxiv.org",
+      "organization": "ForgeAI and university collaborators",
+      "published_at": "2026-12-24",
+      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations"
+    },
+    {
+      "id": "asratec-fukuyama-cart",
+      "url": "https://www.asratec.co.jp/2026/12/25/39680/",
+      "domain": "www.asratec.co.jp",
+      "organization": "Asratec",
+      "published_at": "2026-12-25",
+      "title": "福山市が実施した「備蓄物資の搬送作業省力化に向けた実証実験」への技術協力について"
+    },
+    {
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
+      "domain": "prtimes.com",
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
+    },
+    {
+      "id": "bundeskartellamt-tesla-emag",
+      "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+      "domain": "www.bundeskartellamt.de",
+      "organization": "Bundeskartellamt",
+      "published_at": "2026-12-23",
+      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+    },
+    {
+      "id": "finanznachrichten-tesla-emag",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460061-tesla-darf-teile-der-emag-gruppe-erwerben-019.htm",
+      "domain": "www.finanznachrichten.de",
+      "organization": "Bundeskartellamt via FinanzNachrichten",
+      "published_at": "2026-12-23",
+      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+    },
+    {
+      "id": "ecomento-tesla-emag",
+      "url": "https://ecomento.de/2026/12/24/tesla-darf-teile-von-emag-uebernehmen/",
+      "domain": "ecomento.de",
+      "organization": "ecomento",
+      "published_at": "2026-12-24",
+      "title": "Tesla darf Teile der deutschen EMAG übernehmen"
+    }
+  ]
+}

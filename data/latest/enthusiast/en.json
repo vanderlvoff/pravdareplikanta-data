@@ -2,177 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-25",
-  "issue_id": "daily-2026-12-25",
+  "issue_date": "2026-12-26",
+  "issue_id": "daily-2026-12-26",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-24T21:13:14Z",
-  "title": "When a magnet gives a robot a sense of touch",
-  "lead": "Westlake University researchers built a fingertip that measures how magnets shift under pressure. They tried a physical robot with and without that extra input.",
+  "generated_at": "2026-12-25T21:16:41Z",
+  "title": "When a gripper’s fingers do the carrying",
+  "lead": "Researchers in Mississippi and Alabama fitted a robot gripper with moving belts. The belts can turn an apple and pass it along, sparing the arm a return trip to the drop-off point after each pick.",
   "news": [
     {
-      "id": "printtac-printed-magnetic-fingertips",
-      "title": "A moving magnet tells a robot finger when it has touched something",
-      "summary": "Westlake University researchers made a fingertip in which the pressure from an object shifts magnets. They tested whether those readings helped a robot lift a thin chip and wipe a board.",
-      "details": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.",
-      "technical_novelty": "Moving magnets and a one-piece printed spring structure replace a cast elastic pad.",
-      "engineering_impact": "The team tested whether a force estimator could move from one printed sensor to a second unit.",
-      "limitations": "The sensor transfer test used two units, and the robot task comparisons used ten trials per task and version.",
-      "evidence_status": "The researchers reported the design and physical trials in a preprint.",
-      "published_at": "2026-12-23",
-      "organization": "Westlake University",
-      "source_ids": [
-        "arxiv-printtac"
-      ],
-      "time_window": "72h",
-      "body": "A Westlake University team in Hangzhou presented PrintTac, a touch sensor for the fingers of a robot gripper. The researchers tried it on a physical robot picking up a chip, inserting a plug and wiping a whiteboard. With touch data the robot lifted the chip in ten trials out of ten, compared with two out of ten for the version that relied on camera images. The researchers estimated the parts cost for a sensor at under 35 US dollars.\n\nContact bends a spring structure printed as a single piece and shifts magnets attached to a small plate. Five three-axis magnetic sensors record the change in field. A separate program estimates force from those readings. The team attached the contact surface separately so it could be replaced in under a minute, according to the paper. It trained the force estimator on one sensor and applied it to a separately fabricated second unit without recalibrating or retraining. Mean absolute error for force pressing straight into the pad rose from 0.345 to 0.705 newtons in a measured range up to 25 newtons.\n\nThe robot tests compared ten trials per version for each task under matched starting conditions. The system with touch succeeded nine times versus four for plug insertion and nine versus three for whiteboard wiping. The controller learned from recorded demonstrations. It used a diffusion policy, a model that iteratively refines a candidate motion. In operation it proposed a short sequence of movements, carried out the first part and took another sensor reading before planning the next part. That arrangement lets the controller revise its movements as contact changes.\n\nTo count a whiteboard attempt as a success, the robot had to clear more than 90 percent of the visible marks within 45 seconds. That gives the nine-versus-three comparison a concrete meaning beyond what the movement looks like in a video.",
-      "image": null
-    },
-    {
-      "id": "booster-t2-skydive-ring-placement",
-      "title": "Four cameras show a humanoid sliding rings onto a post",
-      "summary": "Booster Robotics showed its T2 humanoid picking up colored rings and sliding them onto a wooden post. A control screen shows four camera views and separate controls for small gripper movements and turns.",
-      "details": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.",
-      "technical_novelty": "The console combines views from the head, body and both wrists.",
-      "engineering_impact": "The views put the whole work area and the gripper’s approach to a ring on the same screen.",
-      "limitations": "The video gives no trial success rate or measure of how much control a person exercised.",
-      "evidence_status": "Booster Robotics published the demonstration, and RobotStart independently described what it showed.",
-      "published_at": "2026-12-23",
-      "organization": "Booster Robotics",
-      "source_ids": [
-        "booster-ring-demo",
-        "robotstart-booster-ring"
-      ],
-      "time_window": "72h",
-      "body": "Booster Robotics published a demonstration of its T2 humanoid on December 23. The robot stands at a table, lifts colored rings with the grippers at the ends of its arms and puts the rings on a wooden post. In a report published the next day, RobotStart identified four camera views on the console. Cameras on the head and body show the scene, while cameras at the wrists give a closer view of the work.\n\nTo thread a ring, the gripper needs to bring the ring’s opening over the post and lower it at the right angle. A ring can catch even when its center is close to the right place if the rim is tilted. The console has separate buttons to move along three directions or turn the gripper. It shows three pairs of settings for step size: one centimeter and five degrees, three centimeters and ten degrees, or six centimeters and twenty degrees. The console also reports differences between commanded and observed motion.\n\nIn one movement highlighted by RobotStart, the screen showed a deviation of 0.6 centimeters forward and 0.1 centimeters down when the arm was told to lower the ring. That display refers to one movement in the recording. The wrist views have markers for a reference point at the end of the tool. Another readout can show the distance to a point selected on the screen.\n\nThe camera far from the gripper can show where the post is, while the wrist camera can reveal the small gap between the post and the inside of the ring just before it slides into place.",
-      "image": null
-    },
-    {
-      "id": "jevbot-one-pass-keyframe-decisions",
-      "title": "Pick a place for the gripper, then find the route",
-      "summary": "Peking University and Maincode Research split the job of choosing a gripper’s next position from finding a path to it. The physical robot lifted and held the correct object in 100 of 120 attempts.",
-      "details": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.",
-      "technical_novelty": "The model selects eight parts of the next target pose in one evaluation, without generating text.",
-      "engineering_impact": "A separate motion planner finds a path to the target, and the model makes its next decision from fresh observations.",
-      "limitations": "The physical result covers lifting four objects. The 0.331-second figure is decision time on an A800 accelerator.",
-      "evidence_status": "The authors reported their method and test results in a preprint.",
-      "published_at": "2026-12-23",
-      "organization": "Peking University and Maincode Research",
-      "source_ids": [
-        "arxiv-jevbot"
-      ],
-      "time_window": "72h",
-      "body": "Researchers at Peking University and Maincode Research posted a study of JevBot, software that operates a robot arm from written instructions and camera views. It averaged 59.1 percent success on RLBench-18, a set of 18 simulated manipulation tasks. On a real RealMan RM75 robot, the system succeeded in 100 of 120 trials in which it had to lift and hold one of four objects.\n\nThe model gives its answer by making eight choices in a single evaluation. These include three coordinates for the gripper’s position, three angles for its orientation and whether the gripper should be open or closed. Together, the choices describe what the researchers call a keyframe, a particular state the arm is meant to reach. A separate motion planner searches for a path to that state. If the planner finds no path, the arm stays in place and the system moves on to a fresh observation.\n\nFirst the researchers trained the model with keyframes selected from demonstrations in simulation. Then it learned from its own simulated attempts, with a reward for finishing the task. Before the physical tests, the researchers adapted the system in a digital model of the RM75. They used no recordings from the physical arm to train it. Each of the four objects got 30 real trials. In the computational comparison, one decision round took 0.331 seconds on an NVIDIA A800 accelerator.\n\nThe division of work is easiest to see when a path is blocked. The model can pick a promising place to put the gripper, but the arm stays still if the separate planner cannot find a path there.",
-      "image": null
-    },
-    {
-      "id": "renesas-atom-humanoid-chip-agreement",
-      "title": "Renesas and Atom agree to develop chips for human-shaped robots",
-      "summary": "Japan’s Renesas Electronics and Atom signed a framework agreement to work on semiconductor components for humanoid robots. Renesas will also explore using Atom’s robots at its chip manufacturing sites.",
-      "details": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.",
-      "technical_novelty": "Atom will pass on robot requirements and evaluation results as an early user of the components.",
-      "engineering_impact": "The companies intend to measure control delay, power use and heat on an integrated robot.",
-      "limitations": "The announcement gives no chip model, manufacturing schedule or factory test results.",
-      "evidence_status": "Both companies announced the agreement. Reuters reported the announcement separately.",
+      "id": "mississippi-alabama-belt-fruit-gripper",
+      "title": "Moving belts pass an apple out of a robot gripper",
+      "summary": "Researchers from Mississippi State University and the University of Alabama tested a two-finger gripper with moving belts. In the lab, collecting five apples took 35 percent less time on average when the belts passed fruit along without a return trip to a drop-off point after each pick.",
+      "details": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.",
+      "technical_novelty": "Moving belts let the fingers hold, turn and hand off fruit.",
+      "engineering_impact": "The arm can avoid returning to the same drop-off position after each apple.",
+      "limitations": "The team compared five layouts on a laboratory rig. Field trials in an orchard were outside the study.",
+      "evidence_status": "The researchers published the mechanism and test results in a preprint.",
       "published_at": "2026-12-24",
-      "organization": "Renesas Electronics and Atom",
+      "organization": "Mississippi State University and University of Alabama",
       "source_ids": [
-        "renesas-atom-mou",
-        "reuters-renesas-atom"
+        "arxiv-fruit-belts"
+      ],
+      "time_window": "72h",
+      "body": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.\n\nWhen the contact surfaces travel in opposite directions, they can turn a fruit between the fingers. Moving them in the same direction carries the fruit out. The researchers fitted the tool to an arm that moves along three straight axes. They designed the opening for fruit 51 to 95 millimeters across. In a separate grip test they tried 42 apples and tomatoes of six types. Once held at a stable angle, all remained in the gripper through detachment and transfer.\n\nThe continuous mode picked 24 of 25 apples in the branch tests. The mode that returned to the drop-off point picked 23 of 25. In all three misses the gripper touched a neighboring branch as it turned the apple to detach it. A camera helped locate the fruit, while space around it still mattered for the detachment motion. The preprint describes tests on a rig in a laboratory.\n\nWith the belts doing the handoff, the arm can move toward the next apple without another run to the drop-off point. A nearby branch can still block the turning motion before the belts have anything to carry.",
+      "image": null
+    },
+    {
+      "id": "figure-the-loop-fleet-learning",
+      "title": "What can 400 robots learn from doing the dishes?",
+      "summary": "Figure AI unveiled The Loop, a facility where humanoid robots wash dishes and load dishwashers. The company says 400 robots send in records of successes and failures every five minutes, giving researchers examples to learn from.",
+      "details": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.",
+      "technical_novelty": "The system pools successful and failed attempts for further training and sends updated software back to the fleet.",
+      "engineering_impact": "Figure wants to compare learning methods on groups of robots working under similar conditions.",
+      "limitations": "The company has not published improvement rates, trial counts or operating costs.",
+      "evidence_status": "Figure reported the facility’s scale and procedure. Trade outlet RobotStart also covered the announcement.",
+      "published_at": "2026-12-22",
+      "organization": "Figure AI",
+      "source_ids": [
+        "figure-the-loop",
+        "robotstart-figure-loop"
+      ],
+      "time_window": "7d",
+      "body": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.\n\nAccording to Figure, all 400 robots send records of successes and failures to a shared destination every five minutes. The company uses that experience for additional training of the models that control the machines and sends updated software back wirelessly. The stated interval applies to collecting experience. Figure did not specify how long the additional training runs or how often an update sets off a new round on the robots.\n\nFigure says it can divide the fleet into groups, keep their surroundings similar and change the reward used for a particular behavior. Learning by trying actions and using a score for the outcome is called reinforcement learning. Groups could then be compared under the same conditions. The announcement gives no counts of completed or failed runs, scores for individual groups or results in kitchens that differ from the research stations.\n\nWhen a robot puts a plate in the wrong place, the resulting record can go into the same collection as successful moves. That gives the researchers examples of what happened when the robot went off course.",
+      "image": null
+    },
+    {
+      "id": "yanling-contact-humanoid-learning",
+      "title": "A humanoid learns where to make contact with a pedal bin",
+      "summary": "ForgeAI and university researchers presented YanLing, a method for adapting human demonstrations to a humanoid robot. In simulation, after a four-centimeter shift of a pedal bin, the robot raised the lid far more often when its controller received feedback about the bin.",
+      "details": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.",
+      "technical_novelty": "The system records where the hands or feet touch moving parts of an object.",
+      "engineering_impact": "A recorded demonstration can be adapted to different object positions and approaches.",
+      "limitations": "The 98.0 and 21.6 percent figures are from simulation. The paper separately describes physical demonstrations.",
+      "evidence_status": "ForgeAI and university researchers presented the method and trials in a preprint.",
+      "published_at": "2026-12-24",
+      "organization": "ForgeAI and university collaborators",
+      "source_ids": [
+        "arxiv-yanling"
+      ],
+      "time_window": "72h",
+      "body": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.\n\nThe team identifies points and moments in a human demonstration when a hand or foot touches part of an object. Those contacts become targets when adapting the motion to the robot’s body. A robot can have different proportions, so matching how it needs to make contact leaves room to change where its arms and feet start. The researchers also varied starting layouts and checked whether the resulting motion could be replayed with an unrestrained robot base in simulation.\n\nThe displaced-bin comparison used 204 paired trials in simulation. An opening beyond one radian, about 57 degrees, met the threshold. The team also showed a physical Unitree G1 opening a refrigerator to retrieve a can and carrying out a paper disposal task. The matched numerical comparison applies to the simulated pedal bin. The researchers did not report an equivalent set of repeated trials for those physical demonstrations.\n\nMoving the bin changes where the foot needs to land. Once it is there, seeing whether the lid opens gives the program another clue about what to do. The comparison tests the value of getting that clue while the task is underway.",
+      "image": null
+    },
+    {
+      "id": "fukuyama-asratec-load-triggered-cart",
+      "title": "Asratec explains how a cart carried Fukuyama’s emergency supplies",
+      "summary": "Japan’s Asratec described the link between a robot loading supplies and a cart taking them to a truck outside a city storehouse. The cart detected its load and traveled on its own. It was set up to return to the pickup point after delivery.",
+      "details": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.",
+      "technical_novelty": "Detecting a load on the platform links the loading operation to the cart’s departure.",
+      "engineering_impact": "One machine loads the cart, and the cart handles the trip between the storehouse and the truck.",
+      "limitations": "Asratec did not give total cycle times, trip counts or intervention rates.",
+      "evidence_status": "Asratec described the route. Trial participant GMO AIR had previously confirmed the use of two machines.",
+      "published_at": "2026-12-25",
+      "organization": "Asratec and City of Fukuyama",
+      "source_ids": [
+        "asratec-fukuyama-cart",
+        "gmo-fukuyama-warehouse"
       ],
       "time_window": "24h",
-      "body": "Japan’s Renesas Electronics and Atom announced a framework agreement on December 24. They will examine what chips Atom’s human-shaped robots need and whether those robots could handle tasks at Renesas semiconductor plants. Atom, which develops the robots, will provide requirements and evaluation results. Renesas will consider designing new parts as well as adopting or adapting semiconductor components it already sells.\n\nThe agreement covers chips for running the software that chooses actions, driving motors, processing sensor readings, communicating and managing power. Those functions have different demands even when they share a robot. The motor drives need power while the computer is processing fresh sensor readings and choosing a movement. For an integrated machine the companies propose checking how quickly it responds to commands, how much power it draws, how much heat it produces, how safely it operates and how long it can run continuously. Product quality and the ability to supply parts are separate questions for a potential production program.\n\nThe factory side of the project starts with possible jobs such as transporting components and inspecting equipment. Some sites use cleanrooms, spaces where airborne particles are kept under tight control. The agreement explicitly calls for checking cleanliness, static electricity and safe operation near people. Renesas says it would decide whether to introduce robots in stages based on test results, safety and cost. The announcement names no factory, specific chip or order quantity.\n\nThe arrangement gives the chip maker a chance to put its components in a robot and then see what the whole machine can do in a workplace it knows. The chip tests and the factory tests answer two different parts of that question.",
+      "body": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.\n\nAsratec helped set up three functions on the transport robot. It detected a load on the platform, drove itself to the destination and returned to the pickup point after delivery. GMO AI & Robotics Trading, also known as GMO AIR, helped develop the picking and loading motions. Different machines therefore handled the work at the storage point and the trip to the vehicle. Asratec’s description does not specify how the cart determined that unloading was complete at the truck.\n\nThe city rotates emergency food and other supplies as their dates approach. For a labor comparison, teams would need to time the loading queue, the drive and the handoff at the truck. The new account explains what triggered the cart’s departure and where it was set to return. It gives no full cycle time or count of trips completed without help from a person.\n\nThe cart takes over when the first robot has put down its load. In the public demonstration, the new part of the story is where the cart went next: out of the storehouse to a waiting truck.",
       "image": null
     },
     {
-      "id": "mabuchi-ir-b5bza-transport-drive",
-      "title": "Mabuchi starts selling a 640-watt motor for transport robots",
-      "summary": "Japan’s Mabuchi Motor started selling the IR-B5BZA brushless motor and two versions of its controller. It designed the drive for transport vehicles that need to start smoothly and move slowly in factories and warehouses.",
-      "details": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.",
-      "technical_novelty": "An electromagnetic rotor angle sensor lets the controller track the shaft at low speed.",
-      "engineering_impact": "The controller takes speed commands over a shared communications line and reports current and rotation readings.",
-      "limitations": "The supplier published drive specifications. It gave no stopping error for a loaded vehicle or price for the package.",
-      "evidence_status": "Mabuchi announced the launch and the specifications. Trade outlet FabScene also reported the release.",
-      "published_at": "2026-12-24",
-      "organization": "Mabuchi Motor",
+      "id": "tesla-emag-german-merger-clearance",
+      "title": "Why Tesla’s German deal starts with the machines that make parts",
+      "summary": "Germany’s competition regulator cleared Tesla to buy some assets of machine tool maker EMAG. The deal covers metalworking equipment, related intellectual property and staff, all part of making components for products such as humanoid robots.",
+      "details": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.",
+      "technical_novelty": "The assets include systems for electrochemical and laser processing of metal parts.",
+      "engineering_impact": "The regulator considered whether competitors would still have access to machines or finished parts from other suppliers.",
+      "limitations": "The clearance notice gives no price, closing date or robot production plan.",
+      "evidence_status": "Germany’s Federal Cartel Office announced the clearance. Financial media published the announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Bundeskartellamt, Tesla and EMAG",
       "source_ids": [
-        "mabuchi-ir-b5bza-release",
-        "fabscene-mabuchi-640w"
+        "bundeskartellamt-tesla-emag",
+        "finanznachrichten-tesla-emag",
+        "ecomento-tesla-emag"
       ],
-      "time_window": "24h",
-      "body": "Japan’s Mabuchi Motor announced sales of a brushless motor rated at 640 watts and two matching controllers on December 24. It designed the IR-B5BZA drive for transport machines that move through warehouses and factories. A loaded cart may need power to move its cargo, but it also has to move smoothly as it pulls away from a loading position or makes its final approach to a stop.\n\nIn a brushless motor, electronics switch current through the windings. Mabuchi uses a resolver, an electromagnetic sensor that reads the angle of the turning motor shaft. The supplier lists 15-bit-equivalent angle resolution, roughly 32,000 distinguishable positions in one revolution. That specification describes how finely the sensor divides a turn. Mabuchi says the motor can be controlled from a standstill and can turn smoothly at low speeds. Its announcement does not report the stopping error of a loaded transport robot.\n\nThe DR-60FC1 and DR-60FC3 controllers both connect over CAN, a communications link used by devices inside machines. They can receive speed commands and report readings such as current and motor speed. One version includes a resistor for terminating the communications line and the other does not. The current product offers speed control. Controls for turning force and shaft position are listed as in preparation. The company also plans to offer a gearbox and an electromagnetic brake as options.\n\nA fine angle reading can tell the controller that the shaft has just started to turn. How accurately the whole cart stops also depends on the load and how the wheels grip the floor.",
+      "time_window": "72h",
+      "body": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.\n\nElectrochemical machining removes material from a metal workpiece using an electric current in a conductive medium. Laser processing uses a focused beam to work on the material. Both are tools for making parts to defined dimensions. The competition office says Tesla uses machines of this kind for several products, including components for humanoid robots. The purchase covers technologies used further upstream than the finished robot, at the stage where manufacturers make its parts.\n\nThe regulator describes Tesla and EMAG as operating at different stages of the supply chain. Tesla uses the equipment, while EMAG supplies it. The office examined whether competing manufacturers would still be able to get suitable machines or source parts from companies that already have them. It concluded that other suppliers remained available. The clearance does not name a transaction closing date or list the robot components Tesla plans to produce with the assets.\n\nA drawing gives a metal part its intended shape. The machine and the people who run it determine how that shape is made. The proposed deal includes equipment, technology rights and the staff who work with them.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A printed finger tracks a magnet to estimate force",
-    "summary": "When an object presses on the fingertip, a printed spring bends. The Westlake University team uses the resulting change in the magnetic field to estimate the force.",
-    "implications": "The physical robot picked up a chip in ten of ten attempts with touch readings, compared with two out of ten with pictures alone."
+    "title": "A gripper passes fruit along with moving belts",
+    "summary": "Two US university teams tested two ways of collecting apples on one laboratory rig. Passing the fruit along with the belts cut the time for five apples by 35 percent on average.",
+    "implications": "In three misses a nearby branch blocked the gripper during detachment. The belt design still needs room to turn around the fruit."
   },
   "sources": [
     {
-      "id": "arxiv-printtac",
-      "url": "https://arxiv.org/html/2612.39576v1",
+      "id": "arxiv-fruit-belts",
+      "url": "https://arxiv.org/html/2612.41306v1",
       "domain": "arxiv.org",
-      "organization": "Westlake University",
-      "published_at": "2026-12-23",
-      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning"
+      "organization": "Mississippi State University and University of Alabama",
+      "published_at": "2026-12-24",
+      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept"
     },
     {
-      "id": "booster-ring-demo",
-      "url": "https://www.youtube.com/watch?v=bLSgZPLNvGE",
-      "domain": "www.youtube.com",
-      "organization": "Booster Robotics",
-      "published_at": "2026-12-23",
-      "title": "Ring Toss Challenge"
+      "id": "figure-the-loop",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "domain": "www.figure.ai",
+      "organization": "Figure AI",
+      "published_at": "2026-12-22",
+      "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale"
     },
     {
-      "id": "robotstart-booster-ring",
-      "url": "https://robotstart.info/article/2026/12/24/382779.html",
+      "id": "robotstart-figure-loop",
+      "url": "https://robotstart.info/article/2026/12/23/382771.html",
       "domain": "robotstart.info",
       "organization": "RobotStart",
-      "published_at": "2026-12-24",
-      "title": "ヒューマノイド「Booster T2」がSkydiveを活用し輪投げに挑戦　4つのカメラ映像を見ながらリングを支柱へ"
-    },
-    {
-      "id": "arxiv-jevbot",
-      "url": "https://arxiv.org/html/2612.38446v1",
-      "domain": "arxiv.org",
-      "organization": "Peking University and Maincode Research",
       "published_at": "2026-12-23",
-      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+      "title": "ヒューマノイド400台の経験を集約して強化学習を行うFigureの研究施設とは"
     },
     {
-      "id": "renesas-atom-mou",
-      "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
-      "domain": "www.renesas.com",
-      "organization": "Renesas Electronics and Atom",
+      "id": "arxiv-yanling",
+      "url": "https://arxiv.org/html/2612.41243v1",
+      "domain": "arxiv.org",
+      "organization": "ForgeAI and university collaborators",
       "published_at": "2026-12-24",
-      "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業"
+      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations"
     },
     {
-      "id": "reuters-renesas-atom",
-      "url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
-      "published_at": "2026-12-24",
-      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips"
+      "id": "asratec-fukuyama-cart",
+      "url": "https://www.asratec.co.jp/2026/12/25/39680/",
+      "domain": "www.asratec.co.jp",
+      "organization": "Asratec",
+      "published_at": "2026-12-25",
+      "title": "福山市が実施した「備蓄物資の搬送作業省力化に向けた実証実験」への技術協力について"
     },
     {
-      "id": "mabuchi-ir-b5bza-release",
-      "url": "https://ssl4.eir-parts.net/doc/6592/ir_material3/295682/00.pdf",
-      "domain": "ssl4.eir-parts.net",
-      "organization": "Mabuchi Motor",
-      "published_at": "2026-12-24",
-      "title": "高出力ブラシレスモーター「IR-B5BZA」と専用コントローラー「DR-60FC1/DR-60FC3」の販売を開始"
+      "id": "gmo-fukuyama-warehouse",
+      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
+      "domain": "prtimes.com",
+      "organization": "GMO AIR",
+      "published_at": "2026-12-23",
+      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
     },
     {
-      "id": "fabscene-mabuchi-640w",
-      "url": "https://fabscene.com/new/news/mabuchi-ir-b5bza-brushless-motor/",
-      "domain": "fabscene.com",
-      "organization": "FabScene",
+      "id": "bundeskartellamt-tesla-emag",
+      "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+      "domain": "www.bundeskartellamt.de",
+      "organization": "Bundeskartellamt",
+      "published_at": "2026-12-23",
+      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+    },
+    {
+      "id": "finanznachrichten-tesla-emag",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460061-tesla-darf-teile-der-emag-gruppe-erwerben-019.htm",
+      "domain": "www.finanznachrichten.de",
+      "organization": "Bundeskartellamt via FinanzNachrichten",
+      "published_at": "2026-12-23",
+      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+    },
+    {
+      "id": "ecomento-tesla-emag",
+      "url": "https://ecomento.de/2026/12/24/tesla-darf-teile-von-emag-uebernehmen/",
+      "domain": "ecomento.de",
+      "organization": "ecomento",
       "published_at": "2026-12-24",
-      "title": "マブチモーター、搬送ロボット向けに定格640Wのモーターを発売"
+      "title": "Tesla darf Teile der deutschen EMAG übernehmen"
     }
   ]
 }
