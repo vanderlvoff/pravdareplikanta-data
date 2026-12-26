@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-27",
+  "issue_id": "daily-2026-12-27",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-26T21:08:52Z",
+  "title": "Five toy fruits and one basket",
+  "lead": "Stony Brook University researchers asked a robot to put five toy fruits in a basket. In one version of the test its program learned to guess where objects might move next.",
+  "news": [
+    {
+      "id": "stony-brook-motion-world-models",
+      "title": "How guessing where a toy will move can help a robot",
+      "summary": "Stony Brook University researchers asked a robot to pack five toy fruits into a basket. It finished more runs when its program learned to predict how objects would move and which would be closer to the camera.",
+      "details": "Stony Brook University researchers set out a basket and five toy fruits for a robot. An arm with a tool like a pair of tongs had to move them into the basket one at a time. The researchers compared two programs. One learned how the next picture might look. The other also learned to predict where objects might move and which would be closer to the camera.",
+      "technical_novelty": "The program learned to predict how the picture would look, where objects would move and which would be nearer.",
+      "engineering_impact": "Those predictions helped the program choose arm movements.",
+      "limitations": "Each way of controlling the robot got ten runs. A run ended at the first miss.",
+      "evidence_status": "The researchers wrote up the test in a paper.",
+      "published_at": "2026-12-24",
+      "organization": "Stony Brook University",
+      "source_ids": [
+        "arxiv-motion-world-models"
+      ],
+      "time_window": "72h",
+      "body": "Stony Brook University researchers set out a basket and five toy fruits for a robot. An arm with a tool like a pair of tongs had to move them into the basket one at a time. The researchers compared two programs. One learned how the next picture might look. The other also learned to predict where objects might move and which would be closer to the camera.\n\nImagine watching a toy and guessing where it will end up if you give it a gentle push. The camera shows where it was to start with. The program learns to make a guess about what will change. The robot can use that kind of clue when its program picks the next movement.\n\nThe basket and toys started in the same places for both programs. A run stopped as soon as the arm missed a fruit. With the extra clues, the arm packed all five fruits on four runs out of ten. With the other program it packed some of the toys but never finished a whole set.",
+      "image": null
+    },
+    {
+      "id": "weave-hiroshima-humanoid-video-motion-trial",
+      "title": "A robot tries to copy a dance from a video",
+      "summary": "A training company in Hiroshima used a video to prepare a dance for a robot. It says it tried the movement on a computer model first and then tested it on the real machine.",
+      "details": "A company in Hiroshima got a human-shaped robot and says it used a video to teach it a dance on the day it arrived. An employee shared a recording to show what to do. Software prepared the robot’s movements. The company says the dance it tried included movements of the robot’s fingers.",
+      "technical_novelty": "An employee sends a video example, and software prepares a movement.",
+      "engineering_impact": "The team tries the movement on a computer model before sending it to the robot.",
+      "limitations": "The company showed an example dance without saying how many times it worked.",
+      "evidence_status": "The account comes from the company that bought the robot.",
+      "published_at": "2026-12-25",
+      "organization": "WEAVE",
+      "source_ids": [
+        "weave-hiroshima-announcement"
+      ],
+      "time_window": "72h",
+      "body": "A company in Hiroshima got a human-shaped robot and says it used a video to teach it a dance on the day it arrived. An employee shared a recording to show what to do. Software prepared the robot’s movements. The company says the dance it tried included movements of the robot’s fingers.\n\nThe real robot’s turn comes after a check. A computer copy of the robot tries the move first. Then the team makes sure a person is nearby before sending the movement to the machine. If a part looks different from the example, someone can record the attempt and send it back for a change.\n\nThe company offers to bring the robot to events and to help schools and companies try other jobs. Each job needs its own instructions. Waving to a visitor takes a different movement from playing back a dance. The team gave an example of what it tried, without saying how often the same dance worked on repeat.",
+      "image": null
+    },
+    {
+      "id": "seasoned-place-room-history-benchmark",
+      "title": "Where did the chair go between visits?",
+      "summary": "Researchers at two South Korean universities recorded 180 visits to an office and a meeting room. They used those records to test whether software can notice what moved and guess where an object might be when it is out of view.",
+      "details": "Researchers at two South Korean universities built a test for computer programs that need to notice changes in familiar rooms. They recorded 180 visits to two places, an office and a meeting room. Their records show what was still in the same spot and which objects moved from one visit to the next.",
+      "technical_novelty": "The same object keeps the same number on maps made during different visits.",
+      "engineering_impact": "Older maps can help a program notice which object moved.",
+      "limitations": "The team recorded two rooms and prepared the past records used in some tasks.",
+      "evidence_status": "The researchers published the data and described their test in a paper.",
+      "published_at": "2026-12-24",
+      "organization": "Seoul National University and KAIST",
+      "source_ids": [
+        "arxiv-seasoned-place"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at two South Korean universities built a test for computer programs that need to notice changes in familiar rooms. They recorded 180 visits to two places, an office and a meeting room. Their records show what was still in the same spot and which objects moved from one visit to the next.\n\nPicture a chair that sat by a classroom window before a lesson and by the door afterward. There might be two pictures of the same room. On different maps, the same chair gets the same number. That makes it possible to look for the chair even after it has been moved or turned to face another way.\n\nThe team labeled 362 objects and designed five tasks. In one task the program sees only part of a room and tries to guess where the other things are. The researchers give it a record of earlier visits. They can check the guess against the complete map to see whether the old records helped locate something outside the newest picture.",
+      "image": null
+    },
+    {
+      "id": "unitree-g1-d-auto-interior-line",
+      "title": "A robot moves parts on a car factory line",
+      "summary": "A Chinese robot maker says its two-armed robots load and unload parts at a factory. The way they reach and grasp can change from one part to the next.",
+      "details": "A Chinese robot maker described work that two-armed robots did in a factory for car parts. A robot can pick up a part from a work surface, put it into a machine or take it out again. The supplier makes things for the inside of passenger cars, such as headrests and armrests. The robot maker did not name the factory.",
+      "technical_novelty": "The order of the job can stay the same while the robot changes how it grips a part.",
+      "engineering_impact": "A two-armed robot can feed parts into equipment and remove them after processing.",
+      "limitations": "The company gave no count of how many parts the robots handle in a shift.",
+      "evidence_status": "The robot maker described the work at the factory.",
+      "published_at": "2026-12-23",
+      "organization": "Unitree Robotics",
+      "source_ids": [
+        "unitree-auto-parts-brief",
+        "cnstock-unitree-g1-d",
+        "scmp-unitree-g1-d",
+        "hrw-unitree-g1-d"
+      ],
+      "time_window": "7d",
+      "body": "A Chinese robot maker described work that two-armed robots did in a factory for car parts. A robot can pick up a part from a work surface, put it into a machine or take it out again. The supplier makes things for the inside of passenger cars, such as headrests and armrests. The robot maker did not name the factory.\n\nPicture two different parts. One is a soft sheet that bends when you lift a corner. The other is stiff but only fits into a holder if you turn it the right way. The job can start with the same instruction while the arms have to move in different ways.\n\nThe team tried ways of picking up parts in a computer copy of the work area. It also described what can happen if the robot misses the part. The program can try again and save a record of the corrected movement. The announcement describes the factory tasks. It gives no count of how often a robot had to try again.",
+      "image": null
+    },
+    {
+      "id": "mujin-series-d-extension-factory-warehouse",
+      "title": "Helping the machines in a warehouse work together",
+      "summary": "Japan’s Mujin announced 26.8 billion yen in financing for its work. It plans to use some of it to develop software that helps robots and other machines pass goods around a warehouse.",
+      "details": "Japan’s Mujin makes software that helps warehouse machines work together. The company announced 26.8 billion yen in funding and plans to use part of it to develop ways to run factory and warehouse equipment. Some of the announced money comes from selling new shares. Another part covers borrowing, including amounts that the company can draw later.",
+      "technical_novelty": "The program collects information from robots and equipment that moves and stores goods.",
+      "engineering_impact": "The machines can coordinate when to hand over a box.",
+      "limitations": "The announcement gives no list of warehouses where the money will be spent.",
+      "evidence_status": "Mujin announced the amount and its plans.",
+      "published_at": "2026-12-22",
+      "organization": "Mujin",
+      "source_ids": [
+        "mujin-jp-financing",
+        "mujin-en-financing"
+      ],
+      "time_window": "7d",
+      "body": "Japan’s Mujin makes software that helps warehouse machines work together. The company announced 26.8 billion yen in funding and plans to use part of it to develop ways to run factory and warehouse equipment. Some of the announced money comes from selling new shares. Another part covers borrowing, including amounts that the company can draw later.\n\nImagine that a robot has picked up a box and is ready to place it on a moving belt. It has to wait if another box is using the next spot. The program works with a computer picture of the warehouse and collects updates on what each machine is doing. With both sides in view it can decide when the robot can pass the box along.\n\nA share gives a buyer a small piece of a company. Borrowed money usually has to be paid back. One company that bought shares was Denso, which makes car parts. Mujin described what it plans to develop with the money, without naming particular warehouses that will get new equipment.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "The program learns to guess what will move",
+    "summary": "The researchers compared two programs for a robot arm that packs toy fruit into a basket. One learned what a later picture might look like, while the other also learned where objects might move and which would be closer.",
+    "implications": "With the extra clues the arm packed all five toys on four of ten runs. The researchers ended a run as soon as the arm missed."
+  },
+  "sources": [
+    {
+      "id": "arxiv-motion-world-models",
+      "url": "https://arxiv.org/html/2612.41448v1",
+      "domain": "arxiv.org",
+      "organization": "Stony Brook University",
+      "published_at": "2026-12-24",
+      "title": "Motion World Models for Robot Control"
+    },
+    {
+      "id": "weave-hiroshima-announcement",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133455.html",
+      "domain": "prtimes.com",
+      "organization": "WEAVE",
+      "published_at": "2026-12-25",
+      "title": "広島のAI研修会社WEAVE、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入し、イベントへの貸し出しと実証実験への協力を開始"
+    },
+    {
+      "id": "arxiv-seasoned-place",
+      "url": "https://arxiv.org/html/2612.41439v1",
+      "domain": "arxiv.org",
+      "organization": "Seoul National University and KAIST",
+      "published_at": "2026-12-24",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots"
+    },
+    {
+      "id": "unitree-auto-parts-brief",
+      "url": "https://www.unitree.com/cn/news/55/",
+      "domain": "www.unitree.com",
+      "organization": "Unitree Robotics",
+      "published_at": "2026-12-23",
+      "title": "宇树机器人汽配产线多工种落地实践"
+    },
+    {
+      "id": "cnstock-unitree-g1-d",
+      "url": "https://www.cnstock.com/commonDetail/846834",
+      "domain": "www.cnstock.com",
+      "organization": "Shanghai Securities News",
+      "published_at": "2026-12-23",
+      "title": "宇树科技G1-D双臂人形机器人落地汽配产线 实现多工种任务"
+    },
+    {
+      "id": "scmp-unitree-g1-d",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "domain": "www.scmp.com",
+      "organization": "South China Morning Post",
+      "published_at": "2026-12-24",
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications"
+    },
+    {
+      "id": "hrw-unitree-g1-d",
+      "url": "https://humanoidrobot-world.com/news/unitree-g1-d-auto-parts-factory-loading-unloading.html",
+      "domain": "humanoidrobot-world.com",
+      "organization": "Humanoid Robot World",
+      "published_at": "2026-12-25",
+      "title": "Unitree、双腕の人型ロボットG1-Dを自動車の内装部品の工場に配備したと発表"
+    },
+    {
+      "id": "mujin-jp-financing",
+      "url": "https://mujin.co.jp/news/11736/",
+      "domain": "mujin.co.jp",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin、フィジカルAIとロボットで世界の産業を変革へ 268億円を調達、累計864億円に"
+    },
+    {
+      "id": "mujin-en-financing",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "domain": "mujin-corp.com",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation"
+    }
+  ]
+}

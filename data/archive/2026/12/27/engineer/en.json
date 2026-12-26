@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-27",
+  "issue_id": "daily-2026-12-27",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2026-12-26T21:08:52Z",
+  "title": "Predicting motion for the next move",
+  "lead": "Stony Brook University researchers tested two controllers on an arm packing toy fruit. The expanded model learned where objects might move and which would be closer to the camera.",
+  "news": [
+    {
+      "id": "stony-brook-motion-world-models",
+      "title": "Predicting movement helped a robot arm pack toy fruit",
+      "summary": "Stony Brook University researchers tested a controller that learns to predict appearance, image motion and relative depth. In a physical packing test it put all five toy fruits in a basket in four out of ten runs, compared with none for a model trained to predict appearance alone.",
+      "details": "Stony Brook University researchers tested whether predicting motion and relative depth helps a robot arm pack toy fruit into a basket. On a physical xArm7, the model trained with those extra prediction tasks packed all five fruits in four of ten runs. The version trained to predict the appearance of future frames alone completed no full runs. Both controllers got the same initial fruit layouts and basket positions.",
+      "technical_novelty": "The model combines camera views in one grid and uses internal features of its predictions to produce a group of robot commands.",
+      "engineering_impact": "Estimating movement and relative distance provides additional cues for controlling the arm.",
+      "limitations": "There were ten packing runs per version, and each stopped at the first failed placement.",
+      "evidence_status": "The preprint describes the method and experiments on two physical robots.",
+      "published_at": "2026-12-24",
+      "organization": "Stony Brook University",
+      "source_ids": [
+        "arxiv-motion-world-models"
+      ],
+      "time_window": "72h",
+      "body": "Stony Brook University researchers tested whether predicting motion and relative depth helps a robot arm pack toy fruit into a basket. On a physical xArm7, the model trained with those extra prediction tasks packed all five fruits in four of ten runs. The version trained to predict the appearance of future frames alone completed no full runs. Both controllers got the same initial fruit layouts and basket positions.\n\nThe approach is called Motion World Models. Its inputs include color camera views, the instruction and information about the arm itself. During training it learns how future views will look, where points in the image will move and which surfaces will be closer to the camera. The researchers fit different camera views into one grid with a place for each kind of prediction. A control module turns the model’s internal features into a group of movements. It can do that without drawing the full predicted video during execution.\n\nEvery run began with five toys to pick in order. An operator judged each placement and stopped the run at the first miss. The new model packed 33 out of 50 possible fruits, compared with 17 out of 50 for the appearance-only version. That total reflects how far each run got before it ended. In separate tests the team used the same arm to line up toy fruits and a two-armed Galaxea A1X to put a pot on a stove burner.\n\nThe packing comparison kept the action module and initial video model fixed. A separate timing test used synthetic simulator inputs and an idle RTX 5090. With the encoded instruction cached, the MWMs-Plus variant took a median of 97 milliseconds per plan and used 10.85 GiB of peak graphics memory.",
+      "image": null
+    },
+    {
+      "id": "seasoned-place-room-history-benchmark",
+      "title": "A mapping benchmark follows objects across repeat visits",
+      "summary": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology released a dataset for testing how software uses a room’s history. It links 180 visits to two real rooms and tracks changes involving 362 objects.",
+      "details": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.",
+      "technical_novelty": "The researchers connect maps from separate visits with persistent object identifiers and records of intervening activities.",
+      "engineering_impact": "The test separates building a map, identifying what moved and locating objects outside the current view.",
+      "limitations": "The history-based tasks provide a prepared record. The observations cover two rooms.",
+      "evidence_status": "The authors published the benchmark conditions in a preprint and on the project site.",
+      "published_at": "2026-12-24",
+      "organization": "Seoul National University and KAIST",
+      "source_ids": [
+        "arxiv-seasoned-place"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.\n\nThe records combine color images and depth measurements with laser range readings and measurements from a motion sensor. Each annotated object keeps its identifier across visits. Its position and orientation are recorded on each map, so a chair can be matched to the same chair seen from a different viewpoint. Two of the five tasks cover mapping one visit and matching objects across two visits. Three use a history of the room to update a map, estimate where an unseen object might be or infer an activity that was omitted from the record.\n\nThe study provides a prepared history for part of the evaluation. That lets the authors examine how a program uses past observations independently of how well it could build that history itself. A view of just one side of a room, for example, leaves open what has moved beyond the camera. The test asks programs to make a prediction and checks it against the annotated room. The researchers published the dataset and evaluation code.\n\nTwo tests define a move as a shift of at least ten centimeters or a rotation of at least ten degrees. Correct identification of the object still counts. Matching the wrong chair can make the geometry of a room look plausible while losing the object movement the test was designed to measure.",
+      "image": null
+    },
+    {
+      "id": "unitree-g1-d-auto-interior-line",
+      "title": "Unitree reports loading and unloading work on an auto-parts line",
+      "summary": "China’s Unitree says it deployed a two-armed robot at a supplier of car interior components. The machine fed parts into equipment and took them out at several operations.",
+      "details": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.",
+      "technical_novelty": "The workflow keeps a programmed order of operations and uses a motion model to adapt how it grasps and places parts.",
+      "engineering_impact": "A new workstation can reuse the task sequence while collecting extra examples for specific movements.",
+      "limitations": "The supplier, fleet size, cycle time and completion rate were not disclosed.",
+      "evidence_status": "Unitree described the work, which was also reported by Chinese business media and the South China Morning Post.",
+      "published_at": "2026-12-23",
+      "organization": "Unitree Robotics",
+      "source_ids": [
+        "unitree-auto-parts-brief",
+        "cnstock-unitree-g1-d",
+        "scmp-unitree-g1-d",
+        "hrw-unitree-g1-d"
+      ],
+      "time_window": "7d",
+      "body": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.\n\nUnitree says parts of the procedure stay the same when the component changes. Software sets the order of operations and checks, while a model controlling the robot’s motion handles choices such as how to grasp and place a particular part. A sheet can flex as it is lifted. A shell with an opening may need to enter a fixture, a device that holds it in position, at a particular angle. Those operations can call for different grasps while sharing a task sequence.\n\nThe team tried different ways to pick and place parts in a computer model of a workstation. Unitree also described a recovery routine. After a missed grasp, software running on a remote server can take over from the robot’s current position, try again and save the corrected movement. The recorded attempt then provides another example for training. The company gives no data on how often recovery was needed or how long it added to the operation.\n\nMoving the method to another workstation means identifying which motions depend on the fixture and which can reuse the original sequence. Placement errors and time spent handing control to the server would show whether the operation keeps pace with the line. Unitree did not supply those measurements.",
+      "image": null
+    },
+    {
+      "id": "weave-hiroshima-humanoid-video-motion-trial",
+      "title": "A Hiroshima company tries video-guided movement on a humanoid",
+      "summary": "Hiroshima-based WEAVE reported testing a movement from a video on a humanoid it had bought. The company says it tried the motion in a computer model first and checked that a person was nearby before sending it to the physical robot.",
+      "details": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.",
+      "technical_novelty": "An employee posts an example in a chat, software prepares the motion, and a video of the result can guide adjustments.",
+      "engineering_impact": "The workflow puts a computer trial before the attempt on the machine.",
+      "limitations": "WEAVE reported a dance demonstration and plans for further trials, with no measured error or repeatability figures.",
+      "evidence_status": "The workflow and demonstration are described by WEAVE itself.",
+      "published_at": "2026-12-25",
+      "organization": "WEAVE",
+      "source_ids": [
+        "weave-hiroshima-announcement"
+      ],
+      "time_window": "72h",
+      "body": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.\n\nAn employee posts a movement request and a video example in Slack, the workplace chat app. A software assistant prepares the motion and tries it on a computer model of the robot. The firm says the movement goes to the physical machine after a check that someone is nearby. An employee can send in a recording of the result, and the software assistant uses it to correct differences. WEAVE also describes practicing walking and balance under pushes in a virtual environment.\n\nFor events, WEAVE offers to prepare greetings, poses or dances to suit the venue. For companies and schools, it proposes identifying a job first and then preparing and testing the motions the robot would need. Through 2027 it plans to start with checks at its Hiroshima office before moving gradually to trials elsewhere in the city. Its announcement reports the dance without giving repeat trials using video examples from different viewpoints.\n\nThe workflow has two places where motion can diverge from the example: when video becomes commands and when the physical robot follows those commands. Reproducing the trial would require a description of how the poses were mapped to actuators and measurements after transfer. The release provides neither set of details.",
+      "image": null
+    },
+    {
+      "id": "mujin-series-d-extension-factory-warehouse",
+      "title": "Mujin announces ¥26.8 billion for factory and warehouse automation",
+      "summary": "Japanese robotics company Mujin announced ¥26.8 billion in financing to expand software that coordinates industrial robots and other equipment. The reported total includes ¥11.2 billion in new shares and ¥15.6 billion in debt financing, including credit facilities and refinancing.",
+      "details": "Japan’s Mujin announced ¥26.8 billion in financing on December 22 to expand factory and warehouse automation. It plans to develop software that coordinates industrial robots with equipment that carries and stores goods. The announcement breaks the total into ¥11.2 billion from newly issued shares and ¥15.6 billion in debt financing. Automotive parts supplier Denso was among the companies that bought shares, according to Mujin.",
+      "technical_novelty": "Mujin links robots, material handling and storage equipment through a shared computer representation of a site.",
+      "engineering_impact": "Joint control can coordinate robot movements with the movement and storage of goods.",
+      "limitations": "Mujin did not break out how much of the debt package had been drawn or allocate spending to specific sites.",
+      "evidence_status": "The amounts and planned uses come from Mujin’s Japanese announcement.",
+      "published_at": "2026-12-22",
+      "organization": "Mujin",
+      "source_ids": [
+        "mujin-jp-financing",
+        "mujin-en-financing"
+      ],
+      "time_window": "7d",
+      "body": "Japan’s Mujin announced ¥26.8 billion in financing on December 22 to expand factory and warehouse automation. It plans to develop software that coordinates industrial robots with equipment that carries and stores goods. The announcement breaks the total into ¥11.2 billion from newly issued shares and ¥15.6 billion in debt financing. Automotive parts supplier Denso was among the companies that bought shares, according to Mujin.\n\nMujinOS, the company’s control software, covers individual machines and can link them across a factory or warehouse. It uses a digital twin, a computer representation of the physical site and the state of its equipment. Coordinating a robot with a conveyor, for example, requires information about where a load is and whether the receiving area is ready. Mujin also describes using data gathered across the site to improve production and shipping plans. Those are development priorities named in its announcement.\n\nThe Japanese release explains the scope of the debt figure. It includes refinancing existing borrowing, where one loan replaces another, and committed credit lines, which are limits a borrower can draw on. The total alone therefore gives no figure for fresh cash already received. The company identifies product development and international expansion as uses for the funding without allocating sums or schedules to individual sites.\n\nFor an implementation, a central question is how quickly a physical movement appears in the digital twin. If a conveyor moves a load, the planner needs the updated state before scheduling a robot to handle it. Mujin’s financing announcement gives no interface specification for the equipment or allowable delay for updating its state.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A robot arm gains cues from motion and depth",
+    "summary": "The model trained to predict appearance, motion and depth finished four of ten runs packing toy fruit into a basket. A version that predicted appearance alone finished none.",
+    "implications": "Both controllers started with the same layouts. Each run ended at the first failed placement, so the complete-run count depends on that protocol."
+  },
+  "sources": [
+    {
+      "id": "arxiv-motion-world-models",
+      "url": "https://arxiv.org/html/2612.41448v1",
+      "domain": "arxiv.org",
+      "organization": "Stony Brook University",
+      "published_at": "2026-12-24",
+      "title": "Motion World Models for Robot Control"
+    },
+    {
+      "id": "arxiv-seasoned-place",
+      "url": "https://arxiv.org/html/2612.41439v1",
+      "domain": "arxiv.org",
+      "organization": "Seoul National University and KAIST",
+      "published_at": "2026-12-24",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots"
+    },
+    {
+      "id": "unitree-auto-parts-brief",
+      "url": "https://www.unitree.com/cn/news/55/",
+      "domain": "www.unitree.com",
+      "organization": "Unitree Robotics",
+      "published_at": "2026-12-23",
+      "title": "宇树机器人汽配产线多工种落地实践"
+    },
+    {
+      "id": "cnstock-unitree-g1-d",
+      "url": "https://www.cnstock.com/commonDetail/846834",
+      "domain": "www.cnstock.com",
+      "organization": "Shanghai Securities News",
+      "published_at": "2026-12-23",
+      "title": "宇树科技G1-D双臂人形机器人落地汽配产线 实现多工种任务"
+    },
+    {
+      "id": "scmp-unitree-g1-d",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "domain": "www.scmp.com",
+      "organization": "South China Morning Post",
+      "published_at": "2026-12-24",
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications"
+    },
+    {
+      "id": "hrw-unitree-g1-d",
+      "url": "https://humanoidrobot-world.com/news/unitree-g1-d-auto-parts-factory-loading-unloading.html",
+      "domain": "humanoidrobot-world.com",
+      "organization": "Humanoid Robot World",
+      "published_at": "2026-12-25",
+      "title": "Unitree、双腕の人型ロボットG1-Dを自動車の内装部品の工場に配備したと発表"
+    },
+    {
+      "id": "weave-hiroshima-announcement",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133455.html",
+      "domain": "prtimes.com",
+      "organization": "WEAVE",
+      "published_at": "2026-12-25",
+      "title": "広島のAI研修会社WEAVE、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入し、イベントへの貸し出しと実証実験への協力を開始"
+    },
+    {
+      "id": "mujin-jp-financing",
+      "url": "https://mujin.co.jp/news/11736/",
+      "domain": "mujin.co.jp",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin、フィジカルAIとロボットで世界の産業を変革へ 268億円を調達、累計864億円に"
+    },
+    {
+      "id": "mujin-en-financing",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "domain": "mujin-corp.com",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation"
+    }
+  ]
+}

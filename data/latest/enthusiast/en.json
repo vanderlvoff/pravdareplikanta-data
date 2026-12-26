@@ -2,186 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-26",
-  "issue_id": "daily-2026-12-26",
+  "issue_date": "2026-12-27",
+  "issue_id": "daily-2026-12-27",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-25T21:16:41Z",
-  "title": "When a gripper’s fingers do the carrying",
-  "lead": "Researchers in Mississippi and Alabama fitted a robot gripper with moving belts. The belts can turn an apple and pass it along, sparing the arm a return trip to the drop-off point after each pick.",
+  "generated_at": "2026-12-26T21:08:52Z",
+  "title": "What changed between visits?",
+  "lead": "Researchers in South Korea recorded 180 visits to two rooms. They use the records to test whether software can recognize a familiar object after it has moved.",
   "news": [
     {
-      "id": "mississippi-alabama-belt-fruit-gripper",
-      "title": "Moving belts pass an apple out of a robot gripper",
-      "summary": "Researchers from Mississippi State University and the University of Alabama tested a two-finger gripper with moving belts. In the lab, collecting five apples took 35 percent less time on average when the belts passed fruit along without a return trip to a drop-off point after each pick.",
-      "details": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.",
-      "technical_novelty": "Moving belts let the fingers hold, turn and hand off fruit.",
-      "engineering_impact": "The arm can avoid returning to the same drop-off position after each apple.",
-      "limitations": "The team compared five layouts on a laboratory rig. Field trials in an orchard were outside the study.",
-      "evidence_status": "The researchers published the mechanism and test results in a preprint.",
+      "id": "seasoned-place-room-history-benchmark",
+      "title": "Can software recognize a chair after it moves?",
+      "summary": "Two South Korean universities released records of 180 visits to an office and a meeting room. They designed tests in which software has to match familiar objects across visits and guess where an unseen item might be.",
+      "details": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.",
+      "technical_novelty": "The researchers connect maps from separate visits with persistent object identifiers and records of intervening activities.",
+      "engineering_impact": "The test separates building a map, identifying what moved and locating objects outside the current view.",
+      "limitations": "The history-based tasks provide a prepared record. The observations cover two rooms.",
+      "evidence_status": "The authors published the benchmark conditions in a preprint and on the project site.",
       "published_at": "2026-12-24",
-      "organization": "Mississippi State University and University of Alabama",
+      "organization": "Seoul National University and KAIST",
       "source_ids": [
-        "arxiv-fruit-belts"
+        "arxiv-seasoned-place"
       ],
       "time_window": "72h",
-      "body": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.\n\nWhen the contact surfaces travel in opposite directions, they can turn a fruit between the fingers. Moving them in the same direction carries the fruit out. The researchers fitted the tool to an arm that moves along three straight axes. They designed the opening for fruit 51 to 95 millimeters across. In a separate grip test they tried 42 apples and tomatoes of six types. Once held at a stable angle, all remained in the gripper through detachment and transfer.\n\nThe continuous mode picked 24 of 25 apples in the branch tests. The mode that returned to the drop-off point picked 23 of 25. In all three misses the gripper touched a neighboring branch as it turned the apple to detach it. A camera helped locate the fruit, while space around it still mattered for the detachment motion. The preprint describes tests on a rig in a laboratory.\n\nWith the belts doing the handoff, the arm can move toward the next apple without another run to the drop-off point. A nearby branch can still block the turning motion before the belts have anything to carry.",
+      "body": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.\n\nThe records combine color images and depth measurements with laser range readings and measurements from a motion sensor. Each annotated object keeps its identifier across visits. Its position and orientation are recorded on each map, so a chair can be matched to the same chair seen from a different viewpoint. Two of the five tasks cover mapping one visit and matching objects across two visits. Three use a history of the room to update a map, estimate where an unseen object might be or infer an activity that was omitted from the record.\n\nThe study provides a prepared history for part of the evaluation. That lets the authors examine how a program uses past observations independently of how well it could build that history itself. A view of just one side of a room, for example, leaves open what has moved beyond the camera. The test asks programs to make a prediction and checks it against the annotated room. The researchers published the dataset and evaluation code.\n\nA chair beside the door could have been brought from anywhere in the room. Older maps give a program a way to test where it came from when a new view becomes available. The benchmark also scores predictions about places the camera has yet to see.",
       "image": null
     },
     {
-      "id": "figure-the-loop-fleet-learning",
-      "title": "What can 400 robots learn from doing the dishes?",
-      "summary": "Figure AI unveiled The Loop, a facility where humanoid robots wash dishes and load dishwashers. The company says 400 robots send in records of successes and failures every five minutes, giving researchers examples to learn from.",
-      "details": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.",
-      "technical_novelty": "The system pools successful and failed attempts for further training and sends updated software back to the fleet.",
-      "engineering_impact": "Figure wants to compare learning methods on groups of robots working under similar conditions.",
-      "limitations": "The company has not published improvement rates, trial counts or operating costs.",
-      "evidence_status": "Figure reported the facility’s scale and procedure. Trade outlet RobotStart also covered the announcement.",
-      "published_at": "2026-12-22",
-      "organization": "Figure AI",
+      "id": "stony-brook-motion-world-models",
+      "title": "What helps a robot reach for the next toy fruit?",
+      "summary": "Stony Brook University researchers tested two programs on an arm packing toy fruit. The one trained to predict movement and depth along with the picture finished four of ten runs.",
+      "details": "Stony Brook University researchers tested whether predicting motion and relative depth helps a robot arm pack toy fruit into a basket. On a physical xArm7, the model trained with those extra prediction tasks packed all five fruits in four of ten runs. The version trained to predict the appearance of future frames alone completed no full runs. Both controllers got the same initial fruit layouts and basket positions.",
+      "technical_novelty": "The model combines camera views in one grid and uses internal features of its predictions to produce a group of robot commands.",
+      "engineering_impact": "Estimating movement and relative distance provides additional cues for controlling the arm.",
+      "limitations": "There were ten packing runs per version, and each stopped at the first failed placement.",
+      "evidence_status": "The preprint describes the method and experiments on two physical robots.",
+      "published_at": "2026-12-24",
+      "organization": "Stony Brook University",
       "source_ids": [
-        "figure-the-loop",
-        "robotstart-figure-loop"
+        "arxiv-motion-world-models"
+      ],
+      "time_window": "72h",
+      "body": "Stony Brook University researchers tested whether predicting motion and relative depth helps a robot arm pack toy fruit into a basket. On a physical xArm7, the model trained with those extra prediction tasks packed all five fruits in four of ten runs. The version trained to predict the appearance of future frames alone completed no full runs. Both controllers got the same initial fruit layouts and basket positions.\n\nThe approach is called Motion World Models. Its inputs include color camera views, the instruction and information about the arm itself. During training it learns how future views will look, where points in the image will move and which surfaces will be closer to the camera. The researchers fit different camera views into one grid with a place for each kind of prediction. A control module turns the model’s internal features into a group of movements. It can do that without drawing the full predicted video during execution.\n\nEvery run began with five toys to pick in order. An operator judged each placement and stopped the run at the first miss. The new model packed 33 out of 50 possible fruits, compared with 17 out of 50 for the appearance-only version. That total reflects how far each run got before it ended. In separate tests the team used the same arm to line up toy fruits and a two-armed Galaxea A1X to put a pot on a stove burner.\n\nEach fruit gets its own instruction. Missing the orange can end a run before the arm ever tries the banana. Counting both finished runs and the number of fruits in the basket shows how far the arm got, even when it fell short of the full sequence.",
+      "image": null
+    },
+    {
+      "id": "weave-hiroshima-humanoid-video-motion-trial",
+      "title": "A Hiroshima company tries video-guided movement on a humanoid",
+      "summary": "Hiroshima-based WEAVE reported testing a movement from a video on a humanoid it had bought. The company says it tried the motion in a computer model first and checked that a person was nearby before sending it to the physical robot.",
+      "details": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.",
+      "technical_novelty": "An employee posts an example in a chat, software prepares the motion, and a video of the result can guide adjustments.",
+      "engineering_impact": "The workflow puts a computer trial before the attempt on the machine.",
+      "limitations": "WEAVE reported a dance demonstration and plans for further trials, with no measured error or repeatability figures.",
+      "evidence_status": "The workflow and demonstration are described by WEAVE itself.",
+      "published_at": "2026-12-25",
+      "organization": "WEAVE",
+      "source_ids": [
+        "weave-hiroshima-announcement"
+      ],
+      "time_window": "72h",
+      "body": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.\n\nAn employee posts a movement request and a video example in Slack, the workplace chat app. A software assistant prepares the motion and tries it on a computer model of the robot. The firm says the movement goes to the physical machine after a check that someone is nearby. An employee can send in a recording of the result, and the software assistant uses it to correct differences. WEAVE also describes practicing walking and balance under pushes in a virtual environment.\n\nFor events, WEAVE offers to prepare greetings, poses or dances to suit the venue. For companies and schools, it proposes identifying a job first and then preparing and testing the motions the robot would need. Through 2027 it plans to start with checks at its Hiroshima office before moving gradually to trials elsewhere in the city. Its announcement reports the dance without giving repeat trials using video examples from different viewpoints.\n\nA recording of the physical movement lets the team compare what the machine actually did with the example. Even a small finger motion can disappear in a wide shot. The company’s account describes using that second video to close the loop between a person’s example and the machine’s movement.",
+      "image": null
+    },
+    {
+      "id": "unitree-g1-d-auto-interior-line",
+      "title": "Unitree reports loading and unloading work on an auto-parts line",
+      "summary": "China’s Unitree says it deployed a two-armed robot at a supplier of car interior components. The machine fed parts into equipment and took them out at several operations.",
+      "details": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.",
+      "technical_novelty": "The workflow keeps a programmed order of operations and uses a motion model to adapt how it grasps and places parts.",
+      "engineering_impact": "A new workstation can reuse the task sequence while collecting extra examples for specific movements.",
+      "limitations": "The supplier, fleet size, cycle time and completion rate were not disclosed.",
+      "evidence_status": "Unitree described the work, which was also reported by Chinese business media and the South China Morning Post.",
+      "published_at": "2026-12-23",
+      "organization": "Unitree Robotics",
+      "source_ids": [
+        "unitree-auto-parts-brief",
+        "cnstock-unitree-g1-d",
+        "scmp-unitree-g1-d",
+        "hrw-unitree-g1-d"
       ],
       "time_window": "7d",
-      "body": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.\n\nAccording to Figure, all 400 robots send records of successes and failures to a shared destination every five minutes. The company uses that experience for additional training of the models that control the machines and sends updated software back wirelessly. The stated interval applies to collecting experience. Figure did not specify how long the additional training runs or how often an update sets off a new round on the robots.\n\nFigure says it can divide the fleet into groups, keep their surroundings similar and change the reward used for a particular behavior. Learning by trying actions and using a score for the outcome is called reinforcement learning. Groups could then be compared under the same conditions. The announcement gives no counts of completed or failed runs, scores for individual groups or results in kitchens that differ from the research stations.\n\nWhen a robot puts a plate in the wrong place, the resulting record can go into the same collection as successful moves. That gives the researchers examples of what happened when the robot went off course.",
+      "body": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.\n\nUnitree says parts of the procedure stay the same when the component changes. Software sets the order of operations and checks, while a model controlling the robot’s motion handles choices such as how to grasp and place a particular part. A sheet can flex as it is lifted. A shell with an opening may need to enter a fixture, a device that holds it in position, at a particular angle. Those operations can call for different grasps while sharing a task sequence.\n\nThe team tried different ways to pick and place parts in a computer model of a workstation. Unitree also described a recovery routine. After a missed grasp, software running on a remote server can take over from the robot’s current position, try again and save the corrected movement. The recorded attempt then provides another example for training. The company gives no data on how often recovery was needed or how long it added to the operation.\n\nA good grasp leaves the part in a position where it can be put down accurately. Lift a flexible sheet by one corner and it may bend far enough to catch on something nearby. A recording of a successful correction can show which hand position let that particular movement finish.",
       "image": null
     },
     {
-      "id": "yanling-contact-humanoid-learning",
-      "title": "A humanoid learns where to make contact with a pedal bin",
-      "summary": "ForgeAI and university researchers presented YanLing, a method for adapting human demonstrations to a humanoid robot. In simulation, after a four-centimeter shift of a pedal bin, the robot raised the lid far more often when its controller received feedback about the bin.",
-      "details": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.",
-      "technical_novelty": "The system records where the hands or feet touch moving parts of an object.",
-      "engineering_impact": "A recorded demonstration can be adapted to different object positions and approaches.",
-      "limitations": "The 98.0 and 21.6 percent figures are from simulation. The paper separately describes physical demonstrations.",
-      "evidence_status": "ForgeAI and university researchers presented the method and trials in a preprint.",
-      "published_at": "2026-12-24",
-      "organization": "ForgeAI and university collaborators",
+      "id": "mujin-series-d-extension-factory-warehouse",
+      "title": "Mujin announces ¥26.8 billion for factory and warehouse automation",
+      "summary": "Japanese robotics company Mujin announced ¥26.8 billion in financing to expand software that coordinates industrial robots and other equipment. The reported total includes ¥11.2 billion in new shares and ¥15.6 billion in debt financing, including credit facilities and refinancing.",
+      "details": "Japan’s Mujin announced ¥26.8 billion in financing on December 22 to expand factory and warehouse automation. It plans to develop software that coordinates industrial robots with equipment that carries and stores goods. The announcement breaks the total into ¥11.2 billion from newly issued shares and ¥15.6 billion in debt financing. Automotive parts supplier Denso was among the companies that bought shares, according to Mujin.",
+      "technical_novelty": "Mujin links robots, material handling and storage equipment through a shared computer representation of a site.",
+      "engineering_impact": "Joint control can coordinate robot movements with the movement and storage of goods.",
+      "limitations": "Mujin did not break out how much of the debt package had been drawn or allocate spending to specific sites.",
+      "evidence_status": "The amounts and planned uses come from Mujin’s Japanese announcement.",
+      "published_at": "2026-12-22",
+      "organization": "Mujin",
       "source_ids": [
-        "arxiv-yanling"
+        "mujin-jp-financing",
+        "mujin-en-financing"
       ],
-      "time_window": "72h",
-      "body": "ForgeAI and researchers in China and Germany presented YanLing, a way to teach a humanoid tasks that involve standing, reaching and using hands or feet together. In a simulation, they moved a pedal bin four centimeters from its original location and tested opening the lid. With feedback about the bin’s state the controller raised the lid beyond one radian in 98 percent of trials, compared with 21.6 percent without that feedback.\n\nThe team identifies points and moments in a human demonstration when a hand or foot touches part of an object. Those contacts become targets when adapting the motion to the robot’s body. A robot can have different proportions, so matching how it needs to make contact leaves room to change where its arms and feet start. The researchers also varied starting layouts and checked whether the resulting motion could be replayed with an unrestrained robot base in simulation.\n\nThe displaced-bin comparison used 204 paired trials in simulation. An opening beyond one radian, about 57 degrees, met the threshold. The team also showed a physical Unitree G1 opening a refrigerator to retrieve a can and carrying out a paper disposal task. The matched numerical comparison applies to the simulated pedal bin. The researchers did not report an equivalent set of repeated trials for those physical demonstrations.\n\nMoving the bin changes where the foot needs to land. Once it is there, seeing whether the lid opens gives the program another clue about what to do. The comparison tests the value of getting that clue while the task is underway.",
-      "image": null
-    },
-    {
-      "id": "fukuyama-asratec-load-triggered-cart",
-      "title": "Asratec explains how a cart carried Fukuyama’s emergency supplies",
-      "summary": "Japan’s Asratec described the link between a robot loading supplies and a cart taking them to a truck outside a city storehouse. The cart detected its load and traveled on its own. It was set up to return to the pickup point after delivery.",
-      "details": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.",
-      "technical_novelty": "Detecting a load on the platform links the loading operation to the cart’s departure.",
-      "engineering_impact": "One machine loads the cart, and the cart handles the trip between the storehouse and the truck.",
-      "limitations": "Asratec did not give total cycle times, trip counts or intervention rates.",
-      "evidence_status": "Asratec described the route. Trial participant GMO AIR had previously confirmed the use of two machines.",
-      "published_at": "2026-12-25",
-      "organization": "Asratec and City of Fukuyama",
-      "source_ids": [
-        "asratec-fukuyama-cart",
-        "gmo-fukuyama-warehouse"
-      ],
-      "time_window": "24h",
-      "body": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.\n\nAsratec helped set up three functions on the transport robot. It detected a load on the platform, drove itself to the destination and returned to the pickup point after delivery. GMO AI & Robotics Trading, also known as GMO AIR, helped develop the picking and loading motions. Different machines therefore handled the work at the storage point and the trip to the vehicle. Asratec’s description does not specify how the cart determined that unloading was complete at the truck.\n\nThe city rotates emergency food and other supplies as their dates approach. For a labor comparison, teams would need to time the loading queue, the drive and the handoff at the truck. The new account explains what triggered the cart’s departure and where it was set to return. It gives no full cycle time or count of trips completed without help from a person.\n\nThe cart takes over when the first robot has put down its load. In the public demonstration, the new part of the story is where the cart went next: out of the storehouse to a waiting truck.",
-      "image": null
-    },
-    {
-      "id": "tesla-emag-german-merger-clearance",
-      "title": "Why Tesla’s German deal starts with the machines that make parts",
-      "summary": "Germany’s competition regulator cleared Tesla to buy some assets of machine tool maker EMAG. The deal covers metalworking equipment, related intellectual property and staff, all part of making components for products such as humanoid robots.",
-      "details": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.",
-      "technical_novelty": "The assets include systems for electrochemical and laser processing of metal parts.",
-      "engineering_impact": "The regulator considered whether competitors would still have access to machines or finished parts from other suppliers.",
-      "limitations": "The clearance notice gives no price, closing date or robot production plan.",
-      "evidence_status": "Germany’s Federal Cartel Office announced the clearance. Financial media published the announcement.",
-      "published_at": "2026-12-23",
-      "organization": "Bundeskartellamt, Tesla and EMAG",
-      "source_ids": [
-        "bundeskartellamt-tesla-emag",
-        "finanznachrichten-tesla-emag",
-        "ecomento-tesla-emag"
-      ],
-      "time_window": "72h",
-      "body": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.\n\nElectrochemical machining removes material from a metal workpiece using an electric current in a conductive medium. Laser processing uses a focused beam to work on the material. Both are tools for making parts to defined dimensions. The competition office says Tesla uses machines of this kind for several products, including components for humanoid robots. The purchase covers technologies used further upstream than the finished robot, at the stage where manufacturers make its parts.\n\nThe regulator describes Tesla and EMAG as operating at different stages of the supply chain. Tesla uses the equipment, while EMAG supplies it. The office examined whether competing manufacturers would still be able to get suitable machines or source parts from companies that already have them. It concluded that other suppliers remained available. The clearance does not name a transaction closing date or list the robot components Tesla plans to produce with the assets.\n\nA drawing gives a metal part its intended shape. The machine and the people who run it determine how that shape is made. The proposed deal includes equipment, technology rights and the staff who work with them.",
+      "time_window": "7d",
+      "body": "Japan’s Mujin announced ¥26.8 billion in financing on December 22 to expand factory and warehouse automation. It plans to develop software that coordinates industrial robots with equipment that carries and stores goods. The announcement breaks the total into ¥11.2 billion from newly issued shares and ¥15.6 billion in debt financing. Automotive parts supplier Denso was among the companies that bought shares, according to Mujin.\n\nMujinOS, the company’s control software, covers individual machines and can link them across a factory or warehouse. It uses a digital twin, a computer representation of the physical site and the state of its equipment. Coordinating a robot with a conveyor, for example, requires information about where a load is and whether the receiving area is ready. Mujin also describes using data gathered across the site to improve production and shipping plans. Those are development priorities named in its announcement.\n\nThe Japanese release explains the scope of the debt figure. It includes refinancing existing borrowing, where one loan replaces another, and committed credit lines, which are limits a borrower can draw on. The total alone therefore gives no figure for fresh cash already received. The company identifies product development and international expansion as uses for the funding without allocating sums or schedules to individual sites.\n\nA robot may be ready to put a box on a conveyor whose next slot is occupied. The machines can avoid working at cross purposes if the controller knows what both are doing. Sharing that information is the practical change behind expanding software from one machine to a whole site.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A gripper passes fruit along with moving belts",
-    "summary": "Two US university teams tested two ways of collecting apples on one laboratory rig. Passing the fruit along with the belts cut the time for five apples by 35 percent on average.",
-    "implications": "In three misses a nearby branch blocked the gripper during detachment. The belt design still needs room to turn around the fruit."
+    "title": "A room’s history can guide the search for an object",
+    "summary": "Researchers in South Korea linked visits to an office and a meeting room with object identifiers and event records. Programs use that history to try to fill gaps in a map where the camera has yet to look.",
+    "implications": "With a prepared history, the researchers can test how a program uses old records. The dataset covers an office and a meeting room."
   },
   "sources": [
     {
-      "id": "arxiv-fruit-belts",
-      "url": "https://arxiv.org/html/2612.41306v1",
+      "id": "arxiv-seasoned-place",
+      "url": "https://arxiv.org/html/2612.41439v1",
       "domain": "arxiv.org",
-      "organization": "Mississippi State University and University of Alabama",
+      "organization": "Seoul National University and KAIST",
       "published_at": "2026-12-24",
-      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept"
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots"
     },
     {
-      "id": "figure-the-loop",
-      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-      "domain": "www.figure.ai",
-      "organization": "Figure AI",
-      "published_at": "2026-12-22",
-      "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale"
-    },
-    {
-      "id": "robotstart-figure-loop",
-      "url": "https://robotstart.info/article/2026/12/23/382771.html",
-      "domain": "robotstart.info",
-      "organization": "RobotStart",
-      "published_at": "2026-12-23",
-      "title": "ヒューマノイド400台の経験を集約して強化学習を行うFigureの研究施設とは"
-    },
-    {
-      "id": "arxiv-yanling",
-      "url": "https://arxiv.org/html/2612.41243v1",
+      "id": "arxiv-motion-world-models",
+      "url": "https://arxiv.org/html/2612.41448v1",
       "domain": "arxiv.org",
-      "organization": "ForgeAI and university collaborators",
+      "organization": "Stony Brook University",
       "published_at": "2026-12-24",
-      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations"
+      "title": "Motion World Models for Robot Control"
     },
     {
-      "id": "asratec-fukuyama-cart",
-      "url": "https://www.asratec.co.jp/2026/12/25/39680/",
-      "domain": "www.asratec.co.jp",
-      "organization": "Asratec",
-      "published_at": "2026-12-25",
-      "title": "福山市が実施した「備蓄物資の搬送作業省力化に向けた実証実験」への技術協力について"
-    },
-    {
-      "id": "gmo-fukuyama-warehouse",
-      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
+      "id": "weave-hiroshima-announcement",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133455.html",
       "domain": "prtimes.com",
-      "organization": "GMO AIR",
-      "published_at": "2026-12-23",
-      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
+      "organization": "WEAVE",
+      "published_at": "2026-12-25",
+      "title": "広島のAI研修会社WEAVE、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入し、イベントへの貸し出しと実証実験への協力を開始"
     },
     {
-      "id": "bundeskartellamt-tesla-emag",
-      "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
-      "domain": "www.bundeskartellamt.de",
-      "organization": "Bundeskartellamt",
+      "id": "unitree-auto-parts-brief",
+      "url": "https://www.unitree.com/cn/news/55/",
+      "domain": "www.unitree.com",
+      "organization": "Unitree Robotics",
       "published_at": "2026-12-23",
-      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+      "title": "宇树机器人汽配产线多工种落地实践"
     },
     {
-      "id": "finanznachrichten-tesla-emag",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460061-tesla-darf-teile-der-emag-gruppe-erwerben-019.htm",
-      "domain": "www.finanznachrichten.de",
-      "organization": "Bundeskartellamt via FinanzNachrichten",
+      "id": "cnstock-unitree-g1-d",
+      "url": "https://www.cnstock.com/commonDetail/846834",
+      "domain": "www.cnstock.com",
+      "organization": "Shanghai Securities News",
       "published_at": "2026-12-23",
-      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
+      "title": "宇树科技G1-D双臂人形机器人落地汽配产线 实现多工种任务"
     },
     {
-      "id": "ecomento-tesla-emag",
-      "url": "https://ecomento.de/2026/12/24/tesla-darf-teile-von-emag-uebernehmen/",
-      "domain": "ecomento.de",
-      "organization": "ecomento",
+      "id": "scmp-unitree-g1-d",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "domain": "www.scmp.com",
+      "organization": "South China Morning Post",
       "published_at": "2026-12-24",
-      "title": "Tesla darf Teile der deutschen EMAG übernehmen"
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications"
+    },
+    {
+      "id": "hrw-unitree-g1-d",
+      "url": "https://humanoidrobot-world.com/news/unitree-g1-d-auto-parts-factory-loading-unloading.html",
+      "domain": "humanoidrobot-world.com",
+      "organization": "Humanoid Robot World",
+      "published_at": "2026-12-25",
+      "title": "Unitree、双腕の人型ロボットG1-Dを自動車の内装部品の工場に配備したと発表"
+    },
+    {
+      "id": "mujin-jp-financing",
+      "url": "https://mujin.co.jp/news/11736/",
+      "domain": "mujin.co.jp",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin、フィジカルAIとロボットで世界の産業を変革へ 268億円を調達、累計864億円に"
+    },
+    {
+      "id": "mujin-en-financing",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "domain": "mujin-corp.com",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation"
     }
   ]
 }

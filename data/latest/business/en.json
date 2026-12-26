@@ -2,186 +2,195 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-26",
-  "issue_id": "daily-2026-12-26",
+  "issue_date": "2026-12-27",
+  "issue_id": "daily-2026-12-27",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-25T21:16:41Z",
-  "title": "The machine tools behind humanoid manufacturing",
-  "lead": "Germany’s competition regulator cleared Tesla’s plan to purchase selected EMAG assets. It examined whether other robot makers could still buy suitable machines or source parts from firms that already have them.",
+  "generated_at": "2026-12-26T21:08:52Z",
+  "title": "Financing the factory as a system",
+  "lead": "Japan’s Mujin announced ¥26.8 billion in financing. It plans to expand software that coordinates factory robots and the equipment that moves and stores goods.",
   "news": [
     {
-      "id": "tesla-emag-german-merger-clearance",
-      "title": "Germany clears Tesla’s purchase of selected EMAG machine-tool assets",
-      "summary": "Germany’s competition regulator approved Tesla’s proposed acquisition of selected EMAG assets. The deal includes metalworking equipment, technology rights and staff, and the regulator says Tesla uses equipment of this kind to make parts for products including humanoid robots.",
-      "details": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.",
-      "technical_novelty": "The assets include systems for electrochemical and laser processing of metal parts.",
-      "engineering_impact": "The regulator considered whether competitors would still have access to machines or finished parts from other suppliers.",
-      "limitations": "The clearance notice gives no price, closing date or robot production plan.",
-      "evidence_status": "Germany’s Federal Cartel Office announced the clearance. Financial media published the announcement.",
-      "published_at": "2026-12-23",
-      "organization": "Bundeskartellamt, Tesla and EMAG",
-      "source_ids": [
-        "bundeskartellamt-tesla-emag",
-        "finanznachrichten-tesla-emag",
-        "ecomento-tesla-emag"
-      ],
-      "time_window": "72h",
-      "body": "Germany’s Federal Cartel Office on December 23 cleared Tesla’s planned purchase of selected assets from German machine-tool manufacturer EMAG. The regulator listed manufacturing systems, high-precision machine tools for making and electrochemically machining metal workpieces, and laser processing equipment. The deal also covers related intellectual property and staff. Tesla is based in the United States, and EMAG is based in Salach, Germany.\n\nElectrochemical machining removes material from a metal workpiece using an electric current in a conductive medium. Laser processing uses a focused beam to work on the material. Both are tools for making parts to defined dimensions. The competition office says Tesla uses machines of this kind for several products, including components for humanoid robots. The purchase covers technologies used further upstream than the finished robot, at the stage where manufacturers make its parts.\n\nThe regulator describes Tesla and EMAG as operating at different stages of the supply chain. Tesla uses the equipment, while EMAG supplies it. The office examined whether competing manufacturers would still be able to get suitable machines or source parts from companies that already have them. It concluded that other suppliers remained available. The clearance does not name a transaction closing date or list the robot components Tesla plans to produce with the assets.\n\nThis is a move toward owning some tools used to make parts. The regulator’s conclusion for rivals was that they could still buy machinery or obtain parts from other suppliers, including shops already equipped for the relevant processes.",
-      "image": null
-    },
-    {
-      "id": "fukuyama-asratec-load-triggered-cart",
-      "title": "Fukuyama tests the warehouse-to-truck handoff",
-      "summary": "Asratec described a demonstration at Fukuyama’s emergency supplies warehouse in which one robot loaded a box onto a cart. The cart sensed the load and carried it to a truck outside.",
-      "details": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.",
-      "technical_novelty": "Detecting a load on the platform links the loading operation to the cart’s departure.",
-      "engineering_impact": "One machine loads the cart, and the cart handles the trip between the storehouse and the truck.",
-      "limitations": "Asratec did not give total cycle times, trip counts or intervention rates.",
-      "evidence_status": "Asratec described the route. Trial participant GMO AIR had previously confirmed the use of two machines.",
-      "published_at": "2026-12-25",
-      "organization": "Asratec and City of Fukuyama",
-      "source_ids": [
-        "asratec-fukuyama-cart",
-        "gmo-fukuyama-warehouse"
-      ],
-      "time_window": "24h",
-      "body": "Asratec said on December 25 how two robots handled emergency supplies at a municipal storehouse in Fukuyama, Japan. A robot with a human-shaped upper body picked up a load inside the storehouse and put it on a cart. The cart carried it toward a truck outside. Asratec was describing a public demonstration held on December 23. The company says the demonstration covered the handoff and the cart’s trip up to the truck.\n\nAsratec helped set up three functions on the transport robot. It detected a load on the platform, drove itself to the destination and returned to the pickup point after delivery. GMO AI & Robotics Trading, also known as GMO AIR, helped develop the picking and loading motions. Different machines therefore handled the work at the storage point and the trip to the vehicle. Asratec’s description does not specify how the cart determined that unloading was complete at the truck.\n\nThe city rotates emergency food and other supplies as their dates approach. For a labor comparison, teams would need to time the loading queue, the drive and the handoff at the truck. The new account explains what triggered the cart’s departure and where it was set to return. It gives no full cycle time or count of trips completed without help from a person.\n\nThe cost to move a batch depends on the loading and unloading work, as well as how often the cart is waiting for a robot to put the next load on its platform. The described division of roles gives the city endpoints for timing that process.",
-      "image": null
-    },
-    {
-      "id": "figure-the-loop-fleet-learning",
-      "title": "Figure puts 400 robots to work collecting training data",
-      "summary": "Figure AI unveiled The Loop, a facility where it says 400 robots wash dishes and load dishwashers. The company uses records of those attempts to update the software that controls the machines.",
-      "details": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.",
-      "technical_novelty": "The system pools successful and failed attempts for further training and sends updated software back to the fleet.",
-      "engineering_impact": "Figure wants to compare learning methods on groups of robots working under similar conditions.",
-      "limitations": "The company has not published improvement rates, trial counts or operating costs.",
-      "evidence_status": "Figure reported the facility’s scale and procedure. Trade outlet RobotStart also covered the announcement.",
+      "id": "mujin-series-d-extension-factory-warehouse",
+      "title": "Mujin raises funding to automate entire facilities",
+      "summary": "Japan’s Mujin announced a ¥26.8 billion package that includes new shares purchased by automotive supplier Denso. It plans to expand its factory and warehouse software, with financing made up of equity and debt.",
+      "details": "Japan’s Mujin broke its ¥26.8 billion financing announcement on December 22 into ¥11.2 billion in new shares and ¥15.6 billion in debt financing. The company develops software for factory and warehouse automation and intends to expand control from individual robots to other equipment across a site. Automotive supplier Denso was among the companies listed as buyers of new shares.",
+      "technical_novelty": "Mujin links robots, material handling and storage equipment through a shared computer representation of a site.",
+      "engineering_impact": "Joint control can coordinate robot movements with the movement and storage of goods.",
+      "limitations": "Mujin did not break out how much of the debt package had been drawn or allocate spending to specific sites.",
+      "evidence_status": "The amounts and planned uses come from Mujin’s Japanese announcement.",
       "published_at": "2026-12-22",
-      "organization": "Figure AI",
+      "organization": "Mujin",
       "source_ids": [
-        "figure-the-loop",
-        "robotstart-figure-loop"
+        "mujin-jp-financing",
+        "mujin-en-financing"
       ],
       "time_window": "7d",
-      "body": "Figure AI unveiled The Loop on December 22 to study how humanoid robots learn from their experience. The company says 400 machines work around the clock at research stations fitted with household-style sinks and dishwashers. The robots wash dishes and load the machines. Figure built the setup to compare ways of training many robots on tasks that involve contact with real objects.\n\nAccording to Figure, all 400 robots send records of successes and failures to a shared destination every five minutes. The company uses that experience for additional training of the models that control the machines and sends updated software back wirelessly. The stated interval applies to collecting experience. Figure did not specify how long the additional training runs or how often an update sets off a new round on the robots.\n\nFigure says it can divide the fleet into groups, keep their surroundings similar and change the reward used for a particular behavior. Learning by trying actions and using a score for the outcome is called reinforcement learning. Groups could then be compared under the same conditions. The announcement gives no counts of completed or failed runs, scores for individual groups or results in kitchens that differ from the research stations.\n\nThe facility’s economics depend on more than the number of machines. Workstations, maintenance and data processing also cost time and money. Figure disclosed the fleet size and has yet to publish the cost of gathering a useful example this way.",
+      "body": "Japan’s Mujin broke its ¥26.8 billion financing announcement on December 22 into ¥11.2 billion in new shares and ¥15.6 billion in debt financing. The company develops software for factory and warehouse automation and intends to expand control from individual robots to other equipment across a site. Automotive supplier Denso was among the companies listed as buyers of new shares.\n\nMujinOS, the company’s control software, covers individual machines and can link them across a factory or warehouse. It uses a digital twin, a computer representation of the physical site and the state of its equipment. Coordinating a robot with a conveyor, for example, requires information about where a load is and whether the receiving area is ready. Mujin also describes using data gathered across the site to improve production and shipping plans. Those are development priorities named in its announcement.\n\nThe Japanese release explains the scope of the debt figure. It includes refinancing existing borrowing, where one loan replaces another, and committed credit lines, which are limits a borrower can draw on. The total alone therefore gives no figure for fresh cash already received. The company identifies product development and international expansion as uses for the funding without allocating sums or schedules to individual sites.\n\nDenso’s disclosed role is as a shareholder. The announcement gives no order volumes from that investor and no spending schedule for named factories. For a buyer, the cost of connecting existing equipment and the timetable for commissioning still have to be established for the specific site.",
       "image": null
     },
     {
-      "id": "mississippi-alabama-belt-fruit-gripper",
-      "title": "Moving belts pass an apple out of a robot gripper",
-      "summary": "Researchers from Mississippi State University and the University of Alabama tested a two-finger gripper with moving belts. In the lab, collecting five apples took 35 percent less time on average when the belts passed fruit along without a return trip to a drop-off point after each pick.",
-      "details": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.",
-      "technical_novelty": "Moving belts let the fingers hold, turn and hand off fruit.",
-      "engineering_impact": "The arm can avoid returning to the same drop-off position after each apple.",
-      "limitations": "The team compared five layouts on a laboratory rig. Field trials in an orchard were outside the study.",
-      "evidence_status": "The researchers published the mechanism and test results in a preprint.",
-      "published_at": "2026-12-24",
-      "organization": "Mississippi State University and University of Alabama",
+      "id": "foundry-erebor-emeryville-assembly-financing",
+      "title": "Foundry Robotics secures a loan to expand its assembly plant",
+      "summary": "California’s Foundry Robotics announced $40 million in debt financing from Erebor Bank. It plans to expand its Emeryville factory, bring more robotic work cells online and hire 100 people in 2027.",
+      "details": "California-based Foundry Robotics announced $40 million in debt financing from Erebor Bank on December 23. It plans to expand the production area at its Emeryville factory and bring additional robotic work cells, stations that perform particular assembly operations, into service. For 2027 the company expects to hire 100 people across roles including robotics research, technical operations and quality assurance.",
+      "technical_novelty": "Foundry operates its own factory and assembles products designed by customers.",
+      "engineering_impact": "The financing is intended to increase available contract manufacturing capacity at the site.",
+      "limitations": "The announcement gives no loan pricing or output figures for the new cells.",
+      "evidence_status": "Foundry announced the financing, and local business press also reported the deal.",
+      "published_at": "2026-12-23",
+      "organization": "Foundry Robotics and Erebor Bank",
       "source_ids": [
-        "arxiv-fruit-belts"
+        "foundry-erebor-release",
+        "sfbj-foundry-erebor"
       ],
-      "time_window": "72h",
-      "body": "Researchers from Mississippi State University and the University of Alabama tested a tool that grips fruit between two fingers and uses moving belts to pass it along. On a laboratory rig with branches and apples, it reduced the time for picking five apples by 35 percent on average compared with taking the arm back to a drop-off point after every pick. The comparison used two modes of the same test machine.\n\nWhen the contact surfaces travel in opposite directions, they can turn a fruit between the fingers. Moving them in the same direction carries the fruit out. The researchers fitted the tool to an arm that moves along three straight axes. They designed the opening for fruit 51 to 95 millimeters across. In a separate grip test they tried 42 apples and tomatoes of six types. Once held at a stable angle, all remained in the gripper through detachment and transfer.\n\nThe continuous mode picked 24 of 25 apples in the branch tests. The mode that returned to the drop-off point picked 23 of 25. In all three misses the gripper touched a neighboring branch as it turned the apple to detach it. A camera helped locate the fruit, while space around it still mattered for the detachment motion. The preprint describes tests on a rig in a laboratory.\n\nAverage cycle time fell from 43.7 to 28.4 seconds per fruit. The amount saved depends partly on how far the arm would have had to travel to the drop-off point, so the figure belongs with the layout and picking protocol.",
+      "time_window": "7d",
+      "body": "California-based Foundry Robotics announced $40 million in debt financing from Erebor Bank on December 23. It plans to expand the production area at its Emeryville factory and bring additional robotic work cells, stations that perform particular assembly operations, into service. For 2027 the company expects to hire 100 people across roles including robotics research, technical operations and quality assurance.\n\nFoundry is a contract manufacturer. Customers design products and reserve production capacity from a company that owns and runs the factory. Foundry says it coordinates the work cells through its own control software, FoundryOS. The company described a move from an 8,000-square-foot research office in San Francisco to a 130,000-square-foot factory in Emeryville. It says the factory is already assembling products for commercial and defense customers.\n\nFoundry announced a $100 million investment round in October. The December package is financing from a bank that the company will have to service. The release describes how it plans to spend the money and gives no interest rate or repayment timetable. Factory floor space gives a measure of the size of the site. Orders delivered per month will also depend on which stations are operating, how much time they run and how long each product takes to assemble.\n\nA buyer evaluating an outside assembly plant could compare delivered unit cost, time to switch products and first-pass acceptance. The announcement gives no figures for these measures. Hiring 100 people remains a plan for next year.",
       "image": null
     },
     {
-      "id": "peking-wam-vla-controlled-comparison",
-      "title": "Video prediction helps one robot model in a controlled comparison",
-      "summary": "Peking University researchers and colleagues tested two robot controllers trained on the same demonstrations. On a physical arm, the version trained to predict future video frames completed 78 of 100 standard trials, compared with 72 for the other model.",
-      "details": "Peking University researchers and colleagues compared two ways to control a Franka Research 3 arm from instructions and images. One version learned to predict future views of the task during training. It completed 78 of 100 trials under standard conditions, compared with 72 for the other version. Each controller got 25 attempts at each of four tasks on the physical arm.",
-      "technical_novelty": "The study held demonstrations and action-module design constant while changing the backbone and an extra training objective.",
-      "engineering_impact": "Adding distractor objects exposed differences that were smaller in the standard setting.",
-      "limitations": "The results compare particular models. An external reference model completed 93 of 100 standard trials.",
-      "evidence_status": "The authors report simulation and physical arm experiments in a preprint.",
-      "published_at": "2026-12-24",
-      "organization": "Peking University and collaborators",
+      "id": "unitree-g1-d-auto-interior-line",
+      "title": "Unitree reports sharing handling routines across auto-parts jobs",
+      "summary": "Unitree says two-armed robots loaded and unloaded components at a car interior supplier. Its account explains how the company reuses part of the routine when the work switches to a different part.",
+      "details": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.",
+      "technical_novelty": "The workflow keeps a programmed order of operations and uses a motion model to adapt how it grasps and places parts.",
+      "engineering_impact": "A new workstation can reuse the task sequence while collecting extra examples for specific movements.",
+      "limitations": "The supplier, fleet size, cycle time and completion rate were not disclosed.",
+      "evidence_status": "Unitree described the work, which was also reported by Chinese business media and the South China Morning Post.",
+      "published_at": "2026-12-23",
+      "organization": "Unitree Robotics",
       "source_ids": [
-        "arxiv-wam-vla"
+        "unitree-auto-parts-brief",
+        "cnstock-unitree-g1-d",
+        "scmp-unitree-g1-d",
+        "hrw-unitree-g1-d"
+      ],
+      "time_window": "7d",
+      "body": "Chinese robotics company Unitree said on December 23 that it had deployed its two-armed G1-D robots on a production line at an automotive interior supplier. The robots loaded parts into equipment and removed them in several operations. The supplier makes products including seats, headrests and armrests for passenger cars. Unitree did not name the customer. Its account describes work on the line without giving output per shift.\n\nUnitree says parts of the procedure stay the same when the component changes. Software sets the order of operations and checks, while a model controlling the robot’s motion handles choices such as how to grasp and place a particular part. A sheet can flex as it is lifted. A shell with an opening may need to enter a fixture, a device that holds it in position, at a particular angle. Those operations can call for different grasps while sharing a task sequence.\n\nThe team tried different ways to pick and place parts in a computer model of a workstation. Unitree also described a recovery routine. After a missed grasp, software running on a remote server can take over from the robot’s current position, try again and save the corrected movement. The recorded attempt then provides another example for training. The company gives no data on how often recovery was needed or how long it added to the operation.\n\nA buyer could measure the value of reuse by timing a changeover and counting how many parts pass each operation on the first try. The release leaves both numbers open, so the integration effort and cost at another plant still need to be established.",
+      "image": null
+    },
+    {
+      "id": "weave-hiroshima-humanoid-video-motion-trial",
+      "title": "WEAVE offers access to a humanoid for pilot projects",
+      "summary": "The Hiroshima training company began taking requests for robot rentals and joint trials. It illustrated its service with a dance prepared from a video and checked on a computer model before a physical test.",
+      "details": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.",
+      "technical_novelty": "An employee posts an example in a chat, software prepares the motion, and a video of the result can guide adjustments.",
+      "engineering_impact": "The workflow puts a computer trial before the attempt on the machine.",
+      "limitations": "WEAVE reported a dance demonstration and plans for further trials, with no measured error or repeatability figures.",
+      "evidence_status": "The workflow and demonstration are described by WEAVE itself.",
+      "published_at": "2026-12-25",
+      "organization": "WEAVE",
+      "source_ids": [
+        "weave-hiroshima-announcement"
       ],
       "time_window": "72h",
-      "body": "Peking University researchers and colleagues compared two ways to control a Franka Research 3 arm from instructions and images. One version learned to predict future views of the task during training. It completed 78 of 100 trials under standard conditions, compared with 72 for the other version. Each controller got 25 attempts at each of four tasks on the physical arm.\n\nThe first comparison class, vision-language-action or VLA, links a visual observation and a written instruction to a movement. The world action model, or WAM, in this paper also learns from future views during training. The teams used the same demonstrations and training schedule and trained separate action modules of the same design. The neural networks that supplied the modules with inputs started from different pretrained models. At execution both controllers use current observations to produce actions, with no future video to generate during a physical trial.\n\nW-WAM did better at flipping a stand and putting produce in a basket. Q-VLA recorded more successes for block stacking and cylinder insertion. Adding extra objects cut overall success to 40 percent for W-WAM and 26.7 percent for Q-VLA. The authors also ran an external reference model that scored 93 of 100 on the standard trials. Its starting training and input processing differed from those of the controlled pair.\n\nTeams screening models for a shared workbench would need a test with nearby items that never belong in the gripper. The standard trial and the distractor trial here led to very different rates for both models.",
+      "body": "Hiroshima training company WEAVE said on December 25 that it had tested dance movements on a Unitree G1 humanoid using an example video. It received the robot on December 24 and says it reproduced a dance with finger movements that day. The firm, which trains companies to use artificial intelligence software, also began taking requests for event rentals and joint trials with companies and schools.\n\nAn employee posts a movement request and a video example in Slack, the workplace chat app. A software assistant prepares the motion and tries it on a computer model of the robot. The firm says the movement goes to the physical machine after a check that someone is nearby. An employee can send in a recording of the result, and the software assistant uses it to correct differences. WEAVE also describes practicing walking and balance under pushes in a virtual environment.\n\nFor events, WEAVE offers to prepare greetings, poses or dances to suit the venue. For companies and schools, it proposes identifying a job first and then preparing and testing the motions the robot would need. Through 2027 it plans to start with checks at its Hiroshima office before moving gradually to trials elsewhere in the city. Its announcement reports the dance without giving repeat trials using video examples from different viewpoints.\n\nThe service starts with access to a robot and help setting up a trial. For a prospective customer, the scope depends on the task, people assigned to supervise it and time spent adapting the movement to the venue. The initial announcement gives no price or results from a named client site.",
+      "image": null
+    },
+    {
+      "id": "seasoned-place-room-history-benchmark",
+      "title": "A mapping benchmark follows objects across repeat visits",
+      "summary": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology released a dataset for testing how software uses a room’s history. It links 180 visits to two real rooms and tracks changes involving 362 objects.",
+      "details": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.",
+      "technical_novelty": "The researchers connect maps from separate visits with persistent object identifiers and records of intervening activities.",
+      "engineering_impact": "The test separates building a map, identifying what moved and locating objects outside the current view.",
+      "limitations": "The history-based tasks provide a prepared record. The observations cover two rooms.",
+      "evidence_status": "The authors published the benchmark conditions in a preprint and on the project site.",
+      "published_at": "2026-12-24",
+      "organization": "Seoul National University and KAIST",
+      "source_ids": [
+        "arxiv-seasoned-place"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Seoul National University and the Korea Advanced Institute of Science and Technology, or KAIST, assembled records of 180 visits to two real rooms, an office and a conference room. Their Seasoned Place benchmark tests software that needs to recognize familiar objects after people have moved them. The team tracked 362 objects and linked the visit records to activities that changed the room between visits.\n\nThe records combine color images and depth measurements with laser range readings and measurements from a motion sensor. Each annotated object keeps its identifier across visits. Its position and orientation are recorded on each map, so a chair can be matched to the same chair seen from a different viewpoint. Two of the five tasks cover mapping one visit and matching objects across two visits. Three use a history of the room to update a map, estimate where an unseen object might be or infer an activity that was omitted from the record.\n\nThe study provides a prepared history for part of the evaluation. That lets the authors examine how a program uses past observations independently of how well it could build that history itself. A view of just one side of a room, for example, leaves open what has moved beyond the camera. The test asks programs to make a prediction and checks it against the annotated room. The researchers published the dataset and evaluation code.\n\nFor a facility where carts or racks move between rounds, this is an example of evaluating several visits together. At a customer site, someone would still need to decide how activities that happen between scans are recorded and how long each object’s record must be kept.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Tesla cleared to acquire EMAG machine tool assets",
-    "summary": "The assets include German metalworking systems, related rights and staff. The regulator says machines of that kind can be used to make parts for humanoid robots.",
-    "implications": "The authority identified other sources for machines and finished parts. Its decision leaves the transaction timetable and production plans open."
+    "title": "Mujin funds software that connects an entire site",
+    "summary": "The announced package includes ¥11.2 billion from new shares and ¥15.6 billion in debt financing. The debt figure includes refinancing and credit facilities.",
+    "implications": "The financing announcement gives no figure for connecting and commissioning equipment at a specific customer site."
   },
   "sources": [
     {
-      "id": "bundeskartellamt-tesla-emag",
-      "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
-      "domain": "www.bundeskartellamt.de",
-      "organization": "Bundeskartellamt",
-      "published_at": "2026-12-23",
-      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
-    },
-    {
-      "id": "finanznachrichten-tesla-emag",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460061-tesla-darf-teile-der-emag-gruppe-erwerben-019.htm",
-      "domain": "www.finanznachrichten.de",
-      "organization": "Bundeskartellamt via FinanzNachrichten",
-      "published_at": "2026-12-23",
-      "title": "Tesla darf Teile der EMAG-Gruppe erwerben"
-    },
-    {
-      "id": "ecomento-tesla-emag",
-      "url": "https://ecomento.de/2026/12/24/tesla-darf-teile-von-emag-uebernehmen/",
-      "domain": "ecomento.de",
-      "organization": "ecomento",
-      "published_at": "2026-12-24",
-      "title": "Tesla darf Teile der deutschen EMAG übernehmen"
-    },
-    {
-      "id": "asratec-fukuyama-cart",
-      "url": "https://www.asratec.co.jp/2026/12/25/39680/",
-      "domain": "www.asratec.co.jp",
-      "organization": "Asratec",
-      "published_at": "2026-12-25",
-      "title": "福山市が実施した「備蓄物資の搬送作業省力化に向けた実証実験」への技術協力について"
-    },
-    {
-      "id": "gmo-fukuyama-warehouse",
-      "url": "https://prtimes.com/main/html/rd/p/000005634.000000136.html",
-      "domain": "prtimes.com",
-      "organization": "GMO AIR",
-      "published_at": "2026-12-23",
-      "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力"
-    },
-    {
-      "id": "figure-the-loop",
-      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-      "domain": "www.figure.ai",
-      "organization": "Figure AI",
+      "id": "mujin-jp-financing",
+      "url": "https://mujin.co.jp/news/11736/",
+      "domain": "mujin.co.jp",
+      "organization": "Mujin",
       "published_at": "2026-12-22",
-      "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale"
+      "title": "Mujin、フィジカルAIとロボットで世界の産業を変革へ 268億円を調達、累計864億円に"
     },
     {
-      "id": "robotstart-figure-loop",
-      "url": "https://robotstart.info/article/2026/12/23/382771.html",
-      "domain": "robotstart.info",
-      "organization": "RobotStart",
+      "id": "mujin-en-financing",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "domain": "mujin-corp.com",
+      "organization": "Mujin",
+      "published_at": "2026-12-22",
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation"
+    },
+    {
+      "id": "foundry-erebor-release",
+      "url": "https://www.businesswire.com/news/home/20261223127802/en/",
+      "domain": "www.businesswire.com",
+      "organization": "Foundry Robotics",
       "published_at": "2026-12-23",
-      "title": "ヒューマノイド400台の経験を集約して強化学習を行うFigureの研究施設とは"
+      "title": "Foundry Robotics Secures $40 Million from Erebor Bank for its Autonomous Factory"
     },
     {
-      "id": "arxiv-fruit-belts",
-      "url": "https://arxiv.org/html/2612.41306v1",
-      "domain": "arxiv.org",
-      "organization": "Mississippi State University and University of Alabama",
-      "published_at": "2026-12-24",
-      "title": "A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept"
+      "id": "sfbj-foundry-erebor",
+      "url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html",
+      "domain": "www.bizjournals.com",
+      "organization": "San Francisco Business Times",
+      "published_at": "2026-12-23",
+      "title": "Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey’s bank"
     },
     {
-      "id": "arxiv-wam-vla",
-      "url": "https://arxiv.org/html/2612.41454v1",
-      "domain": "arxiv.org",
-      "organization": "Peking University and collaborators",
+      "id": "unitree-auto-parts-brief",
+      "url": "https://www.unitree.com/cn/news/55/",
+      "domain": "www.unitree.com",
+      "organization": "Unitree Robotics",
+      "published_at": "2026-12-23",
+      "title": "宇树机器人汽配产线多工种落地实践"
+    },
+    {
+      "id": "cnstock-unitree-g1-d",
+      "url": "https://www.cnstock.com/commonDetail/846834",
+      "domain": "www.cnstock.com",
+      "organization": "Shanghai Securities News",
+      "published_at": "2026-12-23",
+      "title": "宇树科技G1-D双臂人形机器人落地汽配产线 实现多工种任务"
+    },
+    {
+      "id": "scmp-unitree-g1-d",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "domain": "www.scmp.com",
+      "organization": "South China Morning Post",
       "published_at": "2026-12-24",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications"
+    },
+    {
+      "id": "hrw-unitree-g1-d",
+      "url": "https://humanoidrobot-world.com/news/unitree-g1-d-auto-parts-factory-loading-unloading.html",
+      "domain": "humanoidrobot-world.com",
+      "organization": "Humanoid Robot World",
+      "published_at": "2026-12-25",
+      "title": "Unitree、双腕の人型ロボットG1-Dを自動車の内装部品の工場に配備したと発表"
+    },
+    {
+      "id": "weave-hiroshima-announcement",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133455.html",
+      "domain": "prtimes.com",
+      "organization": "WEAVE",
+      "published_at": "2026-12-25",
+      "title": "広島のAI研修会社WEAVE、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入し、イベントへの貸し出しと実証実験への協力を開始"
+    },
+    {
+      "id": "arxiv-seasoned-place",
+      "url": "https://arxiv.org/html/2612.41439v1",
+      "domain": "arxiv.org",
+      "organization": "Seoul National University and KAIST",
+      "published_at": "2026-12-24",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots"
     }
   ]
 }
