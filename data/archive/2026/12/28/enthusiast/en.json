@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-28",
+  "issue_id": "daily-2026-12-28",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-27T21:13:13Z",
+  "title": "Getting 101 robots to the same dance",
+  "lead": "A daily parade at a Zhuhai park takes 48 robots along a route to a gathering point. Another 53 wait there for the joint dance.",
+  "news": [
+    {
+      "id": "agibot-chimelong-101-robot-parade",
+      "title": "How 48 marching robots become 101 dancing robots",
+      "summary": "AGIBOT and Chimelong launched a daily parade at a park in Zhuhai. Forty-eight machines follow the full route and join 53 more for the final dance.",
+      "details": "Robot maker AGIBOT and theme park operator Chimelong announced a daily robot parade at Chimelong Spaceship Park in Zhuhai, China, on December 25. Forty-eight machines, including humanoid and four-legged robots, travel a 216-meter route. At the end they join 53 robots stationed at the performance area. The organizers say all 101 take part in a synchronized dance.",
+      "technical_novelty": "Fleet coordination software manages pace and position in six groups.",
+      "engineering_impact": "The show combines coordinated movement, scheduled stops and oversight by park staff.",
+      "limitations": "The organizers give no figures for intervention frequency, faults or cancellations.",
+      "evidence_status": "AGIBOT described the route, robot counts and show operation.",
+      "published_at": "2026-12-25",
+      "organization": "AGIBOT and Chimelong Group",
+      "source_ids": [
+        "agibot-101-parade-release"
+      ],
+      "time_window": "72h",
+      "body": "Robot maker AGIBOT and theme park operator Chimelong announced a daily robot parade at Chimelong Spaceship Park in Zhuhai, China, on December 25. Forty-eight machines, including humanoid and four-legged robots, travel a 216-meter route. At the end they join 53 robots stationed at the performance area. The organizers say all 101 take part in a synchronized dance.\n\nThe procession is arranged in six groups. AGIBOT describes a formation about 160 meters long, with human performers in the line as well. The company says its coordination software manages each robot’s pace and position to keep the groups in formation. The robots move at about 0.8 meters per second and stop at designated points for dance routines. The procession includes 33 X2 humanoids. The company says a combination of positioning technologies helps them stay between 1.5 and 2 meters apart. It gave no separate specifications for those technologies.\n\nThe full program includes the procession, the stops for dances and the entry into the final performance area. It starts at 2:30 p.m. local time each day and takes about half an hour. Park staff monitor the robots and can step in if needed. Barriers separate the performance area from spectators. The organizers did not say whether staff had needed to intervene during the launch or whether any shows were postponed.\n\nSome robots can be stationed at the finale before the procession starts. The others have to arrive in time, keeping their distance even after each scheduled stop. Getting everyone to the right place is a separate problem from making them perform the dance once they arrive.",
+      "image": null
+    },
+    {
+      "id": "exo-umi-soft-cube-tactile-correction",
+      "title": "The camera sees the cube. The fingers tell when they touch.",
+      "summary": "Tsinghua University and Actibot Intelligence researchers tested a robot that can adjust its grip using readings from its fingers. It stacked soft cubes more often than the version that had no touch feedback.",
+      "details": "Researchers at Tsinghua University’s Shenzhen graduate school and Actibot Intelligence tested a gripper that adjusts its movements using touch readings. They asked a physical NERO arm to place one soft cube on top of another. The full controller compared actual and expected contact and succeeded in 18 of 20 trials. The version without touch input succeeded in 13. This particular comparison concerns one task with a deformable object.",
+      "technical_novelty": "The controller compares the contact expected under its movement plan with readings from its fingertips.",
+      "engineering_impact": "When the readings differ, a correction module adjusts commands that have yet to be sent while preserving the task plan.",
+      "limitations": "The team isolated the contribution of the correction module on soft-cube stacking. It did not report the correction loop frequency.",
+      "evidence_status": "The authors report the tests and results in a preprint.",
+      "published_at": "2026-12-23",
+      "organization": "Tsinghua Shenzhen International Graduate School and Actibot Intelligence",
+      "source_ids": [
+        "arxiv-exo-umi"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at Tsinghua University’s Shenzhen graduate school and Actibot Intelligence tested a gripper that adjusts its movements using touch readings. They asked a physical NERO arm to place one soft cube on top of another. The full controller compared actual and expected contact and succeeded in 18 of 20 trials. The version without touch input succeeded in 13. This particular comparison concerns one task with a deformable object.\n\nThe team built a portable teaching device called Exo-UMI to collect demonstrations. A person holds a gripper, and the joint angles of a mechanical frame help track where it moves. A camera and thin fingertip sensors record what the operator sees and what the gripper touches. The team represents contact by its strength, where it occurs on a sensor and how it changes over time. That gives the software a record of when the fingers pressed on the object as well as where the hand moved.\n\nDuring execution the controller proposes movements and predicts the contact they would cause. When the measured touch differs, a separate module adjusts future commands within limits. The main plan stays in place. Across seven tasks the researchers recorded 1,407 demonstrations in 479 minutes. They compared alternative versions of the touch correction module separately on soft-cube stacking.\n\nA camera shows where a cube is. A sensor on the finger can tell the program when its grip meets the cube earlier or later than expected. That matters when the object can change shape as it is squeezed. The researchers switched off touch for a separate comparison on soft-cube stacking.",
+      "image": null
+    },
+    {
+      "id": "headwaters-minebeamitsumi-hand-training",
+      "title": "A 22-joint robot hand gets a training environment",
+      "summary": "Japan’s Headwaters described the cloud environment it built for MinebeaMitsumi’s new robot hand. It supports recording human demonstrations, training control software on the examples and evaluating its movements in simulation.",
+      "details": "Japan’s Headwaters said on December 25 that it had built a training environment for the software that controls MinebeaMitsumi’s new multi-fingered robot hand. The environment can record an operator moving the hand and test software on a computer model of it. The new hand has 22 joints, up from 15 on the previous exhibit. MinebeaMitsumi plans to demonstrate the new hardware at the CES electronics show in Las Vegas from January 6 to 9, 2027.",
+      "technical_novelty": "The environment combines demonstration collection, simulation and model training on Microsoft Azure.",
+      "engineering_impact": "Developers can try the controller on virtual tasks between tests on hardware.",
+      "limitations": "A demonstration is planned for CES in January. The partners gave no grasp success rates or physical test conditions.",
+      "evidence_status": "MinebeaMitsumi described the hand. Headwaters disclosed the training environment and the partners’ roles.",
+      "published_at": "2026-12-25",
+      "organization": "Headwaters and MinebeaMitsumi",
+      "source_ids": [
+        "headwaters-robot-hand",
+        "minebea-ces-2027"
+      ],
+      "time_window": "72h",
+      "body": "Japan’s Headwaters said on December 25 that it had built a training environment for the software that controls MinebeaMitsumi’s new multi-fingered robot hand. The environment can record an operator moving the hand and test software on a computer model of it. The new hand has 22 joints, up from 15 on the previous exhibit. MinebeaMitsumi plans to demonstrate the new hardware at the CES electronics show in Las Vegas from January 6 to 9, 2027.\n\nAn operator controls the hand remotely to record examples. Those movements can be used to adapt a vision-language-action model, also called a VLA, which uses images and instructions to choose actions. The environment on Microsoft Azure lets developers run the model on a virtual hand and check how it handles a task. The hardware has three-axis fingertip force sensors developed by MinebeaMitsumi. Their readings can distinguish a force pressing into a surface from one acting along it.\n\nThe four companies have different roles. MinebeaMitsumi develops the hand, Microsoft Japan provides the cloud platform, and Fuji Soft develops the interface and control technology that connect software to the robot. Headwaters builds the training environment. It lists tools that support evaluation in simulation. Its release does not say whether the control model for the planned exhibition uses the fingertip force readings when choosing a movement.\n\nA fingertip can feel a different kind of load even when its position stays the same. An object pulling down along the finger, for example, changes the sideways force. A sensor that measures three directions can register that difference. The announcements give no comparison showing what those sensors change in an actual grasp.",
+      "image": null
+    },
+    {
+      "id": "liberaware-ibis2-sendai-kumamoto-fdma-trials",
+      "title": "Sendai and Kumamoto will test a small drone for collapsed buildings",
+      "summary": "Japan’s Liberaware says the fire departments of Sendai and Kumamoto will test its IBIS2 drone. The aircraft was selected for a national field evaluation of technology for collecting information inside collapsed structures.",
+      "details": "Japan’s Liberaware said on December 25 that its compact IBIS2 drone had been selected for tests by the fire departments of Sendai and Kumamoto. The aircraft is intended to collect information where part of a building has collapsed or where access to the interior is difficult. The tests are part of a program run by Japan’s Fire and Disaster Management Agency. The city departments will assess whether the aircraft is useful in their work.",
+      "technical_novelty": "The compact aircraft is intended to gather images in indoor spaces and narrow passages.",
+      "engineering_impact": "Two city departments can assess what information the aircraft provides when responders inspect a collapse site.",
+      "limitations": "The city trials have yet to report results. Any wider rollout depends on confirming usefulness.",
+      "evidence_status": "Japan’s fire agency announced the evaluation program, and Liberaware reported the selection of its aircraft.",
+      "published_at": "2026-12-23",
+      "organization": "Fire and Disaster Management Agency and Liberaware",
+      "source_ids": [
+        "fdma-fire-drone-field-tests",
+        "liberaware-ibis2-fdma"
+      ],
+      "time_window": "7d",
+      "body": "Japan’s Liberaware said on December 25 that its compact IBIS2 drone had been selected for tests by the fire departments of Sendai and Kumamoto. The aircraft is intended to collect information where part of a building has collapsed or where access to the interior is difficult. The tests are part of a program run by Japan’s Fire and Disaster Management Agency. The city departments will assess whether the aircraft is useful in their work.\n\nThe agency lists the aircraft’s dimensions as 194 by 198.5 by 58 millimeters. It is designed to fly in confined indoor spaces. Images from inside a damaged structure can help responders see what lies beyond an obstruction and where they might look next. Liberaware says the aircraft was previously used to collect information in a collapsed commercial building after the 2026 Kumamoto earthquake. In October, small drones for such work were evaluated at Fukushima Robot Test Field. The December announcement moves the evaluation to two city departments.\n\nThe program is designed to identify what responders need and which practical obstacles could get in the way of adoption. Liberaware says the evaluation is scheduled to run until November 2027. If the technology proves useful, the results are to be shared with fire departments nationwide. Under the same program, fire departments in Kawasaki and Sakai will test a different small drone for inspecting building interiors. The December announcement gives no figures for flight duration in debris or the quality of images when the view is partly blocked.\n\nA picture from the far side of a pile of debris can help if it shows where an opening leads. What the camera can see depends on where the aircraft can go and what blocks its view. The next evaluation is intended to find out what information a small aircraft can supply under such conditions.",
+      "image": null
+    },
+    {
+      "id": "ubtech-liuzhou-5000-industrial-humanoids",
+      "title": "UBTECH says it has made 5,000 industrial humanoid robots",
+      "summary": "China’s UBTECH says cumulative output of its industrial humanoid robots passed 5,000. The company presented its 5,000th unit, a Walker S3, at its factory in Liuzhou.",
+      "details": "China’s UBTECH said on December 26 that it had made more than 5,000 industrial humanoid robots in total. It presented the 5,000th unit, a Walker S3, at its factory in Liuzhou in the Guangxi region. Several dozen robots of the same model took part in the ceremony. The company says its 1,000th machine, a Walker S2, had come off the line in Liuzhou exactly one year earlier, on December 26, 2025.",
+      "technical_novelty": "The factory produces several models for different jobs in parallel.",
+      "engineering_impact": "The output milestone indicates the scale of manufacturing and the demand it can place on testing and support.",
+      "limitations": "The announcement gives no breakdown by model, shipment total or customer operating hours.",
+      "evidence_status": "UBTECH reported the milestone, and Chinese news outlets covered the ceremony.",
+      "published_at": "2026-12-26",
+      "organization": "UBTECH Robotics",
+      "source_ids": [
+        "ubtech-5000-liuzhou-statement",
+        "stcn-ubtech-5000",
+        "xinhua-ubtech-5000"
+      ],
+      "time_window": "72h",
+      "body": "China’s UBTECH said on December 26 that it had made more than 5,000 industrial humanoid robots in total. It presented the 5,000th unit, a Walker S3, at its factory in Liuzhou in the Guangxi region. Several dozen robots of the same model took part in the ceremony. The company says its 1,000th machine, a Walker S2, had come off the line in Liuzhou exactly one year earlier, on December 26, 2025.\n\nThe new count covers several models. UBTECH includes its Walker S series as well as the Cruzr S2 and Cruzr Y1. It first showed a Walker S at its Hong Kong stock exchange listing ceremony in December 2023. The company says a new factory began operating in Liuzhou in September 2026 and produces multiple models in parallel. That arrangement makes it useful to know which parts and process steps are common and where a particular model needs its own equipment and final inspection.\n\nUBTECH’s two figures imply an increase of about 4,000 units over the year. The published number tracks units produced under the company’s accounting. Comparing factory programs also calls for figures on the output of each model, when customers accept shipments and how the machines are used after delivery. There is no breakdown of the 5,000 by model in the milestone announcement.\n\nRobots in the same series can look similar even when they are given different jobs. The total spans several product lines, and the company describes making them in parallel. The announcement gives no count for any one line.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Six groups share one parade route",
+    "summary": "AGIBOT says its software keeps track of pace and position along a 216-meter parade route. The robots make scheduled stops before they meet at the final performance area.",
+    "implications": "Staff monitor the procession and can step in. The organizers did not report how often intervention was needed."
+  },
+  "sources": [
+    {
+      "id": "agibot-101-parade-release",
+      "url": "https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh",
+      "domain": "agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-25",
+      "title": "AGIBOT and Chimelong Launch Daily Parade With a 101-Robot Finale"
+    },
+    {
+      "id": "arxiv-exo-umi",
+      "url": "https://arxiv.org/html/2612.38187v1",
+      "domain": "arxiv.org",
+      "organization": "Tsinghua Shenzhen International Graduate School and Actibot Intelligence",
+      "published_at": "2026-12-23",
+      "title": "Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert"
+    },
+    {
+      "id": "headwaters-robot-hand",
+      "url": "https://www.headwaters.co.jp/news/minebeamitsumi_ces2027_physical_ai_partner.html",
+      "domain": "www.headwaters.co.jp",
+      "organization": "Headwaters",
+      "published_at": "2026-12-25",
+      "title": "ヘッドウォータース、ミネベアミツミの次世代「多指ロボットハンド」のフィジカルAI制御に向け、技術パートナーとして連携"
+    },
+    {
+      "id": "minebea-ces-2027",
+      "url": "https://www.minebeamitsumi.com/news/press/2026/1211134_20761.html",
+      "domain": "www.minebeamitsumi.com",
+      "organization": "MinebeaMitsumi",
+      "published_at": "2026-12-22",
+      "title": "CES2027で成長の5分野＋1に向けた最新ソリューションを披露 フィジカルAI制御の次世代「多指ロボットハンド」を世界初公開"
+    },
+    {
+      "id": "fdma-fire-drone-field-tests",
+      "url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261223_soumu_2.pdf",
+      "domain": "www.fdma.go.jp",
+      "organization": "Fire and Disaster Management Agency",
+      "published_at": "2026-12-23",
+      "title": "災害現場活動における最新技術実地検証の実施"
+    },
+    {
+      "id": "liberaware-ibis2-fdma",
+      "url": "https://prtimes.com/main/html/rd/p/000000212.000031759.html",
+      "domain": "prtimes.com",
+      "organization": "Liberaware",
+      "published_at": "2026-12-25",
+      "title": "Liberaware、総務省消防庁の「災害現場活動における最新技術実地検証」の検証対象機体として「IBIS2」の採用が決定"
+    },
+    {
+      "id": "ubtech-5000-liuzhou-statement",
+      "url": "https://q.futunn.com/feed/117856165691396",
+      "domain": "q.futunn.com",
+      "organization": "UBTECH Robotics",
+      "published_at": "2026-12-26",
+      "title": "第5000臺下線｜從產線中來，到產線中去"
+    },
+    {
+      "id": "stcn-ubtech-5000",
+      "url": "https://www.stcn.com/article/detail/4397156.html",
+      "domain": "www.stcn.com",
+      "organization": "Securities Times",
+      "published_at": "2026-12-26",
+      "title": "优必选工业人形机器人累计下线突破5000台"
+    },
+    {
+      "id": "xinhua-ubtech-5000",
+      "url": "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html",
+      "domain": "english.news.cn",
+      "organization": "Xinhua",
+      "published_at": "2026-12-27",
+      "title": "Hi, I'm Robot No. 5,000!"
+    }
+  ]
+}
