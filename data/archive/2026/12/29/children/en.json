@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-29",
+  "issue_id": "daily-2026-12-29",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-28T21:12:45Z",
+  "title": "Who puts the cup in place?",
+  "lead": "At a tea shop in Shenzhen, robot arms help behind the counter while people continue to serve drinks. Other robots greet customers and perform.",
+  "news": [
+    {
+      "id": "jasmine-milk-white-ubtech-shenzhen-store-opening",
+      "title": "What robots do behind the tea counter",
+      "summary": "A tea chain and a robot maker opened a shop in Shenzhen. Reporters saw robot arms set out cups and dispense ice.",
+      "details": "A tea chain and a company that makes robots opened a shop in the Chinese city of Shenzhen. On opening day, one robot greeted customers and another performed a dance. The machines behind the counter had different jobs. Reporters saw mechanical arms set down cups, dispense ice and stick on labels.",
+      "technical_novelty": "Robot arms handle repeated steps behind the counter.",
+      "engineering_impact": "Staff also prepare and serve drinks in the shop.",
+      "limitations": "The shop has not published how many orders it can handle in a shift.",
+      "evidence_status": "Chinese reporters described what happened on opening day.",
+      "published_at": "2026-12-28",
+      "organization": "Jasmine Milk White and UBTECH",
+      "source_ids": [
+        "yangtse-shenzhen-opening",
+        "beijing-business-ubtech-opening",
+        "bjnews-tea-store-plan"
+      ],
+      "time_window": "24h",
+      "body": "A tea chain and a company that makes robots opened a shop in the Chinese city of Shenzhen. On opening day, one robot greeted customers and another performed a dance. The machines behind the counter had different jobs. Reporters saw mechanical arms set down cups, dispense ice and stick on labels.\n\nA cup has to land in the right place for the next step to work. If a cup is set too far to one side, some ice could miss it. The shop has three arms for repeated steps at its drinks counter. Software keeps a record of what the arms do so that staff can check the steps later.\n\nPeople still serve drinks, bring more supplies and step in when something unexpected happens. Some ways for customers to interact with the robots will be added later. The opening showed what the machines can do at the counter. The shop has yet to say how many drinks it can serve on a regular day.",
+      "image": null
+    },
+    {
+      "id": "virtual-hand-precision-insertion-grasp-alignment",
+      "title": "Helping a robot fit a tilted part into a hole",
+      "summary": "Researchers in China and Australia asked a robot arm to insert parts into sockets. Their software helped the arm adjust when it was holding a part at a tilt.",
+      "details": "Researchers at two universities in China and Australia tested whether a robot could insert a long part into a hole when it was holding it at a slight angle. Think of lowering a pencil into a narrow tube. Even a tiny tilt moves the far end of the pencil. The robot’s part could hit the edge of its opening for the same reason.",
+      "technical_novelty": "Cameras help the software tell where the part is and how it is tilted.",
+      "engineering_impact": "The software uses a corrected view to choose how the arm should move.",
+      "limitations": "The researchers tested the arm on two tasks with parts of known shapes.",
+      "evidence_status": "The team described the test and its results in a paper.",
+      "published_at": "2026-12-23",
+      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
+      "source_ids": [
+        "arxiv-virtual-hand"
+      ],
+      "time_window": "7d",
+      "body": "Researchers at two universities in China and Australia tested whether a robot could insert a long part into a hole when it was holding it at a slight angle. Think of lowering a pencil into a narrow tube. Even a tiny tilt moves the far end of the pencil. The robot’s part could hit the edge of its opening for the same reason.\n\nThe software uses camera pictures to work out where the part is and which way it is tilted. The arm turns to straighten the part. The computer then draws a view in which the arm looks as it did during practice, while the part stays where the cameras say it is. The chosen movement is translated back to fit the real arm.\n\nIn a total of 120 tries on two tasks, about nine out of ten worked. The tests used parts of known shapes and openings with a small gap around the part. A mistake in judging the angle can still make the tip miss the opening.",
+      "image": null
+    },
+    {
+      "id": "engineai-awkn-mark-stage-scoring",
+      "title": "A robot gets credit for each step it completes",
+      "summary": "Researchers devised a test in which a robot gets credit for individual steps of a job. The test shows whether it got an item to a shelf even if it failed to put it away.",
+      "details": "Engineers from a company and several universities wanted to see how a human-shaped robot walks and carries things. They built a test inside a computer that records how far the control program gets. If the robot lifts an item but drops it on the way to a shelf, the test still records that it managed to lift it.",
+      "technical_novelty": "The test program checks what happened at the end of each step.",
+      "engineering_impact": "The records show how far the robot got before it ran into trouble.",
+      "limitations": "Two control programs were compared on four tasks on a real robot.",
+      "evidence_status": "The engineers described the test in a research paper.",
+      "published_at": "2026-12-24",
+      "organization": "EngineAI and research partners",
+      "source_ids": [
+        "arxiv-awkn-mark"
+      ],
+      "time_window": "7d",
+      "body": "Engineers from a company and several universities wanted to see how a human-shaped robot walks and carries things. They built a test inside a computer that records how far the control program gets. If the robot lifts an item but drops it on the way to a shelf, the test still records that it managed to lift it.\n\nOne task involves a basket. The robot first lifts it by one handle, then takes hold of the other. The test checks each step before giving the next instruction. The basket stays where the robot moved it. Later the test can check whether an item is still in the place where the robot left it.\n\nThe researchers made eighteen tasks in all. They compared two control programs on four of those tasks both on the computer and on a real robot. On each of the four tasks, the program that placed higher in the computer test also placed higher on the real machine.",
+      "image": null
+    },
+    {
+      "id": "virtualhatch-ageha-ur7e-hardware-trial",
+      "title": "Who checks where the robot arm will go?",
+      "summary": "A Japanese company is testing software that checks a robot’s moves before the arm makes them. For the trial, the arm will move a part from one place to another over and over.",
+      "details": "A company in Tokyo says it is starting to test a motion checker on a real robot arm. The arm will move a part from one spot to another. The developers want to find out how often the move works and whether they can see where a mistake started when it goes wrong.",
+      "technical_novelty": "Software compares the proposed path with rules for the work area.",
+      "engineering_impact": "A person decides whether to allow a move when no rule covers it.",
+      "limitations": "The company has announced what it will measure on the real arm.",
+      "evidence_status": "The company that built the software announced the trial.",
+      "published_at": "2026-12-28",
+      "organization": "VirtualHatch",
+      "source_ids": [
+        "virtualhatch-ur7e-release"
+      ],
+      "time_window": "24h",
+      "body": "A company in Tokyo says it is starting to test a motion checker on a real robot arm. The arm will move a part from one spot to another. The developers want to find out how often the move works and whether they can see where a mistake started when it goes wrong.\n\nFirst a person says what has to be done. One program looks at a camera image and proposes a move. A second program checks whether the arm is about to enter an area where it should stay out or move faster than allowed. If no rule covers a move, a person has to approve it.\n\nThe team tried this process with a computer copy of the arm. On the real arm, they will record how long the job takes, how often it works and when someone needs to help. The camera and sensors will keep a record. If the arm stops, the developers can compare where it actually went with its planned path.",
+      "image": null
+    },
+    {
+      "id": "now-robotics-korean-chip-mobile-dual-arm",
+      "title": "Two arms, wheels and a computer on board",
+      "summary": "A South Korean company showed a robot for moving goods in Seoul. It travels on wheels and uses a chip inside the machine to work out how to move its two arms.",
+      "details": "A South Korean company showed a machine with two arms on a wheeled base in Seoul. It is designed to carry and load goods. A computer chip inside the robot helps the software choose movements. A chip is a small part of a computer that carries out calculations for the program.",
+      "technical_novelty": "A chip inside the machine performs some of the calculations needed to choose an action.",
+      "engineering_impact": "Wheels move the robot, while two arms handle objects.",
+      "limitations": "The company plans to try the machine in real factories and warehouses.",
+      "evidence_status": "Korean business reporters covered the showcase and the company’s plans.",
+      "published_at": "2026-12-28",
+      "organization": "Now Robotics",
+      "source_ids": [
+        "asia-business-now-korean-npu",
+        "thebell-now-npu"
+      ],
+      "time_window": "24h",
+      "body": "A South Korean company showed a machine with two arms on a wheeled base in Seoul. It is designed to carry and load goods. A computer chip inside the robot helps the software choose movements. A chip is a small part of a computer that carries out calculations for the program.\n\nGetting to the right aisle in a warehouse is only the first part of the job. The machine also has to find the right item, get hold of it and put it where it belongs. Wheels and arms handle different parts of the job. When calculations can run inside the machine, it does not need to send as much information to a separate computer. The company has given no figures for how quickly it handles goods over a full shift.\n\nA South Korean government program supports the development and testing. The developers plan to try the robot at factories and warehouses in 2027. That is where they can see how it copes with the goods people actually move.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Robot arms get a cup ready for the next step",
+    "summary": "Reporters at a new tea shop in China saw arms set down cups, dispense ice and put on labels. The shop needs these steps for new orders throughout the day.",
+    "implications": "People bring supplies and help when something goes wrong. The shop has yet to say how quickly it can serve customers on a regular day."
+  },
+  "sources": [
+    {
+      "id": "yangtse-shenzhen-opening",
+      "url": "https://www.yzwb.net/news/sh/202612/t20261228_426767.html",
+      "domain": "www.yzwb.net",
+      "organization": "Yangtse Evening Post",
+      "published_at": "2026-12-28",
+      "title": "机器人迎宾、机械臂出力：茉莉奶白在深圳开了家“未来茶境”"
+    },
+    {
+      "id": "beijing-business-ubtech-opening",
+      "url": "https://finance.eastmoney.com/a/202612283965862157.html",
+      "domain": "finance.eastmoney.com",
+      "organization": "Beijing Business Today",
+      "published_at": "2026-12-28",
+      "title": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业"
+    },
+    {
+      "id": "bjnews-tea-store-plan",
+      "url": "https://www.bjnews.com.cn/detail/1798112068129102.html",
+      "domain": "www.bjnews.com.cn",
+      "organization": "The Beijing News",
+      "published_at": "2026-12-24",
+      "title": "茉莉奶白与优必选合伙卖奶茶"
+    },
+    {
+      "id": "arxiv-virtual-hand",
+      "url": "https://arxiv.org/html/2612.40013v1",
+      "domain": "arxiv.org",
+      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
+      "published_at": "2026-12-23",
+      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion"
+    },
+    {
+      "id": "arxiv-awkn-mark",
+      "url": "https://arxiv.org/html/2612.41209v1",
+      "domain": "arxiv.org",
+      "organization": "EngineAI and research partners",
+      "published_at": "2026-12-24",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
+    },
+    {
+      "id": "virtualhatch-ur7e-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000008.000169275.html",
+      "domain": "prtimes.com",
+      "organization": "VirtualHatch",
+      "published_at": "2026-12-28",
+      "title": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始"
+    },
+    {
+      "id": "asia-business-now-korean-npu",
+      "url": "https://view.asiae.co.kr/article/2026122809222510843",
+      "domain": "view.asiae.co.kr",
+      "organization": "The Asia Business Daily",
+      "published_at": "2026-12-28",
+      "title": "나우로보틱스, 국산 AI 반도체 기반 휴머노이드 개발…2027년 상용화 추진"
+    },
+    {
+      "id": "thebell-now-npu",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=0103&key=202612241345597560102088",
+      "domain": "www.thebell.co.kr",
+      "organization": "The Bell",
+      "published_at": "2026-12-28",
+      "title": "나우로보틱스, 국산 NPU 산업용 휴머노이드 성과 공개"
+    }
+  ]
+}
