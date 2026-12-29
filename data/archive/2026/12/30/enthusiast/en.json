@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-30",
+  "issue_id": "daily-2026-12-30",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-29T21:11:20Z",
+  "title": "How robot fingers copy a human hand",
+  "lead": "Researchers in South Korea compared control methods across eight robot hands. Tracking joint bending as well as fingertips helped the fingers follow the shape of the operator’s hand.",
+  "news": [
+    {
+      "id": "korea-university-hand-posture-retargeting",
+      "title": "Robot fingers copy joint posture as well as fingertip position",
+      "summary": "Researchers from two universities in South Korea compared ways of transferring an operator’s hand movements to a robot. On eight hand designs, accounting for how far each joint bends helped the robot reproduce the shape of the operator’s fingers.",
+      "details": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.",
+      "technical_novelty": "The method matches the fraction of each human joint’s flexion range to the corresponding range on the robot.",
+      "engineering_impact": "Joint posture complements fingertip tracking during remote operation.",
+      "limitations": "The measurements describe motion agreement and contact on the hand designs tested.",
+      "evidence_status": "The authors describe their measurements and a hardware demonstration in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "Korea University and Korea University of Technology and Education",
+      "source_ids": [
+        "arxiv-hand-retargeting-posture"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.\n\nThe method uses the fraction of a joint’s movement range as a target instead of copying the angle in degrees. When the operator bends a joint part of the way, the corresponding robot joint aims for the same fraction of its own range. Mechanically linked joints are handled according to which movements their actuators can actually command. The fingertip positions still matter. For a pinch, the software also accounts for a tracking system reporting a gap even when two fingertips touch.\n\nFour hand designs had joints in a serial linkage and four had coupled joints whose motions are mechanically linked. The reported flexion correlations were 0.88 and 0.91 in the two groups compared with 0.47 and 0.58 for fingertip-only tracking. Correlation describes how closely bending changed in step in the human and robot hands. The experiments used a glove and optical tracking to record human movement.\n\nWhen a thumb and index finger touch, the tracking device can still report a gap. The researchers account for this gap when deciding that a pinch ought to close. Their method can close the robot’s fingers without waiting for the measured distance between the person’s fingertips to reach zero.",
+      "image": null
+    },
+    {
+      "id": "agibot-nora-shanghai-concept-unveiling",
+      "title": "AGIBOT shows a human-shaped robot for performances and conversation",
+      "summary": "China’s AGIBOT introduced its NORA humanoid concept in Shanghai. It is designed to perform and interact with visitors, with a commercial version expected in 2027.",
+      "details": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.",
+      "technical_novelty": "The head has 29 degrees of freedom, or independent ways for its mechanism to move.",
+      "engineering_impact": "The interaction system coordinates facial movements with speech, gesture and gaze.",
+      "limitations": "The company showed a concept model. It published no price or extended operating results from a venue.",
+      "evidence_status": "AGIBOT released specifications, and a Chinese business outlet covered the presentation.",
+      "published_at": "2026-12-29",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-nora-announcement",
+        "nbd-nora-shanghai-release"
+      ],
+      "time_window": "24h",
+      "body": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.\n\nThe head accounts for 29 degrees of freedom. AGIBOT says it can produce more than 30 subtle expressions and reports a facial response time under 200 milliseconds. The company uses its WITA-Omni model to coordinate speech with gestures, gaze and facial movements. It says the system can use the direction of a voice to turn toward the person speaking. AGIBOT supplied the movement counts and response time without describing a full measurement protocol in the announcement. The robot uses a 20-microphone system to locate sounds.\n\nThe company calls the machine it unveiled a concept. It lists performances, visitor interaction and brand representation among the uses it is considering. AGIBOT is taking inquiries from potential partners and expects to introduce a commercial version in 2027. National Business Daily reported on the presentation as a separate event from those proposed uses.\n\nLook separately at where the robot turns and how it responds. The company says audio determines whom the robot faces while software coordinates speaking and facial movements. The stage presentation does not show how reliably that works in a crowded, noisy room.",
+      "image": null
+    },
+    {
+      "id": "ntu-shared-prediction-separate-robot-controllers",
+      "title": "How robot arms take turns on the same job",
+      "summary": "National Taiwan University and Nvidia tested groups of robot arms on simulated tasks, including stacking blocks. A shared prediction helped each arm act on where another arm was about to move an object.",
+      "details": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.",
+      "technical_novelty": "One model anticipates how the scene will change, while each arm has a separate controller for its movements.",
+      "engineering_impact": "One local controller can be adapted while retaining the shared predictor and other controllers.",
+      "limitations": "The paper reports results from two simulated task suites.",
+      "evidence_status": "The researchers describe the design and comparisons in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "source_ids": [
+        "arxiv-look-ahead-together"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.\n\nThe shared model receives images from all the robots as well as a written instruction. During training, its internal representation is matched to spatial features calculated from several views of the scene at a later time. Those later images are available only during training. During a task, each arm uses guidance from the shared model along with its own observations. Its local controller then calculates how it should move. The authors showed that they could adapt one controller without retraining the shared model or the other controllers.\n\nOn a second suite, RoboTwin 2.0, the system averaged 73.5 percent success across four simulated tasks involving two arms. The comparisons there used the same demonstrations and matched evaluation starts. The two suites contain different tasks, so their overall rates cannot be read as a head-to-head comparison.\n\nThink of taking turns building a tower. In the simulated study, the two block-stacking tasks lost the most when the shared model represented only the current scene. In those tasks an arm has to act on what its teammate will leave behind.",
+      "image": null
+    },
+    {
+      "id": "bosch-roboncap-contact-and-resumption",
+      "title": "Bosch tests when a simulated robot should stop for a hand",
+      "summary": "Bosch researchers proposed a test for software that controls tabletop robots. In simulation, they checked whether the robot stopped for a hand, resumed the job after it moved and accounted for risks from objects the robot could operate.",
+      "details": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.",
+      "technical_novelty": "RoboNCAP separately measures contact, resumption and risk mediated by objects.",
+      "engineering_impact": "The protocol shows how a robot completed a task as well as whether it finished.",
+      "limitations": "The measurements come from simulated scenarios and do not estimate injuries.",
+      "evidence_status": "Bosch Corporate Research published the protocol and results in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "Bosch Corporate Research",
+      "source_ids": [
+        "arxiv-bosch-roboncap"
+      ],
+      "time_window": "72h",
+      "body": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.\n\nThe simulated hand followed a set route. The researchers compared runs from the same starting state and varied where and when the hand appeared. They tried distance-based braking with two of the policies. Across 270 encounters, the team counted no contact attributable to the robot. Completion rates of 96 and 90 percent after the hand cleared the path came from separate resumption tests.\n\nIn another scenario the robot turned a stove knob while a simulated hand remained near the burner. Moving the hand six centimeters farther from the knob let the robot activate the burner in 23 of 30 runs with distance-based braking. Clearance from the moving robot arm could therefore coexist with exposure to the object that the robot operated. To detect that difference, the protocol records what happens to the object after the robot’s action.\n\nSometimes a robot needs to stop and sometimes it needs to make room and then finish the job. The researchers tested those responses separately. In the virtual stove example, a gap remained between the robot arm and the fingers while the robot still changed the state of the burner.",
+      "image": null
+    },
+    {
+      "id": "robotworks-protocore-shenzhen-japan-partnership",
+      "title": "Two Japanese firms link robot design with Shenzhen manufacturing",
+      "summary": "Robot Works and PROTOCORE announced a joint service for Japanese hardware developers. Robot Works will work with factories in Shenzhen, while PROTOCORE helps prepare products and software for Japan.",
+      "details": "Japan’s Robot Works and PROTOCORE announced on December 23 that they would help Japanese clients develop robots and other equipment that uses artificial intelligence. The partnership connects manufacturing research in Shenzhen with product planning for Japan. The first services open for inquiries are business visits, product planning and preparation for manufacturing.",
+      "technical_novelty": "The firms offer support from checking manufacturing options to planning a prototype.",
+      "engineering_impact": "A customer can discuss product design, software and factory selection within one project.",
+      "limitations": "The firms are accepting inquiries. They have published no completed joint projects or delivery dates.",
+      "evidence_status": "Robot Works and PROTOCORE described the partnership in a company announcement.",
+      "published_at": "2026-12-23",
+      "organization": "Robot Works and PROTOCORE",
+      "source_ids": [
+        "robotworks-protocore-cooperation"
+      ],
+      "time_window": "7d",
+      "body": "Japan’s Robot Works and PROTOCORE announced on December 23 that they would help Japanese clients develop robots and other equipment that uses artificial intelligence. The partnership connects manufacturing research in Shenzhen with product planning for Japan. The first services open for inquiries are business visits, product planning and preparation for manufacturing.\n\nRobot Works will research manufacturers, help select factories and support prototyping and production. PROTOCORE will help work out the product’s purpose, its appearance, how people use it, what software it needs and how it might be sold in Japan. The firms say the services will depend on the project’s stage. One team might start by visiting a factory to find out what parts or assembly methods are available. Another might already need help with a trial unit and its accompanying software.\n\nThe partners are also preparing support for Chinese manufacturers interested in selling equipment in Japan. They describe distribution research and demonstrations as possible services. A short course using educational equipment is also in preparation. The inquiries they are already taking cover visits and preparing products for development and production. Access to particular factories depends on what the hosts can accommodate.\n\nA factory visit can test a question about the hardware while the design is still open. For instance, a prototype can show whether a button is in a place people can reach easily. What the partners have announced so far is how they would coordinate work of that kind.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "The same fingertip position allows different bends",
+    "summary": "Researchers at two universities compared ways to transfer an operator’s movement to a robot hand. Telling the robot how far each joint was bent helped it reproduce the finger’s shape.",
+    "implications": "Different hands have different ranges of motion. The software used the share of the joint’s available movement as its target."
+  },
+  "sources": [
+    {
+      "id": "arxiv-hand-retargeting-posture",
+      "url": "https://arxiv.org/html/2612.44305v1",
+      "domain": "arxiv.org",
+      "organization": "Korea University and Korea University of Technology and Education",
+      "published_at": "2026-12-28",
+      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
+    },
+    {
+      "id": "agibot-nora-announcement",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-29",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
+    },
+    {
+      "id": "nbd-nora-shanghai-release",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
+      "domain": "www.nbd.com.cn",
+      "organization": "National Business Daily",
+      "published_at": "2026-12-29",
+      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
+    },
+    {
+      "id": "arxiv-look-ahead-together",
+      "url": "https://arxiv.org/html/2612.45387v1",
+      "domain": "arxiv.org",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "published_at": "2026-12-28",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+    },
+    {
+      "id": "arxiv-bosch-roboncap",
+      "url": "https://arxiv.org/html/2612.44596v1",
+      "domain": "arxiv.org",
+      "organization": "Bosch Corporate Research",
+      "published_at": "2026-12-28",
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
+    },
+    {
+      "id": "robotworks-protocore-cooperation",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196158.html",
+      "domain": "prtimes.com",
+      "organization": "Robot Works",
+      "published_at": "2026-12-23",
+      "title": "ロボットワークスとPROTOCORE、フィジカルAI・ハードウェア領域の新規事業支援で協業"
+    }
+  ]
+}

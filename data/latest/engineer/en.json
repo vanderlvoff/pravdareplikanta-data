@@ -2,168 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-29",
-  "issue_id": "daily-2026-12-29",
+  "issue_date": "2026-12-30",
+  "issue_id": "daily-2026-12-30",
   "edition": "engineer",
   "language": "en",
-  "generated_at": "2026-12-28T21:12:45Z",
-  "title": "Correcting a robot’s insertion path",
-  "lead": "In a precision assembly study, researchers measured the tilt of a part held by a robot. They turned the gripper to align the part and showed the control software a view closer to its training examples.",
+  "generated_at": "2026-12-29T21:11:20Z",
+  "title": "One forecast for several robot arms",
+  "lead": "National Taiwan University and NVIDIA tested whether several robot arms could coordinate through a shared forecast. Each arm had a separate controller for its own movements.",
   "news": [
     {
-      "id": "virtual-hand-precision-insertion-grasp-alignment",
-      "title": "A virtual view helps a robot insert a tilted part",
-      "summary": "Researchers at Xi’an Jiaotong-Liverpool University and the University of New South Wales tested a robot that inserts parts using software trained in simulation. They adjusted the view sent to the software when a part sat at an unexpected angle, then mapped its commands back to the physical arm.",
-      "details": "A team from Xi’an Jiaotong-Liverpool University and the University of New South Wales asked how an industrial arm could insert a long part when the part sat at an angle in its grip. In one task, tilting a pin by one degree shifted its tip by 3.2 millimeters. The radial clearance was 2.5 millimeters, so even that small change could move the tip beyond the opening. The team used a Franka FR3 arm and printed assembly parts for its hardware trials.",
-      "technical_novelty": "Virtual Hand redraws the robot gripper to match the grip in its training examples.",
-      "engineering_impact": "The approach can reuse a trained controller when a part is held at a different angle.",
-      "limitations": "Two physical insertion tasks used a radial clearance of 2.5 millimeters.",
-      "evidence_status": "The researchers reported their tests in a preprint.",
-      "published_at": "2026-12-23",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
-      "source_ids": [
-        "arxiv-virtual-hand"
-      ],
-      "time_window": "7d",
-      "body": "A team from Xi’an Jiaotong-Liverpool University and the University of New South Wales asked how an industrial arm could insert a long part when the part sat at an angle in its grip. In one task, tilting a pin by one degree shifted its tip by 3.2 millimeters. The radial clearance was 2.5 millimeters, so even that small change could move the tip beyond the opening. The team used a Franka FR3 arm and printed assembly parts for its hardware trials.\n\nThe controller uses images, the state of the arm and a text instruction. Its simulated training examples held the part in a standard grip. In the method called Virtual Hand, cameras first help estimate where the part and the socket are. The real gripper turns to align the part. A digital twin, a computer model of the measured scene, draws the gripper as it appeared in the training examples while keeping the part at its estimated position. The controller sees that image. Its requested movements are then mapped back to the physical arm.\n\nWith the Pi 0.5 controller, the researchers reported 90.8 percent success across 120 hardware trials covering two tasks. In a separate comparison where no deliberate tilt was introduced during hand-off, the method reached 95 percent, compared with 17.5 percent using ordinary camera images. The two figures refer to different sets of trials.\n\nThe mapping depends on the quality of the estimate of the part’s pose relative to the gripper. An error there also changes the commanded path. The authors averaged five camera observations for each real-robot estimate. In trials that deliberately introduced a tilt, all but one failure was a contact stop triggered when force exceeded 20 newtons.",
-      "image": null
-    },
-    {
-      "id": "virtualhatch-ageha-ur7e-hardware-trial",
-      "title": "VirtualHatch will test a command checker on a robot arm",
-      "summary": "Tokyo-based VirtualHatch announced a trial of its control software on a Universal Robots arm. The software checks proposed moves against rules set for the work area and records what the arm actually did.",
-      "details": "Tokyo-based VirtualHatch announced on December 28 that it was starting hardware trials of its AGEHA control software on a UR7e industrial arm from Universal Robots. The team will use a single part-transfer operation to see how consistently the arm can repeat the job and whether it can trace the cause of a failed attempt. Teradyne Robotics, the company behind the Universal Robots brand, is supporting the work.",
-      "technical_novelty": "AGEHA checks moves proposed by an artificial intelligence model before the robot receives them.",
-      "engineering_impact": "Its log connects the operator’s request and the approved plan to measurements from the machine.",
-      "limitations": "The company describes a working simulator setup and a plan for testing the physical arm. It has released no measurements from the hardware trial.",
-      "evidence_status": "VirtualHatch announced the trial with support from Teradyne Robotics.",
+      "id": "ntu-shared-prediction-separate-robot-controllers",
+      "title": "Robot arms use a shared forecast to coordinate their moves",
+      "summary": "Researchers from National Taiwan University and NVIDIA separated team coordination from the movements of individual robot arms. In two sets of simulated tasks, a shared prediction helped the arms act in the right order.",
+      "details": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.",
+      "technical_novelty": "One model anticipates how the scene will change, while each arm has a separate controller for its movements.",
+      "engineering_impact": "One local controller can be adapted while retaining the shared predictor and other controllers.",
+      "limitations": "The paper reports results from two simulated task suites.",
+      "evidence_status": "The researchers describe the design and comparisons in a preprint.",
       "published_at": "2026-12-28",
-      "organization": "VirtualHatch",
+      "organization": "National Taiwan University and NVIDIA Research",
       "source_ids": [
-        "virtualhatch-ur7e-release"
+        "arxiv-look-ahead-together"
       ],
-      "time_window": "24h",
-      "body": "Tokyo-based VirtualHatch announced on December 28 that it was starting hardware trials of its AGEHA control software on a UR7e industrial arm from Universal Robots. The team will use a single part-transfer operation to see how consistently the arm can repeat the job and whether it can trace the cause of a failed attempt. Teradyne Robotics, the company behind the Universal Robots brand, is supporting the work.\n\nAn operator states the goal in words. A general-purpose artificial intelligence model uses the request and a camera image to propose a plan. AGEHA sits between that planner and the arm. It compares proposed moves with constraints such as speed limits and zones that the arm is forbidden to enter. Moves that violate a rule are blocked. A move for which there is no rule needs human approval. The software records the request, the proposal, the review and the result, along with camera images and measurements from the arm.\n\nVirtualHatch says it already checked the path from proposed motion to permission and measurement of the virtual arm’s final position in URSim, a simulator from Universal Robots. An official driver for ROS 2, a set of robotics software tools used to connect components, will communicate with the hardware. With the real arm, the team will have to contend with physical contact and sensor errors. After the transfer trial, the company plans to extend testing to jobs such as sorting, picking and packing, where the items or their positions can change.\n\nThe hardware trial will synchronize joint readings with camera frames and compare the motion against the approved plan. The team will measure time, success rate and human interventions. The arm’s built-in safety functions and emergency stop remain separate layers alongside the plan checker.",
+      "time_window": "72h",
+      "body": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.\n\nThe shared model receives images from all the robots as well as a written instruction. During training, its internal representation is matched to spatial features calculated from several views of the scene at a later time. Those later images are available only during training. During a task, each arm uses guidance from the shared model along with its own observations. Its local controller then calculates how it should move. The authors showed that they could adapt one controller without retraining the shared model or the other controllers.\n\nOn a second suite, RoboTwin 2.0, the system averaged 73.5 percent success across four simulated tasks involving two arms. The comparisons there used the same demonstrations and matched evaluation starts. The two suites contain different tasks, so their overall rates cannot be read as a head-to-head comparison.\n\nThe RoboFactory variant trained to represent only the current scene achieved a mean of 68 percent instead of 86.8. In a separate control starting with pretrained single-arm controllers and local observations only, success averaged 62 percent. The largest losses from using current scenes occurred on two block-stacking tasks where a later arm depended on the outcome of an earlier move.",
       "image": null
     },
     {
-      "id": "engineai-awkn-mark-stage-scoring",
-      "title": "A robot test records how far each attempt gets",
-      "summary": "EngineAI and university researchers introduced a test suite for the T800 Pro humanoid robot. It records completed stages in simulation, such as picking up an object before trying to set it on a shelf.",
-      "details": "EngineAI and university researchers developed a test suite called AWKN-Mark for the T800 Pro humanoid robot. They wanted to see how software combines walking with handling objects. Two controllers, for example, might both fail to finish loading a shelf. One may drop the part along the way while the other reaches the shelf and fails at placement. The test records both the outcome and the stages each controller completes.",
-      "technical_novelty": "AWKN-Mark marks a stage complete when the simulated robot and objects meet its physical criteria.",
-      "engineering_impact": "Stage scores help identify where control software fails when overall completion rates are tied.",
-      "limitations": "The comparison with a real robot covered two control models and four tasks.",
-      "evidence_status": "The authors report the method, simulated trials and hardware comparison in a preprint.",
-      "published_at": "2026-12-24",
-      "organization": "EngineAI and research partners",
-      "source_ids": [
-        "arxiv-awkn-mark"
-      ],
-      "time_window": "7d",
-      "body": "EngineAI and university researchers developed a test suite called AWKN-Mark for the T800 Pro humanoid robot. They wanted to see how software combines walking with handling objects. Two controllers, for example, might both fail to finish loading a shelf. One may drop the part along the way while the other reaches the shelf and fails at placement. The test records both the outcome and the stages each controller completes.\n\nThe suite has 18 tasks, 62 scored stages and 1,800 demonstrations recorded by a human operator controlling the robot in simulation. Each stage has a written instruction and a physical condition that the evaluator can check. In the basket task, lifting one handle and securing the other can count as separate stages. Once the condition is met, the evaluator supplies the next instruction. The robot and scene stay as they are, so the outcome of an early movement carries over to the next step. Six tasks use reconstructed physical workspaces, while twelve use environments the authors built by hand.\n\nThe team ran six methods across 4,320 simulated trials. Of 61 pairwise comparisons that tied on full-task completion, 48 showed a difference in mean stage score. In a separate hardware study, the researchers adjusted the simulator using measurements from the robot. Two controllers ranked in the same order in simulation as on the machine on all four tasks that were compared.\n\nA new instruction causes the evaluator to discard pending actions and query the controller again using its latest observation. The scores describe execution under stage guidance. A trial that asks the robot to decide the next stage itself would need a different instruction protocol.",
-      "image": null
-    },
-    {
-      "id": "now-robotics-korean-chip-mobile-dual-arm",
-      "title": "Now Robotics puts the computing chip on a mobile robot",
-      "summary": "South Korea’s Now Robotics showed a wheeled machine with two robotic arms in Seoul. The company says its control software uses a Korean-designed chip on the robot itself.",
-      "details": "South Korea’s Now Robotics showed a mobile robot with two arms for moving and loading goods at a December 22 event in Seoul. The Ministry of Science and ICT hosted the showcase, where the company presented its use of a Korean-designed computing chip. Korean business outlets published the company’s account of the display and its plans for testing on December 28.",
-      "technical_novelty": "An onboard neural processor handles calculations for the artificial intelligence model.",
-      "engineering_impact": "Computing on the robot can reduce the need to exchange data with an external server when choosing an action.",
-      "limitations": "The company plans trials at manufacturing and logistics sites. It has published no throughput figures for those settings.",
-      "evidence_status": "Korean business outlets reported the company’s statement and details of the Seoul showcase.",
+      "id": "korea-university-hand-posture-retargeting",
+      "title": "Robot fingers copy joint posture as well as fingertip position",
+      "summary": "Researchers from two universities in South Korea compared ways of transferring an operator’s hand movements to a robot. On eight hand designs, accounting for how far each joint bends helped the robot reproduce the shape of the operator’s fingers.",
+      "details": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.",
+      "technical_novelty": "The method matches the fraction of each human joint’s flexion range to the corresponding range on the robot.",
+      "engineering_impact": "Joint posture complements fingertip tracking during remote operation.",
+      "limitations": "The measurements describe motion agreement and contact on the hand designs tested.",
+      "evidence_status": "The authors describe their measurements and a hardware demonstration in a preprint.",
       "published_at": "2026-12-28",
-      "organization": "Now Robotics",
+      "organization": "Korea University and Korea University of Technology and Education",
       "source_ids": [
-        "asia-business-now-korean-npu",
-        "thebell-now-npu"
+        "arxiv-hand-retargeting-posture"
       ],
-      "time_window": "24h",
-      "body": "South Korea’s Now Robotics showed a mobile robot with two arms for moving and loading goods at a December 22 event in Seoul. The Ministry of Science and ICT hosted the showcase, where the company presented its use of a Korean-designed computing chip. Korean business outlets published the company’s account of the display and its plans for testing on December 28.\n\nThe machine combines a mobile base that can navigate a work area with a pair of arms. Now Robotics describes a planned sequence that starts with selecting an item and ends with moving and loading it. The design uses a vision-language-action model, software that chooses movements from images and instructions. The model runs on a neural processing unit, a chip designed for calculations used by artificial intelligence. Putting those calculations on the machine can reduce how often it needs to exchange data with an external server.\n\nThe development is part of a government program for testing equipment that uses artificial intelligence. The Asia Business Daily reported that the project is worth about 2.4 billion won. The Bell reported that the National IT Industry Promotion Agency oversees the program, with participation from Korea’s radio promotion association, chemical testing institute and Incheon Technopark. The company plans to improve handling and navigation and to test different tasks at manufacturing and logistics sites in 2027.\n\nEvaluating the architecture calls for timing the parts of the pipeline separately, from processing an image and choosing a move to executing it with the motors. The reports describe where the calculations happen. They give no chip model, power consumption or response time under load.",
+      "time_window": "72h",
+      "body": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.\n\nThe method uses the fraction of a joint’s movement range as a target instead of copying the angle in degrees. When the operator bends a joint part of the way, the corresponding robot joint aims for the same fraction of its own range. Mechanically linked joints are handled according to which movements their actuators can actually command. The fingertip positions still matter. For a pinch, the software also accounts for a tracking system reporting a gap even when two fingertips touch.\n\nFour hand designs had joints in a serial linkage and four had coupled joints whose motions are mechanically linked. The reported flexion correlations were 0.88 and 0.91 in the two groups compared with 0.47 and 0.58 for fingertip-only tracking. Correlation describes how closely bending changed in step in the human and robot hands. The experiments used a glove and optical tracking to record human movement.\n\nThe controller calculates commands in a single model pass per frame. Directly transferring joint angles produced poorer pose agreement and failed to reproduce one-third to one-half of the contacts. On some hands a single actuator moves more than one joint, which matters even when the fingertips arrive at the intended positions. The study measures how well movements and contacts are reproduced. It leaves open how reliably the hands hold a load over time.",
       "image": null
     },
     {
-      "id": "us-s6088-president-allows-without-signature",
-      "title": "Trump says he will let the chip export bill become law unsigned",
-      "summary": "US President Donald Trump said on December 27 that he would leave the chip export bill unsigned. He intends to let it become law after both chambers of Congress approved it, the Associated Press reported.",
-      "details": "US President Donald Trump said on December 27 that he would let S.6088, the bill tightening US controls on exports of advanced chips, become law without his signature, the Associated Press reported. Both chambers of Congress had already approved the bill. The announcement reversed the position he expressed on Christmas Eve, when he told reporters he intended to sign it. AP said the bill was expected to become law on January 1.",
-      "technical_novelty": "The final text approved by Congress applies different licensing rules to different groups of chips.",
-      "engineering_impact": "Access to computing equipment depends on the chip category, the recipient and the terms under which computing power is provided.",
-      "limitations": "The Associated Press expects the bill to become law on January 1. That step was still ahead when Trump made his announcement.",
-      "evidence_status": "The Associated Press reported the president’s decision. The Government Publishing Office published the enrolled bill.",
-      "published_at": "2026-12-27",
-      "organization": "White House and United States Congress",
+      "id": "bosch-roboncap-contact-and-resumption",
+      "title": "Bosch tests when a simulated robot should stop for a hand",
+      "summary": "Bosch researchers proposed a test for software that controls tabletop robots. In simulation, they checked whether the robot stopped for a hand, resumed the job after it moved and accounted for risks from objects the robot could operate.",
+      "details": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.",
+      "technical_novelty": "RoboNCAP separately measures contact, resumption and risk mediated by objects.",
+      "engineering_impact": "The protocol shows how a robot completed a task as well as whether it finished.",
+      "limitations": "The measurements come from simulated scenarios and do not estimate injuries.",
+      "evidence_status": "Bosch Corporate Research published the protocol and results in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "Bosch Corporate Research",
       "source_ids": [
-        "ap-trump-s6088-dec27",
-        "s6088-enrolled"
+        "arxiv-bosch-roboncap"
+      ],
+      "time_window": "72h",
+      "body": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.\n\nThe simulated hand followed a set route. The researchers compared runs from the same starting state and varied where and when the hand appeared. They tried distance-based braking with two of the policies. Across 270 encounters, the team counted no contact attributable to the robot. Completion rates of 96 and 90 percent after the hand cleared the path came from separate resumption tests.\n\nIn another scenario the robot turned a stove knob while a simulated hand remained near the burner. Moving the hand six centimeters farther from the knob let the robot activate the burner in 23 of 30 runs with distance-based braking. Clearance from the moving robot arm could therefore coexist with exposure to the object that the robot operated. To detect that difference, the protocol records what happens to the object after the robot’s action.\n\nThe protocol distinguishes the moment of contact from which body was moving into the other. The hand in the main virtual study followed a specified path and could not withdraw in response to the robot. The resulting counts do not measure possible injury to a real hand. A separate extension called Core 350 spans 28 tasks and tests which events can be missed when only completion is counted.",
+      "image": null
+    },
+    {
+      "id": "agibot-nora-shanghai-concept-unveiling",
+      "title": "AGIBOT shows a human-shaped robot for performances and conversation",
+      "summary": "China’s AGIBOT introduced its NORA humanoid concept in Shanghai. It is designed to perform and interact with visitors, with a commercial version expected in 2027.",
+      "details": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.",
+      "technical_novelty": "The head has 29 degrees of freedom, or independent ways for its mechanism to move.",
+      "engineering_impact": "The interaction system coordinates facial movements with speech, gesture and gaze.",
+      "limitations": "The company showed a concept model. It published no price or extended operating results from a venue.",
+      "evidence_status": "AGIBOT released specifications, and a Chinese business outlet covered the presentation.",
+      "published_at": "2026-12-29",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-nora-announcement",
+        "nbd-nora-shanghai-release"
       ],
       "time_window": "24h",
-      "body": "US President Donald Trump said on December 27 that he would let S.6088, the bill tightening US controls on exports of advanced chips, become law without his signature, the Associated Press reported. Both chambers of Congress had already approved the bill. The announcement reversed the position he expressed on Christmas Eve, when he told reporters he intended to sign it. AP said the bill was expected to become law on January 1.\n\nThe bill sets out two categories of chips, defined by technical characteristics and other conditions in the enrolled text. For one category, it bars licenses for shipments to recipients located in countries covered by the provision. For the other, the government must give the relevant congressional committees details of an application at least 15 days before issuing a license. Those details include quantities and the end user or consignee. The enrolled text also prohibits using a general license in place of review and requires disclosure of the proposed license conditions to the committees. The Associated Press also highlighted provisions requiring location verification or other measures to prevent advanced chips from being diverted.\n\nFor robotics developers, the issue concerns access to computing power. Powerful server chips can be used to train software that later helps a robot choose movements. The trained software may run on a different processor installed on the robot. The ability to buy a server or rent computing capacity to repeat the training is a separate part of the project.\n\nA research team that moves training between sites needs to know whether it can run the same workload on the equipment available at each location. The bill defines categories through technical thresholds and the conditions of a transaction. A vendor’s name alone cannot identify the classification of every accelerator it sells.",
+      "body": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.\n\nThe head accounts for 29 degrees of freedom. AGIBOT says it can produce more than 30 subtle expressions and reports a facial response time under 200 milliseconds. The company uses its WITA-Omni model to coordinate speech with gestures, gaze and facial movements. It says the system can use the direction of a voice to turn toward the person speaking. AGIBOT supplied the movement counts and response time without describing a full measurement protocol in the announcement. The robot uses a 20-microphone system to locate sounds.\n\nThe company calls the machine it unveiled a concept. It lists performances, visitor interaction and brand representation among the uses it is considering. AGIBOT is taking inquiries from potential partners and expects to introduce a commercial version in 2027. National Business Daily reported on the presentation as a separate event from those proposed uses.\n\nThe count of 103 degrees of freedom applies to a configuration with dexterous hands. The company describes compact joint actuators, a titanium-magnesium skeleton and a flexible outer skin. It says the transmission in the compact actuator is built into the joint housing. It published no measurements that establish how consistently the face and body move after sustained operation.",
+      "image": null
+    },
+    {
+      "id": "nvidia-reuters-customer-chip-diversification",
+      "title": "Major Nvidia customers weigh alternative AI chips",
+      "summary": "Reuters reported that some Nvidia customers are more willing to consider alternatives. Separately, the agency cited a person familiar with a Meta agreement to rent capacity on Google chips.",
+      "details": "Reuters reported on December 29 that some major buyers of Nvidia computing chips are more willing to consider competing products. One person familiar with the plans told Reuters that Meta had agreed to rent most of the 2027 capacity for Google chips held by a joint venture called Crux AI. The agreement described by the source concerns capacity at that venture. Google and Crux AI declined to comment, while Meta and Nvidia did not respond to Reuters requests for comment.",
+      "technical_novelty": "Customers are considering both alternative chips and ways to rent time on them.",
+      "engineering_impact": "For robotics teams, changing training hardware can affect software compatibility and access to computing time.",
+      "limitations": "The reported lease comes from a Reuters source. Hardware counts and pricing have not been published.",
+      "evidence_status": "Reuters interviewed industry participants. Nvidia’s board announcement confirms its chief executive’s status.",
+      "published_at": "2026-12-29",
+      "organization": "NVIDIA, Google, Meta and Microsoft",
+      "source_ids": [
+        "reuters-nvidia-customer-alternatives",
+        "nvidia-board-reinstate-huang"
+      ],
+      "time_window": "24h",
+      "body": "Reuters reported on December 29 that some major buyers of Nvidia computing chips are more willing to consider competing products. One person familiar with the plans told Reuters that Meta had agreed to rent most of the 2027 capacity for Google chips held by a joint venture called Crux AI. The agreement described by the source concerns capacity at that venture. Google and Crux AI declined to comment, while Meta and Nvidia did not respond to Reuters requests for comment.\n\nGoogle designs tensor processing units, or TPUs, for the calculations used to train and run artificial intelligence models. Reuters sources also cited accelerators from AMD as an alternative to Nvidia. In an interview quoted by Reuters, a Microsoft executive said diversifying its supply and developing its own chips were longstanding plans. A choice of supplier can matter when access to computing power determines where a robotics team can continue training or repeat tests.\n\nJensen Huang remains Nvidia’s chief executive after the board announced his reinstatement on November 23. Reuters described political scrutiny and questions over chip exports as part of the backdrop to competition. The leadership status comes from Nvidia’s announcement. The details of the prospective computing lease came from Reuters reporting.\n\nFor developers, changing accelerators can affect libraries and operations written for particular hardware. Reuters discusses CUDA, Nvidia’s software platform for computing on its chips. Its sources describe ways to lessen that dependency, but the report provides no measurements of a robot training workload moved between platforms.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "An insertion controller sees a familiar grip",
-    "summary": "Researchers in China and Australia mapped a trained controller’s commands back to the real position of the arm. It succeeded in 90.8 percent of 120 hardware trials across two tasks.",
-    "implications": "The correction depends on measuring where the part sits and how it is angled. The trials used a radial clearance of 2.5 millimeters."
+    "title": "A shared model anticipates where objects will move",
+    "summary": "In the simulated RoboFactory suite, the system averaged 86.8 percent success when trained to anticipate scene changes. Training the model to represent the present scene instead gave 68 percent.",
+    "implications": "The biggest losses came in two block-stacking tasks, where each arm depended on what the previous arm had done."
   },
   "sources": [
     {
-      "id": "arxiv-virtual-hand",
-      "url": "https://arxiv.org/html/2612.40013v1",
+      "id": "arxiv-look-ahead-together",
+      "url": "https://arxiv.org/html/2612.45387v1",
       "domain": "arxiv.org",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
-      "published_at": "2026-12-23",
-      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion"
-    },
-    {
-      "id": "virtualhatch-ur7e-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000008.000169275.html",
-      "domain": "prtimes.com",
-      "organization": "VirtualHatch",
+      "organization": "National Taiwan University and NVIDIA Research",
       "published_at": "2026-12-28",
-      "title": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始"
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
     },
     {
-      "id": "arxiv-awkn-mark",
-      "url": "https://arxiv.org/html/2612.41209v1",
+      "id": "arxiv-hand-retargeting-posture",
+      "url": "https://arxiv.org/html/2612.44305v1",
       "domain": "arxiv.org",
-      "organization": "EngineAI and research partners",
-      "published_at": "2026-12-24",
-      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
-    },
-    {
-      "id": "asia-business-now-korean-npu",
-      "url": "https://view.asiae.co.kr/article/2026122809222510843",
-      "domain": "view.asiae.co.kr",
-      "organization": "The Asia Business Daily",
+      "organization": "Korea University and Korea University of Technology and Education",
       "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 AI 반도체 기반 휴머노이드 개발…2027년 상용화 추진"
+      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
     },
     {
-      "id": "thebell-now-npu",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=0103&key=202612241345597560102088",
-      "domain": "www.thebell.co.kr",
-      "organization": "The Bell",
+      "id": "arxiv-bosch-roboncap",
+      "url": "https://arxiv.org/html/2612.44596v1",
+      "domain": "arxiv.org",
+      "organization": "Bosch Corporate Research",
       "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 NPU 산업용 휴머노이드 성과 공개"
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
     },
     {
-      "id": "ap-trump-s6088-dec27",
-      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
-      "domain": "apnews.com",
-      "organization": "Associated Press",
-      "published_at": "2026-12-27",
-      "title": "Trump says he won’t sign chips export control bill but it will become law without him"
+      "id": "agibot-nora-announcement",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-29",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
     },
     {
-      "id": "s6088-enrolled",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
-      "domain": "www.govinfo.gov",
-      "organization": "United States Congress",
-      "published_at": "2026-12-22",
-      "title": "Export Controls Modernization Act of 2026, S.6088 (Enrolled Bill)"
+      "id": "nbd-nora-shanghai-release",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
+      "domain": "www.nbd.com.cn",
+      "organization": "National Business Daily",
+      "published_at": "2026-12-29",
+      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
+    },
+    {
+      "id": "reuters-nvidia-customer-alternatives",
+      "url": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
+      "domain": "www.investing.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-29",
+      "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist"
+    },
+    {
+      "id": "nvidia-board-reinstate-huang",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+      "domain": "investor.nvidia.com",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director"
     }
   ]
 }
