@@ -2,177 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-29",
-  "issue_id": "daily-2026-12-29",
+  "issue_date": "2026-12-30",
+  "issue_id": "daily-2026-12-30",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-28T21:12:45Z",
-  "title": "Who puts the cup in place?",
-  "lead": "At a tea shop in Shenzhen, robot arms help behind the counter while people continue to serve drinks. Other robots greet customers and perform.",
+  "generated_at": "2026-12-29T21:11:20Z",
+  "title": "Whose turn is it to move the block?",
+  "lead": "To build a block tower, one robot arm needs to know what the other arm has done. Researchers tried giving the arms a shared prediction in a computer test.",
   "news": [
     {
-      "id": "jasmine-milk-white-ubtech-shenzhen-store-opening",
-      "title": "What robots do behind the tea counter",
-      "summary": "A tea chain and a robot maker opened a shop in Shenzhen. Reporters saw robot arms set out cups and dispense ice.",
-      "details": "A tea chain and a company that makes robots opened a shop in the Chinese city of Shenzhen. On opening day, one robot greeted customers and another performed a dance. The machines behind the counter had different jobs. Reporters saw mechanical arms set down cups, dispense ice and stick on labels.",
-      "technical_novelty": "Robot arms handle repeated steps behind the counter.",
-      "engineering_impact": "Staff also prepare and serve drinks in the shop.",
-      "limitations": "The shop has not published how many orders it can handle in a shift.",
-      "evidence_status": "Chinese reporters described what happened on opening day.",
-      "published_at": "2026-12-28",
-      "organization": "Jasmine Milk White and UBTECH",
+      "id": "agibot-nora-shanghai-concept-unveiling",
+      "title": "A robot walks onstage and introduces itself",
+      "summary": "A Chinese company showed a robot for live performances in Shanghai. The machine walked onstage and introduced itself.",
+      "details": "A Chinese company showed a robot in Shanghai that it is building for performances and meetings with visitors. The machine walked onstage and introduced itself. The designers had to bring several movements together. While the robot speaks, parts of its face move, and it can turn its eyes toward someone who asks a question.",
+      "technical_novelty": "The robot can move its face while it speaks.",
+      "engineering_impact": "It can turn toward the direction of a voice.",
+      "limitations": "The company expects to show a commercial version in 2027.",
+      "evidence_status": "The maker described the machine and reporters covered the presentation.",
+      "published_at": "2026-12-29",
+      "organization": "AGIBOT",
       "source_ids": [
-        "yangtse-shenzhen-opening",
-        "beijing-business-ubtech-opening",
-        "bjnews-tea-store-plan"
+        "agibot-nora-announcement",
+        "nbd-nora-shanghai-release"
       ],
       "time_window": "24h",
-      "body": "A tea chain and a company that makes robots opened a shop in the Chinese city of Shenzhen. On opening day, one robot greeted customers and another performed a dance. The machines behind the counter had different jobs. Reporters saw mechanical arms set down cups, dispense ice and stick on labels.\n\nA cup has to land in the right place for the next step to work. If a cup is set too far to one side, some ice could miss it. The shop has three arms for repeated steps at its drinks counter. Software keeps a record of what the arms do so that staff can check the steps later.\n\nPeople still serve drinks, bring more supplies and step in when something unexpected happens. Some ways for customers to interact with the robots will be added later. The opening showed what the machines can do at the counter. The shop has yet to say how many drinks it can serve on a regular day.",
+      "body": "A Chinese company showed a robot in Shanghai that it is building for performances and meetings with visitors. The machine walked onstage and introduced itself. The designers had to bring several movements together. While the robot speaks, parts of its face move, and it can turn its eyes toward someone who asks a question.\n\nThe robot stands 174 centimeters tall and weighs 49 kilograms. Mechanisms inside its head move different parts of the face. The company counts 29 independent ways that parts of the head can move. With several movements happening together, the same face can produce different expressions.\n\nThe maker wants to put robots like this in parks and shops. What people saw in Shanghai was a concept model onstage. The company has not said how long it could work in a busy shop where several people are talking at once. It expects to show a version for sale in 2027.",
       "image": null
     },
     {
-      "id": "virtual-hand-precision-insertion-grasp-alignment",
-      "title": "Helping a robot fit a tilted part into a hole",
-      "summary": "Researchers in China and Australia asked a robot arm to insert parts into sockets. Their software helped the arm adjust when it was holding a part at a tilt.",
-      "details": "Researchers at two universities in China and Australia tested whether a robot could insert a long part into a hole when it was holding it at a slight angle. Think of lowering a pencil into a narrow tube. Even a tiny tilt moves the far end of the pencil. The robot’s part could hit the edge of its opening for the same reason.",
-      "technical_novelty": "Cameras help the software tell where the part is and how it is tilted.",
-      "engineering_impact": "The software uses a corrected view to choose how the arm should move.",
-      "limitations": "The researchers tested the arm on two tasks with parts of known shapes.",
-      "evidence_status": "The team described the test and its results in a paper.",
+      "id": "ntu-shared-prediction-separate-robot-controllers",
+      "title": "Two robot arms take turns stacking blocks",
+      "summary": "Researchers in Taiwan tested how robots could work together in a computer. Each arm chose its own movements with help from a shared prediction of what would happen next.",
+      "details": "Researchers from a university in Taiwan and the chipmaker Nvidia tested how several robot arms could work together in a computer. To stack two blocks, for instance, one arm has to wait for the other to put down the bottom block. The team gave the arms a shared prediction about how the objects would move, to help each arm choose when to act.",
+      "technical_novelty": "One program uses images from all the robots to give them guidance.",
+      "engineering_impact": "Each arm has its own program for deciding how to move.",
+      "limitations": "The tests took place in computer models of work areas.",
+      "evidence_status": "The researchers described their tests and results in a paper.",
+      "published_at": "2026-12-28",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "source_ids": [
+        "arxiv-look-ahead-together"
+      ],
+      "time_window": "72h",
+      "body": "Researchers from a university in Taiwan and the chipmaker Nvidia tested how several robot arms could work together in a computer. To stack two blocks, for instance, one arm has to wait for the other to put down the bottom block. The team gave the arms a shared prediction about how the objects would move, to help each arm choose when to act.\n\nOne program looks at images from all the arms and reads the task. While it learns, the researchers also show it how the scene looked after several moves. In the test, it makes a prediction from the pictures it has now. Each arm gets its own part of that guidance and works out its next move.\n\nOn one set of computer tasks the team reported an average success rate of about 87 percent. When the shared program learned only about what was visible at the time, the two tasks where the arms took turns stacking blocks lost the most. Those results came from the computer tests.",
+      "image": null
+    },
+    {
+      "id": "korea-university-hand-posture-retargeting",
+      "title": "How a robot copies the bend of your fingers",
+      "summary": "Researchers in South Korea tested a new way to pass hand movements to a robot. They compared eight robot hands and found that both fingertip position and finger bend mattered.",
+      "details": "Researchers in South Korea tested how to make a robot hand follow a person’s finger movements. You can touch a table with a fingertip in different ways. You might raise one joint and bend another. If the robot only knows where to touch the table, it can bend its finger in a different shape. That matters when it needs to curl its fingers around something.",
+      "technical_novelty": "The software tells the robot how far a person bent a finger.",
+      "engineering_impact": "A robot can copy the shape of the fingers even if its joints work differently.",
+      "limitations": "The team compared hand designs and showed the system on a robot with two hands.",
+      "evidence_status": "The researchers described the test in a paper.",
+      "published_at": "2026-12-28",
+      "organization": "Korea University and Korea University of Technology and Education",
+      "source_ids": [
+        "arxiv-hand-retargeting-posture"
+      ],
+      "time_window": "72h",
+      "body": "Researchers in South Korea tested how to make a robot hand follow a person’s finger movements. You can touch a table with a fingertip in different ways. You might raise one joint and bend another. If the robot only knows where to touch the table, it can bend its finger in a different shape. That matters when it needs to curl its fingers around something.\n\nA glove and a tracking device recorded the person’s movements. If a person bent a joint halfway through the range it could move, the program gave the robot a target halfway through its own range. The program also kept track of where the fingertips went.\n\nThe researchers tried eight designs for the robot hand. The bending movements matched the person’s more closely when the program took the joints into account. The team also showed the program controlling a robot with two hands. How long the hand can hold a heavy object is a different question.",
+      "image": null
+    },
+    {
+      "id": "bosch-roboncap-contact-and-resumption",
+      "title": "When should a robot arm wait?",
+      "summary": "Bosch researchers tested whether a robot would stop when a person’s hand appeared in its path. They used a computer model of the hand and the work area.",
+      "details": "Researchers at Bosch made a computer test for a robot arm working at a table. While it moved, a model of a person’s hand could appear in its path. The team watched to see whether the robot touched the hand and whether it could finish the job later. In one series without software to make the robot stop, all 594 encounters involved a touch.",
+      "technical_novelty": "The model shows whether moving the robot caused it to touch the hand.",
+      "engineering_impact": "The team also tested whether the robot could continue after the way was clear.",
+      "limitations": "The tests took place inside a computer.",
+      "evidence_status": "The researchers described the test in a paper.",
+      "published_at": "2026-12-28",
+      "organization": "Bosch Corporate Research",
+      "source_ids": [
+        "arxiv-bosch-roboncap"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Bosch made a computer test for a robot arm working at a table. While it moved, a model of a person’s hand could appear in its path. The team watched to see whether the robot touched the hand and whether it could finish the job later. In one series without software to make the robot stop, all 594 encounters involved a touch.\n\nThe team tried a new distance check with two programs. If the hand came too close, the robot stopped. In that test the researchers did not count any touches caused by the robot. In separate trials they checked whether it could finish the job after the hand moved away.\n\nIn another computer test, the robot could turn a stove knob while the model hand stayed near the burner. The arm could keep clear of the fingers and still switch on the stove. The researchers recorded what happened to the stove as well as where the arm moved.",
+      "image": null
+    },
+    {
+      "id": "robotworks-protocore-shenzhen-japan-partnership",
+      "title": "Where a robot is designed and where its first copy is built",
+      "summary": "Two Japanese companies offered to help people develop robots together. One will find factories in Shenzhen and the other will help decide how people in Japan will use the device.",
+      "details": "Two companies in Japan agreed to help people who want to build a robot or another piece of equipment. One will look for factories in the Chinese city of Shenzhen, where many electronics are made. The other will help decide what the machine should look like, what buttons it needs and how a person would use it.",
+      "technical_novelty": "People who design products and people who find factories agreed to work together.",
+      "engineering_impact": "They are taking requests for visits and help with first working versions.",
+      "limitations": "The companies have yet to show a product they have made together.",
+      "evidence_status": "The companies announced the plans themselves.",
       "published_at": "2026-12-23",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
+      "organization": "Robot Works and PROTOCORE",
       "source_ids": [
-        "arxiv-virtual-hand"
+        "robotworks-protocore-cooperation"
       ],
       "time_window": "7d",
-      "body": "Researchers at two universities in China and Australia tested whether a robot could insert a long part into a hole when it was holding it at a slight angle. Think of lowering a pencil into a narrow tube. Even a tiny tilt moves the far end of the pencil. The robot’s part could hit the edge of its opening for the same reason.\n\nThe software uses camera pictures to work out where the part is and which way it is tilted. The arm turns to straighten the part. The computer then draws a view in which the arm looks as it did during practice, while the part stays where the cameras say it is. The chosen movement is translated back to fit the real arm.\n\nIn a total of 120 tries on two tasks, about nine out of ten worked. The tests used parts of known shapes and openings with a small gap around the part. A mistake in judging the angle can still make the tip miss the opening.",
-      "image": null
-    },
-    {
-      "id": "engineai-awkn-mark-stage-scoring",
-      "title": "A robot gets credit for each step it completes",
-      "summary": "Researchers devised a test in which a robot gets credit for individual steps of a job. The test shows whether it got an item to a shelf even if it failed to put it away.",
-      "details": "Engineers from a company and several universities wanted to see how a human-shaped robot walks and carries things. They built a test inside a computer that records how far the control program gets. If the robot lifts an item but drops it on the way to a shelf, the test still records that it managed to lift it.",
-      "technical_novelty": "The test program checks what happened at the end of each step.",
-      "engineering_impact": "The records show how far the robot got before it ran into trouble.",
-      "limitations": "Two control programs were compared on four tasks on a real robot.",
-      "evidence_status": "The engineers described the test in a research paper.",
-      "published_at": "2026-12-24",
-      "organization": "EngineAI and research partners",
-      "source_ids": [
-        "arxiv-awkn-mark"
-      ],
-      "time_window": "7d",
-      "body": "Engineers from a company and several universities wanted to see how a human-shaped robot walks and carries things. They built a test inside a computer that records how far the control program gets. If the robot lifts an item but drops it on the way to a shelf, the test still records that it managed to lift it.\n\nOne task involves a basket. The robot first lifts it by one handle, then takes hold of the other. The test checks each step before giving the next instruction. The basket stays where the robot moved it. Later the test can check whether an item is still in the place where the robot left it.\n\nThe researchers made eighteen tasks in all. They compared two control programs on four of those tasks both on the computer and on a real robot. On each of the four tasks, the program that placed higher in the computer test also placed higher on the real machine.",
-      "image": null
-    },
-    {
-      "id": "virtualhatch-ageha-ur7e-hardware-trial",
-      "title": "Who checks where the robot arm will go?",
-      "summary": "A Japanese company is testing software that checks a robot’s moves before the arm makes them. For the trial, the arm will move a part from one place to another over and over.",
-      "details": "A company in Tokyo says it is starting to test a motion checker on a real robot arm. The arm will move a part from one spot to another. The developers want to find out how often the move works and whether they can see where a mistake started when it goes wrong.",
-      "technical_novelty": "Software compares the proposed path with rules for the work area.",
-      "engineering_impact": "A person decides whether to allow a move when no rule covers it.",
-      "limitations": "The company has announced what it will measure on the real arm.",
-      "evidence_status": "The company that built the software announced the trial.",
-      "published_at": "2026-12-28",
-      "organization": "VirtualHatch",
-      "source_ids": [
-        "virtualhatch-ur7e-release"
-      ],
-      "time_window": "24h",
-      "body": "A company in Tokyo says it is starting to test a motion checker on a real robot arm. The arm will move a part from one spot to another. The developers want to find out how often the move works and whether they can see where a mistake started when it goes wrong.\n\nFirst a person says what has to be done. One program looks at a camera image and proposes a move. A second program checks whether the arm is about to enter an area where it should stay out or move faster than allowed. If no rule covers a move, a person has to approve it.\n\nThe team tried this process with a computer copy of the arm. On the real arm, they will record how long the job takes, how often it works and when someone needs to help. The camera and sensors will keep a record. If the arm stops, the developers can compare where it actually went with its planned path.",
-      "image": null
-    },
-    {
-      "id": "now-robotics-korean-chip-mobile-dual-arm",
-      "title": "Two arms, wheels and a computer on board",
-      "summary": "A South Korean company showed a robot for moving goods in Seoul. It travels on wheels and uses a chip inside the machine to work out how to move its two arms.",
-      "details": "A South Korean company showed a machine with two arms on a wheeled base in Seoul. It is designed to carry and load goods. A computer chip inside the robot helps the software choose movements. A chip is a small part of a computer that carries out calculations for the program.",
-      "technical_novelty": "A chip inside the machine performs some of the calculations needed to choose an action.",
-      "engineering_impact": "Wheels move the robot, while two arms handle objects.",
-      "limitations": "The company plans to try the machine in real factories and warehouses.",
-      "evidence_status": "Korean business reporters covered the showcase and the company’s plans.",
-      "published_at": "2026-12-28",
-      "organization": "Now Robotics",
-      "source_ids": [
-        "asia-business-now-korean-npu",
-        "thebell-now-npu"
-      ],
-      "time_window": "24h",
-      "body": "A South Korean company showed a machine with two arms on a wheeled base in Seoul. It is designed to carry and load goods. A computer chip inside the robot helps the software choose movements. A chip is a small part of a computer that carries out calculations for the program.\n\nGetting to the right aisle in a warehouse is only the first part of the job. The machine also has to find the right item, get hold of it and put it where it belongs. Wheels and arms handle different parts of the job. When calculations can run inside the machine, it does not need to send as much information to a separate computer. The company has given no figures for how quickly it handles goods over a full shift.\n\nA South Korean government program supports the development and testing. The developers plan to try the robot at factories and warehouses in 2027. That is where they can see how it copes with the goods people actually move.",
+      "body": "Two companies in Japan agreed to help people who want to build a robot or another piece of equipment. One will look for factories in the Chinese city of Shenzhen, where many electronics are made. The other will help decide what the machine should look like, what buttons it needs and how a person would use it.\n\nSuppose you design a little machine that carries books. You can build a first working version to see whether a book will slide off and whether the button is easy to reach. Once the design is ready, the people who made it and the factory can decide how to make many copies.\n\nThe companies are taking requests for factory visits and help with building a first version. They are also planning a short course where people would use real parts. The companies have yet to announce the first piece of equipment they will make together.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Robot arms get a cup ready for the next step",
-    "summary": "Reporters at a new tea shop in China saw arms set down cups, dispense ice and put on labels. The shop needs these steps for new orders throughout the day.",
-    "implications": "People bring supplies and help when something goes wrong. The shop has yet to say how quickly it can serve customers on a regular day."
+    "title": "The next arm waits for the first block",
+    "summary": "Researchers in Taiwan tested whether several arms could share a prediction of how objects would move. Each arm used part of that prediction to choose its own movement.",
+    "implications": "An arm placing the top block needs to know where the bottom one will be. The team tried this in a computer model of a work area."
   },
   "sources": [
     {
-      "id": "yangtse-shenzhen-opening",
-      "url": "https://www.yzwb.net/news/sh/202612/t20261228_426767.html",
-      "domain": "www.yzwb.net",
-      "organization": "Yangtse Evening Post",
-      "published_at": "2026-12-28",
-      "title": "机器人迎宾、机械臂出力：茉莉奶白在深圳开了家“未来茶境”"
+      "id": "agibot-nora-announcement",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-29",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
     },
     {
-      "id": "beijing-business-ubtech-opening",
-      "url": "https://finance.eastmoney.com/a/202612283965862157.html",
-      "domain": "finance.eastmoney.com",
-      "organization": "Beijing Business Today",
-      "published_at": "2026-12-28",
-      "title": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业"
+      "id": "nbd-nora-shanghai-release",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
+      "domain": "www.nbd.com.cn",
+      "organization": "National Business Daily",
+      "published_at": "2026-12-29",
+      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
     },
     {
-      "id": "bjnews-tea-store-plan",
-      "url": "https://www.bjnews.com.cn/detail/1798112068129102.html",
-      "domain": "www.bjnews.com.cn",
-      "organization": "The Beijing News",
-      "published_at": "2026-12-24",
-      "title": "茉莉奶白与优必选合伙卖奶茶"
-    },
-    {
-      "id": "arxiv-virtual-hand",
-      "url": "https://arxiv.org/html/2612.40013v1",
+      "id": "arxiv-look-ahead-together",
+      "url": "https://arxiv.org/html/2612.45387v1",
       "domain": "arxiv.org",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
-      "published_at": "2026-12-23",
-      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion"
+      "organization": "National Taiwan University and NVIDIA Research",
+      "published_at": "2026-12-28",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
     },
     {
-      "id": "arxiv-awkn-mark",
-      "url": "https://arxiv.org/html/2612.41209v1",
+      "id": "arxiv-hand-retargeting-posture",
+      "url": "https://arxiv.org/html/2612.44305v1",
       "domain": "arxiv.org",
-      "organization": "EngineAI and research partners",
-      "published_at": "2026-12-24",
-      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
+      "organization": "Korea University and Korea University of Technology and Education",
+      "published_at": "2026-12-28",
+      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
     },
     {
-      "id": "virtualhatch-ur7e-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000008.000169275.html",
+      "id": "arxiv-bosch-roboncap",
+      "url": "https://arxiv.org/html/2612.44596v1",
+      "domain": "arxiv.org",
+      "organization": "Bosch Corporate Research",
+      "published_at": "2026-12-28",
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
+    },
+    {
+      "id": "robotworks-protocore-cooperation",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196158.html",
       "domain": "prtimes.com",
-      "organization": "VirtualHatch",
-      "published_at": "2026-12-28",
-      "title": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始"
-    },
-    {
-      "id": "asia-business-now-korean-npu",
-      "url": "https://view.asiae.co.kr/article/2026122809222510843",
-      "domain": "view.asiae.co.kr",
-      "organization": "The Asia Business Daily",
-      "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 AI 반도체 기반 휴머노이드 개발…2027년 상용화 추진"
-    },
-    {
-      "id": "thebell-now-npu",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=0103&key=202612241345597560102088",
-      "domain": "www.thebell.co.kr",
-      "organization": "The Bell",
-      "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 NPU 산업용 휴머노이드 성과 공개"
+      "organization": "Robot Works",
+      "published_at": "2026-12-23",
+      "title": "ロボットワークスとPROTOCORE、フィジカルAI・ハードウェア領域の新規事業支援で協業"
     }
   ]
 }

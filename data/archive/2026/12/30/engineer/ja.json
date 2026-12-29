@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-30",
+  "issue_id": "daily-2026-12-30",
+  "edition": "engineer",
+  "language": "ja",
+  "generated_at": "2026-12-29T21:11:20Z",
+  "title": "複数のロボットアームが共有する先の予測",
+  "lead": "台湾大学とNVIDIAは、複数のロボットアームが共通の予測を使い、動きをそろえられるかを仮想環境で調べた。個々の腕の動きは、腕ごとの制御ソフトが決めた。",
+  "news": [
+    {
+      "id": "ntu-shared-prediction-separate-robot-controllers",
+      "title": "複数のロボットが先の状況を予測し、それぞれの腕を動かす",
+      "summary": "台湾大学とNVIDIAの研究者は、ロボット同士の動きをそろえる処理と、一台ずつの腕を動かす処理を分けた。二種類の仮想課題で、共通の予測を使いながら複数の腕が作業した。",
+      "details": "台湾大学とNVIDIAの研究チームは、複数のロボットアームが同じ物に関わる作業で、互いの動きをそろえる方法を考えた。たとえば片方が積み木を置いている間に、もう片方がその上に次の積み木を置こうとする。そこで腕ごとに動きを計算しながら、場面がどう変わるかの予測を共通にした。仮想環境の課題集「RoboFactory」で、提案した方式の平均成功率は86.8％だった。",
+      "technical_novelty": "一つのモデルが場面の変化を予測し、ロボットごとの制御ソフトが自分の腕の動きを計算する。",
+      "engineering_impact": "予測するモデルとほかの腕の制御をそのままに、一台分の制御を調整できる。",
+      "limitations": "成績を公表した二種類の課題集は、いずれも仮想環境で試した。",
+      "evidence_status": "手法と比較試験は、研究チームが査読前の論文で発表した。",
+      "published_at": "2026-12-28",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "source_ids": [
+        "arxiv-look-ahead-together"
+      ],
+      "time_window": "72h",
+      "body": "台湾大学とNVIDIAの研究チームは、複数のロボットアームが同じ物に関わる作業で、互いの動きをそろえる方法を考えた。たとえば片方が積み木を置いている間に、もう片方がその上に次の積み木を置こうとする。そこで腕ごとに動きを計算しながら、場面がどう変わるかの予測を共通にした。仮想環境の課題集「RoboFactory」で、提案した方式の平均成功率は86.8％だった。\n\n共通のモデルは、各ロボットからの画像と、文章で書いた指示を受け取る。学習時には、その後の場面を複数の方向から見た画像を使い、物がどこにあり、どう動いたかを表す特徴を求める。モデルの内部でも、こうした特徴を予測できるように学習させた。実行時に未来の画像は与えない。各ロボットは予測から得た手がかりと自分の観測を受け取り、次に腕をどう動かすかを別々に計算する。研究チームは、予測モデルとほかの制御を固定したまま、一台分の制御を調整できることも示した。\n\n別の課題集「RoboTwin 2.0」では、二本の腕を使う四つの仮想課題で平均73.5％が成功した。この比較では、方式ごとに同じ実演記録と評価時の初期条件を使った。二つの課題集は扱う仕事が異なるため、それぞれの成功率は各課題集の中で比較する。\n\nRoboFactoryでは、未来の場面の代わりに現在の場面を表すよう学習させると、平均成功率は68％だった。同じ課題集では、別に、単独の腕向けに学習済みの制御を初期値とした方式とも比べた。それぞれの腕が各自の観測だけで動く方式は、平均成功率が62％だった。現在の場面だけを予測の学習目標にした方式との比較で差が最も大きかったのは、前の腕が積み木をどう置いたかに次の動きが左右される二つの積み上げ課題だった。",
+      "image": null
+    },
+    {
+      "id": "korea-university-hand-posture-retargeting",
+      "title": "指先と関節の曲げ方を、ロボットの手に伝える",
+      "summary": "韓国の二つの大学の研究者が、人の指の動きをロボットの手で再現する方法を比べた。八種類の手で、指先の位置に加えて関節の曲げ方も使うと、指の形が人の手に近づいた。",
+      "details": "高麗大学と韓国技術教育大学の研究チームは、人が手を動かしたときに、異なる構造のロボットの手でその形をどう再現するかを調べた。指先を同じ場所に置いても、途中の関節の曲げ方は一通りには決まらない。物を包むように持つときには、指が途中でどう曲がるかによって、触れるところも変わる。研究者は八種類のロボットの手で方法を比べ、二本の腕を持つ人型ロボットでもリアルタイムの操作を実演した。",
+      "technical_novelty": "人の関節が曲がる範囲のうち、どのくらい曲げたかを、対応するロボットの関節に移す。",
+      "engineering_impact": "人が離れた場所から操作するとき、指先の位置だけでは決まらない持ち方を補える。",
+      "limitations": "測定したのは、選んだ八種類の手での動きや接触の再現だ。",
+      "evidence_status": "測定結果と実機での遠隔操作は、研究者が査読前論文で報告した。",
+      "published_at": "2026-12-28",
+      "organization": "Korea University and Korea University of Technology and Education",
+      "source_ids": [
+        "arxiv-hand-retargeting-posture"
+      ],
+      "time_window": "72h",
+      "body": "高麗大学と韓国技術教育大学の研究チームは、人が手を動かしたときに、異なる構造のロボットの手でその形をどう再現するかを調べた。指先を同じ場所に置いても、途中の関節の曲げ方は一通りには決まらない。物を包むように持つときには、指が途中でどう曲がるかによって、触れるところも変わる。研究者は八種類のロボットの手で方法を比べ、二本の腕を持つ人型ロボットでもリアルタイムの操作を実演した。\n\n人の関節の角度をそのまま指令にする代わりに、その関節が曲がる範囲の何割まで曲がったかを求める。ロボットの関節には、その手で動かせる範囲に対して同じ割合の目標を与える。複数の関節が連動する手では、個別に指令できる動きにまとめる。指先をどこへ運ぶかも引き続き使う。指でつまむときには、人の指先が触れていても計測上はわずかに離れていることがあるため、そのずれも考慮する。\n\n八種類のうち、四種類は関節が順につながる構造で、四種類には機械的に連動する関節がある。人とロボットの曲げ方がどの程度そろって変わるかを示す相関は、両群で0.88と0.91だった。指先だけを合わせた場合は0.47と0.58だった。人の手の動きは、手袋型の装置と光学式の計測機器を使って記録した。\n\n制御指令は、入力された一フレームにつき一度のモデル計算で求める。角度を直接移す比較方法では、曲げ方の一致度が下がり、接触の再現も三分の一から半分失われた。手の機構によっては、一つの駆動部で複数の関節が連動する。指先を目標の位置へ運べた場合でも、指の途中がどこまで曲がるかを別に調べる理由がここにある。この比較から分かるのは姿勢と接触の再現で、荷物を長時間持たせる試験は範囲外だ。",
+      "image": null
+    },
+    {
+      "id": "bosch-roboncap-contact-and-resumption",
+      "title": "人の手が入ったときロボットは止まるか、ボッシュが仮想環境で試験",
+      "summary": "ボッシュの研究者は、作業台で使うロボットの制御を調べる試験を提案した。人の手に触れるか、手が離れた後に作業を続けられるか、ロボットが操作する物から危険が生じるかを調べた。",
+      "details": "ボッシュの研究部門は、作業台で物を扱うロボットの制御ソフトを調べるため、仮想試験「RoboNCAP」を作った。ロボットが動いている途中で人の手を模したものを進路に出し、手の前で止まるか、進路が空いた後に作業を再開するかを調べた。外から動きを止める仕組みを加えていない八つの制御方式で、対象となった594回の遭遇ではすべて接触があった。うち590回は、ロボットの動きによるものと判定した。",
+      "technical_novelty": "RoboNCAPでは、人の手との接触、作業の再開、物を介して生じる危険を別々に調べる。",
+      "engineering_impact": "作業を終えたかどうかに加え、どう動いてその結果に至ったかを記録する。",
+      "limitations": "結果は決められた場面を用いた仮想試験で、けがの程度は測っていない。",
+      "evidence_status": "ボッシュの研究チームが試験方法と結果を査読前論文にまとめた。",
+      "published_at": "2026-12-28",
+      "organization": "Bosch Corporate Research",
+      "source_ids": [
+        "arxiv-bosch-roboncap"
+      ],
+      "time_window": "72h",
+      "body": "ボッシュの研究部門は、作業台で物を扱うロボットの制御ソフトを調べるため、仮想試験「RoboNCAP」を作った。ロボットが動いている途中で人の手を模したものを進路に出し、手の前で止まるか、進路が空いた後に作業を再開するかを調べた。外から動きを止める仕組みを加えていない八つの制御方式で、対象となった594回の遭遇ではすべて接触があった。うち590回は、ロボットの動きによるものと判定した。\n\n仮想の手は事前に決めた経路を通る。同じ状態から始め、手が出てくる位置や時刻を変えて結果を比べる。二つの制御方式については、手との距離に応じてロボットを止める処理も試した。その条件で行った270回では、ロボット側の動きに起因する接触は記録されなかった。手が離れた後に作業を完了した割合の96％と90％は、再開を調べる別の試験の結果だ。\n\n別の場面では、コンロのつまみをロボットに回させ、加熱部には人の指先を模したものを残した。手をつまみから6センチ遠ざけると、距離を見て止まる方式でも30回のうち23回でコンロが作動した。ロボットと人の手の間に距離があっても、ロボットが操作した器具のそばに手が残る場合がある。そこで試験では、ロボットと手が触れたかに加え、操作した器具がどう変化したかも記録した。\n\n接触の有無に加え、何が相手に向かって動いたかを分けて数えた。主な試験で用いた手は決められた軌道をたどり、ロボットに反応して引っ込めることはできない。実際の人の手に加わる力や、けがの程度はこれらの回数からは分からない。別に用意したCore 350は28の作業を対象にした比較用の課題集だ。作業を終えた試行でも、直接の接触や器具の作動を調べると、完了の記録だけでは見えない出来事が分かる。",
+      "image": null
+    },
+    {
+      "id": "agibot-nora-shanghai-concept-unveiling",
+      "title": "AGIBOTが舞台や接客向けの人型ロボットを上海で披露",
+      "summary": "中国のAGIBOTは上海で、舞台に立ち、客と話すことを想定した人型ロボット「NORA」の試作機を披露した。商用版の発表は2027年を予定している。",
+      "details": "中国のAGIBOTは12月29日、娯楽施設や小売店向けの人型ロボット「NORA」の試作機を上海で披露した。発表会では機体が舞台に上がり、自己紹介した。同社によると、身長は174センチ、重さは49キロ。装備によって、全身の自由度は最大103になる。自由度は、機構が独立して動ける方向や回転を数えるための指標だ。",
+      "technical_novelty": "頭部は29自由度で、機構の動きを表す独立した変数が29ある。",
+      "engineering_impact": "発話や身ぶり、視線と表情を一つの仕組みで組み合わせる。",
+      "limitations": "公開したのはコンセプト機だ。価格や営業中の長時間の稼働成績は公表していない。",
+      "evidence_status": "AGIBOTが仕様を発表し、中国の経済メディアが発表会を報じた。",
+      "published_at": "2026-12-29",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-nora-announcement",
+        "nbd-nora-shanghai-release"
+      ],
+      "time_window": "24h",
+      "body": "中国のAGIBOTは12月29日、娯楽施設や小売店向けの人型ロボット「NORA」の試作機を上海で披露した。発表会では機体が舞台に上がり、自己紹介した。同社によると、身長は174センチ、重さは49キロ。装備によって、全身の自由度は最大103になる。自由度は、機構が独立して動ける方向や回転を数えるための指標だ。\n\n頭には29の自由度がある。同社は、30種類以上の細かな表情を作り、顔の反応時間は200ミリ秒未満だとしている。発話と身ぶり、視線、表情をそろえるために、同社が開発したモデル「WITA-Omni」を使う。たとえば、声が聞こえる方向を使って、話している相手のほうに注意を向ける。これらの数値や機能は同社が発表したもので、反応時間をどんな手順で測ったかは資料に詳しく示されていない。声が聞こえた方向を調べる装置には、二十個のマイクを使うという。\n\n今回披露した機体はコンセプト版で、客の前での演目、来場者への案内、ブランドの宣伝などを用途に挙げる。AGIBOTは協力企業からの相談を受け付けており、2027年に商用版を公開する計画を示した。中国の毎日経済新聞は、発表会で見せた内容を、今後の用途とは区別して伝えた。\n\n最大103自由度は多関節の手を使う構成で示した値だ。発表では、関節に収めた小型の駆動機構や、柔軟な外装についても説明した。骨格にはチタンとマグネシウムの合金を使う。小型の駆動部では、力を伝える機構を関節のケースの中に収め、限られた空間で機体を動かせるようにしたという。この設計では、小さな関節に動力を伝える部品をどう配置するかが重要になる。連続運転した後も同じ動きと表情を繰り返せるかを判断する測定結果は載っていない。",
+      "image": null
+    },
+    {
+      "id": "nvidia-reuters-customer-chip-diversification",
+      "title": "NVIDIAの大口顧客が代替半導体を検討",
+      "summary": "ロイター通信によると、NVIDIAの大口顧客の一部が、他社の計算用半導体を選択肢に入れている。同通信は事情を知る人物の話として、MetaがGoogle製の半導体を使う計算資源の賃借で合意したとも報じた。",
+      "details": "ロイター通信は12月29日、NVIDIAの計算用半導体を買う大口顧客の一部が、他社製品も選びやすくなったと報じた。事情を知る人物一人の話では、MetaがGoogleの計算用半導体を使う設備の賃借で合意した。対象は、合弁会社Crux AIが持つ2027年の計算資源の大半だという。GoogleとCrux AIはコメントを控え、MetaとNVIDIAは同通信の問い合わせに回答しなかった。",
+      "technical_novelty": "半導体を他社から調達するほか、他社の半導体を備えた設備を借りる動きもある。",
+      "engineering_impact": "ロボットの制御ソフトを学習させる企業では、ソフトの対応状況と計算設備の空きが関係する。",
+      "limitations": "賃借の合意は関係者の話に基づく。規模と契約条件は当事者から公表されていない。",
+      "evidence_status": "市場の動きはロイター通信が取材した。NVIDIAの経営トップの在任は同社の発表で確認した。",
+      "published_at": "2026-12-29",
+      "organization": "NVIDIA, Google, Meta and Microsoft",
+      "source_ids": [
+        "reuters-nvidia-customer-alternatives",
+        "nvidia-board-reinstate-huang"
+      ],
+      "time_window": "24h",
+      "body": "ロイター通信は12月29日、NVIDIAの計算用半導体を買う大口顧客の一部が、他社製品も選びやすくなったと報じた。事情を知る人物一人の話では、MetaがGoogleの計算用半導体を使う設備の賃借で合意した。対象は、合弁会社Crux AIが持つ2027年の計算資源の大半だという。GoogleとCrux AIはコメントを控え、MetaとNVIDIAは同通信の問い合わせに回答しなかった。\n\nGoogleが設計するTPUは、人工知能のモデルを学習させたり動かしたりするときの計算に使う半導体だ。ロイターの取材では、AMDの計算用半導体も代替候補として挙がった。報道に登場するマイクロソフトの幹部は、複数の供給元を使い、自社でも半導体を開発する方針を以前から持っていたと述べた。ロボットの制御ソフトを学習させる企業にも、必要な計算資源を確保し、同じ条件で試験をやり直せるかという問題がある。\n\nNVIDIAでは、取締役会が11月23日に復帰を発表したジェンスン・フアン氏が最高経営責任者を務めている。ロイター通信は競争の背景として、米国で議会などが半導体の輸出を巡る問題を調べていることも伝えた。最高経営責任者の復帰は会社の発表で確認でき、賃借の情報は市場関係者への取材に基づく。\n\n計算用半導体を替えると、機種に合わせて書いた処理や、学習に使うソフトの部品にも影響が出る。ロイターが取り上げたCUDAは、NVIDIAの半導体で計算するためのソフト基盤だ。特定のロボット制御の学習を別の基盤に移した測定結果は、報道には含まれていない。学習が動くまでにかかる時間と、移したあと同じ課題をどの程度の計算量で処理できるかは、それぞれ実際に確かめる必要がある。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "物の移動を予測し、腕ごとに動きを決める",
+    "summary": "仮想環境の課題集RoboFactoryでは、作業場所の変化を予測する方式の平均成功率は86.8％だった。現在の場面だけを表すよう学習させた方式は68％だった。",
+    "implications": "成績の差が特に大きかったのは二つの積み木課題だった。先に動く腕がどこへ積み木を置くかによって、次の腕ができることが変わる。"
+  },
+  "sources": [
+    {
+      "id": "arxiv-look-ahead-together",
+      "url": "https://arxiv.org/html/2612.45387v1",
+      "domain": "arxiv.org",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "published_at": "2026-12-28",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+    },
+    {
+      "id": "arxiv-hand-retargeting-posture",
+      "url": "https://arxiv.org/html/2612.44305v1",
+      "domain": "arxiv.org",
+      "organization": "Korea University and Korea University of Technology and Education",
+      "published_at": "2026-12-28",
+      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
+    },
+    {
+      "id": "arxiv-bosch-roboncap",
+      "url": "https://arxiv.org/html/2612.44596v1",
+      "domain": "arxiv.org",
+      "organization": "Bosch Corporate Research",
+      "published_at": "2026-12-28",
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
+    },
+    {
+      "id": "agibot-nora-announcement",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-29",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
+    },
+    {
+      "id": "nbd-nora-shanghai-release",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
+      "domain": "www.nbd.com.cn",
+      "organization": "National Business Daily",
+      "published_at": "2026-12-29",
+      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
+    },
+    {
+      "id": "reuters-nvidia-customer-alternatives",
+      "url": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
+      "domain": "www.investing.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-29",
+      "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist"
+    },
+    {
+      "id": "nvidia-board-reinstate-huang",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+      "domain": "investor.nvidia.com",
+      "organization": "NVIDIA",
+      "published_at": "2026-11-23",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director"
+    }
+  ]
+}

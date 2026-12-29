@@ -2,177 +2,159 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-29",
-  "issue_id": "daily-2026-12-29",
+  "issue_date": "2026-12-30",
+  "issue_id": "daily-2026-12-30",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-28T21:12:45Z",
-  "title": "What robot work looks like up close",
-  "lead": "At a Shenzhen tea shop, robot arms set out cups and add ice. A separate humanoid test lets researchers see which part of a job the robot completed before it ran into trouble.",
+  "generated_at": "2026-12-29T21:11:20Z",
+  "title": "How robot fingers copy a human hand",
+  "lead": "Researchers in South Korea compared control methods across eight robot hands. Tracking joint bending as well as fingertips helped the fingers follow the shape of the operator’s hand.",
   "news": [
     {
-      "id": "jasmine-milk-white-ubtech-shenzhen-store-opening",
-      "title": "Robot arms handle cups and ice at a Shenzhen tea shop",
-      "summary": "Chinese tea chain Jasmine Milk White and robot maker UBTECH opened a shop together in Shenzhen. Opening-day coverage describes machines handling individual counter tasks while staff continue to serve drinks.",
-      "details": "Chinese tea chain Jasmine Milk White and robot maker UBTECH opened a joint tea shop in Shenzhen’s Nanshan district on December 28. In the 127-square-meter shop, robots greeted customers while mechanical arms positioned cups, dispensed ice and applied labels behind the counter, according to the Yangtse Evening Post. The partners are using an operating store to see where different machines can fit into the work of serving drinks.",
-      "technical_novelty": "At one operating shop, mechanical arms handle repetitive steps and other robots interact with customers.",
-      "engineering_impact": "The shop gives the companies a place to observe how several kinds of robots fit around staff roles.",
-      "limitations": "Reports cover the opening and demonstrations. They give no service-speed or maintenance-cost figures.",
-      "evidence_status": "Chinese news outlets confirmed the opening. The Yangtse Evening Post described what the machines did there.",
+      "id": "korea-university-hand-posture-retargeting",
+      "title": "Robot fingers copy joint posture as well as fingertip position",
+      "summary": "Researchers from two universities in South Korea compared ways of transferring an operator’s hand movements to a robot. On eight hand designs, accounting for how far each joint bends helped the robot reproduce the shape of the operator’s fingers.",
+      "details": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.",
+      "technical_novelty": "The method matches the fraction of each human joint’s flexion range to the corresponding range on the robot.",
+      "engineering_impact": "Joint posture complements fingertip tracking during remote operation.",
+      "limitations": "The measurements describe motion agreement and contact on the hand designs tested.",
+      "evidence_status": "The authors describe their measurements and a hardware demonstration in a preprint.",
       "published_at": "2026-12-28",
-      "organization": "Jasmine Milk White and UBTECH",
+      "organization": "Korea University and Korea University of Technology and Education",
       "source_ids": [
-        "yangtse-shenzhen-opening",
-        "beijing-business-ubtech-opening",
-        "bjnews-tea-store-plan"
+        "arxiv-hand-retargeting-posture"
       ],
-      "time_window": "24h",
-      "body": "Chinese tea chain Jasmine Milk White and robot maker UBTECH opened a joint tea shop in Shenzhen’s Nanshan district on December 28. In the 127-square-meter shop, robots greeted customers while mechanical arms positioned cups, dispensed ice and applied labels behind the counter, according to the Yangtse Evening Post. The partners are using an operating store to see where different machines can fit into the work of serving drinks.\n\nThree arms from UBTECH partner Youhai Innovation were assigned to repeatable steps at the drink station. Before the opening, the partners described software designed to log these steps so that the sequence could be traced later. A service robot welcomed people at the door and another machine responded to questions. A humanoid called Walker C1 also danced during the opening. Staff continued to serve drinks. The plans assigned them such work as restocking, equipment maintenance and dealing with unusual situations.\n\nThe arms behind the counter and the robots on the shop floor have different responsibilities. A dance can draw attention on the first day. Setting out cups and dispensing ice are steps that need to be repeated whenever a customer orders a drink. The shop plans to add some customer interaction features in stages. The opening-day reports establish which kinds of activity reporters saw.\n\nConsider the cup behind the counter. The dispenser needs it in the right place for the ice, and the label needs to land on its side. Reporters saw these movements at the opening. How reliably they follow one after another during a rush remains to be measured.",
+      "time_window": "72h",
+      "body": "Researchers at Korea University and the Korea University of Technology and Education tested how to transfer movements from an operator’s hand to a robotic hand with different mechanics. If software only tries to put the fingertips in the right positions, the robot can bend the wrong joint along the way. That can change the shape of the whole finger when it needs to wrap around something. The team compared eight robot hand designs and demonstrated live control on a humanoid with two hands.\n\nThe method uses the fraction of a joint’s movement range as a target instead of copying the angle in degrees. When the operator bends a joint part of the way, the corresponding robot joint aims for the same fraction of its own range. Mechanically linked joints are handled according to which movements their actuators can actually command. The fingertip positions still matter. For a pinch, the software also accounts for a tracking system reporting a gap even when two fingertips touch.\n\nFour hand designs had joints in a serial linkage and four had coupled joints whose motions are mechanically linked. The reported flexion correlations were 0.88 and 0.91 in the two groups compared with 0.47 and 0.58 for fingertip-only tracking. Correlation describes how closely bending changed in step in the human and robot hands. The experiments used a glove and optical tracking to record human movement.\n\nWhen a thumb and index finger touch, the tracking device can still report a gap. The researchers account for this gap when deciding that a pinch ought to close. Their method can close the robot’s fingers without waiting for the measured distance between the person’s fingertips to reach zero.",
       "image": null
     },
     {
-      "id": "virtual-hand-precision-insertion-grasp-alignment",
-      "title": "A small tilt can make a robot miss the hole",
-      "summary": "Researchers in China and Australia tested how a robot inserts a long part into a hole when its grip is tilted. They gave the motion software a corrected view of the arm and tried the resulting moves on real hardware.",
-      "details": "A team from Xi’an Jiaotong-Liverpool University and the University of New South Wales asked how an industrial arm could insert a long part when the part sat at an angle in its grip. In one task, tilting a pin by one degree shifted its tip by 3.2 millimeters. The radial clearance was 2.5 millimeters, so even that small change could move the tip beyond the opening. The team used a Franka FR3 arm and printed assembly parts for its hardware trials.",
-      "technical_novelty": "Virtual Hand redraws the robot gripper to match the grip in its training examples.",
-      "engineering_impact": "The approach can reuse a trained controller when a part is held at a different angle.",
-      "limitations": "Two physical insertion tasks used a radial clearance of 2.5 millimeters.",
-      "evidence_status": "The researchers reported their tests in a preprint.",
+      "id": "agibot-nora-shanghai-concept-unveiling",
+      "title": "AGIBOT shows a human-shaped robot for performances and conversation",
+      "summary": "China’s AGIBOT introduced its NORA humanoid concept in Shanghai. It is designed to perform and interact with visitors, with a commercial version expected in 2027.",
+      "details": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.",
+      "technical_novelty": "The head has 29 degrees of freedom, or independent ways for its mechanism to move.",
+      "engineering_impact": "The interaction system coordinates facial movements with speech, gesture and gaze.",
+      "limitations": "The company showed a concept model. It published no price or extended operating results from a venue.",
+      "evidence_status": "AGIBOT released specifications, and a Chinese business outlet covered the presentation.",
+      "published_at": "2026-12-29",
+      "organization": "AGIBOT",
+      "source_ids": [
+        "agibot-nora-announcement",
+        "nbd-nora-shanghai-release"
+      ],
+      "time_window": "24h",
+      "body": "China’s AGIBOT introduced NORA, a humanoid concept for entertainment venues and shops, in Shanghai on December 29. At the presentation the robot walked onstage and introduced itself. AGIBOT says it stands 174 centimeters tall, weighs 49 kilograms and has up to 103 degrees of freedom in one configuration. A degree of freedom is one independent way the mechanism can change its position.\n\nThe head accounts for 29 degrees of freedom. AGIBOT says it can produce more than 30 subtle expressions and reports a facial response time under 200 milliseconds. The company uses its WITA-Omni model to coordinate speech with gestures, gaze and facial movements. It says the system can use the direction of a voice to turn toward the person speaking. AGIBOT supplied the movement counts and response time without describing a full measurement protocol in the announcement. The robot uses a 20-microphone system to locate sounds.\n\nThe company calls the machine it unveiled a concept. It lists performances, visitor interaction and brand representation among the uses it is considering. AGIBOT is taking inquiries from potential partners and expects to introduce a commercial version in 2027. National Business Daily reported on the presentation as a separate event from those proposed uses.\n\nLook separately at where the robot turns and how it responds. The company says audio determines whom the robot faces while software coordinates speaking and facial movements. The stage presentation does not show how reliably that works in a crowded, noisy room.",
+      "image": null
+    },
+    {
+      "id": "ntu-shared-prediction-separate-robot-controllers",
+      "title": "How robot arms take turns on the same job",
+      "summary": "National Taiwan University and Nvidia tested groups of robot arms on simulated tasks, including stacking blocks. A shared prediction helped each arm act on where another arm was about to move an object.",
+      "details": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.",
+      "technical_novelty": "One model anticipates how the scene will change, while each arm has a separate controller for its movements.",
+      "engineering_impact": "One local controller can be adapted while retaining the shared predictor and other controllers.",
+      "limitations": "The paper reports results from two simulated task suites.",
+      "evidence_status": "The researchers describe the design and comparisons in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "National Taiwan University and NVIDIA Research",
+      "source_ids": [
+        "arxiv-look-ahead-together"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at National Taiwan University and NVIDIA designed a way for several robot arms to work on objects together. One arm might still be placing a block when another is ready to stack the next block on it. The system gives all the arms a common forecast of how the scene will change, while leaving each arm in charge of its own movements. In a set of simulated tasks called RoboFactory, which included six tasks, the team reported an average success rate of 86.8 percent.\n\nThe shared model receives images from all the robots as well as a written instruction. During training, its internal representation is matched to spatial features calculated from several views of the scene at a later time. Those later images are available only during training. During a task, each arm uses guidance from the shared model along with its own observations. Its local controller then calculates how it should move. The authors showed that they could adapt one controller without retraining the shared model or the other controllers.\n\nOn a second suite, RoboTwin 2.0, the system averaged 73.5 percent success across four simulated tasks involving two arms. The comparisons there used the same demonstrations and matched evaluation starts. The two suites contain different tasks, so their overall rates cannot be read as a head-to-head comparison.\n\nThink of taking turns building a tower. In the simulated study, the two block-stacking tasks lost the most when the shared model represented only the current scene. In those tasks an arm has to act on what its teammate will leave behind.",
+      "image": null
+    },
+    {
+      "id": "bosch-roboncap-contact-and-resumption",
+      "title": "Bosch tests when a simulated robot should stop for a hand",
+      "summary": "Bosch researchers proposed a test for software that controls tabletop robots. In simulation, they checked whether the robot stopped for a hand, resumed the job after it moved and accounted for risks from objects the robot could operate.",
+      "details": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.",
+      "technical_novelty": "RoboNCAP separately measures contact, resumption and risk mediated by objects.",
+      "engineering_impact": "The protocol shows how a robot completed a task as well as whether it finished.",
+      "limitations": "The measurements come from simulated scenarios and do not estimate injuries.",
+      "evidence_status": "Bosch Corporate Research published the protocol and results in a preprint.",
+      "published_at": "2026-12-28",
+      "organization": "Bosch Corporate Research",
+      "source_ids": [
+        "arxiv-bosch-roboncap"
+      ],
+      "time_window": "72h",
+      "body": "At Bosch Corporate Research, researchers designed a simulated test called RoboNCAP for software that controls robots at a workbench. They placed a model of a human hand in the robot’s path and looked at whether the robot stopped or resumed work when the way was clear. In the main series of 594 eligible encounters involving eight policies without an extra safety layer, every encounter involved contact. The researchers attributed 590 contacts to the robot’s motion.\n\nThe simulated hand followed a set route. The researchers compared runs from the same starting state and varied where and when the hand appeared. They tried distance-based braking with two of the policies. Across 270 encounters, the team counted no contact attributable to the robot. Completion rates of 96 and 90 percent after the hand cleared the path came from separate resumption tests.\n\nIn another scenario the robot turned a stove knob while a simulated hand remained near the burner. Moving the hand six centimeters farther from the knob let the robot activate the burner in 23 of 30 runs with distance-based braking. Clearance from the moving robot arm could therefore coexist with exposure to the object that the robot operated. To detect that difference, the protocol records what happens to the object after the robot’s action.\n\nSometimes a robot needs to stop and sometimes it needs to make room and then finish the job. The researchers tested those responses separately. In the virtual stove example, a gap remained between the robot arm and the fingers while the robot still changed the state of the burner.",
+      "image": null
+    },
+    {
+      "id": "robotworks-protocore-shenzhen-japan-partnership",
+      "title": "Two Japanese firms link robot design with Shenzhen manufacturing",
+      "summary": "Robot Works and PROTOCORE announced a joint service for Japanese hardware developers. Robot Works will work with factories in Shenzhen, while PROTOCORE helps prepare products and software for Japan.",
+      "details": "Japan’s Robot Works and PROTOCORE announced on December 23 that they would help Japanese clients develop robots and other equipment that uses artificial intelligence. The partnership connects manufacturing research in Shenzhen with product planning for Japan. The first services open for inquiries are business visits, product planning and preparation for manufacturing.",
+      "technical_novelty": "The firms offer support from checking manufacturing options to planning a prototype.",
+      "engineering_impact": "A customer can discuss product design, software and factory selection within one project.",
+      "limitations": "The firms are accepting inquiries. They have published no completed joint projects or delivery dates.",
+      "evidence_status": "Robot Works and PROTOCORE described the partnership in a company announcement.",
       "published_at": "2026-12-23",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
+      "organization": "Robot Works and PROTOCORE",
       "source_ids": [
-        "arxiv-virtual-hand"
+        "robotworks-protocore-cooperation"
       ],
       "time_window": "7d",
-      "body": "A team from Xi’an Jiaotong-Liverpool University and the University of New South Wales asked how an industrial arm could insert a long part when the part sat at an angle in its grip. In one task, tilting a pin by one degree shifted its tip by 3.2 millimeters. The radial clearance was 2.5 millimeters, so even that small change could move the tip beyond the opening. The team used a Franka FR3 arm and printed assembly parts for its hardware trials.\n\nThe controller uses images, the state of the arm and a text instruction. Its simulated training examples held the part in a standard grip. In the method called Virtual Hand, cameras first help estimate where the part and the socket are. The real gripper turns to align the part. A digital twin, a computer model of the measured scene, draws the gripper as it appeared in the training examples while keeping the part at its estimated position. The controller sees that image. Its requested movements are then mapped back to the physical arm.\n\nWith the Pi 0.5 controller, the researchers reported 90.8 percent success across 120 hardware trials covering two tasks. In a separate comparison where no deliberate tilt was introduced during hand-off, the method reached 95 percent, compared with 17.5 percent using ordinary camera images. The two figures refer to different sets of trials.\n\nThe test used parts of known shape and sockets with a specified clearance. The software still had to estimate where the part sat before inserting it. If that estimate is wrong, the correction will point the arm toward the wrong spot.",
-      "image": null
-    },
-    {
-      "id": "engineai-awkn-mark-stage-scoring",
-      "title": "A robot test records how far each attempt gets",
-      "summary": "EngineAI and university researchers introduced a test suite for the T800 Pro humanoid robot. It records completed stages in simulation, such as picking up an object before trying to set it on a shelf.",
-      "details": "EngineAI and university researchers developed a test suite called AWKN-Mark for the T800 Pro humanoid robot. They wanted to see how software combines walking with handling objects. Two controllers, for example, might both fail to finish loading a shelf. One may drop the part along the way while the other reaches the shelf and fails at placement. The test records both the outcome and the stages each controller completes.",
-      "technical_novelty": "AWKN-Mark marks a stage complete when the simulated robot and objects meet its physical criteria.",
-      "engineering_impact": "Stage scores help identify where control software fails when overall completion rates are tied.",
-      "limitations": "The comparison with a real robot covered two control models and four tasks.",
-      "evidence_status": "The authors report the method, simulated trials and hardware comparison in a preprint.",
-      "published_at": "2026-12-24",
-      "organization": "EngineAI and research partners",
-      "source_ids": [
-        "arxiv-awkn-mark"
-      ],
-      "time_window": "7d",
-      "body": "EngineAI and university researchers developed a test suite called AWKN-Mark for the T800 Pro humanoid robot. They wanted to see how software combines walking with handling objects. Two controllers, for example, might both fail to finish loading a shelf. One may drop the part along the way while the other reaches the shelf and fails at placement. The test records both the outcome and the stages each controller completes.\n\nThe suite has 18 tasks, 62 scored stages and 1,800 demonstrations recorded by a human operator controlling the robot in simulation. Each stage has a written instruction and a physical condition that the evaluator can check. In the basket task, lifting one handle and securing the other can count as separate stages. Once the condition is met, the evaluator supplies the next instruction. The robot and scene stay as they are, so the outcome of an early movement carries over to the next step. Six tasks use reconstructed physical workspaces, while twelve use environments the authors built by hand.\n\nThe team ran six methods across 4,320 simulated trials. Of 61 pairwise comparisons that tied on full-task completion, 48 showed a difference in mean stage score. In a separate hardware study, the researchers adjusted the simulator using measurements from the robot. Two controllers ranked in the same order in simulation as on the machine on all four tasks that were compared.\n\nOne finished movement can still come undone later. If a robot has placed an item on a shelf but moves it away while doing something else, the evaluator can revoke credit for that step. This checks whether the result of one action survives the next.",
-      "image": null
-    },
-    {
-      "id": "now-robotics-korean-chip-mobile-dual-arm",
-      "title": "Now Robotics puts the computing chip on a mobile robot",
-      "summary": "South Korea’s Now Robotics showed a wheeled machine with two robotic arms in Seoul. The company says its control software uses a Korean-designed chip on the robot itself.",
-      "details": "South Korea’s Now Robotics showed a mobile robot with two arms for moving and loading goods at a December 22 event in Seoul. The Ministry of Science and ICT hosted the showcase, where the company presented its use of a Korean-designed computing chip. Korean business outlets published the company’s account of the display and its plans for testing on December 28.",
-      "technical_novelty": "An onboard neural processor handles calculations for the artificial intelligence model.",
-      "engineering_impact": "Computing on the robot can reduce the need to exchange data with an external server when choosing an action.",
-      "limitations": "The company plans trials at manufacturing and logistics sites. It has published no throughput figures for those settings.",
-      "evidence_status": "Korean business outlets reported the company’s statement and details of the Seoul showcase.",
-      "published_at": "2026-12-28",
-      "organization": "Now Robotics",
-      "source_ids": [
-        "asia-business-now-korean-npu",
-        "thebell-now-npu"
-      ],
-      "time_window": "24h",
-      "body": "South Korea’s Now Robotics showed a mobile robot with two arms for moving and loading goods at a December 22 event in Seoul. The Ministry of Science and ICT hosted the showcase, where the company presented its use of a Korean-designed computing chip. Korean business outlets published the company’s account of the display and its plans for testing on December 28.\n\nThe machine combines a mobile base that can navigate a work area with a pair of arms. Now Robotics describes a planned sequence that starts with selecting an item and ends with moving and loading it. The design uses a vision-language-action model, software that chooses movements from images and instructions. The model runs on a neural processing unit, a chip designed for calculations used by artificial intelligence. Putting those calculations on the machine can reduce how often it needs to exchange data with an external server.\n\nThe development is part of a government program for testing equipment that uses artificial intelligence. The Asia Business Daily reported that the project is worth about 2.4 billion won. The Bell reported that the National IT Industry Promotion Agency oversees the program, with participation from Korea’s radio promotion association, chemical testing institute and Incheon Technopark. The company plans to improve handling and navigation and to test different tasks at manufacturing and logistics sites in 2027.\n\nWhen a machine looks for a box, it can send its camera data to a server or process it where it stands. This robot takes the second approach for choosing actions. The next practical question is how promptly it can adjust its movements in the conditions of an actual warehouse.",
-      "image": null
-    },
-    {
-      "id": "virtualhatch-ageha-ur7e-hardware-trial",
-      "title": "Who checks the robot’s plan before it moves?",
-      "summary": "Tokyo-based VirtualHatch is starting a trial on an industrial arm. Its software checks a proposed move against work-area rules, such as keeping the arm out of a particular zone.",
-      "details": "Tokyo-based VirtualHatch announced on December 28 that it was starting hardware trials of its AGEHA control software on a UR7e industrial arm from Universal Robots. The team will use a single part-transfer operation to see how consistently the arm can repeat the job and whether it can trace the cause of a failed attempt. Teradyne Robotics, the company behind the Universal Robots brand, is supporting the work.",
-      "technical_novelty": "AGEHA checks moves proposed by an artificial intelligence model before the robot receives them.",
-      "engineering_impact": "Its log connects the operator’s request and the approved plan to measurements from the machine.",
-      "limitations": "The company describes a working simulator setup and a plan for testing the physical arm. It has released no measurements from the hardware trial.",
-      "evidence_status": "VirtualHatch announced the trial with support from Teradyne Robotics.",
-      "published_at": "2026-12-28",
-      "organization": "VirtualHatch",
-      "source_ids": [
-        "virtualhatch-ur7e-release"
-      ],
-      "time_window": "24h",
-      "body": "Tokyo-based VirtualHatch announced on December 28 that it was starting hardware trials of its AGEHA control software on a UR7e industrial arm from Universal Robots. The team will use a single part-transfer operation to see how consistently the arm can repeat the job and whether it can trace the cause of a failed attempt. Teradyne Robotics, the company behind the Universal Robots brand, is supporting the work.\n\nAn operator states the goal in words. A general-purpose artificial intelligence model uses the request and a camera image to propose a plan. AGEHA sits between that planner and the arm. It compares proposed moves with constraints such as speed limits and zones that the arm is forbidden to enter. Moves that violate a rule are blocked. A move for which there is no rule needs human approval. The software records the request, the proposal, the review and the result, along with camera images and measurements from the arm.\n\nVirtualHatch says it already checked the path from proposed motion to permission and measurement of the virtual arm’s final position in URSim, a simulator from Universal Robots. An official driver for ROS 2, a set of robotics software tools used to connect components, will communicate with the hardware. With the real arm, the team will have to contend with physical contact and sensor errors. After the transfer trial, the company plans to extend testing to jobs such as sorting, picking and packing, where the items or their positions can change.\n\nThe team wants to match camera frames to readings from the joints. If an attempt fails, those records can show how the route the arm actually took differed from the one the software approved. The announcement describes what the team will measure on hardware.",
+      "body": "Japan’s Robot Works and PROTOCORE announced on December 23 that they would help Japanese clients develop robots and other equipment that uses artificial intelligence. The partnership connects manufacturing research in Shenzhen with product planning for Japan. The first services open for inquiries are business visits, product planning and preparation for manufacturing.\n\nRobot Works will research manufacturers, help select factories and support prototyping and production. PROTOCORE will help work out the product’s purpose, its appearance, how people use it, what software it needs and how it might be sold in Japan. The firms say the services will depend on the project’s stage. One team might start by visiting a factory to find out what parts or assembly methods are available. Another might already need help with a trial unit and its accompanying software.\n\nThe partners are also preparing support for Chinese manufacturers interested in selling equipment in Japan. They describe distribution research and demonstrations as possible services. A short course using educational equipment is also in preparation. The inquiries they are already taking cover visits and preparing products for development and production. Access to particular factories depends on what the hosts can accommodate.\n\nA factory visit can test a question about the hardware while the design is still open. For instance, a prototype can show whether a button is in a place people can reach easily. What the partners have announced so far is how they would coordinate work of that kind.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "A robot test gives credit for intermediate steps",
-    "summary": "EngineAI and university researchers introduced a test that can record a successful pickup before the robot tries to set the object on a shelf. It can distinguish two programs that finish the same number of jobs.",
-    "implications": "When a robot drops an object in transit, a record of its successful pickup helps identify which movement to work on next."
+    "title": "The same fingertip position allows different bends",
+    "summary": "Researchers at two universities compared ways to transfer an operator’s movement to a robot hand. Telling the robot how far each joint was bent helped it reproduce the finger’s shape.",
+    "implications": "Different hands have different ranges of motion. The software used the share of the joint’s available movement as its target."
   },
   "sources": [
     {
-      "id": "yangtse-shenzhen-opening",
-      "url": "https://www.yzwb.net/news/sh/202612/t20261228_426767.html",
-      "domain": "www.yzwb.net",
-      "organization": "Yangtse Evening Post",
-      "published_at": "2026-12-28",
-      "title": "机器人迎宾、机械臂出力：茉莉奶白在深圳开了家“未来茶境”"
-    },
-    {
-      "id": "beijing-business-ubtech-opening",
-      "url": "https://finance.eastmoney.com/a/202612283965862157.html",
-      "domain": "finance.eastmoney.com",
-      "organization": "Beijing Business Today",
-      "published_at": "2026-12-28",
-      "title": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业"
-    },
-    {
-      "id": "bjnews-tea-store-plan",
-      "url": "https://www.bjnews.com.cn/detail/1798112068129102.html",
-      "domain": "www.bjnews.com.cn",
-      "organization": "The Beijing News",
-      "published_at": "2026-12-24",
-      "title": "茉莉奶白与优必选合伙卖奶茶"
-    },
-    {
-      "id": "arxiv-virtual-hand",
-      "url": "https://arxiv.org/html/2612.40013v1",
+      "id": "arxiv-hand-retargeting-posture",
+      "url": "https://arxiv.org/html/2612.44305v1",
       "domain": "arxiv.org",
-      "organization": "Xi’an Jiaotong-Liverpool University and University of New South Wales",
-      "published_at": "2026-12-23",
-      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion"
+      "organization": "Korea University and Korea University of Technology and Education",
+      "published_at": "2026-12-28",
+      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
     },
     {
-      "id": "arxiv-awkn-mark",
-      "url": "https://arxiv.org/html/2612.41209v1",
+      "id": "agibot-nora-announcement",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "domain": "www.agibot.com",
+      "organization": "AGIBOT",
+      "published_at": "2026-12-29",
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
+    },
+    {
+      "id": "nbd-nora-shanghai-release",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
+      "domain": "www.nbd.com.cn",
+      "organization": "National Business Daily",
+      "published_at": "2026-12-29",
+      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
+    },
+    {
+      "id": "arxiv-look-ahead-together",
+      "url": "https://arxiv.org/html/2612.45387v1",
       "domain": "arxiv.org",
-      "organization": "EngineAI and research partners",
-      "published_at": "2026-12-24",
-      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
-    },
-    {
-      "id": "asia-business-now-korean-npu",
-      "url": "https://view.asiae.co.kr/article/2026122809222510843",
-      "domain": "view.asiae.co.kr",
-      "organization": "The Asia Business Daily",
+      "organization": "National Taiwan University and NVIDIA Research",
       "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 AI 반도체 기반 휴머노이드 개발…2027년 상용화 추진"
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
     },
     {
-      "id": "thebell-now-npu",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=0103&key=202612241345597560102088",
-      "domain": "www.thebell.co.kr",
-      "organization": "The Bell",
+      "id": "arxiv-bosch-roboncap",
+      "url": "https://arxiv.org/html/2612.44596v1",
+      "domain": "arxiv.org",
+      "organization": "Bosch Corporate Research",
       "published_at": "2026-12-28",
-      "title": "나우로보틱스, 국산 NPU 산업용 휴머노이드 성과 공개"
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
     },
     {
-      "id": "virtualhatch-ur7e-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000008.000169275.html",
+      "id": "robotworks-protocore-cooperation",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196158.html",
       "domain": "prtimes.com",
-      "organization": "VirtualHatch",
-      "published_at": "2026-12-28",
-      "title": "VirtualHatch、ユニバーサルロボットの協力を得て、汎用AIによるロボット制御基盤「AGEHA」の実機検証を開始"
+      "organization": "Robot Works",
+      "published_at": "2026-12-23",
+      "title": "ロボットワークスとPROTOCORE、フィジカルAI・ハードウェア領域の新規事業支援で協業"
     }
   ]
 }
