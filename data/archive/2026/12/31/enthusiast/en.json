@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2026-12-31",
+  "issue_id": "daily-2026-12-31",
+  "edition": "enthusiast",
+  "language": "en",
+  "generated_at": "2026-12-30T21:11:00Z",
+  "title": "When the camera changes its vantage point",
+  "lead": "EMEET is preparing a camera robot with a moving base and an arm. The machine is designed to change its distance from the subject while keeping the shot steady.",
+  "news": [
+    {
+      "id": "xiaomi-robotics-2-factory-box-folding",
+      "title": "How Xiaomi’s robots adjusted to bins arriving off center",
+      "summary": "Two robots at a Xiaomi factory spent twenty hours folding bins that could arrive out of alignment. Xiaomi says the program adjusted their arm movements as the robots folded 3,294 bins.",
+      "details": "Xiaomi Robotics presented Xiaomi-Robotics-2, a control model that turns images and written instructions into robot movements. It tested the model at a bin-folding station in its own electric vehicle factory. Xiaomi says two robots worked autonomously for twenty consecutive hours and folded 3,294 bins between them. The incoming bins varied in alignment, and the conditions for grasping them could change during the run.",
+      "technical_novelty": "The model connects written instructions and camera views to short sequences of robot movements.",
+      "engineering_impact": "The factory run shows how one repeated operation can accommodate changes in how bins arrive.",
+      "limitations": "The endurance run covered one Xiaomi station, with performance on varied tasks measured separately.",
+      "evidence_status": "Xiaomi reported the duration, output and evaluation results.",
+      "published_at": "2026-12-30",
+      "organization": "Xiaomi Robotics",
+      "source_ids": [
+        "xiaomi-xr2-technical"
+      ],
+      "time_window": "24h",
+      "body": "Xiaomi Robotics presented Xiaomi-Robotics-2, a control model that turns images and written instructions into robot movements. It tested the model at a bin-folding station in its own electric vehicle factory. Xiaomi says two robots worked autonomously for twenty consecutive hours and folded 3,294 bins between them. The incoming bins varied in alignment, and the conditions for grasping them could change during the run.\n\nThe model processes an instruction and a sequence of images from several cameras. It also reads a text representation of previous actions. A diffusion decoder, the component that turns the model’s output into movements, also receives the robot’s current physical state. It gradually refines a short sequence of movement commands. On the production line, Xiaomi says the software adjusted the path when a bin arrived off center, friction changed or the robot’s view was partially blocked. Those variations occurred within a repeated job at the same station.\n\nThe company ran a separate evaluation on unfamiliar tasks. It picked 48 jobs covering things like moving and reorienting objects and using tools. Each was attempted twice. Across these 96 trials, 54.2 percent of the attempts succeeded. Average task progress was 78.1 percent, a separate measure that gives credit for partial completion. The distinction helps explain what the robot could do in attempts where it stopped short of the goal.\n\nA bin can arrive off center or sit at a slight angle, so even a familiar job calls for adjustments. On a production line the goal stays the same while details like those change. The unfamiliar-task test varies the goal itself, including where an object should go or how a tool should be used.",
+      "image": null
+    },
+    {
+      "id": "emeet-pixy-mobile-camera-ces-preview",
+      "title": "EMEET puts a moving camera on a robot",
+      "summary": "Chinese camera maker EMEET has announced a mobile robot camera for a January trade show in Las Vegas. It combines a base that repositions the camera, a robotic arm and a stabilizing mount.",
+      "details": "Shenzhen camera maker EMEET has announced a mobile robot designed to change where a scene is filmed from. The company plans to show it publicly for the first time at a technology trade show in Las Vegas on January 6–9. A mobile base carries the camera in different directions. A robotic arm changes the camera’s location and angle, and a gimbal, a hinged mount, stabilizes it during those movements.",
+      "technical_novelty": "The system links shot planning, physical camera movement and the organization of footage.",
+      "engineering_impact": "A moving base and an arm give the camera separate ways to change position and angle.",
+      "limitations": "The announcement describes planned features without publishing movement specifications or filming test results.",
+      "evidence_status": "EMEET described the device and exhibition plans in its announcement.",
+      "published_at": "2026-12-29",
+      "organization": "EMEET",
+      "source_ids": [
+        "emeet-pixy-ces-release"
+      ],
+      "time_window": "72h",
+      "body": "Shenzhen camera maker EMEET has announced a mobile robot designed to change where a scene is filmed from. The company plans to show it publicly for the first time at a technology trade show in Las Vegas on January 6–9. A mobile base carries the camera in different directions. A robotic arm changes the camera’s location and angle, and a gimbal, a hinged mount, stabilizes it during those movements.\n\nEMEET distinguishes this setup from its earlier two-camera system, which also used a stabilizing mount. A camera fixed to a table can turn as someone walks by, but the table still determines where the shot comes from. The mobile setup is meant to move closer, then pull back to reveal more of the space around the subject. EMEET gives that as an example of what it wants the device to do. The base, arm and stabilizer must work together for the camera to move smoothly between those viewpoints.\n\nThe company also described the software it plans to use. It generates a shot plan based on the surroundings, subject and what the filmmaker wants the footage to convey. It then works out camera placement and motion. After recording, the system organizes the footage in relation to the plan to help the filmmaker edit it. The name PIXY Cameraman refers to the robot and those proposed features.\n\nA camera can keep someone near the center of a picture while the whole rig rolls backward to reveal a room. That shot shows the difference between turning the camera, moving it through space and steadying its view. The announcement describes the effect ahead of the device’s planned public debut in Las Vegas.",
+      "image": null
+    },
+    {
+      "id": "lg-innotek-ces-robot-palm-camera-and-hand",
+      "title": "What a robot can see with a camera in its palm",
+      "summary": "South Korea’s LG Innotek plans to show a tiny palm camera for robots in Las Vegas. It gives a close view, while touch sensors in a new robot hand report when it contacts an object.",
+      "details": "LG Innotek has outlined the hardware it plans to show at a consumer electronics trade show in Las Vegas on January 6–9. The Korean component maker plans a tiny camera intended for the palm of a humanoid robot and a hand whose grip can adjust to what it holds. It also described a general-purpose three-megapixel robot camera and a separate module that combines data from several sensors.",
+      "technical_novelty": "A palm camera gives a close view of the object, while touch sensors report contact during a grasp.",
+      "engineering_impact": "A robot maker can evaluate different components for finding an object, approaching it and holding it.",
+      "limitations": "The announcement sets out exhibits and gives no comparative tests or supply terms.",
+      "evidence_status": "LG Innotek published the component list and described their intended uses.",
+      "published_at": "2026-12-29",
+      "organization": "LG Innotek",
+      "source_ids": [
+        "lg-innotek-ces-hands"
+      ],
+      "time_window": "72h",
+      "body": "LG Innotek has outlined the hardware it plans to show at a consumer electronics trade show in Las Vegas on January 6–9. The Korean component maker plans a tiny camera intended for the palm of a humanoid robot and a hand whose grip can adjust to what it holds. It also described a general-purpose three-megapixel robot camera and a separate module that combines data from several sensors.\n\nThe place where a camera sits affects what it can see. A camera in the palm follows the hand as it approaches an object and can see it from a different angle than a camera on the head. LG Innotek proposes using the three-megapixel module both for moving around a room and for handling objects. Its head-mounted module processes several sensor inputs locally. The company says this combination is designed to work in dim and bright conditions.\n\nThe hand combines miniature devices that move the fingers with software that interprets touch measurements. LG Innotek says the hand adjusts its grip force to the size and shape of the object. The view from a camera and the evidence that the hand has made contact answer different questions for a robot controller. The announcement describes the components separately, leaving open how well the camera and hand will fit and work together on any given robot.\n\nAs the hand closes, a camera on the head can lose sight of parts of the object behind the fingers. A camera in the palm gives another view, and a touch sensor can report when something is already pressing against a finger. LG Innotek is preparing exhibits for both kinds of sensing.",
+      "image": null
+    },
+    {
+      "id": "zeroth-m1-suzhou-5000th-delivery",
+      "title": "A manufacturer in Suzhou hands over its 5,000th Zeroth home robot",
+      "summary": "Suzhou Daily reported from a ceremony marking the handover of the 5,000th M1 robot. The manufacturer described assembling three separate modules and says its plant has capacity for more than a hundred units a day.",
+      "details": "At a ceremony in Suzhou’s Wuzhong district, a recipient took delivery of the 5,000th consumer robot in Zeroth’s M1 line. A Suzhou Daily reporter attended the event and reported that 150 robots of the same model took part in the display. The machines climbed onto mobile platforms and waved, among other movements. The 5,000th unit rode its own platform to the recipient.",
+      "technical_novelty": "The moving base, humanoid body and charging station are built and checked separately.",
+      "engineering_impact": "Separate module checks help identify manufacturing problems before a complete unit is tested.",
+      "limitations": "The daily figure is the manufacturer’s claimed production capacity. The report gives no field repair data.",
+      "evidence_status": "A Suzhou Daily reporter covered the handover. The manufacturer’s head described the plant and its capacity.",
+      "published_at": "2026-12-29",
+      "organization": "Zeroth and Joyin Technology",
+      "source_ids": [
+        "suzhou-m1-5000"
+      ],
+      "time_window": "72h",
+      "body": "At a ceremony in Suzhou’s Wuzhong district, a recipient took delivery of the 5,000th consumer robot in Zeroth’s M1 line. A Suzhou Daily reporter attended the event and reported that 150 robots of the same model took part in the display. The machines climbed onto mobile platforms and waved, among other movements. The 5,000th unit rode its own platform to the recipient.\n\nThe M1 is marketed for companionship and assistance indoors. The report names homes, kindergartens and elderly care facilities among the settings that received units after bulk deliveries began in October. The manufacturer describes voice controls and a laser sensor that helps the robot navigate its surroundings. The event let the reporter see specific movements. The account of household and institutional uses describes where units are going and what the maker says they are intended to do.\n\nThe head of the manufacturer told the newspaper that its plant covers about two thousand square meters. The mobile base, robot body and charging station are manufactured in parallel. Each module is checked on its own, then the three are calibrated together so that they work as a system. The company also tests the completed unit. Its chief executive says the factory has sustained capacity of more than a hundred units a day.\n\nThe robot body, platform and charging station need to work together. Each can pass its own checks and still need adjustment once connected to the others. That is the purpose of the joint calibration the factory described. The manufacturer says it then checks the complete set for function and durability.",
+      "image": null
+    },
+    {
+      "id": "sakana-ai-nedo-world-model-program-selection",
+      "title": "Japan selects Sakana AI for research on physical-world models",
+      "summary": "Japan’s industrial research agency selected Sakana AI to develop models that can learn how the physical world behaves. The company plans to train a language model and a model that learns about physical behavior from real-world data, both from scratch.",
+      "details": "Japan’s New Energy and Industrial Technology Development Organization, known as NEDO, selected Sakana AI for a program to develop models for use in physical environments. The agency assessed five applications and listed a project period covering fiscal years 2026 through 2028. Sakana AI intends to train two kinds of model from scratch while investigating whether artificial intelligence can speed up the work of planning and running experiments.",
+      "technical_novelty": "Sakana AI plans to use software agents to help organize experiments on the new models.",
+      "engineering_impact": "The team intends to test training and evaluation methods on smaller models before extending them to larger ones.",
+      "limitations": "The agency has announced the selection and plan. Training results, data volumes and availability dates are still unspecified.",
+      "evidence_status": "NEDO confirmed the selection. Sakana AI described its research approach and publication plans.",
+      "published_at": "2026-12-25",
+      "organization": "Sakana AI and NEDO",
+      "source_ids": [
+        "sakana-nedo-sawara",
+        "nedo-project-selection"
+      ],
+      "time_window": "7d",
+      "body": "Japan’s New Energy and Industrial Technology Development Organization, known as NEDO, selected Sakana AI for a program to develop models for use in physical environments. The agency assessed five applications and listed a project period covering fiscal years 2026 through 2028. Sakana AI intends to train two kinds of model from scratch while investigating whether artificial intelligence can speed up the work of planning and running experiments.\n\nOne of the models will use language and is intended to work as a software agent, a program that can carry out parts of a research task. The other is a world model, designed to learn about how objects and their surroundings behave by studying real-world data. The two models serve different purposes. One helps execute research work, while the other examines patterns in physical observations. Sakana AI says researchers will use agents to explore and assess variations in their experiments more quickly.\n\nThe researchers plan to develop training and evaluation methods using small and medium models first. They will then apply what works to larger models. The program will also be connected to the existing Sakana Sawara development plan. The company intends to publish ways of evaluating the models and test sets in research papers and share them with Japanese researchers. The plan therefore calls for tools to assess the models as well as the models themselves.\n\nResearchers often ask the same question in a series of experiments. To compare the answers, they have to decide what observations to show a model and what counts as a good prediction. Sakana AI plans to share the tools used to judge those results, which could let other groups repeat the tests.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Moving the camera reveals more of the room",
+    "summary": "EMEET’s camera robot is designed to back away from a person to show more of the room. An arm adjusts the camera angle and a mount steadies it.",
+    "implications": "Turning a camera changes where it points. Moving it changes where the viewer sees the scene from."
+  },
+  "sources": [
+    {
+      "id": "xiaomi-xr2-technical",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "domain": "robotics.xiaomi.com",
+      "organization": "Xiaomi Robotics",
+      "published_at": "2026-12-30",
+      "title": "Xiaomi-Robotics-2"
+    },
+    {
+      "id": "emeet-pixy-ces-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000275.000062681.html",
+      "domain": "prtimes.com",
+      "organization": "EMEET",
+      "published_at": "2026-12-29",
+      "title": "EMEET、世界初の全方向移動型ロボットAIカメラマン「PIXY Cameraman」をCES 2027で初公開"
+    },
+    {
+      "id": "lg-innotek-ces-hands",
+      "url": "https://www.lgcorp.com/media/release/30944",
+      "domain": "www.lgcorp.com",
+      "organization": "LG Innotek",
+      "published_at": "2026-12-29",
+      "title": "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027"
+    },
+    {
+      "id": "suzhou-m1-5000",
+      "url": "https://app.suzhou-news.cn/news/300814316",
+      "domain": "app.suzhou-news.cn",
+      "organization": "Suzhou Daily",
+      "published_at": "2026-12-29",
+      "title": "全球首个！苏企完成第5000台消费级人形机器人交付"
+    },
+    {
+      "id": "sakana-nedo-sawara",
+      "url": "https://sakana.ai/nedo-sawara/",
+      "domain": "sakana.ai",
+      "organization": "Sakana AI",
+      "published_at": "2026-12-25",
+      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜"
+    },
+    {
+      "id": "nedo-project-selection",
+      "url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
+      "domain": "www.nedo.go.jp",
+      "organization": "NEDO",
+      "published_at": "2026-12-25",
+      "title": "「ポスト5G情報通信システム基盤強化研究開発事業におけるフィジカルAIに向けたAIモデル開発の加速に関する研究開発」の実施体制の決定について"
+    }
+  ]
+}

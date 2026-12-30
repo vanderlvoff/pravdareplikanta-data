@@ -2,159 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-30",
-  "issue_id": "daily-2026-12-30",
+  "issue_date": "2026-12-31",
+  "issue_id": "daily-2026-12-31",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-29T21:11:20Z",
-  "title": "Whose turn is it to move the block?",
-  "lead": "To build a block tower, one robot arm needs to know what the other arm has done. Researchers tried giving the arms a shared prediction in a computer test.",
+  "generated_at": "2026-12-30T21:11:00Z",
+  "title": "A camera that rolls across the room",
+  "lead": "A Chinese company plans to show a robot that can move the camera during a shot. The camera rides on a base with an arm and a mount that helps keep it steady.",
   "news": [
     {
-      "id": "agibot-nora-shanghai-concept-unveiling",
-      "title": "A robot walks onstage and introduces itself",
-      "summary": "A Chinese company showed a robot for live performances in Shanghai. The machine walked onstage and introduced itself.",
-      "details": "A Chinese company showed a robot in Shanghai that it is building for performances and meetings with visitors. The machine walked onstage and introduced itself. The designers had to bring several movements together. While the robot speaks, parts of its face move, and it can turn its eyes toward someone who asks a question.",
-      "technical_novelty": "The robot can move its face while it speaks.",
-      "engineering_impact": "It can turn toward the direction of a voice.",
-      "limitations": "The company expects to show a commercial version in 2027.",
-      "evidence_status": "The maker described the machine and reporters covered the presentation.",
+      "id": "emeet-pixy-mobile-camera-ces-preview",
+      "title": "The camera backs up and the whole room comes into view",
+      "summary": "Chinese camera maker EMEET plans to show a filming robot at a trade show in Las Vegas. Its camera is designed to move toward someone and back away while recording.",
+      "details": "A Chinese camera company plans to show a filming robot in Las Vegas in January. The idea is to let a camera record the same scene from different places while following a plan set by the person making the video. The robot could start close to someone and then back away to show more of the room.",
+      "technical_novelty": "The company wants the camera to change its filming position during a scene.",
+      "engineering_impact": "The base moves along the floor and the arm adjusts the camera’s position.",
+      "limitations": "The first public showing is planned for January. The company has not published measurements of how steady the moving camera is.",
+      "evidence_status": "The maker described the machine and its exhibition plans.",
       "published_at": "2026-12-29",
-      "organization": "AGIBOT",
+      "organization": "EMEET",
       "source_ids": [
-        "agibot-nora-announcement",
-        "nbd-nora-shanghai-release"
+        "emeet-pixy-ces-release"
+      ],
+      "time_window": "72h",
+      "body": "A Chinese camera company plans to show a filming robot in Las Vegas in January. The idea is to let a camera record the same scene from different places while following a plan set by the person making the video. The robot could start close to someone and then back away to show more of the room.\n\nImagine a phone sitting on a table. If you turn it to follow a friend, the direction changes but the phone is still on the table. The robot’s base can move along the floor, and a separate arm can lift and turn the camera. A mount between the arm and the camera is meant to keep small jolts from making the picture shake.\n\nThe maker wants the software to plan the shots and then organize the clips so they are easier to find when editing. The robot is due to appear at the show from January 6 to 9. The maker has yet to say how quickly it can move the camera between a close view and a wider one.",
+      "image": null
+    },
+    {
+      "id": "xiaomi-robotics-2-factory-box-folding",
+      "title": "Two robots fold bins for twenty hours",
+      "summary": "A team at Xiaomi tested two robots at its electric vehicle factory. The company counted 3,294 bins folded over twenty hours.",
+      "details": "A team at Xiaomi tested how two robots fold bins at its own factory. It says they worked for twenty hours straight and folded 3,294 bins between them. A program helps them change their movements when bins reach the same station at different angles.",
+      "technical_novelty": "A program uses instructions and pictures from cameras to choose the robot’s moves.",
+      "engineering_impact": "If a bin arrives at an angle, the robot can change where its arm goes.",
+      "limitations": "Xiaomi tested unfamiliar jobs separately from the factory work.",
+      "evidence_status": "The developer reported the results of both tests.",
+      "published_at": "2026-12-30",
+      "organization": "Xiaomi Robotics",
+      "source_ids": [
+        "xiaomi-xr2-technical"
       ],
       "time_window": "24h",
-      "body": "A Chinese company showed a robot in Shanghai that it is building for performances and meetings with visitors. The machine walked onstage and introduced itself. The designers had to bring several movements together. While the robot speaks, parts of its face move, and it can turn its eyes toward someone who asks a question.\n\nThe robot stands 174 centimeters tall and weighs 49 kilograms. Mechanisms inside its head move different parts of the face. The company counts 29 independent ways that parts of the head can move. With several movements happening together, the same face can produce different expressions.\n\nThe maker wants to put robots like this in parks and shops. What people saw in Shanghai was a concept model onstage. The company has not said how long it could work in a busy shop where several people are talking at once. It expects to show a version for sale in 2027.",
+      "body": "A team at Xiaomi tested how two robots fold bins at its own factory. It says they worked for twenty hours straight and folded 3,294 bins between them. A program helps them change their movements when bins reach the same station at different angles.\n\nIf a box sits crooked and you pull it straight toward you, one hand could slip. Finding the new position of the edge first gives you a better chance. The factory robots get pictures from cameras and information about the positions of their own arms. A program uses those details to work out how to adjust the next movements.\n\nXiaomi also gave a robot 48 different jobs and allowed two attempts at each one. A job could involve moving something, turning it around or using a tool. Out of 96 attempts, about 54 percent finished the whole job. The team also gave partial credit for getting partway through a task.",
       "image": null
     },
     {
-      "id": "ntu-shared-prediction-separate-robot-controllers",
-      "title": "Two robot arms take turns stacking blocks",
-      "summary": "Researchers in Taiwan tested how robots could work together in a computer. Each arm chose its own movements with help from a shared prediction of what would happen next.",
-      "details": "Researchers from a university in Taiwan and the chipmaker Nvidia tested how several robot arms could work together in a computer. To stack two blocks, for instance, one arm has to wait for the other to put down the bottom block. The team gave the arms a shared prediction about how the objects would move, to help each arm choose when to act.",
-      "technical_novelty": "One program uses images from all the robots to give them guidance.",
-      "engineering_impact": "Each arm has its own program for deciding how to move.",
-      "limitations": "The tests took place in computer models of work areas.",
-      "evidence_status": "The researchers described their tests and results in a paper.",
-      "published_at": "2026-12-28",
-      "organization": "National Taiwan University and NVIDIA Research",
+      "id": "1x-neo-limited-first-home-deliveries",
+      "title": "A small group of buyers gets the first home robots",
+      "summary": "The robot maker 1X has started delivering home robots to staff members’ friends and relatives who ordered in advance. The maker says the robot now attempts jobs with its own computer.",
+      "details": "A robotics company called 1X says it has delivered the first of its home robots to buyers in the San Francisco Bay Area. So far it is sending them to people who ordered in advance and are friends or family of someone on the team. Those users can ask their robots to try things at home and tell the makers what happens.",
+      "technical_novelty": "Software maps the rooms, keeps track of objects and finds a route.",
+      "engineering_impact": "Early buyers tell the team what works when they use the machines at home.",
+      "limitations": "The company has not set a date for deliveries to all preorder holders.",
+      "evidence_status": "The maker reported the shipments, and journalists also reported on who was receiving them.",
+      "published_at": "2026-12-29",
+      "organization": "1X",
       "source_ids": [
-        "arxiv-look-ahead-together"
+        "1x-delivery-update",
+        "1x-2026-update",
+        "bi-neo-initial-deliveries"
       ],
       "time_window": "72h",
-      "body": "Researchers from a university in Taiwan and the chipmaker Nvidia tested how several robot arms could work together in a computer. To stack two blocks, for instance, one arm has to wait for the other to put down the bottom block. The team gave the arms a shared prediction about how the objects would move, to help each arm choose when to act.\n\nOne program looks at images from all the arms and reads the task. While it learns, the researchers also show it how the scene looked after several moves. In the test, it makes a prediction from the pictures it has now. Each arm gets its own part of that guidance and works out its next move.\n\nOn one set of computer tasks the team reported an average success rate of about 87 percent. When the shared program learned only about what was visible at the time, the two tasks where the arms took turns stacking blocks lost the most. Those results came from the computer tests.",
+      "body": "A robotics company called 1X says it has delivered the first of its home robots to buyers in the San Francisco Bay Area. So far it is sending them to people who ordered in advance and are friends or family of someone on the team. Those users can ask their robots to try things at home and tell the makers what happens.\n\nThe company originally planned for someone elsewhere to take control when a robot needed help. It says that is no longer part of the core product. The computer inside the machine builds a map, keeps track of where things are and tries to carry out a request. If a chair has moved since the last time, the robot may need a different way through the room.\n\nIn 2027 the company plans to start delivering robots to people who write software for them or study how they work. They will need a preorder and an approved application. A date for all other buyers is still to come. The company is currently expanding the places people can get help if a robot needs service.",
       "image": null
     },
     {
-      "id": "korea-university-hand-posture-retargeting",
-      "title": "How a robot copies the bend of your fingers",
-      "summary": "Researchers in South Korea tested a new way to pass hand movements to a robot. They compared eight robot hands and found that both fingertip position and finger bend mattered.",
-      "details": "Researchers in South Korea tested how to make a robot hand follow a person’s finger movements. You can touch a table with a fingertip in different ways. You might raise one joint and bend another. If the robot only knows where to touch the table, it can bend its finger in a different shape. That matters when it needs to curl its fingers around something.",
-      "technical_novelty": "The software tells the robot how far a person bent a finger.",
-      "engineering_impact": "A robot can copy the shape of the fingers even if its joints work differently.",
-      "limitations": "The team compared hand designs and showed the system on a robot with two hands.",
-      "evidence_status": "The researchers described the test in a paper.",
-      "published_at": "2026-12-28",
-      "organization": "Korea University and Korea University of Technology and Education",
+      "id": "lg-innotek-ces-robot-palm-camera-and-hand",
+      "title": "Why put a camera in a robot’s palm?",
+      "summary": "South Korean manufacturer LG Innotek plans to show a camera that fits in a robot’s palm at a trade show in Las Vegas. It will also show a robot hand that uses touch to adjust how hard it grips.",
+      "details": "A South Korean company called LG Innotek plans to show a tiny camera that fits in a robot’s palm. The camera lets the robot get a close view as the hand reaches toward an object. At the same trade show in Las Vegas, the company will show a hand that can change how hard its fingers squeeze.",
+      "technical_novelty": "The camera can view an object from close to where the fingers approach it.",
+      "engineering_impact": "A touch sensor can tell when a finger is already pressing on something.",
+      "limitations": "The company has not published test results for the hand across different objects.",
+      "evidence_status": "The manufacturer described the components and its exhibition plans.",
+      "published_at": "2026-12-29",
+      "organization": "LG Innotek",
       "source_ids": [
-        "arxiv-hand-retargeting-posture"
+        "lg-innotek-ces-hands"
       ],
       "time_window": "72h",
-      "body": "Researchers in South Korea tested how to make a robot hand follow a person’s finger movements. You can touch a table with a fingertip in different ways. You might raise one joint and bend another. If the robot only knows where to touch the table, it can bend its finger in a different shape. That matters when it needs to curl its fingers around something.\n\nA glove and a tracking device recorded the person’s movements. If a person bent a joint halfway through the range it could move, the program gave the robot a target halfway through its own range. The program also kept track of where the fingertips went.\n\nThe researchers tried eight designs for the robot hand. The bending movements matched the person’s more closely when the program took the joints into account. The team also showed the program controlling a robot with two hands. How long the hand can hold a heavy object is a different question.",
+      "body": "A South Korean company called LG Innotek plans to show a tiny camera that fits in a robot’s palm. The camera lets the robot get a close view as the hand reaches toward an object. At the same trade show in Las Vegas, the company will show a hand that can change how hard its fingers squeeze.\n\nPicture taking a board game off a crowded shelf. Other boxes can hide its edge if you look from above. A camera in a robot’s palm would get a view from the direction in which the hand reaches. A picture alone makes it hard to tell how much pressure is already on the box. A different device, a touch sensor, can report when a finger is pressing on the surface.\n\nThe maker says the software chooses how hard to grip based on the object’s size and shape. The fingers might touch a wide object in different places than a narrow one. The components are due to be shown from January 6 to 9. The announcement gives no test results for how reliably the hand holds objects of different shapes.",
       "image": null
     },
     {
-      "id": "bosch-roboncap-contact-and-resumption",
-      "title": "When should a robot arm wait?",
-      "summary": "Bosch researchers tested whether a robot would stop when a person’s hand appeared in its path. They used a computer model of the hand and the work area.",
-      "details": "Researchers at Bosch made a computer test for a robot arm working at a table. While it moved, a model of a person’s hand could appear in its path. The team watched to see whether the robot touched the hand and whether it could finish the job later. In one series without software to make the robot stop, all 594 encounters involved a touch.",
-      "technical_novelty": "The model shows whether moving the robot caused it to touch the hand.",
-      "engineering_impact": "The team also tested whether the robot could continue after the way was clear.",
-      "limitations": "The tests took place inside a computer.",
-      "evidence_status": "The researchers described the test in a paper.",
-      "published_at": "2026-12-28",
-      "organization": "Bosch Corporate Research",
+      "id": "zeroth-m1-suzhou-5000th-delivery",
+      "title": "The 5,000th robot rolls over to its new owner",
+      "summary": "A buyer received the 5,000th robot of one model at an event in Suzhou, China. A reporter saw robots climb onto their moving platforms and wave during the display.",
+      "details": "In the Chinese city of Suzhou, a buyer took delivery of the 5,000th home robot of one model. A reporter at the event saw 150 robots take part in a display. They climbed onto moving platforms and waved, among other things. The robot being delivered rode its platform over to the person receiving it.",
+      "technical_novelty": "The robot can ride a moving platform to get around.",
+      "engineering_impact": "The factory builds the body, platform and charging station separately.",
+      "limitations": "The display showed several movements. The report gives no figures for how long the robots run each day at home.",
+      "evidence_status": "A Suzhou Daily reporter covered the handover and the robot display.",
+      "published_at": "2026-12-29",
+      "organization": "Zeroth and Joyin Technology",
       "source_ids": [
-        "arxiv-bosch-roboncap"
+        "suzhou-m1-5000"
       ],
       "time_window": "72h",
-      "body": "Researchers at Bosch made a computer test for a robot arm working at a table. While it moved, a model of a person’s hand could appear in its path. The team watched to see whether the robot touched the hand and whether it could finish the job later. In one series without software to make the robot stop, all 594 encounters involved a touch.\n\nThe team tried a new distance check with two programs. If the hand came too close, the robot stopped. In that test the researchers did not count any touches caused by the robot. In separate trials they checked whether it could finish the job after the hand moved away.\n\nIn another computer test, the robot could turn a stove knob while the model hand stayed near the burner. The arm could keep clear of the fingers and still switch on the stove. The researchers recorded what happened to the stove as well as where the arm moved.",
-      "image": null
-    },
-    {
-      "id": "robotworks-protocore-shenzhen-japan-partnership",
-      "title": "Where a robot is designed and where its first copy is built",
-      "summary": "Two Japanese companies offered to help people develop robots together. One will find factories in Shenzhen and the other will help decide how people in Japan will use the device.",
-      "details": "Two companies in Japan agreed to help people who want to build a robot or another piece of equipment. One will look for factories in the Chinese city of Shenzhen, where many electronics are made. The other will help decide what the machine should look like, what buttons it needs and how a person would use it.",
-      "technical_novelty": "People who design products and people who find factories agreed to work together.",
-      "engineering_impact": "They are taking requests for visits and help with first working versions.",
-      "limitations": "The companies have yet to show a product they have made together.",
-      "evidence_status": "The companies announced the plans themselves.",
-      "published_at": "2026-12-23",
-      "organization": "Robot Works and PROTOCORE",
-      "source_ids": [
-        "robotworks-protocore-cooperation"
-      ],
-      "time_window": "7d",
-      "body": "Two companies in Japan agreed to help people who want to build a robot or another piece of equipment. One will look for factories in the Chinese city of Shenzhen, where many electronics are made. The other will help decide what the machine should look like, what buttons it needs and how a person would use it.\n\nSuppose you design a little machine that carries books. You can build a first working version to see whether a book will slide off and whether the button is easy to reach. Once the design is ready, the people who made it and the factory can decide how to make many copies.\n\nThe companies are taking requests for factory visits and help with building a first version. They are also planning a short course where people would use real parts. The companies have yet to announce the first piece of equipment they will make together.",
+      "body": "In the Chinese city of Suzhou, a buyer took delivery of the 5,000th home robot of one model. A reporter at the event saw 150 robots take part in a display. They climbed onto moving platforms and waved, among other things. The robot being delivered rode its platform over to the person receiving it.\n\nAt the factory, the company builds the robot body, moving platform and charging station separately. Workers check each part on its own. Then they set up all the parts so they work together. Think of a toy that needs to reach its charging stand. Even if it can drive across the floor, it still needs to approach from the right direction and stop in the right spot.\n\nThe report says batches of these robots began going out in October. Homes, kindergartens and places where older people receive care are among the settings named. The reporter described the factory and the display, leaving open how many hours the robots run on an ordinary day at each of those places.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "The next arm waits for the first block",
-    "summary": "Researchers in Taiwan tested whether several arms could share a prediction of how objects would move. Each arm used part of that prediction to choose its own movement.",
-    "implications": "An arm placing the top block needs to know where the bottom one will be. The team tried this in a computer model of a work area."
+    "title": "Backing up brings more of the room into view",
+    "summary": "A robot camera can start close to a person. As the robot rolls backward, the camera can show more of the room around them.",
+    "implications": "The arm adjusts where the camera points, while the wheels change where it is. Those two moves help the robot make the shot."
   },
   "sources": [
     {
-      "id": "agibot-nora-announcement",
-      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
-      "domain": "www.agibot.com",
-      "organization": "AGIBOT",
-      "published_at": "2026-12-29",
-      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
-    },
-    {
-      "id": "nbd-nora-shanghai-release",
-      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690638.html",
-      "domain": "www.nbd.com.cn",
-      "organization": "National Business Daily",
-      "published_at": "2026-12-29",
-      "title": "能弹钢琴、演绎30余种舞蹈⋯⋯智元发布具身偶像NORA，赛道新故事好讲吗？"
-    },
-    {
-      "id": "arxiv-look-ahead-together",
-      "url": "https://arxiv.org/html/2612.45387v1",
-      "domain": "arxiv.org",
-      "organization": "National Taiwan University and NVIDIA Research",
-      "published_at": "2026-12-28",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
-    },
-    {
-      "id": "arxiv-hand-retargeting-posture",
-      "url": "https://arxiv.org/html/2612.44305v1",
-      "domain": "arxiv.org",
-      "organization": "Korea University and Korea University of Technology and Education",
-      "published_at": "2026-12-28",
-      "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting"
-    },
-    {
-      "id": "arxiv-bosch-roboncap",
-      "url": "https://arxiv.org/html/2612.44596v1",
-      "domain": "arxiv.org",
-      "organization": "Bosch Corporate Research",
-      "published_at": "2026-12-28",
-      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation"
-    },
-    {
-      "id": "robotworks-protocore-cooperation",
-      "url": "https://prtimes.com/main/html/rd/p/000000001.000196158.html",
+      "id": "emeet-pixy-ces-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000275.000062681.html",
       "domain": "prtimes.com",
-      "organization": "Robot Works",
-      "published_at": "2026-12-23",
-      "title": "ロボットワークスとPROTOCORE、フィジカルAI・ハードウェア領域の新規事業支援で協業"
+      "organization": "EMEET",
+      "published_at": "2026-12-29",
+      "title": "EMEET、世界初の全方向移動型ロボットAIカメラマン「PIXY Cameraman」をCES 2027で初公開"
+    },
+    {
+      "id": "xiaomi-xr2-technical",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "domain": "robotics.xiaomi.com",
+      "organization": "Xiaomi Robotics",
+      "published_at": "2026-12-30",
+      "title": "Xiaomi-Robotics-2"
+    },
+    {
+      "id": "1x-delivery-update",
+      "url": "https://www.1x.tech/discover/1x-delivery-update",
+      "domain": "www.1x.tech",
+      "organization": "1X",
+      "published_at": "2026-12-29",
+      "title": "1X Delivery Update"
+    },
+    {
+      "id": "1x-2026-update",
+      "url": "https://www.1x.tech/discover/1x-2026-update",
+      "domain": "www.1x.tech",
+      "organization": "1X",
+      "published_at": "2026-12-29",
+      "title": "2026 Update"
+    },
+    {
+      "id": "bi-neo-initial-deliveries",
+      "url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2026-12-29",
+      "title": "OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family"
+    },
+    {
+      "id": "lg-innotek-ces-hands",
+      "url": "https://www.lgcorp.com/media/release/30944",
+      "domain": "www.lgcorp.com",
+      "organization": "LG Innotek",
+      "published_at": "2026-12-29",
+      "title": "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027"
+    },
+    {
+      "id": "suzhou-m1-5000",
+      "url": "https://app.suzhou-news.cn/news/300814316",
+      "domain": "app.suzhou-news.cn",
+      "organization": "Suzhou Daily",
+      "published_at": "2026-12-29",
+      "title": "全球首个！苏企完成第5000台消费级人形机器人交付"
     }
   ]
 }
