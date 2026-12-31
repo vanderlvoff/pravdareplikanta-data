@@ -2,168 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-31",
-  "issue_id": "daily-2026-12-31",
+  "issue_date": "2027-01-01",
+  "issue_id": "daily-2027-01-01",
   "edition": "children",
   "language": "en",
-  "generated_at": "2026-12-30T21:11:00Z",
-  "title": "A camera that rolls across the room",
-  "lead": "A Chinese company plans to show a robot that can move the camera during a shot. The camera rides on a base with an arm and a mount that helps keep it steady.",
+  "generated_at": "2026-12-31T21:09:12Z",
+  "title": "What happens when wind pushes a drone?",
+  "lead": "A company in Tokyo built a computer model of a construction site near a bridge in Yokohama. On screen, a person can make machines stop, and wind can change the path of a drone.",
   "news": [
     {
-      "id": "emeet-pixy-mobile-camera-ces-preview",
-      "title": "The camera backs up and the whole room comes into view",
-      "summary": "Chinese camera maker EMEET plans to show a filming robot at a trade show in Las Vegas. Its camera is designed to move toward someone and back away while recording.",
-      "details": "A Chinese camera company plans to show a filming robot in Las Vegas in January. The idea is to let a camera record the same scene from different places while following a plan set by the person making the video. The robot could start close to someone and then back away to show more of the room.",
-      "technical_novelty": "The company wants the camera to change its filming position during a scene.",
-      "engineering_impact": "The base moves along the floor and the arm adjusts the camera’s position.",
-      "limitations": "The first public showing is planned for January. The company has not published measurements of how steady the moving camera is.",
-      "evidence_status": "The maker described the machine and its exhibition plans.",
+      "id": "spacedata-daikoku-virtual-construction-and-inspection",
+      "title": "A construction site gets a test run on screen",
+      "summary": "The Japanese company Space Data built a virtual construction site near a road junction in Yokohama. It shows where machines get close to people and how wind can push a drone off course during a bridge inspection.",
+      "details": "The Japanese company Space Data made a model of a construction site near the Daikoku Junction in Yokohama. An excavator and dump trucks move around on screen. The company wanted to see what would happen if a person entered the work zone or if one truck needed to wait for the other to pass.",
+      "technical_novelty": "A character on screen can take the place of a person in the simulation.",
+      "engineering_impact": "A map marks where construction vehicles came close to people.",
+      "limitations": "The company reported a computer test. It did not fly an actual drone by the bridge in this test.",
+      "evidence_status": "Space Data described how the simulation works.",
       "published_at": "2026-12-29",
-      "organization": "EMEET",
+      "organization": "Space Data",
       "source_ids": [
-        "emeet-pixy-ces-release"
+        "spacedata-daikoku-release"
       ],
       "time_window": "72h",
-      "body": "A Chinese camera company plans to show a filming robot in Las Vegas in January. The idea is to let a camera record the same scene from different places while following a plan set by the person making the video. The robot could start close to someone and then back away to show more of the room.\n\nImagine a phone sitting on a table. If you turn it to follow a friend, the direction changes but the phone is still on the table. The robot’s base can move along the floor, and a separate arm can lift and turn the camera. A mount between the arm and the camera is meant to keep small jolts from making the picture shake.\n\nThe maker wants the software to plan the shots and then organize the clips so they are easier to find when editing. The robot is due to appear at the show from January 6 to 9. The maker has yet to say how quickly it can move the camera between a close view and a wider one.",
+      "body": "The Japanese company Space Data made a model of a construction site near the Daikoku Junction in Yokohama. An excavator and dump trucks move around on screen. The company wanted to see what would happen if a person entered the work zone or if one truck needed to wait for the other to pass.\n\nA character on screen stands in for a person. When the character enters the work zone, the machines stop. Once the character leaves, they wait three seconds before moving again. The program marks places where people and machines came close. Run the experiment again with a different layout, and you can compare the two maps.\n\nA different test sends a drone, a small flying machine with propellers, to inspect a bridge. The program changes the wind to see when the drone starts to drift too far. The company tried three sizes of drone at three distances from the bridge. All nine combinations were tested on screen under conditions picked by the developers.",
       "image": null
     },
     {
-      "id": "xiaomi-robotics-2-factory-box-folding",
-      "title": "Two robots fold bins for twenty hours",
-      "summary": "A team at Xiaomi tested two robots at its electric vehicle factory. The company counted 3,294 bins folded over twenty hours.",
-      "details": "A team at Xiaomi tested how two robots fold bins at its own factory. It says they worked for twenty hours straight and folded 3,294 bins between them. A program helps them change their movements when bins reach the same station at different angles.",
-      "technical_novelty": "A program uses instructions and pictures from cameras to choose the robot’s moves.",
-      "engineering_impact": "If a bin arrives at an angle, the robot can change where its arm goes.",
-      "limitations": "Xiaomi tested unfamiliar jobs separately from the factory work.",
-      "evidence_status": "The developer reported the results of both tests.",
+      "id": "xidian-cr-vla-compressed-robot-video",
+      "title": "A robot arm works with less detailed pictures",
+      "summary": "Researchers from a Chinese university and electronics institute tested a physical robot arm with compressed pictures sent over a network. A program that used clues about the compression finished tasks more often.",
+      "details": "Researchers at a Chinese university and an electronics institute tested whether a robot arm could complete a task involving a drawer when its camera picture was less clear. The arm worked next to the drawer, but another computer connected through a network told it where to move. The team varied how much information could travel to that computer each second.",
+      "technical_novelty": "To send pictures faster, the camera computer can remove some fine detail.",
+      "engineering_impact": "The program uses what is still visible and looks for signs of compression.",
+      "limitations": "The researchers varied the network speed in a test that covered four jobs.",
+      "evidence_status": "The team described the experiment and the two programs in a research paper.",
       "published_at": "2026-12-30",
-      "organization": "Xiaomi Robotics",
+      "organization": "Xidian University and China Electronics Standardization Institute",
       "source_ids": [
-        "xiaomi-xr2-technical"
+        "arxiv-cr-vla"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at a Chinese university and an electronics institute tested whether a robot arm could complete a task involving a drawer when its camera picture was less clear. The arm worked next to the drawer, but another computer connected through a network told it where to move. The team varied how much information could travel to that computer each second.\n\nA large picture takes more information to send than a small one. To send many pictures in a row, a computer can compress them, so they take up less space. Some fine details can be harder to see after compression. The new program uses clues from those changes when trying to decide where the arm should go.\n\nIn the drawer test, the new program finished 12 times out of 20. The other program also learned from degraded pictures, but processed them differently and finished 3 times out of 20. The researchers gave both programs the same pattern of fast and slow connections. That let them compare the arm’s moves under the same network conditions.",
+      "image": null
+    },
+    {
+      "id": "dobot-humanoiddojo-head-camera-control",
+      "title": "A robot practices walking and using its hands together",
+      "summary": "Engineers at Dobot tested a two-legged robot in a computer simulation. With a camera on its head, the robot finished 186 of 800 attempts and stayed upright throughout the test.",
+      "details": "Engineers at Dobot used a computer model to test how a robot could walk on two legs and work with its hands. It watched through a single camera on its head. Its program also received information about where its feet and arms were. It used that information together with a written task to decide how to move next.",
+      "technical_novelty": "A camera on the head shows the robot the scene in front of it.",
+      "engineering_impact": "The program also uses the positions of the body parts when moving the arms and legs.",
+      "limitations": "The simulated robot did not fall in the main series of tests.",
+      "evidence_status": "Dobot’s team described the results in a research paper.",
+      "published_at": "2026-12-30",
+      "organization": "Dobot",
+      "source_ids": [
+        "arxiv-dobot-humanoiddojo"
+      ],
+      "time_window": "72h",
+      "body": "Engineers at Dobot used a computer model to test how a robot could walk on two legs and work with its hands. It watched through a single camera on its head. Its program also received information about where its feet and arms were. It used that information together with a written task to decide how to move next.\n\nImagine reaching for something on a shelf. If you stretch both hands too far, you can lose your balance. Taking a step or changing the way you stand might help. The robot’s feet and arms have to move together so it stays upright while it reaches.\n\nThere were 40 jobs in the main test, with 20 tries for each one. Out of 800 tries, 186 finished the entire job. The robot did not fall in that series. The researchers also kept track of how much it had done in unfinished attempts, so they could tell whether it got near the end or stopped after an early step.",
+      "image": null
+    },
+    {
+      "id": "samsung-sds-mixed-robot-fleet-platform-preview",
+      "title": "How robots hand a job over to each other",
+      "summary": "South Korea’s Samsung SDS is developing software to share work among different kinds of robots. It will reveal the name of the software at a trade show in Las Vegas in January.",
+      "details": "A South Korean company called Samsung SDS is making software to help different robots work together in a factory. One robot might bring a box and another might unpack it. A shared program would help work out which machine should act next. The company plans to reveal its name at a show in Las Vegas in January.",
+      "technical_novelty": "Different machines can use a shared schedule when they work on the same job.",
+      "engineering_impact": "Each machine can do its part while the shared program keeps track of the order.",
+      "limitations": "The company announced a trade show preview. It has yet to say which machines will work together.",
+      "evidence_status": "The developers announced the plans, which news outlets also reported.",
+      "published_at": "2026-12-29",
+      "organization": "Samsung SDS",
+      "source_ids": [
+        "samsung-sds-robot-platform-release",
+        "sedaily-samsung-sds-platform"
+      ],
+      "time_window": "72h",
+      "body": "A South Korean company called Samsung SDS is making software to help different robots work together in a factory. One robot might bring a box and another might unpack it. A shared program would help work out which machine should act next. The company plans to reveal its name at a show in Las Vegas in January.\n\nImagine setting up a school display with a friend. You bring the projects in boxes and your friend clears a table for them. If you bring another box before the table is ready, the new box has to wait somewhere. The same thing can happen to work in a factory. A shared schedule can tell a machine to wait until there is room.\n\nThe company has said it wants different types of robots to use the program. It has not said which machines will be able to receive jobs and tell the program when they finish. A signal that one machine is done can tell the next machine it is time to start.",
+      "image": null
+    },
+    {
+      "id": "reuters-china-chip-equipment-service-dependence",
+      "title": "Why a chip factory needs people who know how to fix its machines",
+      "summary": "Reuters reporters examined documents about how factories make computer chips in China. The records show that factories need both machines to work on silicon and trained people to keep them running.",
+      "details": "Reporters at Reuters examined records from factories that make computer chips in China. They found that the factories buy some machines from companies abroad. Once those machines arrive, the factories also need people who know how to look after them. Computer chips are used in many devices, including computers that work out how robots should move.",
+      "technical_novelty": "Different machines take turns working on a thin slice of silicon.",
+      "engineering_impact": "When a machine breaks down, a stage of production may have to wait until it is fixed.",
+      "limitations": "The reporters found examples from individual factories and machines.",
+      "evidence_status": "Reuters examined records of purchases, repairs and machines’ costs.",
+      "published_at": "2026-12-31",
+      "organization": "Reuters",
+      "source_ids": [
+        "reuters-chip-factory-equipment-dec31",
+        "asml-match-act-statement"
       ],
       "time_window": "24h",
-      "body": "A team at Xiaomi tested how two robots fold bins at its own factory. It says they worked for twenty hours straight and folded 3,294 bins between them. A program helps them change their movements when bins reach the same station at different angles.\n\nIf a box sits crooked and you pull it straight toward you, one hand could slip. Finding the new position of the edge first gives you a better chance. The factory robots get pictures from cameras and information about the positions of their own arms. A program uses those details to work out how to adjust the next movements.\n\nXiaomi also gave a robot 48 different jobs and allowed two attempts at each one. A job could involve moving something, turning it around or using a tool. Out of 96 attempts, about 54 percent finished the whole job. The team also gave partial credit for getting partway through a task.",
-      "image": null
-    },
-    {
-      "id": "1x-neo-limited-first-home-deliveries",
-      "title": "A small group of buyers gets the first home robots",
-      "summary": "The robot maker 1X has started delivering home robots to staff members’ friends and relatives who ordered in advance. The maker says the robot now attempts jobs with its own computer.",
-      "details": "A robotics company called 1X says it has delivered the first of its home robots to buyers in the San Francisco Bay Area. So far it is sending them to people who ordered in advance and are friends or family of someone on the team. Those users can ask their robots to try things at home and tell the makers what happens.",
-      "technical_novelty": "Software maps the rooms, keeps track of objects and finds a route.",
-      "engineering_impact": "Early buyers tell the team what works when they use the machines at home.",
-      "limitations": "The company has not set a date for deliveries to all preorder holders.",
-      "evidence_status": "The maker reported the shipments, and journalists also reported on who was receiving them.",
-      "published_at": "2026-12-29",
-      "organization": "1X",
-      "source_ids": [
-        "1x-delivery-update",
-        "1x-2026-update",
-        "bi-neo-initial-deliveries"
-      ],
-      "time_window": "72h",
-      "body": "A robotics company called 1X says it has delivered the first of its home robots to buyers in the San Francisco Bay Area. So far it is sending them to people who ordered in advance and are friends or family of someone on the team. Those users can ask their robots to try things at home and tell the makers what happens.\n\nThe company originally planned for someone elsewhere to take control when a robot needed help. It says that is no longer part of the core product. The computer inside the machine builds a map, keeps track of where things are and tries to carry out a request. If a chair has moved since the last time, the robot may need a different way through the room.\n\nIn 2027 the company plans to start delivering robots to people who write software for them or study how they work. They will need a preorder and an approved application. A date for all other buyers is still to come. The company is currently expanding the places people can get help if a robot needs service.",
-      "image": null
-    },
-    {
-      "id": "lg-innotek-ces-robot-palm-camera-and-hand",
-      "title": "Why put a camera in a robot’s palm?",
-      "summary": "South Korean manufacturer LG Innotek plans to show a camera that fits in a robot’s palm at a trade show in Las Vegas. It will also show a robot hand that uses touch to adjust how hard it grips.",
-      "details": "A South Korean company called LG Innotek plans to show a tiny camera that fits in a robot’s palm. The camera lets the robot get a close view as the hand reaches toward an object. At the same trade show in Las Vegas, the company will show a hand that can change how hard its fingers squeeze.",
-      "technical_novelty": "The camera can view an object from close to where the fingers approach it.",
-      "engineering_impact": "A touch sensor can tell when a finger is already pressing on something.",
-      "limitations": "The company has not published test results for the hand across different objects.",
-      "evidence_status": "The manufacturer described the components and its exhibition plans.",
-      "published_at": "2026-12-29",
-      "organization": "LG Innotek",
-      "source_ids": [
-        "lg-innotek-ces-hands"
-      ],
-      "time_window": "72h",
-      "body": "A South Korean company called LG Innotek plans to show a tiny camera that fits in a robot’s palm. The camera lets the robot get a close view as the hand reaches toward an object. At the same trade show in Las Vegas, the company will show a hand that can change how hard its fingers squeeze.\n\nPicture taking a board game off a crowded shelf. Other boxes can hide its edge if you look from above. A camera in a robot’s palm would get a view from the direction in which the hand reaches. A picture alone makes it hard to tell how much pressure is already on the box. A different device, a touch sensor, can report when a finger is pressing on the surface.\n\nThe maker says the software chooses how hard to grip based on the object’s size and shape. The fingers might touch a wide object in different places than a narrow one. The components are due to be shown from January 6 to 9. The announcement gives no test results for how reliably the hand holds objects of different shapes.",
-      "image": null
-    },
-    {
-      "id": "zeroth-m1-suzhou-5000th-delivery",
-      "title": "The 5,000th robot rolls over to its new owner",
-      "summary": "A buyer received the 5,000th robot of one model at an event in Suzhou, China. A reporter saw robots climb onto their moving platforms and wave during the display.",
-      "details": "In the Chinese city of Suzhou, a buyer took delivery of the 5,000th home robot of one model. A reporter at the event saw 150 robots take part in a display. They climbed onto moving platforms and waved, among other things. The robot being delivered rode its platform over to the person receiving it.",
-      "technical_novelty": "The robot can ride a moving platform to get around.",
-      "engineering_impact": "The factory builds the body, platform and charging station separately.",
-      "limitations": "The display showed several movements. The report gives no figures for how long the robots run each day at home.",
-      "evidence_status": "A Suzhou Daily reporter covered the handover and the robot display.",
-      "published_at": "2026-12-29",
-      "organization": "Zeroth and Joyin Technology",
-      "source_ids": [
-        "suzhou-m1-5000"
-      ],
-      "time_window": "72h",
-      "body": "In the Chinese city of Suzhou, a buyer took delivery of the 5,000th home robot of one model. A reporter at the event saw 150 robots take part in a display. They climbed onto moving platforms and waved, among other things. The robot being delivered rode its platform over to the person receiving it.\n\nAt the factory, the company builds the robot body, moving platform and charging station separately. Workers check each part on its own. Then they set up all the parts so they work together. Think of a toy that needs to reach its charging stand. Even if it can drive across the floor, it still needs to approach from the right direction and stop in the right spot.\n\nThe report says batches of these robots began going out in October. Homes, kindergartens and places where older people receive care are among the settings named. The reporter described the factory and the display, leaving open how many hours the robots run on an ordinary day at each of those places.",
+      "body": "Reporters at Reuters examined records from factories that make computer chips in China. They found that the factories buy some machines from companies abroad. Once those machines arrive, the factories also need people who know how to look after them. Computer chips are used in many devices, including computers that work out how robots should move.\n\nA chip starts on a thin slice of silicon. One machine helps cover it with a material that changes when light hits it. Another machine creates a pattern for the tiny connections. These jobs have to happen in order. If a machine stops working, work at that stage may have to wait for a repair or a replacement.\n\nThe records show that one chipmaker ordered five machines from a Japanese supplier. The order required experienced engineers who could look after the machines in China. The factory put that requirement in the order from the start because it expected to keep using the machines and needed somebody to fix them when problems arose.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Backing up brings more of the room into view",
-    "summary": "A robot camera can start close to a person. As the robot rolls backward, the camera can show more of the room around them.",
-    "implications": "The arm adjusts where the camera points, while the wheels change where it is. Those two moves help the robot make the shot."
+    "title": "A model lets the team change the wind",
+    "summary": "In a Japanese company’s test, a drone on screen inspects a bridge as the wind changes. The program measures how far it drifts from its path.",
+    "implications": "The team can try different distances from the bridge and compare where the small flying machine goes."
   },
   "sources": [
     {
-      "id": "emeet-pixy-ces-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000275.000062681.html",
+      "id": "spacedata-daikoku-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000329.000080352.html",
       "domain": "prtimes.com",
-      "organization": "EMEET",
+      "organization": "Space Data",
       "published_at": "2026-12-29",
-      "title": "EMEET、世界初の全方向移動型ロボットAIカメラマン「PIXY Cameraman」をCES 2027で初公開"
+      "title": "スペースデータ、大黒ジャンクションを舞台に無人化・橋の点検・警備のシミュレーションを開発"
     },
     {
-      "id": "xiaomi-xr2-technical",
-      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
-      "domain": "robotics.xiaomi.com",
-      "organization": "Xiaomi Robotics",
+      "id": "arxiv-cr-vla",
+      "url": "https://arxiv.org/html/2612.48262v1",
+      "domain": "arxiv.org",
+      "organization": "Xidian University and China Electronics Standardization Institute",
       "published_at": "2026-12-30",
-      "title": "Xiaomi-Robotics-2"
+      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment"
     },
     {
-      "id": "1x-delivery-update",
-      "url": "https://www.1x.tech/discover/1x-delivery-update",
-      "domain": "www.1x.tech",
-      "organization": "1X",
-      "published_at": "2026-12-29",
-      "title": "1X Delivery Update"
+      "id": "arxiv-dobot-humanoiddojo",
+      "url": "https://arxiv.org/html/2612.47654v1",
+      "domain": "arxiv.org",
+      "organization": "Dobot",
+      "published_at": "2026-12-30",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation"
     },
     {
-      "id": "1x-2026-update",
-      "url": "https://www.1x.tech/discover/1x-2026-update",
-      "domain": "www.1x.tech",
-      "organization": "1X",
+      "id": "samsung-sds-robot-platform-release",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050422",
+      "domain": "www.newswire.co.kr",
+      "organization": "Samsung SDS",
       "published_at": "2026-12-29",
-      "title": "2026 Update"
+      "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 선보인다"
     },
     {
-      "id": "bi-neo-initial-deliveries",
-      "url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-      "domain": "www.businessinsider.com",
-      "organization": "Business Insider",
+      "id": "sedaily-samsung-sds-platform",
+      "url": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
+      "domain": "en.sedaily.com",
+      "organization": "Seoul Economic Daily",
       "published_at": "2026-12-29",
-      "title": "OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family"
+      "title": "Samsung SDS to Unveil Robot Orchestration Platform at CES 2027"
     },
     {
-      "id": "lg-innotek-ces-hands",
-      "url": "https://www.lgcorp.com/media/release/30944",
-      "domain": "www.lgcorp.com",
-      "organization": "LG Innotek",
-      "published_at": "2026-12-29",
-      "title": "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027"
+      "id": "reuters-chip-factory-equipment-dec31",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-31",
+      "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
     },
     {
-      "id": "suzhou-m1-5000",
-      "url": "https://app.suzhou-news.cn/news/300814316",
-      "domain": "app.suzhou-news.cn",
-      "organization": "Suzhou Daily",
-      "published_at": "2026-12-29",
-      "title": "全球首个！苏企完成第5000台消费级人形机器人交付"
+      "id": "asml-match-act-statement",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "domain": "www.investor.asml.com",
+      "organization": "ASML",
+      "published_at": "2026-12-22",
+      "title": "ASML Statement on MATCH Act"
     }
   ]
 }

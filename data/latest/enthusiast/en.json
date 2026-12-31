@@ -2,159 +2,168 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2026-12-31",
-  "issue_id": "daily-2026-12-31",
+  "issue_date": "2027-01-01",
+  "issue_id": "daily-2027-01-01",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-30T21:11:00Z",
-  "title": "When the camera changes its vantage point",
-  "lead": "EMEET is preparing a camera robot with a moving base and an arm. The machine is designed to change its distance from the subject while keeping the shot steady.",
+  "generated_at": "2026-12-31T21:09:12Z",
+  "title": "When the wind pushes a virtual drone",
+  "lead": "Tokyo-based Space Data placed an imagined construction site near Yokohama’s Daikoku Junction in a simulation. Planners can change vehicle layouts and vary the wind during a model bridge inspection.",
   "news": [
     {
-      "id": "xiaomi-robotics-2-factory-box-folding",
-      "title": "How Xiaomi’s robots adjusted to bins arriving off center",
-      "summary": "Two robots at a Xiaomi factory spent twenty hours folding bins that could arrive out of alignment. Xiaomi says the program adjusted their arm movements as the robots folded 3,294 bins.",
-      "details": "Xiaomi Robotics presented Xiaomi-Robotics-2, a control model that turns images and written instructions into robot movements. It tested the model at a bin-folding station in its own electric vehicle factory. Xiaomi says two robots worked autonomously for twenty consecutive hours and folded 3,294 bins between them. The incoming bins varied in alignment, and the conditions for grasping them could change during the run.",
-      "technical_novelty": "The model connects written instructions and camera views to short sequences of robot movements.",
-      "engineering_impact": "The factory run shows how one repeated operation can accommodate changes in how bins arrive.",
-      "limitations": "The endurance run covered one Xiaomi station, with performance on varied tasks measured separately.",
-      "evidence_status": "Xiaomi reported the duration, output and evaluation results.",
-      "published_at": "2026-12-30",
-      "organization": "Xiaomi Robotics",
+      "id": "spacedata-daikoku-virtual-construction-and-inspection",
+      "title": "Space Data models construction work and bridge inspections in Yokohama",
+      "summary": "Tokyo-based Space Data built a simulation of a hypothetical construction site near the Daikoku Junction in Yokohama. It lets planners examine the movements of five construction machines and how wind affects a drone inspecting a bridge.",
+      "details": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.",
+      "technical_novelty": "The simulation computes vehicle movements, stops when a person enters the work area and wind-driven drift for the drone.",
+      "engineering_impact": "Planners can vary where workers and machinery go or change the flight conditions, then compare the simulated runs.",
+      "limitations": "The reported limits apply to the models and scenarios used. Field trials are outside the published results.",
+      "evidence_status": "Space Data announced the simulation and reported example results.",
+      "published_at": "2026-12-29",
+      "organization": "Space Data",
       "source_ids": [
-        "xiaomi-xr2-technical"
+        "spacedata-daikoku-release"
+      ],
+      "time_window": "72h",
+      "body": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.\n\nFive virtual vehicles share the construction site: an excavator, two dump trucks, a bulldozer and a roller. The two trucks take turns so that they do not meet in the passage. When a simulated person enters the work zone, the machines stop. They resume three seconds after the person leaves. The software marks places where people and equipment frequently come near each other. A planner can compare where those events occur after changing the layout.\n\nFor the inspection scenario, the simulation calculates thrust from the drone’s four propellers and how far the wind pushes it off course. The company tried three drone sizes at three distances from the bridge. The simulator rated flight for the medium model, a drone with a diagonal of 0.9 meters, as suitable at wind speeds up to ten meters per second, cautionary at twelve to fourteen, and unsuitable at sixteen or higher. These results depend on the model parameters.\n\nWind matters in this model because the drone can drift away from its planned line. A change in the size of the drone or its distance from the bridge changes how much room it has for that movement. Space Data tried all nine combinations of the selected sizes and distances.",
+      "image": null
+    },
+    {
+      "id": "dobot-humanoiddojo-head-camera-control",
+      "title": "How a simulated robot stays upright while working with its hands",
+      "summary": "Dobot tested a virtual two-legged robot using a head camera and readings about its body position. It stayed upright in the main series of tests and completed 186 out of 800 attempts.",
+      "details": "Dobot tested a control program for a simulated two-legged robot that had to walk, balance and handle objects. The program used one image stream from a head camera, a written task and readings about the positions of the robot’s body parts. In the main HumanoidDojo test suite, the robot completed 186 of 800 attempts. The authors recorded no falls in that series.",
+      "technical_novelty": "The model coordinates movements of the body and hands from a written instruction, an image and the robot’s physical state.",
+      "engineering_impact": "Body position readings complement the head camera when the controller selects steps and reaches.",
+      "limitations": "The reported results cover a simulated robot and a specified set of rooms and tasks.",
+      "evidence_status": "Dobot published the method and measurements in a preprint.",
+      "published_at": "2026-12-30",
+      "organization": "Dobot",
+      "source_ids": [
+        "arxiv-dobot-humanoiddojo"
+      ],
+      "time_window": "72h",
+      "body": "Dobot tested a control program for a simulated two-legged robot that had to walk, balance and handle objects. The program used one image stream from a head camera, a written task and readings about the positions of the robot’s body parts. In the main HumanoidDojo test suite, the robot completed 186 of 800 attempts. The authors recorded no falls in that series.\n\nThe experiments used a model of the Unitree G1 humanoid in the MuJoCo simulator. The main evaluation covered forty tasks in four types of indoor setting, including an apartment and a factory area. Each task was tried twenty times, for up to three minutes per attempt. Only completed tasks counted as successes. A separate score that also awarded credit for reaching intermediate steps was 38.34 percent. It showed how far the robot got even if it seldom reached the final goal.\n\nThe team adapted a model that processes images and language using demonstrations from the task suite. It did not pretrain on external robot movement recordings. The part of the model responsible for movement generates short sequences of commands to coordinate the legs, torso and hands. At test time the simulated robot saw through its head camera, so there was no additional close view from a wrist camera.\n\nWhen a robot uses both hands, it still needs to stay upright while reaching for an object. This one stayed upright in all the main trials and finished fewer than a quarter of them. Those two counts separate staying upright from completing a task with the hands.",
+      "image": null
+    },
+    {
+      "id": "xidian-cr-vla-compressed-robot-video",
+      "title": "What a robot can see in compressed pictures",
+      "summary": "Researchers at two Chinese institutions tested a robot arm controlled over a network using compressed camera views. A program that took the effects of compression into account finished more tasks when network capacity varied.",
+      "details": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.",
+      "technical_novelty": "The model uses signs of compression in both image processing and movement generation.",
+      "engineering_impact": "The approach helps retain details needed for grasping while sending almost the same amount of data.",
+      "limitations": "The gain was measured on one setup and four tasks with controlled changes in network capacity.",
+      "evidence_status": "The researchers report the setup and results in a preprint.",
+      "published_at": "2026-12-30",
+      "organization": "Xidian University and China Electronics Standardization Institute",
+      "source_ids": [
+        "arxiv-cr-vla"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.\n\nThe main camera and a wrist camera both sent ten frames per second, at 640 by 480 pixels. A computer on the robot encoded the pictures, and a server calculated the arm’s movements. The researchers set up a gateway between them and changed the upload limit every five seconds, between 1.81 and 3.61 megabits per second. Each model experienced the same recorded pattern of network changes, which made their results comparable.\n\nThe new model identifies signs of compression and uses them to improve its internal representation of the scene. It also takes these signs into account when choosing movements. On a drawer task, for instance, it finished 12 of 20 attempts, compared with 3 of 20 for the comparison model. Both used 50 training demonstrations per task. The average amount of data sent per second was almost the same.\n\nA drawer is a useful example because seeing its outline is easier than moving the gripper to the handle. The model that took compression into account finished that job more often. Both programs faced the same recorded ups and downs in network capacity, so they had the same link conditions.",
+      "image": null
+    },
+    {
+      "id": "reuters-china-chip-equipment-service-dependence",
+      "title": "Reuters traces Chinese chip factories’ dependence on imported equipment",
+      "summary": "Reuters reviewed more than fifty Chinese records that show how chipmakers depend on imported machinery and the people who maintain it. Examples include Japanese machines that handle coatings on wafer surfaces and a Dutch machine that prints circuit patterns onto silicon.",
+      "details": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.",
+      "technical_novelty": "The records show dependencies at different stages of manufacturing, from obtaining equipment to keeping it running.",
+      "engineering_impact": "Availability of service engineers and parts affects whether a factory can continue producing chips on an existing line.",
+      "limitations": "The reporting covers individual transactions and valuations. It does not measure future output losses.",
+      "evidence_status": "Reuters reviewed corporate records and sought comments from the companies concerned.",
+      "published_at": "2026-12-31",
+      "organization": "Reuters",
+      "source_ids": [
+        "reuters-chip-factory-equipment-dec31",
+        "asml-match-act-statement"
       ],
       "time_window": "24h",
-      "body": "Xiaomi Robotics presented Xiaomi-Robotics-2, a control model that turns images and written instructions into robot movements. It tested the model at a bin-folding station in its own electric vehicle factory. Xiaomi says two robots worked autonomously for twenty consecutive hours and folded 3,294 bins between them. The incoming bins varied in alignment, and the conditions for grasping them could change during the run.\n\nThe model processes an instruction and a sequence of images from several cameras. It also reads a text representation of previous actions. A diffusion decoder, the component that turns the model’s output into movements, also receives the robot’s current physical state. It gradually refines a short sequence of movement commands. On the production line, Xiaomi says the software adjusted the path when a bin arrived off center, friction changed or the robot’s view was partially blocked. Those variations occurred within a repeated job at the same station.\n\nThe company ran a separate evaluation on unfamiliar tasks. It picked 48 jobs covering things like moving and reorienting objects and using tools. Each was attempted twice. Across these 96 trials, 54.2 percent of the attempts succeeded. Average task progress was 78.1 percent, a separate measure that gives credit for partial completion. The distinction helps explain what the robot could do in attempts where it stopped short of the goal.\n\nA bin can arrive off center or sit at a slight angle, so even a familiar job calls for adjustments. On a production line the goal stays the same while details like those change. The unfamiliar-task test varies the goal itself, including where an object should go or how a tool should be used.",
+      "body": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.\n\nOne case concerns Shanghai Jita Semiconductor, which awarded Japan’s Tokyo Electron a contract for five machines. They handle light-sensitive coatings used during the manufacture of chips on silicon wafers. The tender required experienced service engineers in China. Another record concerns a machine made by the Dutch supplier ASML. It prints circuit patterns onto silicon and operates at a Beijing site belonging to chipmaker SMIC. Its original book cost was 516 million yuan. Appraisers estimated its replacement cost at 821 million yuan as of August 2025.\n\nThe figures refer to different ways of valuing a single machine. Reuters says the appraisers could not obtain quotes directly from equipment makers and that installing complex equipment requires help from its manufacturer. The reporting connects those dependencies to forthcoming United States restrictions that would affect servicing and resale of equipment already in China as well as new shipments. ASML separately expressed concern that the legislation could make it harder to meet its servicing commitments in China.\n\nDifferent machines add and process a pattern on the same wafer at different stages. When one stage is held up, the next has to wait. The documents examined by Reuters show why the people who know how to install a replacement machine can be as important as the machine itself.",
       "image": null
     },
     {
-      "id": "emeet-pixy-mobile-camera-ces-preview",
-      "title": "EMEET puts a moving camera on a robot",
-      "summary": "Chinese camera maker EMEET has announced a mobile robot camera for a January trade show in Las Vegas. It combines a base that repositions the camera, a robotic arm and a stabilizing mount.",
-      "details": "Shenzhen camera maker EMEET has announced a mobile robot designed to change where a scene is filmed from. The company plans to show it publicly for the first time at a technology trade show in Las Vegas on January 6–9. A mobile base carries the camera in different directions. A robotic arm changes the camera’s location and angle, and a gimbal, a hinged mount, stabilizes it during those movements.",
-      "technical_novelty": "The system links shot planning, physical camera movement and the organization of footage.",
-      "engineering_impact": "A moving base and an arm give the camera separate ways to change position and angle.",
-      "limitations": "The announcement describes planned features without publishing movement specifications or filming test results.",
-      "evidence_status": "EMEET described the device and exhibition plans in its announcement.",
+      "id": "samsung-sds-mixed-robot-fleet-platform-preview",
+      "title": "Samsung SDS plans shared management for different kinds of robots",
+      "summary": "South Korea’s Samsung SDS will reveal the name of a robot coordination platform at a January trade show in Las Vegas. It plans to manage different kinds of robots operating in a production process through one system.",
+      "details": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.",
+      "technical_novelty": "The platform will coordinate machines that have different roles and capabilities.",
+      "engineering_impact": "A shared scheduling layer can link robot movements to the order of production operations.",
+      "limitations": "The announcement describes the intended application and a trade show debut. It gives no supported models, interfaces or deployment results.",
+      "evidence_status": "Samsung SDS announced its plans, which Seoul Economic Daily also reported.",
       "published_at": "2026-12-29",
-      "organization": "EMEET",
+      "organization": "Samsung SDS",
       "source_ids": [
-        "emeet-pixy-ces-release"
+        "samsung-sds-robot-platform-release",
+        "sedaily-samsung-sds-platform"
       ],
       "time_window": "72h",
-      "body": "Shenzhen camera maker EMEET has announced a mobile robot designed to change where a scene is filmed from. The company plans to show it publicly for the first time at a technology trade show in Las Vegas on January 6–9. A mobile base carries the camera in different directions. A robotic arm changes the camera’s location and angle, and a gimbal, a hinged mount, stabilizes it during those movements.\n\nEMEET distinguishes this setup from its earlier two-camera system, which also used a stabilizing mount. A camera fixed to a table can turn as someone walks by, but the table still determines where the shot comes from. The mobile setup is meant to move closer, then pull back to reveal more of the space around the subject. EMEET gives that as an example of what it wants the device to do. The base, arm and stabilizer must work together for the camera to move smoothly between those viewpoints.\n\nThe company also described the software it plans to use. It generates a shot plan based on the surroundings, subject and what the filmmaker wants the footage to convey. It then works out camera placement and motion. After recording, the system organizes the footage in relation to the plan to help the filmmaker edit it. The name PIXY Cameraman refers to the robot and those proposed features.\n\nA camera can keep someone near the center of a picture while the whole rig rolls backward to reveal a room. That shot shows the difference between turning the camera, moving it through space and steadying its view. The announcement describes the effect ahead of the device’s planned public debut in Las Vegas.",
-      "image": null
-    },
-    {
-      "id": "lg-innotek-ces-robot-palm-camera-and-hand",
-      "title": "What a robot can see with a camera in its palm",
-      "summary": "South Korea’s LG Innotek plans to show a tiny palm camera for robots in Las Vegas. It gives a close view, while touch sensors in a new robot hand report when it contacts an object.",
-      "details": "LG Innotek has outlined the hardware it plans to show at a consumer electronics trade show in Las Vegas on January 6–9. The Korean component maker plans a tiny camera intended for the palm of a humanoid robot and a hand whose grip can adjust to what it holds. It also described a general-purpose three-megapixel robot camera and a separate module that combines data from several sensors.",
-      "technical_novelty": "A palm camera gives a close view of the object, while touch sensors report contact during a grasp.",
-      "engineering_impact": "A robot maker can evaluate different components for finding an object, approaching it and holding it.",
-      "limitations": "The announcement sets out exhibits and gives no comparative tests or supply terms.",
-      "evidence_status": "LG Innotek published the component list and described their intended uses.",
-      "published_at": "2026-12-29",
-      "organization": "LG Innotek",
-      "source_ids": [
-        "lg-innotek-ces-hands"
-      ],
-      "time_window": "72h",
-      "body": "LG Innotek has outlined the hardware it plans to show at a consumer electronics trade show in Las Vegas on January 6–9. The Korean component maker plans a tiny camera intended for the palm of a humanoid robot and a hand whose grip can adjust to what it holds. It also described a general-purpose three-megapixel robot camera and a separate module that combines data from several sensors.\n\nThe place where a camera sits affects what it can see. A camera in the palm follows the hand as it approaches an object and can see it from a different angle than a camera on the head. LG Innotek proposes using the three-megapixel module both for moving around a room and for handling objects. Its head-mounted module processes several sensor inputs locally. The company says this combination is designed to work in dim and bright conditions.\n\nThe hand combines miniature devices that move the fingers with software that interprets touch measurements. LG Innotek says the hand adjusts its grip force to the size and shape of the object. The view from a camera and the evidence that the hand has made contact answer different questions for a robot controller. The announcement describes the components separately, leaving open how well the camera and hand will fit and work together on any given robot.\n\nAs the hand closes, a camera on the head can lose sight of parts of the object behind the fingers. A camera in the palm gives another view, and a touch sensor can report when something is already pressing against a finger. LG Innotek is preparing exhibits for both kinds of sensing.",
-      "image": null
-    },
-    {
-      "id": "zeroth-m1-suzhou-5000th-delivery",
-      "title": "A manufacturer in Suzhou hands over its 5,000th Zeroth home robot",
-      "summary": "Suzhou Daily reported from a ceremony marking the handover of the 5,000th M1 robot. The manufacturer described assembling three separate modules and says its plant has capacity for more than a hundred units a day.",
-      "details": "At a ceremony in Suzhou’s Wuzhong district, a recipient took delivery of the 5,000th consumer robot in Zeroth’s M1 line. A Suzhou Daily reporter attended the event and reported that 150 robots of the same model took part in the display. The machines climbed onto mobile platforms and waved, among other movements. The 5,000th unit rode its own platform to the recipient.",
-      "technical_novelty": "The moving base, humanoid body and charging station are built and checked separately.",
-      "engineering_impact": "Separate module checks help identify manufacturing problems before a complete unit is tested.",
-      "limitations": "The daily figure is the manufacturer’s claimed production capacity. The report gives no field repair data.",
-      "evidence_status": "A Suzhou Daily reporter covered the handover. The manufacturer’s head described the plant and its capacity.",
-      "published_at": "2026-12-29",
-      "organization": "Zeroth and Joyin Technology",
-      "source_ids": [
-        "suzhou-m1-5000"
-      ],
-      "time_window": "72h",
-      "body": "At a ceremony in Suzhou’s Wuzhong district, a recipient took delivery of the 5,000th consumer robot in Zeroth’s M1 line. A Suzhou Daily reporter attended the event and reported that 150 robots of the same model took part in the display. The machines climbed onto mobile platforms and waved, among other movements. The 5,000th unit rode its own platform to the recipient.\n\nThe M1 is marketed for companionship and assistance indoors. The report names homes, kindergartens and elderly care facilities among the settings that received units after bulk deliveries began in October. The manufacturer describes voice controls and a laser sensor that helps the robot navigate its surroundings. The event let the reporter see specific movements. The account of household and institutional uses describes where units are going and what the maker says they are intended to do.\n\nThe head of the manufacturer told the newspaper that its plant covers about two thousand square meters. The mobile base, robot body and charging station are manufactured in parallel. Each module is checked on its own, then the three are calibrated together so that they work as a system. The company also tests the completed unit. Its chief executive says the factory has sustained capacity of more than a hundred units a day.\n\nThe robot body, platform and charging station need to work together. Each can pass its own checks and still need adjustment once connected to the others. That is the purpose of the joint calibration the factory described. The manufacturer says it then checks the complete set for function and durability.",
-      "image": null
-    },
-    {
-      "id": "sakana-ai-nedo-world-model-program-selection",
-      "title": "Japan selects Sakana AI for research on physical-world models",
-      "summary": "Japan’s industrial research agency selected Sakana AI to develop models that can learn how the physical world behaves. The company plans to train a language model and a model that learns about physical behavior from real-world data, both from scratch.",
-      "details": "Japan’s New Energy and Industrial Technology Development Organization, known as NEDO, selected Sakana AI for a program to develop models for use in physical environments. The agency assessed five applications and listed a project period covering fiscal years 2026 through 2028. Sakana AI intends to train two kinds of model from scratch while investigating whether artificial intelligence can speed up the work of planning and running experiments.",
-      "technical_novelty": "Sakana AI plans to use software agents to help organize experiments on the new models.",
-      "engineering_impact": "The team intends to test training and evaluation methods on smaller models before extending them to larger ones.",
-      "limitations": "The agency has announced the selection and plan. Training results, data volumes and availability dates are still unspecified.",
-      "evidence_status": "NEDO confirmed the selection. Sakana AI described its research approach and publication plans.",
-      "published_at": "2026-12-25",
-      "organization": "Sakana AI and NEDO",
-      "source_ids": [
-        "sakana-nedo-sawara",
-        "nedo-project-selection"
-      ],
-      "time_window": "7d",
-      "body": "Japan’s New Energy and Industrial Technology Development Organization, known as NEDO, selected Sakana AI for a program to develop models for use in physical environments. The agency assessed five applications and listed a project period covering fiscal years 2026 through 2028. Sakana AI intends to train two kinds of model from scratch while investigating whether artificial intelligence can speed up the work of planning and running experiments.\n\nOne of the models will use language and is intended to work as a software agent, a program that can carry out parts of a research task. The other is a world model, designed to learn about how objects and their surroundings behave by studying real-world data. The two models serve different purposes. One helps execute research work, while the other examines patterns in physical observations. Sakana AI says researchers will use agents to explore and assess variations in their experiments more quickly.\n\nThe researchers plan to develop training and evaluation methods using small and medium models first. They will then apply what works to larger models. The program will also be connected to the existing Sakana Sawara development plan. The company intends to publish ways of evaluating the models and test sets in research papers and share them with Japanese researchers. The plan therefore calls for tools to assess the models as well as the models themselves.\n\nResearchers often ask the same question in a series of experiments. To compare the answers, they have to decide what observations to show a model and what counts as a good prediction. Sakana AI plans to share the tools used to judge those results, which could let other groups repeat the tests.",
+      "body": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.\n\nCoordinating robots becomes important when separate machines already know how to do their own jobs. A mobile robot could move a container, for instance, and a different machine could work on the contents at a station. In that illustrative case, shared scheduling means tracking when the station is ready, which machine is available and what to do with waiting jobs if a step is interrupted. Each machine could still use its own program to perform the physical work.\n\nSamsung SDS describes a common system for operating different robots. What a customer gains will depend on what information the robots can share about their state and how the software sends instructions to them. The company is showing the robot initiative alongside computing infrastructure and security and other uses of automation. It has not published a list of supported machines or details about connecting equipment already on a production line.\n\nA cart and a work station have separate jobs. Even when each is working properly, they still need to know when to begin so that work does not get stuck between them. Coordinating those handoffs is the problem Samsung SDS wants to address.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Moving the camera reveals more of the room",
-    "summary": "EMEET’s camera robot is designed to back away from a person to show more of the room. An arm adjusts the camera angle and a mount steadies it.",
-    "implications": "Turning a camera changes where it points. Moving it changes where the viewer sees the scene from."
+    "title": "Wind can push a simulated drone outside its path",
+    "summary": "Space Data’s model computes propeller thrust and wind effects. The company tested three drone sizes at three distances from the bridge.",
+    "implications": "Changing those two inputs gives nine combinations to compare in the simulated inspection."
   },
   "sources": [
     {
-      "id": "xiaomi-xr2-technical",
-      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
-      "domain": "robotics.xiaomi.com",
-      "organization": "Xiaomi Robotics",
-      "published_at": "2026-12-30",
-      "title": "Xiaomi-Robotics-2"
-    },
-    {
-      "id": "emeet-pixy-ces-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000275.000062681.html",
+      "id": "spacedata-daikoku-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000329.000080352.html",
       "domain": "prtimes.com",
-      "organization": "EMEET",
+      "organization": "Space Data",
       "published_at": "2026-12-29",
-      "title": "EMEET、世界初の全方向移動型ロボットAIカメラマン「PIXY Cameraman」をCES 2027で初公開"
+      "title": "スペースデータ、大黒ジャンクションを舞台に無人化・橋の点検・警備のシミュレーションを開発"
     },
     {
-      "id": "lg-innotek-ces-hands",
-      "url": "https://www.lgcorp.com/media/release/30944",
-      "domain": "www.lgcorp.com",
-      "organization": "LG Innotek",
+      "id": "arxiv-dobot-humanoiddojo",
+      "url": "https://arxiv.org/html/2612.47654v1",
+      "domain": "arxiv.org",
+      "organization": "Dobot",
+      "published_at": "2026-12-30",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation"
+    },
+    {
+      "id": "arxiv-cr-vla",
+      "url": "https://arxiv.org/html/2612.48262v1",
+      "domain": "arxiv.org",
+      "organization": "Xidian University and China Electronics Standardization Institute",
+      "published_at": "2026-12-30",
+      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment"
+    },
+    {
+      "id": "reuters-chip-factory-equipment-dec31",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-31",
+      "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+    },
+    {
+      "id": "asml-match-act-statement",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "domain": "www.investor.asml.com",
+      "organization": "ASML",
+      "published_at": "2026-12-22",
+      "title": "ASML Statement on MATCH Act"
+    },
+    {
+      "id": "samsung-sds-robot-platform-release",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050422",
+      "domain": "www.newswire.co.kr",
+      "organization": "Samsung SDS",
       "published_at": "2026-12-29",
-      "title": "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027"
+      "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 선보인다"
     },
     {
-      "id": "suzhou-m1-5000",
-      "url": "https://app.suzhou-news.cn/news/300814316",
-      "domain": "app.suzhou-news.cn",
-      "organization": "Suzhou Daily",
+      "id": "sedaily-samsung-sds-platform",
+      "url": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
+      "domain": "en.sedaily.com",
+      "organization": "Seoul Economic Daily",
       "published_at": "2026-12-29",
-      "title": "全球首个！苏企完成第5000台消费级人形机器人交付"
-    },
-    {
-      "id": "sakana-nedo-sawara",
-      "url": "https://sakana.ai/nedo-sawara/",
-      "domain": "sakana.ai",
-      "organization": "Sakana AI",
-      "published_at": "2026-12-25",
-      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜"
-    },
-    {
-      "id": "nedo-project-selection",
-      "url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
-      "domain": "www.nedo.go.jp",
-      "organization": "NEDO",
-      "published_at": "2026-12-25",
-      "title": "「ポスト5G情報通信システム基盤強化研究開発事業におけるフィジカルAIに向けたAIモデル開発の加速に関する研究開発」の実施体制の決定について"
+      "title": "Samsung SDS to Unveil Robot Orchestration Platform at CES 2027"
     }
   ]
 }

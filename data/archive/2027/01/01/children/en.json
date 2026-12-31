@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2027-01-01",
+  "issue_id": "daily-2027-01-01",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2026-12-31T21:09:12Z",
+  "title": "What happens when wind pushes a drone?",
+  "lead": "A company in Tokyo built a computer model of a construction site near a bridge in Yokohama. On screen, a person can make machines stop, and wind can change the path of a drone.",
+  "news": [
+    {
+      "id": "spacedata-daikoku-virtual-construction-and-inspection",
+      "title": "A construction site gets a test run on screen",
+      "summary": "The Japanese company Space Data built a virtual construction site near a road junction in Yokohama. It shows where machines get close to people and how wind can push a drone off course during a bridge inspection.",
+      "details": "The Japanese company Space Data made a model of a construction site near the Daikoku Junction in Yokohama. An excavator and dump trucks move around on screen. The company wanted to see what would happen if a person entered the work zone or if one truck needed to wait for the other to pass.",
+      "technical_novelty": "A character on screen can take the place of a person in the simulation.",
+      "engineering_impact": "A map marks where construction vehicles came close to people.",
+      "limitations": "The company reported a computer test. It did not fly an actual drone by the bridge in this test.",
+      "evidence_status": "Space Data described how the simulation works.",
+      "published_at": "2026-12-29",
+      "organization": "Space Data",
+      "source_ids": [
+        "spacedata-daikoku-release"
+      ],
+      "time_window": "72h",
+      "body": "The Japanese company Space Data made a model of a construction site near the Daikoku Junction in Yokohama. An excavator and dump trucks move around on screen. The company wanted to see what would happen if a person entered the work zone or if one truck needed to wait for the other to pass.\n\nA character on screen stands in for a person. When the character enters the work zone, the machines stop. Once the character leaves, they wait three seconds before moving again. The program marks places where people and machines came close. Run the experiment again with a different layout, and you can compare the two maps.\n\nA different test sends a drone, a small flying machine with propellers, to inspect a bridge. The program changes the wind to see when the drone starts to drift too far. The company tried three sizes of drone at three distances from the bridge. All nine combinations were tested on screen under conditions picked by the developers.",
+      "image": null
+    },
+    {
+      "id": "xidian-cr-vla-compressed-robot-video",
+      "title": "A robot arm works with less detailed pictures",
+      "summary": "Researchers from a Chinese university and electronics institute tested a physical robot arm with compressed pictures sent over a network. A program that used clues about the compression finished tasks more often.",
+      "details": "Researchers at a Chinese university and an electronics institute tested whether a robot arm could complete a task involving a drawer when its camera picture was less clear. The arm worked next to the drawer, but another computer connected through a network told it where to move. The team varied how much information could travel to that computer each second.",
+      "technical_novelty": "To send pictures faster, the camera computer can remove some fine detail.",
+      "engineering_impact": "The program uses what is still visible and looks for signs of compression.",
+      "limitations": "The researchers varied the network speed in a test that covered four jobs.",
+      "evidence_status": "The team described the experiment and the two programs in a research paper.",
+      "published_at": "2026-12-30",
+      "organization": "Xidian University and China Electronics Standardization Institute",
+      "source_ids": [
+        "arxiv-cr-vla"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at a Chinese university and an electronics institute tested whether a robot arm could complete a task involving a drawer when its camera picture was less clear. The arm worked next to the drawer, but another computer connected through a network told it where to move. The team varied how much information could travel to that computer each second.\n\nA large picture takes more information to send than a small one. To send many pictures in a row, a computer can compress them, so they take up less space. Some fine details can be harder to see after compression. The new program uses clues from those changes when trying to decide where the arm should go.\n\nIn the drawer test, the new program finished 12 times out of 20. The other program also learned from degraded pictures, but processed them differently and finished 3 times out of 20. The researchers gave both programs the same pattern of fast and slow connections. That let them compare the arm’s moves under the same network conditions.",
+      "image": null
+    },
+    {
+      "id": "dobot-humanoiddojo-head-camera-control",
+      "title": "A robot practices walking and using its hands together",
+      "summary": "Engineers at Dobot tested a two-legged robot in a computer simulation. With a camera on its head, the robot finished 186 of 800 attempts and stayed upright throughout the test.",
+      "details": "Engineers at Dobot used a computer model to test how a robot could walk on two legs and work with its hands. It watched through a single camera on its head. Its program also received information about where its feet and arms were. It used that information together with a written task to decide how to move next.",
+      "technical_novelty": "A camera on the head shows the robot the scene in front of it.",
+      "engineering_impact": "The program also uses the positions of the body parts when moving the arms and legs.",
+      "limitations": "The simulated robot did not fall in the main series of tests.",
+      "evidence_status": "Dobot’s team described the results in a research paper.",
+      "published_at": "2026-12-30",
+      "organization": "Dobot",
+      "source_ids": [
+        "arxiv-dobot-humanoiddojo"
+      ],
+      "time_window": "72h",
+      "body": "Engineers at Dobot used a computer model to test how a robot could walk on two legs and work with its hands. It watched through a single camera on its head. Its program also received information about where its feet and arms were. It used that information together with a written task to decide how to move next.\n\nImagine reaching for something on a shelf. If you stretch both hands too far, you can lose your balance. Taking a step or changing the way you stand might help. The robot’s feet and arms have to move together so it stays upright while it reaches.\n\nThere were 40 jobs in the main test, with 20 tries for each one. Out of 800 tries, 186 finished the entire job. The robot did not fall in that series. The researchers also kept track of how much it had done in unfinished attempts, so they could tell whether it got near the end or stopped after an early step.",
+      "image": null
+    },
+    {
+      "id": "samsung-sds-mixed-robot-fleet-platform-preview",
+      "title": "How robots hand a job over to each other",
+      "summary": "South Korea’s Samsung SDS is developing software to share work among different kinds of robots. It will reveal the name of the software at a trade show in Las Vegas in January.",
+      "details": "A South Korean company called Samsung SDS is making software to help different robots work together in a factory. One robot might bring a box and another might unpack it. A shared program would help work out which machine should act next. The company plans to reveal its name at a show in Las Vegas in January.",
+      "technical_novelty": "Different machines can use a shared schedule when they work on the same job.",
+      "engineering_impact": "Each machine can do its part while the shared program keeps track of the order.",
+      "limitations": "The company announced a trade show preview. It has yet to say which machines will work together.",
+      "evidence_status": "The developers announced the plans, which news outlets also reported.",
+      "published_at": "2026-12-29",
+      "organization": "Samsung SDS",
+      "source_ids": [
+        "samsung-sds-robot-platform-release",
+        "sedaily-samsung-sds-platform"
+      ],
+      "time_window": "72h",
+      "body": "A South Korean company called Samsung SDS is making software to help different robots work together in a factory. One robot might bring a box and another might unpack it. A shared program would help work out which machine should act next. The company plans to reveal its name at a show in Las Vegas in January.\n\nImagine setting up a school display with a friend. You bring the projects in boxes and your friend clears a table for them. If you bring another box before the table is ready, the new box has to wait somewhere. The same thing can happen to work in a factory. A shared schedule can tell a machine to wait until there is room.\n\nThe company has said it wants different types of robots to use the program. It has not said which machines will be able to receive jobs and tell the program when they finish. A signal that one machine is done can tell the next machine it is time to start.",
+      "image": null
+    },
+    {
+      "id": "reuters-china-chip-equipment-service-dependence",
+      "title": "Why a chip factory needs people who know how to fix its machines",
+      "summary": "Reuters reporters examined documents about how factories make computer chips in China. The records show that factories need both machines to work on silicon and trained people to keep them running.",
+      "details": "Reporters at Reuters examined records from factories that make computer chips in China. They found that the factories buy some machines from companies abroad. Once those machines arrive, the factories also need people who know how to look after them. Computer chips are used in many devices, including computers that work out how robots should move.",
+      "technical_novelty": "Different machines take turns working on a thin slice of silicon.",
+      "engineering_impact": "When a machine breaks down, a stage of production may have to wait until it is fixed.",
+      "limitations": "The reporters found examples from individual factories and machines.",
+      "evidence_status": "Reuters examined records of purchases, repairs and machines’ costs.",
+      "published_at": "2026-12-31",
+      "organization": "Reuters",
+      "source_ids": [
+        "reuters-chip-factory-equipment-dec31",
+        "asml-match-act-statement"
+      ],
+      "time_window": "24h",
+      "body": "Reporters at Reuters examined records from factories that make computer chips in China. They found that the factories buy some machines from companies abroad. Once those machines arrive, the factories also need people who know how to look after them. Computer chips are used in many devices, including computers that work out how robots should move.\n\nA chip starts on a thin slice of silicon. One machine helps cover it with a material that changes when light hits it. Another machine creates a pattern for the tiny connections. These jobs have to happen in order. If a machine stops working, work at that stage may have to wait for a repair or a replacement.\n\nThe records show that one chipmaker ordered five machines from a Japanese supplier. The order required experienced engineers who could look after the machines in China. The factory put that requirement in the order from the start because it expected to keep using the machines and needed somebody to fix them when problems arose.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A model lets the team change the wind",
+    "summary": "In a Japanese company’s test, a drone on screen inspects a bridge as the wind changes. The program measures how far it drifts from its path.",
+    "implications": "The team can try different distances from the bridge and compare where the small flying machine goes."
+  },
+  "sources": [
+    {
+      "id": "spacedata-daikoku-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000329.000080352.html",
+      "domain": "prtimes.com",
+      "organization": "Space Data",
+      "published_at": "2026-12-29",
+      "title": "スペースデータ、大黒ジャンクションを舞台に無人化・橋の点検・警備のシミュレーションを開発"
+    },
+    {
+      "id": "arxiv-cr-vla",
+      "url": "https://arxiv.org/html/2612.48262v1",
+      "domain": "arxiv.org",
+      "organization": "Xidian University and China Electronics Standardization Institute",
+      "published_at": "2026-12-30",
+      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment"
+    },
+    {
+      "id": "arxiv-dobot-humanoiddojo",
+      "url": "https://arxiv.org/html/2612.47654v1",
+      "domain": "arxiv.org",
+      "organization": "Dobot",
+      "published_at": "2026-12-30",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation"
+    },
+    {
+      "id": "samsung-sds-robot-platform-release",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050422",
+      "domain": "www.newswire.co.kr",
+      "organization": "Samsung SDS",
+      "published_at": "2026-12-29",
+      "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 선보인다"
+    },
+    {
+      "id": "sedaily-samsung-sds-platform",
+      "url": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
+      "domain": "en.sedaily.com",
+      "organization": "Seoul Economic Daily",
+      "published_at": "2026-12-29",
+      "title": "Samsung SDS to Unveil Robot Orchestration Platform at CES 2027"
+    },
+    {
+      "id": "reuters-chip-factory-equipment-dec31",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2026-12-31",
+      "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+    },
+    {
+      "id": "asml-match-act-statement",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "domain": "www.investor.asml.com",
+      "organization": "ASML",
+      "published_at": "2026-12-22",
+      "title": "ASML Statement on MATCH Act"
+    }
+  ]
+}
