@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2027-01-02",
+  "issue_id": "daily-2027-01-02",
+  "edition": "children",
+  "language": "en",
+  "generated_at": "2027-01-01T21:14:02Z",
+  "title": "Two robots and one ball",
+  "lead": "Two robots from Tesla ran after the same ball. The company showed them changing direction as they tried to take it from each other.",
+  "news": [
+    {
+      "id": "tesla-optimus-gen3-soccer-demo",
+      "title": "Two robots meet on the soccer field",
+      "summary": "Tesla showed two of its robots chasing one ball. The company says each robot chose its moves using its own cameras and that nobody steered it from a distance.",
+      "details": "Two robots from Tesla played soccer against each other in a video from the company. They sped up to reach the ball and bumped into each other while trying to claim it. Business Insider says their match lasted three minutes and ended 4–1.",
+      "technical_novelty": "In one video the robots run after the ball and try to take it from each other.",
+      "engineering_impact": "A robot can use its cameras to tell where the ball rolled after a kick.",
+      "limitations": "The clips do not say how many times the company repeated the test.",
+      "evidence_status": "Tesla released the videos and Business Insider also reported on the match.",
+      "published_at": "2026-12-31",
+      "organization": "Tesla",
+      "source_ids": [
+        "tesla-gen3-video",
+        "bi-tesla-gen3-video"
+      ],
+      "time_window": "72h",
+      "body": "Two robots from Tesla played soccer against each other in a video from the company. They sped up to reach the ball and bumped into each other while trying to claim it. Business Insider says their match lasted three minutes and ended 4–1.\n\nImagine kicking a ball in the park and seeing it roll to your right. You have to change where you put your next foot, even if a moment ago you were going straight. Tesla says the robots used pictures from their own cameras to work out where to step next. According to the company, nobody pressed buttons to make them turn or lift a foot.\n\nThe videos also showed work done by hand. Two robots carried a couch together, and in another clip a robot turned a large bolt with its fingers. We know the time and score for the match. Tesla gave no count of how many times the robot tried to turn the bolt or how often it succeeded.",
+      "image": null
+    },
+    {
+      "id": "nvidia-nus-memowrist-spatial-memory",
+      "title": "The robot remembered the plate behind the corn",
+      "summary": "Researchers at NVIDIA and the National University of Singapore let a robot arm save the locations of objects on a table. When the camera lost sight of the plate, the arm could use the map it had made before picking anything up.",
+      "details": "Researchers at NVIDIA and the National University of Singapore set a plate and other objects on a table. A robot arm had to pick up an object and put it in the right place. Its only camera was near the part of the arm that grips objects. The team tested whether a map made before the task would help the arm finish it.",
+      "technical_novelty": "One camera near the gripper scans the table before the arm starts work.",
+      "engineering_impact": "The map keeps the destination available when a held object blocks the view.",
+      "limitations": "The researchers compared the two approaches on 30 unfamiliar layouts.",
+      "evidence_status": "The researchers describe real robot trials in a paper released before peer review.",
+      "published_at": "2026-12-31",
+      "organization": "NVIDIA / National University of Singapore",
+      "source_ids": [
+        "arxiv-memowrist"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at NVIDIA and the National University of Singapore set a plate and other objects on a table. A robot arm had to pick up an object and put it in the right place. Its only camera was near the part of the arm that grips objects. The team tested whether a map made before the task would help the arm finish it.\n\nIn one example the arm picked up an ear of corn. The corn was now right in front of the camera, hiding the plate where it was supposed to go. If the arm had recorded the plate’s place before lifting the corn, the program could look it up on the map.\n\nThe researchers rearranged the objects. With a map, the arm finished 28 out of 30 attempts. With only its current view, it finished 17. In a separate test the program with a map practised on a computer model and then ran on the real arm. Its success rate in that test was 60%.",
+      "image": null
+    },
+    {
+      "id": "galbot-december-motion-adaptation-update",
+      "title": "How practice helped a robot get a dance right",
+      "summary": "China’s Galbot showed a two-legged robot copying a dancer. In separate tests the team looked at how recordings of a robot’s own movements could help it move closer to a target.",
+      "details": "China’s Galbot showed a two-legged robot watching a dancer, then repeating steps and doing a one-handed handstand. In a separate video the company described a test in which the team tried to make other robots move more accurately. This time they recorded the way the machines themselves moved.",
+      "technical_novelty": "One clip shows footwork and a one-handed handstand. The team took measurements on a different robot.",
+      "engineering_impact": "The researchers used recordings of a real machine to adjust the way the software moves it.",
+      "limitations": "The video with the human dancer does not tell us how long it took the robot to learn the routine.",
+      "evidence_status": "Galbot released videos and a research paper, and Humanoids Daily reported on both projects.",
+      "published_at": "2026-12-30",
+      "organization": "Galbot",
+      "source_ids": [
+        "galbot-et1-dance",
+        "galbot-ura-video",
+        "arxiv-ura",
+        "hd-galbot-motion"
+      ],
+      "time_window": "72h",
+      "body": "China’s Galbot showed a two-legged robot watching a dancer, then repeating steps and doing a one-handed handstand. In a separate video the company described a test in which the team tried to make other robots move more accurately. This time they recorded the way the machines themselves moved.\n\nImagine following a line on the floor while carrying a heavy school bag. You might put your feet down a little differently from the way you do without it. What matters for a robot, too, is how its real parts move. The team recorded two machines in action and used what they learned to adjust the control software.\n\nIn one test the team used four minutes of recordings from a difficult dance. After the adjustment, the error in the robot’s movements for that dance fell by 69% on the team’s measure. In other tests they checked movements absent from the practice recordings. The amount of error went down by 5–21% in those tests.",
+      "image": null
+    },
+    {
+      "id": "emotiv-donut-eeg-humanoid-ces-preview",
+      "title": "A headset will send a robot its instructions",
+      "summary": "Emotiv and Japan’s Donut Robotics plan to show a new way of steering a robot in Las Vegas. A person will wear sensors on their head, and a computer will try to pick out a command the person has already practised.",
+      "details": "On January 6, Emotiv and Donut Robotics plan to show a robot receiving commands from a person with sensors on their head in Las Vegas. The sensors pick up weak electrical signals at the surface of the head. A computer will try to match the signals to commands the person has practised.",
+      "technical_novelty": "Sensors on the surface of the head pick up weak electrical signals.",
+      "engineering_impact": "When software recognises a familiar pattern, it sends the matching command.",
+      "limitations": "The companies have not said how many commands the system can tell apart or how often it gets them right.",
+      "evidence_status": "The companies announced a demonstration that is still to come.",
+      "published_at": "2026-12-28",
+      "organization": "Emotiv / Donut Robotics",
+      "source_ids": [
+        "emotiv-donut-ces-announcement"
+      ],
+      "time_window": "7d",
+      "body": "On January 6, Emotiv and Donut Robotics plan to show a robot receiving commands from a person with sensors on their head in Las Vegas. The sensors pick up weak electrical signals at the surface of the head. A computer will try to match the signals to commands the person has practised.\n\nImagine agreeing on two hand signs with friends before a game. When you see a familiar sign, you know what it means. Here the software looks for familiar patterns from the person's practice. If it recognises a pattern, it sends the robot the command that goes with it.\n\nThe teams think this might help in places where someone is holding tools and the noise makes it hard to hear a voice. At the show they plan to demonstrate giving commands. The announcement gives no count of how many different instructions a person can use or how often the computer recognises them.",
+      "image": null
+    },
+    {
+      "id": "22robotics-zeals-maihama-production-launch",
+      "title": "Urayasu opens a new place to build robots",
+      "summary": "A new Japanese company in Urayasu is taking over another company’s work on two-armed robots. It plans to develop, build and check the machines in Maihama before sending them to customers.",
+      "details": "On January 1, a company called 22 Robotics opened a site in Urayasu, in Japan’s Chiba Prefecture, to build and test human-shaped robots. It took over that work from a company called ZEALS. Customers started receiving this kind of robot last October, and the new company wants to make the machines at its Maihama site.",
+      "technical_novelty": "The machine is designed for workplaces and can handle things with two arms.",
+      "engineering_impact": "The new site can check how a finished robot moves after a change to a part or its program.",
+      "limitations": "A hundred robots and ten thousand hours of operation are company goals for the financial year.",
+      "evidence_status": "The company announced the opening and set out its plans.",
+      "published_at": "2027-01-01",
+      "organization": "22 Robotics",
+      "source_ids": [
+        "22robotics-maihama-release"
+      ],
+      "time_window": "24h",
+      "body": "On January 1, a company called 22 Robotics opened a site in Urayasu, in Japan’s Chiba Prefecture, to build and test human-shaped robots. It took over that work from a company called ZEALS. Customers started receiving this kind of robot last October, and the new company wants to make the machines at its Maihama site.\n\nThe robot has two arms. Its makers intend it to handle objects in places where people already work. In Maihama the company will test the machines before sending them out. When someone changes a part or the program that controls an arm, the team can see how the change affects the finished machine.\n\nThe company wants to make a hundred robots and reach ten thousand hours of operation during the financial year. Think of a school club counting the machines its members built and then timing how long those machines ran. The company is counting those things separately too. Its opening announcement leaves open which jobs will account for most of the hours.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "Soccer robots use pictures to work out their next step",
+    "summary": "Tesla showed a match between two robots. The company says each robot used its own cameras and computer to decide how to move.",
+    "implications": "A ball can roll somewhere new after every kick. In the clip you can watch a robot change direction to follow it."
+  },
+  "sources": [
+    {
+      "id": "tesla-gen3-video",
+      "url": "https://x.com/Tesla/status/2138683271575994818",
+      "domain": "x.com",
+      "organization": "Tesla",
+      "published_at": "2026-12-31",
+      "title": "Optimus Gen 3 soccer demonstration"
+    },
+    {
+      "id": "bi-tesla-gen3-video",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2027-01-01",
+      "title": "Tesla posts first videos of new Optimus humanoids playing a soccer match"
+    },
+    {
+      "id": "arxiv-memowrist",
+      "url": "https://arxiv.org/html/2612.49995v1",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA / National University of Singapore",
+      "published_at": "2026-12-31",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera"
+    },
+    {
+      "id": "galbot-et1-dance",
+      "url": "https://www.youtube.com/watch?v=x-s2Q20du_I",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot ET1: Learns Autonomously Through Interaction"
+    },
+    {
+      "id": "galbot-ura-video",
+      "url": "https://www.youtube.com/watch?v=_8vJ4084mfw",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot Introduces AstraBrain URA"
+    },
+    {
+      "id": "arxiv-ura",
+      "url": "https://arxiv.org/html/2612.29055v1",
+      "domain": "arxiv.org",
+      "organization": "Galbot and collaborators",
+      "published_at": "2026-12-17",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes"
+    },
+    {
+      "id": "hd-galbot-motion",
+      "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-31",
+      "title": "Galbot Shows ET1 Copying a Breakdancer and Details a Method for Fixing Moves in Minutes"
+    },
+    {
+      "id": "emotiv-donut-ces-announcement",
+      "url": "https://www.emotiv.com/blog/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027",
+      "domain": "www.emotiv.com",
+      "organization": "Emotiv / Donut Robotics",
+      "published_at": "2026-12-28",
+      "title": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027"
+    },
+    {
+      "id": "22robotics-maihama-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000197319.html",
+      "domain": "prtimes.com",
+      "organization": "22世紀ロボティクス株式会社",
+      "published_at": "2027-01-01",
+      "title": "22世紀ロボティクス株式会社発足。舞浜製作所を開所し、設立趣意書を発表。準国産ヒューマノイド「D1」の社会実装へ。"
+    }
+  ]
+}
