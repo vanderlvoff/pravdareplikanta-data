@@ -2,168 +2,186 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2027-01-01",
-  "issue_id": "daily-2027-01-01",
+  "issue_date": "2027-01-02",
+  "issue_id": "daily-2027-01-02",
   "edition": "enthusiast",
   "language": "en",
-  "generated_at": "2026-12-31T21:09:12Z",
-  "title": "When the wind pushes a virtual drone",
-  "lead": "Tokyo-based Space Data placed an imagined construction site near Yokohama’s Daikoku Junction in a simulation. Planners can change vehicle layouts and vary the wind during a model bridge inspection.",
+  "generated_at": "2027-01-01T21:14:02Z",
+  "title": "Why give a robot arm a map?",
+  "lead": "A robot arm lifts an ear of corn and loses sight of its plate. Researchers at NVIDIA and the National University of Singapore tested whether a map made before the task could help the arm finish the move.",
   "news": [
     {
-      "id": "spacedata-daikoku-virtual-construction-and-inspection",
-      "title": "Space Data models construction work and bridge inspections in Yokohama",
-      "summary": "Tokyo-based Space Data built a simulation of a hypothetical construction site near the Daikoku Junction in Yokohama. It lets planners examine the movements of five construction machines and how wind affects a drone inspecting a bridge.",
-      "details": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.",
-      "technical_novelty": "The simulation computes vehicle movements, stops when a person enters the work area and wind-driven drift for the drone.",
-      "engineering_impact": "Planners can vary where workers and machinery go or change the flight conditions, then compare the simulated runs.",
-      "limitations": "The reported limits apply to the models and scenarios used. Field trials are outside the published results.",
-      "evidence_status": "Space Data announced the simulation and reported example results.",
-      "published_at": "2026-12-29",
-      "organization": "Space Data",
-      "source_ids": [
-        "spacedata-daikoku-release"
-      ],
-      "time_window": "72h",
-      "body": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.\n\nFive virtual vehicles share the construction site: an excavator, two dump trucks, a bulldozer and a roller. The two trucks take turns so that they do not meet in the passage. When a simulated person enters the work zone, the machines stop. They resume three seconds after the person leaves. The software marks places where people and equipment frequently come near each other. A planner can compare where those events occur after changing the layout.\n\nFor the inspection scenario, the simulation calculates thrust from the drone’s four propellers and how far the wind pushes it off course. The company tried three drone sizes at three distances from the bridge. The simulator rated flight for the medium model, a drone with a diagonal of 0.9 meters, as suitable at wind speeds up to ten meters per second, cautionary at twelve to fourteen, and unsuitable at sixteen or higher. These results depend on the model parameters.\n\nWind matters in this model because the drone can drift away from its planned line. A change in the size of the drone or its distance from the bridge changes how much room it has for that movement. Space Data tried all nine combinations of the selected sizes and distances.",
-      "image": null
-    },
-    {
-      "id": "dobot-humanoiddojo-head-camera-control",
-      "title": "How a simulated robot stays upright while working with its hands",
-      "summary": "Dobot tested a virtual two-legged robot using a head camera and readings about its body position. It stayed upright in the main series of tests and completed 186 out of 800 attempts.",
-      "details": "Dobot tested a control program for a simulated two-legged robot that had to walk, balance and handle objects. The program used one image stream from a head camera, a written task and readings about the positions of the robot’s body parts. In the main HumanoidDojo test suite, the robot completed 186 of 800 attempts. The authors recorded no falls in that series.",
-      "technical_novelty": "The model coordinates movements of the body and hands from a written instruction, an image and the robot’s physical state.",
-      "engineering_impact": "Body position readings complement the head camera when the controller selects steps and reaches.",
-      "limitations": "The reported results cover a simulated robot and a specified set of rooms and tasks.",
-      "evidence_status": "Dobot published the method and measurements in a preprint.",
-      "published_at": "2026-12-30",
-      "organization": "Dobot",
-      "source_ids": [
-        "arxiv-dobot-humanoiddojo"
-      ],
-      "time_window": "72h",
-      "body": "Dobot tested a control program for a simulated two-legged robot that had to walk, balance and handle objects. The program used one image stream from a head camera, a written task and readings about the positions of the robot’s body parts. In the main HumanoidDojo test suite, the robot completed 186 of 800 attempts. The authors recorded no falls in that series.\n\nThe experiments used a model of the Unitree G1 humanoid in the MuJoCo simulator. The main evaluation covered forty tasks in four types of indoor setting, including an apartment and a factory area. Each task was tried twenty times, for up to three minutes per attempt. Only completed tasks counted as successes. A separate score that also awarded credit for reaching intermediate steps was 38.34 percent. It showed how far the robot got even if it seldom reached the final goal.\n\nThe team adapted a model that processes images and language using demonstrations from the task suite. It did not pretrain on external robot movement recordings. The part of the model responsible for movement generates short sequences of commands to coordinate the legs, torso and hands. At test time the simulated robot saw through its head camera, so there was no additional close view from a wrist camera.\n\nWhen a robot uses both hands, it still needs to stay upright while reaching for an object. This one stayed upright in all the main trials and finished fewer than a quarter of them. Those two counts separate staying upright from completing a task with the hands.",
-      "image": null
-    },
-    {
-      "id": "xidian-cr-vla-compressed-robot-video",
-      "title": "What a robot can see in compressed pictures",
-      "summary": "Researchers at two Chinese institutions tested a robot arm controlled over a network using compressed camera views. A program that took the effects of compression into account finished more tasks when network capacity varied.",
-      "details": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.",
-      "technical_novelty": "The model uses signs of compression in both image processing and movement generation.",
-      "engineering_impact": "The approach helps retain details needed for grasping while sending almost the same amount of data.",
-      "limitations": "The gain was measured on one setup and four tasks with controlled changes in network capacity.",
-      "evidence_status": "The researchers report the setup and results in a preprint.",
-      "published_at": "2026-12-30",
-      "organization": "Xidian University and China Electronics Standardization Institute",
-      "source_ids": [
-        "arxiv-cr-vla"
-      ],
-      "time_window": "72h",
-      "body": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.\n\nThe main camera and a wrist camera both sent ten frames per second, at 640 by 480 pixels. A computer on the robot encoded the pictures, and a server calculated the arm’s movements. The researchers set up a gateway between them and changed the upload limit every five seconds, between 1.81 and 3.61 megabits per second. Each model experienced the same recorded pattern of network changes, which made their results comparable.\n\nThe new model identifies signs of compression and uses them to improve its internal representation of the scene. It also takes these signs into account when choosing movements. On a drawer task, for instance, it finished 12 of 20 attempts, compared with 3 of 20 for the comparison model. Both used 50 training demonstrations per task. The average amount of data sent per second was almost the same.\n\nA drawer is a useful example because seeing its outline is easier than moving the gripper to the handle. The model that took compression into account finished that job more often. Both programs faced the same recorded ups and downs in network capacity, so they had the same link conditions.",
-      "image": null
-    },
-    {
-      "id": "reuters-china-chip-equipment-service-dependence",
-      "title": "Reuters traces Chinese chip factories’ dependence on imported equipment",
-      "summary": "Reuters reviewed more than fifty Chinese records that show how chipmakers depend on imported machinery and the people who maintain it. Examples include Japanese machines that handle coatings on wafer surfaces and a Dutch machine that prints circuit patterns onto silicon.",
-      "details": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.",
-      "technical_novelty": "The records show dependencies at different stages of manufacturing, from obtaining equipment to keeping it running.",
-      "engineering_impact": "Availability of service engineers and parts affects whether a factory can continue producing chips on an existing line.",
-      "limitations": "The reporting covers individual transactions and valuations. It does not measure future output losses.",
-      "evidence_status": "Reuters reviewed corporate records and sought comments from the companies concerned.",
+      "id": "nvidia-nus-memowrist-spatial-memory",
+      "title": "A wrist camera gives a robot arm a map to work from",
+      "summary": "Researchers at NVIDIA and the National University of Singapore tested a robot arm that builds a 3D map of its table with one wrist camera. Across 30 unfamiliar layouts, the same base model succeeded in 93.3% of trials with the map and 56.7% using the live wrist view.",
+      "details": "Researchers at NVIDIA and the National University of Singapore tested MemoWrist on a robot arm equipped with one camera near its gripper. Before starting a task, the arm scans the table to build a three-dimensional map. When the arm or a held object blocks the camera, the controller can use the locations recorded earlier. The authors tested the setup on tasks involving objects arranged in layouts the robot had never encountered.",
+      "technical_novelty": "The MemoWrist control method builds a map before the task and lets the arm consult it for objects outside its current field of view.",
+      "engineering_impact": "The approach can remove the need for external cameras in the tested setup, provided the robot can scan a new layout first.",
+      "limitations": "The physical comparison covers 30 layouts. Training in simulation and testing the same map-based model on the real arm yielded 60%.",
+      "evidence_status": "Research preprint with physical trials and separate simulation experiments.",
       "published_at": "2026-12-31",
-      "organization": "Reuters",
+      "organization": "NVIDIA / National University of Singapore",
       "source_ids": [
-        "reuters-chip-factory-equipment-dec31",
-        "asml-match-act-statement"
+        "arxiv-memowrist"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at NVIDIA and the National University of Singapore tested MemoWrist on a robot arm equipped with one camera near its gripper. Before starting a task, the arm scans the table to build a three-dimensional map. When the arm or a held object blocks the camera, the controller can use the locations recorded earlier. The authors tested the setup on tasks involving objects arranged in layouts the robot had never encountered.\n\nThe paper gives a concrete example. Once the arm lifts an ear of corn, the corn blocks the camera’s view of the destination plate. The controller using the live picture alone fails to locate that plate in the example. With a map, the arm can still act on information recorded before the corn was picked up. Both kinds of information come from the same camera, but they describe the scene at different moments.\n\nIn the physical comparison, the authors held the base control model fixed. It completed 28 of 30 attempts with the map, or 93.3%, and 17 of 30 from the wrist view alone, or 56.7%. Both versions used real setup data for training. In a separate set of trials, the map-based version trained in simulation and tested on the real arm scored 60%.\n\nIt is worth following the plate through the corn example. The arm sees the plate at first, loses sight of it when it lifts the corn, and still has to reach the right spot. That brief stretch when the plate is hidden is where a saved position makes a practical difference.",
+      "image": null
+    },
+    {
+      "id": "tesla-optimus-gen3-soccer-demo",
+      "title": "Two Tesla robots chase the same ball",
+      "summary": "Tesla released footage of its third-generation Optimus humanoids in a soccer match and in object-handling tasks. The company says the movements on display used the robots’ own cameras and computers, without an operator steering them remotely.",
+      "details": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.",
+      "technical_novelty": "The videos show robots of the same model pursuing a ball, carrying a couch together and handling smaller objects.",
+      "engineering_impact": "The clips illustrate walking and handling. A repeatability assessment would need repeated trials under defined conditions.",
+      "limitations": "Tesla is the source of the claim about autonomous control. The footage does not document the number of attempts or failures.",
+      "evidence_status": "Tesla demonstration covered by Business Insider, with no independently measured autonomy results provided.",
+      "published_at": "2026-12-31",
+      "organization": "Tesla",
+      "source_ids": [
+        "tesla-gen3-video",
+        "bi-tesla-gen3-video"
+      ],
+      "time_window": "72h",
+      "body": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.\n\nOn the field, kicking the ball changes where the robot needs to step. The other player can block the view of the ball or get in the way. The clip shows both machines running, dribbling and making contact as they compete for possession. Business Insider reports that their one-on-one game lasted three minutes and finished 4–1. The game shows how the robots turn and step around each other, though it gives no repeated trials of the same manoeuvre.\n\nIn another scene, a robot uses its hand to turn a large bolt. Tesla’s artificial intelligence lead, Ashok Elluswamy, said the new version has more degrees of freedom in its hands and torso. A degree of freedom is an independent way a part of the mechanism can move. The number of available movements affects how the machine can position its hand and fingers around an object.\n\nA moving ball calls for a timely step. Turning a bolt calls for positioning a hand so the fingers stay in contact as the bolt turns. Watching those two clips side by side makes it easier to spot the separate skills. Tesla did not say how many turns the robot managed in repeated bolt trials.",
+      "image": null
+    },
+    {
+      "id": "galbot-december-motion-adaptation-update",
+      "title": "Galbot shows a dancing robot and a way to correct robot motion",
+      "summary": "China’s Galbot showed its two-legged ET1 copying a dancer. In a separate video it presented a motion adjustment method that its researchers tested on Unitree G1 robots and documented in a preprint.",
+      "details": "China’s Galbot released two videos about the movement of two-legged robots at the end of December. One shows its ET1 watching a breakdancer, then repeating footwork, moves on the floor and a one-handed handstand. The second explains a way to adjust a controller to the mechanics of a particular machine. Measurements for that work were taken on two Unitree G1 robots and documented in a separate paper.",
+      "technical_novelty": "The URA method updates a controller using motion recorded on a physical robot, following preparation in simulation.",
+      "engineering_impact": "On the G1 robots used in the experiments, adjustment improved tracking, including for motions absent from the recordings used for calibration.",
+      "limitations": "The edited ET1 video gives no training time. The numerical measurements come from separate trials on Unitree G1 robots.",
+      "evidence_status": "Galbot demonstrations and a research preprint, also covered by Humanoids Daily.",
+      "published_at": "2026-12-30",
+      "organization": "Galbot",
+      "source_ids": [
+        "galbot-et1-dance",
+        "galbot-ura-video",
+        "arxiv-ura",
+        "hd-galbot-motion"
+      ],
+      "time_window": "72h",
+      "body": "China’s Galbot released two videos about the movement of two-legged robots at the end of December. One shows its ET1 watching a breakdancer, then repeating footwork, moves on the floor and a one-handed handstand. The second explains a way to adjust a controller to the mechanics of a particular machine. Measurements for that work were taken on two Unitree G1 robots and documented in a separate paper.\n\nThe researchers first prepared a model using 61 simulated humanoid designs. Then they used short recordings of the real robot in motion to capture how its hardware responded and update the controller. This is one approach to transferring a controller from simulation to hardware. Virtual preparation establishes how to perform a range of moves, and real recordings show how closely a specific machine carries them out.\n\nIn the G1 tests, the authors used five to ten minutes of physical recordings for adjustment. They then tested motions that were absent from those recordings. Across twelve settings, they reported a reduction of 5–21% in tracking error measured in world coordinates. In a separate test of a specialist controller performing a demanding dance on a worn G1, four minutes of recordings reduced global tracking error on that same dance by 69%.\n\nThe human dancer in the first clip shows what a movement should look like. A recording from the robot itself shows what the machine did with a command. Galbot does not give the time ET1 needed to learn the filmed routine. The four-minute figure comes from recordings of the G1 already performing its dance.",
+      "image": null
+    },
+    {
+      "id": "emotiv-donut-eeg-humanoid-ces-preview",
+      "title": "A headset demonstration will let an operator steer a humanoid",
+      "summary": "Emotiv and Japan’s Donut Robotics plan to demonstrate a headset-controlled humanoid on January 6 in Las Vegas. Sensors will measure electrical activity from the operator’s scalp, and software will look for patterns associated with commands the operator has practised.",
+      "details": "Emotiv and Tokyo-based Donut Robotics are planning a January 6 demonstration at the CES technology show in Las Vegas. An operator will wear a headset whose sensors pick up electrical signals from the scalp. Software will recognise selected patterns and translate them into commands for a humanoid. The companies have scheduled a second demonstration the following day.",
+      "technical_novelty": "The headset uses electroencephalography to match known activity patterns to commands the robot can carry out.",
+      "engineering_impact": "The companies are exploring jobs where hands might be occupied and voice commands hard to hear.",
+      "limitations": "The advance announcement gives no latency, recognition accuracy or number of available commands. The demonstration is still planned.",
+      "evidence_status": "Joint announcement by the headset and robot developers.",
+      "published_at": "2026-12-28",
+      "organization": "Emotiv / Donut Robotics",
+      "source_ids": [
+        "emotiv-donut-ces-announcement"
+      ],
+      "time_window": "7d",
+      "body": "Emotiv and Tokyo-based Donut Robotics are planning a January 6 demonstration at the CES technology show in Las Vegas. An operator will wear a headset whose sensors pick up electrical signals from the scalp. Software will recognise selected patterns and translate them into commands for a humanoid. The companies have scheduled a second demonstration the following day.\n\nThe sensors measure weak electrical activity from the surface of the head, using a technique called electroencephalography. To work as a control input, the software looks for a match with patterns previously associated with the operator’s practised intentions. When it finds a match, the system sends the corresponding instruction to the robot. The demonstration is planned around an operator who gives commands without speaking or using a joystick or touchscreen.\n\nThe announcement suggests noisy workplaces, where a spoken command can be hard to hear and a person may already be holding tools. It also describes trials of the robot itself for inspection and security at Japanese construction sites. The companies want to pair a new way of issuing commands with a robot Donut Robotics is already trying out at worksites. They did not describe using the headset in those trials.\n\nA viewer can watch which commands the operator gives more than once, and how long it takes the robot to respond. The advance announcement gives neither the size of the command set nor the proportion of commands recognised. Those measures would help determine which jobs the interface might suit.",
+      "image": null
+    },
+    {
+      "id": "22robotics-zeals-maihama-production-launch",
+      "title": "A plant in Urayasu takes on Japan’s D1 humanoid",
+      "summary": "Japan’s 22 Robotics took over the robotics business of ZEALS and opened a production site in Maihama on January 1. The company plans to build and test its compact two-armed D1 robot there before shipping it to customers.",
+      "details": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.",
+      "technical_novelty": "The Urayasu site brings together development, manufacturing and product testing.",
+      "engineering_impact": "The announced starting price is ¥5 million. The announcement does not specify integration costs at a customer site.",
+      "limitations": "Production of 100 humanoids and 10,000 operating hours are company targets for fiscal 2026.",
+      "evidence_status": "Company announcement covering the opening and production plans.",
+      "published_at": "2027-01-01",
+      "organization": "22 Robotics",
+      "source_ids": [
+        "22robotics-maihama-release"
       ],
       "time_window": "24h",
-      "body": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.\n\nOne case concerns Shanghai Jita Semiconductor, which awarded Japan’s Tokyo Electron a contract for five machines. They handle light-sensitive coatings used during the manufacture of chips on silicon wafers. The tender required experienced service engineers in China. Another record concerns a machine made by the Dutch supplier ASML. It prints circuit patterns onto silicon and operates at a Beijing site belonging to chipmaker SMIC. Its original book cost was 516 million yuan. Appraisers estimated its replacement cost at 821 million yuan as of August 2025.\n\nThe figures refer to different ways of valuing a single machine. Reuters says the appraisers could not obtain quotes directly from equipment makers and that installing complex equipment requires help from its manufacturer. The reporting connects those dependencies to forthcoming United States restrictions that would affect servicing and resale of equipment already in China as well as new shipments. ASML separately expressed concern that the legislation could make it harder to meet its servicing commitments in China.\n\nDifferent machines add and process a pattern on the same wafer at different stages. When one stage is held up, the next has to wait. The documents examined by Reuters show why the people who know how to install a replacement machine can be as important as the machine itself.",
-      "image": null
-    },
-    {
-      "id": "samsung-sds-mixed-robot-fleet-platform-preview",
-      "title": "Samsung SDS plans shared management for different kinds of robots",
-      "summary": "South Korea’s Samsung SDS will reveal the name of a robot coordination platform at a January trade show in Las Vegas. It plans to manage different kinds of robots operating in a production process through one system.",
-      "details": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.",
-      "technical_novelty": "The platform will coordinate machines that have different roles and capabilities.",
-      "engineering_impact": "A shared scheduling layer can link robot movements to the order of production operations.",
-      "limitations": "The announcement describes the intended application and a trade show debut. It gives no supported models, interfaces or deployment results.",
-      "evidence_status": "Samsung SDS announced its plans, which Seoul Economic Daily also reported.",
-      "published_at": "2026-12-29",
-      "organization": "Samsung SDS",
-      "source_ids": [
-        "samsung-sds-robot-platform-release",
-        "sedaily-samsung-sds-platform"
-      ],
-      "time_window": "72h",
-      "body": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.\n\nCoordinating robots becomes important when separate machines already know how to do their own jobs. A mobile robot could move a container, for instance, and a different machine could work on the contents at a station. In that illustrative case, shared scheduling means tracking when the station is ready, which machine is available and what to do with waiting jobs if a step is interrupted. Each machine could still use its own program to perform the physical work.\n\nSamsung SDS describes a common system for operating different robots. What a customer gains will depend on what information the robots can share about their state and how the software sends instructions to them. The company is showing the robot initiative alongside computing infrastructure and security and other uses of automation. It has not published a list of supported machines or details about connecting equipment already on a production line.\n\nA cart and a work station have separate jobs. Even when each is working properly, they still need to know when to begin so that work does not get stuck between them. Coordinating those handoffs is the problem Samsung SDS wants to address.",
+      "body": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.\n\nThe supplier designed D1 for spaces already used by people. It describes a robot with two arms for handling objects, navigation without continuous human control and the ability to converse. The Maihama site will bring together hardware and software development, assembly, quality control and testing before shipment. Keeping these jobs at one site gives the developer a place to assess how a design change affects the assembled machine.\n\nThe advertised starting price is ¥5 million. By the end of fiscal 2026, the company aims to produce 100 humanoids and record 10,000 operating hours. Those targets measure different things: how many machines can be made, and how long machines can operate. The opening announcement does not break the planned hours down by job or by installation.\n\nBuilding a robot and seeing it carry out the same job for hours call for different checks. The new site is meant to test units before shipping, while the company’s hours target tracks how long the robots run. A breakdown by job would show where that time actually goes and how often workers have to step in.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Wind can push a simulated drone outside its path",
-    "summary": "Space Data’s model computes propeller thrust and wind effects. The company tested three drone sizes at three distances from the bridge.",
-    "implications": "Changing those two inputs gives nine combinations to compare in the simulated inspection."
+    "title": "A robot arm can keep track of a place it can no longer see",
+    "summary": "When the corn blocked the wrist camera, the map still held the plate’s location. The map-equipped arm finished 28 out of 30 attempts on the researchers’ unfamiliar layouts.",
+    "implications": "The stored position is useful when something blocks the view. The arm needs a chance to scan the scene first."
   },
   "sources": [
     {
-      "id": "spacedata-daikoku-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000329.000080352.html",
-      "domain": "prtimes.com",
-      "organization": "Space Data",
-      "published_at": "2026-12-29",
-      "title": "スペースデータ、大黒ジャンクションを舞台に無人化・橋の点検・警備のシミュレーションを開発"
-    },
-    {
-      "id": "arxiv-dobot-humanoiddojo",
-      "url": "https://arxiv.org/html/2612.47654v1",
+      "id": "arxiv-memowrist",
+      "url": "https://arxiv.org/html/2612.49995v1",
       "domain": "arxiv.org",
-      "organization": "Dobot",
-      "published_at": "2026-12-30",
-      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation"
-    },
-    {
-      "id": "arxiv-cr-vla",
-      "url": "https://arxiv.org/html/2612.48262v1",
-      "domain": "arxiv.org",
-      "organization": "Xidian University and China Electronics Standardization Institute",
-      "published_at": "2026-12-30",
-      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment"
-    },
-    {
-      "id": "reuters-chip-factory-equipment-dec31",
-      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
-      "domain": "www.reuters.com",
-      "organization": "Reuters",
+      "organization": "NVIDIA / National University of Singapore",
       "published_at": "2026-12-31",
-      "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera"
     },
     {
-      "id": "asml-match-act-statement",
-      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "domain": "www.investor.asml.com",
-      "organization": "ASML",
-      "published_at": "2026-12-22",
-      "title": "ASML Statement on MATCH Act"
+      "id": "tesla-gen3-video",
+      "url": "https://x.com/Tesla/status/2138683271575994818",
+      "domain": "x.com",
+      "organization": "Tesla",
+      "published_at": "2026-12-31",
+      "title": "Optimus Gen 3 soccer demonstration"
     },
     {
-      "id": "samsung-sds-robot-platform-release",
-      "url": "https://www.newswire.co.kr/newsRead.php?no=1050422",
-      "domain": "www.newswire.co.kr",
-      "organization": "Samsung SDS",
-      "published_at": "2026-12-29",
-      "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 선보인다"
+      "id": "bi-tesla-gen3-video",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2027-01-01",
+      "title": "Tesla posts first videos of new Optimus humanoids playing a soccer match"
     },
     {
-      "id": "sedaily-samsung-sds-platform",
-      "url": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
-      "domain": "en.sedaily.com",
-      "organization": "Seoul Economic Daily",
-      "published_at": "2026-12-29",
-      "title": "Samsung SDS to Unveil Robot Orchestration Platform at CES 2027"
+      "id": "galbot-et1-dance",
+      "url": "https://www.youtube.com/watch?v=x-s2Q20du_I",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot ET1: Learns Autonomously Through Interaction"
+    },
+    {
+      "id": "galbot-ura-video",
+      "url": "https://www.youtube.com/watch?v=_8vJ4084mfw",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot Introduces AstraBrain URA"
+    },
+    {
+      "id": "arxiv-ura",
+      "url": "https://arxiv.org/html/2612.29055v1",
+      "domain": "arxiv.org",
+      "organization": "Galbot and collaborators",
+      "published_at": "2026-12-17",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes"
+    },
+    {
+      "id": "hd-galbot-motion",
+      "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-31",
+      "title": "Galbot Shows ET1 Copying a Breakdancer and Details a Method for Fixing Moves in Minutes"
+    },
+    {
+      "id": "emotiv-donut-ces-announcement",
+      "url": "https://www.emotiv.com/blog/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027",
+      "domain": "www.emotiv.com",
+      "organization": "Emotiv / Donut Robotics",
+      "published_at": "2026-12-28",
+      "title": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027"
+    },
+    {
+      "id": "22robotics-maihama-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000197319.html",
+      "domain": "prtimes.com",
+      "organization": "22世紀ロボティクス株式会社",
+      "published_at": "2027-01-01",
+      "title": "22世紀ロボティクス株式会社発足。舞浜製作所を開所し、設立趣意書を発表。準国産ヒューマノイド「D1」の社会実装へ。"
     }
   ]
 }

@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2027-01-02",
+  "issue_id": "daily-2027-01-02",
+  "edition": "children",
+  "language": "ja",
+  "generated_at": "2027-01-01T21:14:02Z",
+  "title": "ロボット2台、ボールは一つ",
+  "lead": "テスラのロボット2台が、同じボールを追いかけました。相手からボールを取ろうとして、走る向きや足の出し方が変わります。",
+  "news": [
+    {
+      "id": "tesla-optimus-gen3-soccer-demo",
+      "title": "ロボット2台がサッカーで対戦",
+      "summary": "米テスラが、2台のロボットで一つのボールを取り合う映像を公開しました。テスラによると、それぞれのロボットは自分のカメラの映像を使って動き、人は遠くから操作していません。",
+      "details": "米テスラが公開した映像では、ロボット2台がサッカーで対戦しました。ボールを追って走り、取り合いの途中で相手とぶつかる場面もあります。Business Insiderによると、試合は3分間で、得点は4対1でした。",
+      "technical_novelty": "映像では、ロボットが走ってボールを追い、相手から取り返そうとします。",
+      "engineering_impact": "カメラの映像を使うと、けった後にボールがどこへ転がったかを調べられます。",
+      "limitations": "同じ試合を何回くり返したかは分かりません。",
+      "evidence_status": "テスラが出した映像です。Business Insiderも試合について伝えました。",
+      "published_at": "2026-12-31",
+      "organization": "Tesla",
+      "source_ids": [
+        "tesla-gen3-video",
+        "bi-tesla-gen3-video"
+      ],
+      "time_window": "72h",
+      "body": "米テスラが公開した映像では、ロボット2台がサッカーで対戦しました。ボールを追って走り、取り合いの途中で相手とぶつかる場面もあります。Business Insiderによると、試合は3分間で、得点は4対1でした。\n\n公園でボールをけったら、思ったより右に転がったとします。まっすぐ走るつもりでも、次の一歩は右へ出さなければ追いつきません。今回のロボットも、ボールや相手が動くたびに次の動きを決めます。テスラによると、そのために使ったのはそれぞれのロボットのカメラと、体の中にあるコンピューターです。遠くの人がボタンをおして足を動かしたり、向きを変えたりしたわけではないと説明しています。\n\n別の場面では、2台がいっしょにソファを運びました。手の指で、大きなねじを回す場面もあります。試合については長さと得点が分かっています。ねじについては、指が外れないようにどんな持ち方をしたのかを映像から観察できますが、何回試して何回うまく回せたかは発表されていません。",
+      "image": null
+    },
+    {
+      "id": "nvidia-nus-memowrist-spatial-memory",
+      "title": "トウモロコシでかくれた皿を思い出す",
+      "summary": "NVIDIAとシンガポール国立大学の研究者は、ロボットのうでに、机の上の物がどこにあるかを記録させました。カメラに皿が写らなくなっても、先に作った地図があれば、皿の場所が分かります。",
+      "details": "NVIDIAとシンガポール国立大学の研究者が、机の上に皿やいくつかの物を置きました。ロボットのうでの仕事は、物をつかんで決められた場所に置くことです。カメラは物をつかむ部分の近くに1台だけあります。研究者は、作業の前に机を見回して地図を作ると、仕事がうまくいくかを調べました。",
+      "technical_novelty": "作業の前に、物をつかむ部分の近くにあるカメラ1台で机の上を見回します。",
+      "engineering_impact": "つかんだ物でカメラの前がふさがっても、置き場所は地図に残ります。",
+      "limitations": "研究者は物の並べ方を変えて、初めての並べ方30通りで比べました。",
+      "evidence_status": "研究者が公開した論文には、実際のロボットのうでで試した結果が載っています。",
+      "published_at": "2026-12-31",
+      "organization": "NVIDIA / National University of Singapore",
+      "source_ids": [
+        "arxiv-memowrist"
+      ],
+      "time_window": "72h",
+      "body": "NVIDIAとシンガポール国立大学の研究者が、机の上に皿やいくつかの物を置きました。ロボットのうでの仕事は、物をつかんで決められた場所に置くことです。カメラは物をつかむ部分の近くに1台だけあります。研究者は、作業の前に机を見回して地図を作ると、仕事がうまくいくかを調べました。\n\n試した作業の一つでは、うでがトウモロコシを持ち上げました。すると、トウモロコシがカメラの前に来て、置くはずの皿が見えなくなりました。地図があれば、見えなくなる前に記録した皿の場所を、プログラムが調べることができます。\n\n研究者は机の上の物の並べ方を変え、初めての並べ方で試しました。地図を使うと30回のうち28回、カメラに今写っている映像だけを使うと30回のうち17回、最後まで仕事ができました。別の試験では、地図を使うプログラムに、コンピューターの中で作った机で練習させてから、実際のうでを動かしました。その試験で仕事ができた割合は60％でした。研究者はこの方法にMemoWristという名前を付けました。",
+      "image": null
+    },
+    {
+      "id": "galbot-december-motion-adaptation-update",
+      "title": "ロボットはどうやってダンスのずれを直す？",
+      "summary": "中国のGalbotが、二本足のロボットがダンサーの動きをまねる映像を出しました。別の試験では、ロボット自身の動きを記録すると、お手本に近づけるかを調べました。",
+      "details": "中国のGalbotが公開した映像では、二本足のロボットがダンサーのステップをまねし、片手で逆立ちをしました。会社は別の映像で、ほかのロボットの動きをお手本に近づけるための研究も紹介しました。その研究では、ロボット自身がどう動いたかを記録しました。",
+      "technical_novelty": "映像にはステップや片手で逆立ちする場面があります。ずれを測ったのは別のロボットです。",
+      "engineering_impact": "実際に動いた記録を使い、プログラムが出す指示を調整しました。",
+      "limitations": "ダンサーのまねをする映像では、動きを覚えるのにかかった時間を明らかにしていません。",
+      "evidence_status": "Galbotの映像と研究チームの論文がもとです。Humanoids Dailyも二つの取り組みを伝えました。",
+      "published_at": "2026-12-30",
+      "organization": "Galbot",
+      "source_ids": [
+        "galbot-et1-dance",
+        "galbot-ura-video",
+        "arxiv-ura",
+        "hd-galbot-motion"
+      ],
+      "time_window": "72h",
+      "body": "中国のGalbotが公開した映像では、二本足のロボットがダンサーのステップをまねし、片手で逆立ちをしました。会社は別の映像で、ほかのロボットの動きをお手本に近づけるための研究も紹介しました。その研究では、ロボット自身がどう動いたかを記録しました。\n\n重いランドセルを持って、ゆかに引いた線の上を歩くとします。何も持っていないときとは、足の着き方や体のかたむき方が少し変わるかもしれません。ロボットを動かす場合も、コンピューターで考えた計画と、実際に体の部品が動くようすには違いが出ます。研究者は2台のロボットから記録を取り、動きを決めるプログラムを調整しました。\n\nある試験では、難しいダンスを踊るロボットの動きを4分間ぶん使いました。調整した後、そのダンスでお手本とのずれを表す数は69％小さくなりました。別の試験では、調整に使った記録に入っていない動きも試しました。そちらでは、試した条件によってずれが5〜21％小さくなりました。",
+      "image": null
+    },
+    {
+      "id": "emotiv-donut-eeg-humanoid-ces-preview",
+      "title": "頭のセンサーを使ってロボットに指示を出す",
+      "summary": "米国のエモティブと日本のドーナッツロボティクスが、新しいロボットの動かし方をラスベガスで見せる予定です。人が頭にセンサーを着けると、コンピューターが信号を調べて、先に練習しておいた指示を見分けます。",
+      "details": "1月6日、米国のエモティブと日本のドーナッツロボティクスが、頭のセンサーでロボットに指示を出すところをラスベガスで見せる予定です。センサーで測るのは、脳（のう）が活動するときの弱い電気の信号です。人が前もって練習した指示を、コンピューターが信号から見分けられるかを実演します。",
+      "technical_novelty": "頭の表面に着けるセンサーが、弱い電気の信号を測ります。",
+      "engineering_impact": "プログラムは覚えていた信号の並び方を見つけると、決められた指示を送ります。",
+      "limitations": "何種類の指示が分かるのかや、どれくらい正しく区別できるかはまだ発表されていません。",
+      "evidence_status": "2社がこれから行う実演について発表しました。",
+      "published_at": "2026-12-28",
+      "organization": "Emotiv / Donut Robotics",
+      "source_ids": [
+        "emotiv-donut-ces-announcement"
+      ],
+      "time_window": "7d",
+      "body": "1月6日、米国のエモティブと日本のドーナッツロボティクスが、頭のセンサーでロボットに指示を出すところをラスベガスで見せる予定です。センサーで測るのは、脳（のう）が活動するときの弱い電気の信号です。人が前もって練習した指示を、コンピューターが信号から見分けられるかを実演します。\n\n友だちとの遊びで、始める前に二つの合図を決めたとします。みんなはその合図を見て、次に何をするかが分かります。このプログラムも、練習のときに記録し、あらかじめ覚えておいた信号の並び方をさがします。その形を見つけたら、それと組み合わせておいた指示をロボットに送ります。\n\n開発した会社は、道具を持っていて両手がふさがったり、大きな音で声が聞こえなかったりする仕事で使うことを考えています。展示では、人が声を出したり、画面にさわったりせずに指示するところを見せる予定です。どんな仕事に使えそうかを考えるときは、何種類の指示を送れるか、何度ためして何度きちんと伝わるかを知る必要があります。その数は事前の発表には書かれていません。",
+      "image": null
+    },
+    {
+      "id": "22robotics-zeals-maihama-production-launch",
+      "title": "浦安に、ロボットを作って動きを試す場所ができた",
+      "summary": "千葉県浦安市で、新しい会社が別の会社から人型ロボットを作る仕事を引きつぎました。舞浜の工場では、両うでを使うロボットを作り、お客さんに送る前に動きを調べます。",
+      "details": "1月1日、千葉県浦安市で、人の形をしたロボットを作り、動きを試す工場が開きました。工場を開いた22世紀ロボティクスは、このロボットを作る仕事をジールスという会社から引きつぎました。ロボットをお客さんに送る仕事は、去年の10月に始まっていました。これからは舞浜の工場を中心に作る予定です。",
+      "technical_novelty": "人が仕事をしている場所で、両うでを使って物を動かす機体です。",
+      "engineering_impact": "作る場所と試す場所を一つにまとめると、部品やプログラムを変えた後の動きも、その場で調べられます。",
+      "limitations": "会社は年度内に100台を作り、動いた時間を合計1万時間にすることを目指しています。",
+      "evidence_status": "工場が開いたことと、これからの計画を会社が発表しました。",
+      "published_at": "2027-01-01",
+      "organization": "22 Robotics",
+      "source_ids": [
+        "22robotics-maihama-release"
+      ],
+      "time_window": "24h",
+      "body": "1月1日、千葉県浦安市で、人の形をしたロボットを作り、動きを試す工場が開きました。工場を開いた22世紀ロボティクスは、このロボットを作る仕事をジールスという会社から引きつぎました。ロボットをお客さんに送る仕事は、去年の10月に始まっていました。これからは舞浜の工場を中心に作る予定です。\n\nロボットには二本のうでがあり、人が働く場所で物をつかんだり、動かしたりすることを目指しています。工場では送り出す前に、組み上げたロボットを動かして調べます。たとえば、うでの部品を新しいものにしたり、うでを動かすプログラムを変えたりした後、動き方がどう変わったかを確かめることができます。\n\n会社は今年度のうちに100台を作り、ロボットが動いた時間を合わせて1万時間にしたいと考えています。学校の工作クラブでも、作った物の数を数えることと、完成した物を実際に使って時間をはかることは別々にできます。今回の発表では、どんな仕事でどれだけの時間を積み上げる計画かまでは分かりません。",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "サッカーをするロボットは映像から次の一歩を決める",
+    "summary": "テスラがロボット2台の試合を公開しました。会社によると、それぞれが自分のカメラとコンピューターを使い、どう動くかを決めました。",
+    "implications": "けるたびにボールの位置が変わります。映像では、ボールが転がった先へロボットが向きを変えるところを観察できます。"
+  },
+  "sources": [
+    {
+      "id": "tesla-gen3-video",
+      "url": "https://x.com/Tesla/status/2138683271575994818",
+      "domain": "x.com",
+      "organization": "Tesla",
+      "published_at": "2026-12-31",
+      "title": "Optimus Gen 3 soccer demonstration"
+    },
+    {
+      "id": "bi-tesla-gen3-video",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2027-01-01",
+      "title": "Tesla posts first videos of new Optimus humanoids playing a soccer match"
+    },
+    {
+      "id": "arxiv-memowrist",
+      "url": "https://arxiv.org/html/2612.49995v1",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA / National University of Singapore",
+      "published_at": "2026-12-31",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera"
+    },
+    {
+      "id": "galbot-et1-dance",
+      "url": "https://www.youtube.com/watch?v=x-s2Q20du_I",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot ET1: Learns Autonomously Through Interaction"
+    },
+    {
+      "id": "galbot-ura-video",
+      "url": "https://www.youtube.com/watch?v=_8vJ4084mfw",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot Introduces AstraBrain URA"
+    },
+    {
+      "id": "arxiv-ura",
+      "url": "https://arxiv.org/html/2612.29055v1",
+      "domain": "arxiv.org",
+      "organization": "Galbot and collaborators",
+      "published_at": "2026-12-17",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes"
+    },
+    {
+      "id": "hd-galbot-motion",
+      "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-31",
+      "title": "Galbot Shows ET1 Copying a Breakdancer and Details a Method for Fixing Moves in Minutes"
+    },
+    {
+      "id": "emotiv-donut-ces-announcement",
+      "url": "https://www.emotiv.com/blog/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027",
+      "domain": "www.emotiv.com",
+      "organization": "Emotiv / Donut Robotics",
+      "published_at": "2026-12-28",
+      "title": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027"
+    },
+    {
+      "id": "22robotics-maihama-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000197319.html",
+      "domain": "prtimes.com",
+      "organization": "22世紀ロボティクス株式会社",
+      "published_at": "2027-01-01",
+      "title": "22世紀ロボティクス株式会社発足。舞浜製作所を開所し、設立趣意書を発表。準国産ヒューマノイド「D1」の社会実装へ。"
+    }
+  ]
+}

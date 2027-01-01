@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.5",
+  "publication": "pravda_replikanta",
+  "issue_type": "daily",
+  "issue_date": "2027-01-02",
+  "issue_id": "daily-2027-01-02",
+  "edition": "engineer",
+  "language": "en",
+  "generated_at": "2027-01-01T21:14:02Z",
+  "title": "What an arm remembers and how a step is corrected",
+  "lead": "A robot arm from NVIDIA and the National University of Singapore maps its table before picking an object up, so it can finish the move after the object blocks its wrist camera.",
+  "news": [
+    {
+      "id": "nvidia-nus-memowrist-spatial-memory",
+      "title": "A wrist camera gives a robot arm a map to work from",
+      "summary": "Researchers at NVIDIA and the National University of Singapore tested a robot arm that builds a 3D map of its table with one wrist camera. Across 30 unfamiliar layouts, the same base model succeeded in 93.3% of trials with the map and 56.7% using the live wrist view.",
+      "details": "Researchers at NVIDIA and the National University of Singapore tested MemoWrist on a robot arm equipped with one camera near its gripper. Before starting a task, the arm scans the table to build a three-dimensional map. When the arm or a held object blocks the camera, the controller can use the locations recorded earlier. The authors tested the setup on tasks involving objects arranged in layouts the robot had never encountered.",
+      "technical_novelty": "The MemoWrist control method builds a map before the task and lets the arm consult it for objects outside its current field of view.",
+      "engineering_impact": "The approach can remove the need for external cameras in the tested setup, provided the robot can scan a new layout first.",
+      "limitations": "The physical comparison covers 30 layouts. Training in simulation and testing the same map-based model on the real arm yielded 60%.",
+      "evidence_status": "Research preprint with physical trials and separate simulation experiments.",
+      "published_at": "2026-12-31",
+      "organization": "NVIDIA / National University of Singapore",
+      "source_ids": [
+        "arxiv-memowrist"
+      ],
+      "time_window": "72h",
+      "body": "Researchers at NVIDIA and the National University of Singapore tested MemoWrist on a robot arm equipped with one camera near its gripper. Before starting a task, the arm scans the table to build a three-dimensional map. When the arm or a held object blocks the camera, the controller can use the locations recorded earlier. The authors tested the setup on tasks involving objects arranged in layouts the robot had never encountered.\n\nThe paper gives a concrete example. Once the arm lifts an ear of corn, the corn blocks the camera’s view of the destination plate. The controller using the live picture alone fails to locate that plate in the example. With a map, the arm can still act on information recorded before the corn was picked up. Both kinds of information come from the same camera, but they describe the scene at different moments.\n\nIn the physical comparison, the authors held the base control model fixed. It completed 28 of 30 attempts with the map, or 93.3%, and 17 of 30 from the wrist view alone, or 56.7%. Both versions used real setup data for training. In a separate set of trials, the map-based version trained in simulation and tested on the real arm scored 60%.\n\nThe table separates the comparison of visual inputs from the transfer experiment. Holding the base model fixed helps isolate the contribution of the map. Moving training into simulation changes the origin of the demonstrations too, so that result belongs in a separate row of any attempt to reproduce the work.",
+      "image": null
+    },
+    {
+      "id": "galbot-december-motion-adaptation-update",
+      "title": "Galbot shows a dancing robot and a way to correct robot motion",
+      "summary": "China’s Galbot showed its two-legged ET1 copying a dancer. In a separate video it presented a motion adjustment method that its researchers tested on Unitree G1 robots and documented in a preprint.",
+      "details": "China’s Galbot released two videos about the movement of two-legged robots at the end of December. One shows its ET1 watching a breakdancer, then repeating footwork, moves on the floor and a one-handed handstand. The second explains a way to adjust a controller to the mechanics of a particular machine. Measurements for that work were taken on two Unitree G1 robots and documented in a separate paper.",
+      "technical_novelty": "The URA method updates a controller using motion recorded on a physical robot, following preparation in simulation.",
+      "engineering_impact": "On the G1 robots used in the experiments, adjustment improved tracking, including for motions absent from the recordings used for calibration.",
+      "limitations": "The edited ET1 video gives no training time. The numerical measurements come from separate trials on Unitree G1 robots.",
+      "evidence_status": "Galbot demonstrations and a research preprint, also covered by Humanoids Daily.",
+      "published_at": "2026-12-30",
+      "organization": "Galbot",
+      "source_ids": [
+        "galbot-et1-dance",
+        "galbot-ura-video",
+        "arxiv-ura",
+        "hd-galbot-motion"
+      ],
+      "time_window": "72h",
+      "body": "China’s Galbot released two videos about the movement of two-legged robots at the end of December. One shows its ET1 watching a breakdancer, then repeating footwork, moves on the floor and a one-handed handstand. The second explains a way to adjust a controller to the mechanics of a particular machine. Measurements for that work were taken on two Unitree G1 robots and documented in a separate paper.\n\nThe researchers first prepared a model using 61 simulated humanoid designs. Then they used short recordings of the real robot in motion to capture how its hardware responded and update the controller. This is one approach to transferring a controller from simulation to hardware. Virtual preparation establishes how to perform a range of moves, and real recordings show how closely a specific machine carries them out.\n\nIn the G1 tests, the authors used five to ten minutes of physical recordings for adjustment. They then tested motions that were absent from those recordings. Across twelve settings, they reported a reduction of 5–21% in tracking error measured in world coordinates. In a separate test of a specialist controller performing a demanding dance on a worn G1, four minutes of recordings reduced global tracking error on that same dance by 69%.\n\nThe two results suggest different evaluation splits for reproduction. The first holds out movements from the adjustment recordings. The second measures the same difficult sequence on which the robot had collected practice data. The paper reports them separately, so an evaluation should keep those test conditions visible.",
+      "image": null
+    },
+    {
+      "id": "tesla-optimus-gen3-soccer-demo",
+      "title": "Two Tesla robots chase the same ball",
+      "summary": "Tesla released footage of its third-generation Optimus humanoids in a soccer match and in object-handling tasks. The company says the movements on display used the robots’ own cameras and computers, without an operator steering them remotely.",
+      "details": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.",
+      "technical_novelty": "The videos show robots of the same model pursuing a ball, carrying a couch together and handling smaller objects.",
+      "engineering_impact": "The clips illustrate walking and handling. A repeatability assessment would need repeated trials under defined conditions.",
+      "limitations": "Tesla is the source of the claim about autonomous control. The footage does not document the number of attempts or failures.",
+      "evidence_status": "Tesla demonstration covered by Business Insider, with no independently measured autonomy results provided.",
+      "published_at": "2026-12-31",
+      "organization": "Tesla",
+      "source_ids": [
+        "tesla-gen3-video",
+        "bi-tesla-gen3-video"
+      ],
+      "time_window": "72h",
+      "body": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.\n\nOn the field, kicking the ball changes where the robot needs to step. The other player can block the view of the ball or get in the way. The clip shows both machines running, dribbling and making contact as they compete for possession. Business Insider reports that their one-on-one game lasted three minutes and finished 4–1. The game shows how the robots turn and step around each other, though it gives no repeated trials of the same manoeuvre.\n\nIn another scene, a robot uses its hand to turn a large bolt. Tesla’s artificial intelligence lead, Ashok Elluswamy, said the new version has more degrees of freedom in its hands and torso. A degree of freedom is an independent way a part of the mechanism can move. The number of available movements affects how the machine can position its hand and fingers around an object.\n\nThe onboard computing claim leaves details of the control loop open. A comparison of controllers would benefit from the camera frame rate, the delay from image capture to action, and the conditions for operator intervention. Tesla did not provide those figures for the soccer clip.",
+      "image": null
+    },
+    {
+      "id": "22robotics-zeals-maihama-production-launch",
+      "title": "A plant in Urayasu takes on Japan’s D1 humanoid",
+      "summary": "Japan’s 22 Robotics took over the robotics business of ZEALS and opened a production site in Maihama on January 1. The company plans to build and test its compact two-armed D1 robot there before shipping it to customers.",
+      "details": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.",
+      "technical_novelty": "The Urayasu site brings together development, manufacturing and product testing.",
+      "engineering_impact": "The announced starting price is ¥5 million. The announcement does not specify integration costs at a customer site.",
+      "limitations": "Production of 100 humanoids and 10,000 operating hours are company targets for fiscal 2026.",
+      "evidence_status": "Company announcement covering the opening and production plans.",
+      "published_at": "2027-01-01",
+      "organization": "22 Robotics",
+      "source_ids": [
+        "22robotics-maihama-release"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.\n\nThe supplier designed D1 for spaces already used by people. It describes a robot with two arms for handling objects, navigation without continuous human control and the ability to converse. The Maihama site will bring together hardware and software development, assembly, quality control and testing before shipment. Keeping these jobs at one site gives the developer a place to assess how a design change affects the assembled machine.\n\nThe advertised starting price is ¥5 million. By the end of fiscal 2026, the company aims to produce 100 humanoids and record 10,000 operating hours. Those targets measure different things: how many machines can be made, and how long machines can operate. The opening announcement does not break the planned hours down by job or by installation.\n\nPutting assembly and testing at Maihama gives 22 Robotics a place to assess a revised mechanism alongside a software change. Relevant measures for the two arms would be tied to a particular operation. The launch announcement supplies no repeatability test for a named grasp or object.",
+      "image": null
+    },
+    {
+      "id": "us-s6088-january-law-status",
+      "title": "US chip controls move from a bill to law",
+      "summary": "Congress approved S. 6088, a bill covering advanced semiconductor shipments, in December. On January 1 Reuters reported that it was due to become law without the president’s signature, and Financial Express later reported that it had done so.",
+      "details": "The United States’ S. 6088 export-control bill reached its deadline for becoming law on January 1. Reuters reported earlier in the day that Congress had passed the measure in December and that the president had said he would let it take effect without signing it. Financial Express subsequently reported that this had happened. The Government Publishing Office provides the final text sent by Congress.",
+      "technical_novelty": "The measure requires licensing for certain shipments and transfers of chips and expands oversight of export controls.",
+      "engineering_impact": "Suppliers of computing and manufacturing equipment will need to assess which products and recipients the requirements cover.",
+      "limitations": "The sources do not establish shipment dates for a named buyer or consequences for every processor.",
+      "evidence_status": "Congressional text on GovInfo, Reuters reporting earlier in the day and a later report from Financial Express.",
+      "published_at": "2027-01-01",
+      "organization": "U.S. Congress",
+      "source_ids": [
+        "govinfo-s6088-enrolled",
+        "reuters-s6088-january",
+        "financial-express-chip-law"
+      ],
+      "time_window": "24h",
+      "body": "The United States’ S. 6088 export-control bill reached its deadline for becoming law on January 1. Reuters reported earlier in the day that Congress had passed the measure in December and that the president had said he would let it take effect without signing it. Financial Express subsequently reported that this had happened. The Government Publishing Office provides the final text sent by Congress.\n\nThe measure calls for licences to export, re-export or transfer certain integrated circuits within a destination country. For equipment used to train a robot control model or run it on hardware, the component and the recipient matter. Other provisions concern semiconductor manufacturing equipment and coordination with US allies. Reuters highlighted servicing for tools already installed in Chinese factories, where access to parts and specialist help still matters after a purchase.\n\nRobotics projects depend on several parts of this supply chain. Training can run in a computing centre, while the robot at a customer site can operate on a different processor. Availability at one stage gives a team limited information about the other. Teams need to assess servers and onboard hardware separately. Suppliers of chipmaking equipment also face different questions for a new installation and for equipment already in service.\n\nA system inventory can distinguish hardware deployed in the robot from computing used to prepare its model. To identify a replacement board, the team first needs the product classification and conditions of the intended shipment. The sources report no change to access for any particular robotics software platform.",
+      "image": null
+    }
+  ],
+  "technology_signal": {
+    "title": "A table map helps an arm when its camera is blocked",
+    "summary": "The NVIDIA and National University of Singapore team used a wrist camera to map the table before the task. With the map, its base model completed 28 of 30 unfamiliar layouts, compared with 17 using the live view alone.",
+    "implications": "To evaluate a transfer to another setup, assess the scan before the task and the training data for the controller as separate conditions."
+  },
+  "sources": [
+    {
+      "id": "arxiv-memowrist",
+      "url": "https://arxiv.org/html/2612.49995v1",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA / National University of Singapore",
+      "published_at": "2026-12-31",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera"
+    },
+    {
+      "id": "galbot-et1-dance",
+      "url": "https://www.youtube.com/watch?v=x-s2Q20du_I",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot ET1: Learns Autonomously Through Interaction"
+    },
+    {
+      "id": "galbot-ura-video",
+      "url": "https://www.youtube.com/watch?v=_8vJ4084mfw",
+      "domain": "www.youtube.com",
+      "organization": "Galbot",
+      "published_at": "2026-12-30",
+      "title": "Galbot Introduces AstraBrain URA"
+    },
+    {
+      "id": "arxiv-ura",
+      "url": "https://arxiv.org/html/2612.29055v1",
+      "domain": "arxiv.org",
+      "organization": "Galbot and collaborators",
+      "published_at": "2026-12-17",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes"
+    },
+    {
+      "id": "hd-galbot-motion",
+      "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura",
+      "domain": "www.humanoidsdaily.com",
+      "organization": "Humanoids Daily",
+      "published_at": "2026-12-31",
+      "title": "Galbot Shows ET1 Copying a Breakdancer and Details a Method for Fixing Moves in Minutes"
+    },
+    {
+      "id": "tesla-gen3-video",
+      "url": "https://x.com/Tesla/status/2138683271575994818",
+      "domain": "x.com",
+      "organization": "Tesla",
+      "published_at": "2026-12-31",
+      "title": "Optimus Gen 3 soccer demonstration"
+    },
+    {
+      "id": "bi-tesla-gen3-video",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2027-01-01",
+      "title": "Tesla posts first videos of new Optimus humanoids playing a soccer match"
+    },
+    {
+      "id": "22robotics-maihama-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000197319.html",
+      "domain": "prtimes.com",
+      "organization": "22世紀ロボティクス株式会社",
+      "published_at": "2027-01-01",
+      "title": "22世紀ロボティクス株式会社発足。舞浜製作所を開所し、設立趣意書を発表。準国産ヒューマノイド「D1」の社会実装へ。"
+    },
+    {
+      "id": "govinfo-s6088-enrolled",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "domain": "www.govinfo.gov",
+      "organization": "U.S. Congress",
+      "published_at": "2026-12-22",
+      "title": "S. 6088: Export Controls Modernization Act of 2026 (Enrolled Bill)"
+    },
+    {
+      "id": "reuters-s6088-january",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "domain": "www.reuters.com",
+      "organization": "Reuters",
+      "published_at": "2027-01-01",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions"
+    },
+    {
+      "id": "financial-express-chip-law",
+      "url": "https://www.financialexpress.com/world-news/how-the-new-us-chip-law-could-hit-china-nvidia-and-global-trade/4424006/",
+      "domain": "www.financialexpress.com",
+      "organization": "Financial Express",
+      "published_at": "2027-01-01",
+      "title": "How the new US chip law could hit China, Nvidia and global trade"
+    }
+  ]
+}

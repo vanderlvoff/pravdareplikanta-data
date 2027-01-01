@@ -2,177 +2,177 @@
   "schema_version": "1.5",
   "publication": "pravda_replikanta",
   "issue_type": "daily",
-  "issue_date": "2027-01-01",
-  "issue_id": "daily-2027-01-01",
+  "issue_date": "2027-01-02",
+  "issue_id": "daily-2027-01-02",
   "edition": "business",
   "language": "en",
-  "generated_at": "2026-12-31T21:09:12Z",
-  "title": "Chip supply depends on keeping the machines running",
-  "lead": "Reuters examined Chinese corporate records showing what machinery chip factories buy abroad and what service they require. The availability of engineers and parts matters to keeping existing equipment running.",
+  "generated_at": "2027-01-01T21:14:02Z",
+  "title": "Building robots and securing the chips that run them",
+  "lead": "22 Robotics opened a site in Urayasu where it plans to build and test humanoids. New US rules covering certain chip shipments also bring fresh questions about computing supply.",
   "news": [
     {
-      "id": "reuters-china-chip-equipment-service-dependence",
-      "title": "Reuters traces Chinese chip factories’ dependence on imported equipment",
-      "summary": "Reuters reviewed more than fifty Chinese records that show how chipmakers depend on imported machinery and the people who maintain it. Examples include Japanese machines that handle coatings on wafer surfaces and a Dutch machine that prints circuit patterns onto silicon.",
-      "details": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.",
-      "technical_novelty": "The records show dependencies at different stages of manufacturing, from obtaining equipment to keeping it running.",
-      "engineering_impact": "Availability of service engineers and parts affects whether a factory can continue producing chips on an existing line.",
-      "limitations": "The reporting covers individual transactions and valuations. It does not measure future output losses.",
-      "evidence_status": "Reuters reviewed corporate records and sought comments from the companies concerned.",
-      "published_at": "2026-12-31",
-      "organization": "Reuters",
+      "id": "us-s6088-january-law-status",
+      "title": "US chip controls move from a bill to law",
+      "summary": "Congress approved S. 6088, a bill covering advanced semiconductor shipments, in December. On January 1 Reuters reported that it was due to become law without the president’s signature, and Financial Express later reported that it had done so.",
+      "details": "The United States’ S. 6088 export-control bill reached its deadline for becoming law on January 1. Reuters reported earlier in the day that Congress had passed the measure in December and that the president had said he would let it take effect without signing it. Financial Express subsequently reported that this had happened. The Government Publishing Office provides the final text sent by Congress.",
+      "technical_novelty": "The measure requires licensing for certain shipments and transfers of chips and expands oversight of export controls.",
+      "engineering_impact": "Suppliers of computing and manufacturing equipment will need to assess which products and recipients the requirements cover.",
+      "limitations": "The sources do not establish shipment dates for a named buyer or consequences for every processor.",
+      "evidence_status": "Congressional text on GovInfo, Reuters reporting earlier in the day and a later report from Financial Express.",
+      "published_at": "2027-01-01",
+      "organization": "U.S. Congress",
       "source_ids": [
-        "reuters-chip-factory-equipment-dec31",
-        "asml-match-act-statement"
+        "govinfo-s6088-enrolled",
+        "reuters-s6088-january",
+        "financial-express-chip-law"
       ],
       "time_window": "24h",
-      "body": "Reuters reviewed more than fifty Chinese records and reported on December 31 how chip factories depend on equipment obtained abroad. The agency examined purchases, estimates for replacing particular machines and the role of local service companies. That matters to buyers of processors, including companies that build robot control systems, because factories must keep installed equipment working to fulfill orders for chips.\n\nOne case concerns Shanghai Jita Semiconductor, which awarded Japan’s Tokyo Electron a contract for five machines. They handle light-sensitive coatings used during the manufacture of chips on silicon wafers. The tender required experienced service engineers in China. Another record concerns a machine made by the Dutch supplier ASML. It prints circuit patterns onto silicon and operates at a Beijing site belonging to chipmaker SMIC. Its original book cost was 516 million yuan. Appraisers estimated its replacement cost at 821 million yuan as of August 2025.\n\nThe figures refer to different ways of valuing a single machine. Reuters says the appraisers could not obtain quotes directly from equipment makers and that installing complex equipment requires help from its manufacturer. The reporting connects those dependencies to forthcoming United States restrictions that would affect servicing and resale of equipment already in China as well as new shipments. ASML separately expressed concern that the legislation could make it harder to meet its servicing commitments in China.\n\nThe valuation illustrates costs that can arise after the purchase. A chip supplier may need time to replace a machine and bring service back to its usual rhythm. The records provide no estimate of delays for individual orders or changes in the prices charged by factories.",
+      "body": "The United States’ S. 6088 export-control bill reached its deadline for becoming law on January 1. Reuters reported earlier in the day that Congress had passed the measure in December and that the president had said he would let it take effect without signing it. Financial Express subsequently reported that this had happened. The Government Publishing Office provides the final text sent by Congress.\n\nThe measure calls for licences to export, re-export or transfer certain integrated circuits within a destination country. For equipment used to train a robot control model or run it on hardware, the component and the recipient matter. Other provisions concern semiconductor manufacturing equipment and coordination with US allies. Reuters highlighted servicing for tools already installed in Chinese factories, where access to parts and specialist help still matters after a purchase.\n\nRobotics projects depend on several parts of this supply chain. Training can run in a computing centre, while the robot at a customer site can operate on a different processor. Availability at one stage gives a team limited information about the other. Teams need to assess servers and onboard hardware separately. Suppliers of chipmaking equipment also face different questions for a new installation and for equipment already in service.\n\nFor a buyer with several purchasing channels, the questions are who supplies the equipment, where it will run and who will repair it. Reuters described possible servicing problems in China and gave no named factory shutdown attributed to S. 6088. A delivery date for a particular order still has to come from the supplier.",
       "image": null
     },
     {
-      "id": "qianjue-nanjing-robot-control-b1-round",
-      "title": "Nanjing investors back a developer of robot control software",
-      "summary": "Business outlets report that China’s Nanjing Qianjue Technology has raised money in a B1 funding round. The company plans to put the money into models that anticipate physical changes and software for robot perception, decisions and movement.",
-      "details": "China’s Nanjing Qianjue Technology has completed a B1 round, a stage in raising capital from investors. STAR Market Daily and Zhitong Finance reported that participants included Nanjing investment organizations and Inno Fund. The reports put the size at several hundred million yuan. They did not disclose a precise total or the valuation agreed by the investors.",
-      "technical_novelty": "The funding supports research on models that predict what happens in the environment after a robot moves.",
-      "engineering_impact": "The company aims to make software for the customers and manufacturers of robotic systems.",
-      "limitations": "The exact amount, investors’ stakes and comparable performance figures from customers were not disclosed.",
-      "evidence_status": "STAR Market Daily and Zhitong Finance reported the funding and its participants.",
+      "id": "22robotics-zeals-maihama-production-launch",
+      "title": "22 Robotics takes over ZEALS’ humanoid business",
+      "summary": "Japan’s 22 Robotics opened its Urayasu site and took over the robotics business of ZEALS. It plans to expand supply of D1, a humanoid that first shipped in October 2026.",
+      "details": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.",
+      "technical_novelty": "The Urayasu site brings together development, manufacturing and product testing.",
+      "engineering_impact": "The announced starting price is ¥5 million. The announcement does not specify integration costs at a customer site.",
+      "limitations": "Production of 100 humanoids and 10,000 operating hours are company targets for fiscal 2026.",
+      "evidence_status": "Company announcement covering the opening and production plans.",
+      "published_at": "2027-01-01",
+      "organization": "22 Robotics",
+      "source_ids": [
+        "22robotics-maihama-release"
+      ],
+      "time_window": "24h",
+      "body": "Japan’s 22 Robotics began operating on January 1 in Urayasu, Chiba Prefecture. It took over the robotics business of ZEALS and opened a site in Maihama to develop and manufacture the compact D1 humanoid. The company wants to increase supply of the model, which it says first shipped in October 2026.\n\nThe supplier designed D1 for spaces already used by people. It describes a robot with two arms for handling objects, navigation without continuous human control and the ability to converse. The Maihama site will bring together hardware and software development, assembly, quality control and testing before shipment. Keeping these jobs at one site gives the developer a place to assess how a design change affects the assembled machine.\n\nThe advertised starting price is ¥5 million. By the end of fiscal 2026, the company aims to produce 100 humanoids and record 10,000 operating hours. Those targets measure different things: how many machines can be made, and how long machines can operate. The opening announcement does not break the planned hours down by job or by installation.\n\nA buyer weighing the starting price still needs to establish which tasks the supplier will handle at installation and afterward. The company says it intends to take responsibility for use and maintenance after delivery. The stated price leaves the cost of adapting a particular workstation unresolved.",
+      "image": null
+    },
+    {
+      "id": "pudu-commercial-robotics-december-funding",
+      "title": "Pudu Robotics raises about $150 million for expansion",
+      "summary": "China’s Pudu Robotics announced a funding round of approximately US$150 million. The commercial robot maker says the proceeds will support product development, manufacturing expansion and its supply chain.",
+      "details": "Pudu Robotics, a Chinese company based in Shenzhen, announced on December 30 that it had raised roughly US$150 million. It sells robots for cleaning, carrying goods and other work across indoor and outdoor settings. The company said the round valued the business at more than US$2 billion after the investment. It plans to spend the proceeds on product development, manufacturing expansion and a stronger supply chain.",
+      "technical_novelty": "Pudu develops six product lines, including robots for commercial cleaning and industrial delivery.",
+      "engineering_impact": "The plans cover production, research and international operations, all of which can affect local availability and support.",
+      "limitations": "The release gives no financing terms or shipment breakdown by model or country.",
+      "evidence_status": "Company announcement distributed through PR Newswire.",
       "published_at": "2026-12-30",
-      "organization": "Nanjing Qianjue Technology",
+      "organization": "Pudu Robotics",
       "source_ids": [
-        "star-qianjue-b1",
-        "zhitong-qianjue-b1"
+        "pudu-funding-2026"
       ],
       "time_window": "72h",
-      "body": "China’s Nanjing Qianjue Technology has completed a B1 round, a stage in raising capital from investors. STAR Market Daily and Zhitong Finance reported that participants included Nanjing investment organizations and Inno Fund. The reports put the size at several hundred million yuan. They did not disclose a precise total or the valuation agreed by the investors.\n\nThe company develops software that links perception, decisions and the movements a robot carries out. One of its stated projects is a predictive world model, software intended to estimate how things will change after the robot acts. For example, a robot moving an object could take account of how far it might slide after contact. The financial reports say some funding will go toward this research, product development and hiring.\n\nA robot maker evaluating software from such a supplier would need to know which cameras it can use, which robots it can command and how to test it under operating conditions. The reports on the funding identify investors and intended uses for the capital. They give neither the duration of work at customer sites nor terms for using the software.\n\nThe deal puts money into the software part of robot projects. To estimate deployment costs, customers would need figures on adapting the software to their machinery and the computing power it needs during work. The financial reports give no figures on integration work or computing costs.",
+      "body": "Pudu Robotics, a Chinese company based in Shenzhen, announced on December 30 that it had raised roughly US$150 million. It sells robots for cleaning, carrying goods and other work across indoor and outdoor settings. The company said the round valued the business at more than US$2 billion after the investment. It plans to spend the proceeds on product development, manufacturing expansion and a stronger supply chain.\n\nThe company lists six product lines covering service delivery, commercial cleaning, industrial transport, robots for general tasks, commercial grounds care and domestic lawn care. Those lines operate under different conditions. A delivery robot in a building has to navigate around people, while a machine for outdoor grounds encounters different kinds of terrain. The funding announcement covers the business as a whole. It does not show how much will go to any one line.\n\nPudu says it had shipped more than 150,000 robots by the time of the announcement and does business in over 100 countries and regions. The shipment total describes the company’s reach, but the release does not divide it by model or time period. Pudu also plans to expand its international operations. An organisation buying robots for multiple sites still needs to establish where the supplier can service the same model and provide spare parts.",
       "image": null
     },
     {
-      "id": "samsung-sds-mixed-robot-fleet-platform-preview",
-      "title": "Samsung SDS prepares factory software for mixed fleets",
-      "summary": "Samsung SDS plans to preview software for managing different robots in a factory at the Las Vegas electronics show. It will reveal the name in January and has yet to list the machines it will support.",
-      "details": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.",
-      "technical_novelty": "The platform will coordinate machines that have different roles and capabilities.",
-      "engineering_impact": "A shared scheduling layer can link robot movements to the order of production operations.",
-      "limitations": "The announcement describes the intended application and a trade show debut. It gives no supported models, interfaces or deployment results.",
-      "evidence_status": "Samsung SDS announced its plans, which Seoul Economic Daily also reported.",
-      "published_at": "2026-12-29",
-      "organization": "Samsung SDS",
+      "id": "tesla-optimus-gen3-soccer-demo",
+      "title": "Tesla shows two robots sharing a furniture-handling task",
+      "summary": "Tesla released two videos showing its third-generation Optimus humanoids carrying furniture and placing smaller items in a bin. The company says the robots computed their movements onboard from camera images.",
+      "details": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.",
+      "technical_novelty": "The videos show robots of the same model pursuing a ball, carrying a couch together and handling smaller objects.",
+      "engineering_impact": "The clips illustrate walking and handling. A repeatability assessment would need repeated trials under defined conditions.",
+      "limitations": "Tesla is the source of the claim about autonomous control. The footage does not document the number of attempts or failures.",
+      "evidence_status": "Tesla demonstration covered by Business Insider, with no independently measured autonomy results provided.",
+      "published_at": "2026-12-31",
+      "organization": "Tesla",
       "source_ids": [
-        "samsung-sds-robot-platform-release",
-        "sedaily-samsung-sds-platform"
+        "tesla-gen3-video",
+        "bi-tesla-gen3-video"
       ],
       "time_window": "72h",
-      "body": "South Korea’s Samsung SDS says it will reveal the name of software for coordinating different kinds of robots at the CES electronics show in Las Vegas in January. It wants to bring the machines into one management system so that they can work to a shared production schedule. Samsung SDS previewed the initiative in invitations to customers and held back the product name for the show.\n\nCoordinating robots becomes important when separate machines already know how to do their own jobs. A mobile robot could move a container, for instance, and a different machine could work on the contents at a station. In that illustrative case, shared scheduling means tracking when the station is ready, which machine is available and what to do with waiting jobs if a step is interrupted. Each machine could still use its own program to perform the physical work.\n\nSamsung SDS describes a common system for operating different robots. What a customer gains will depend on what information the robots can share about their state and how the software sends instructions to them. The company is showing the robot initiative alongside computing infrastructure and security and other uses of automation. It has not published a list of supported machines or details about connecting equipment already on a production line.\n\nSamsung SDS is addressing factories that already use different machines or expect to buy from different suppliers. The cost of adopting the software will depend on how many machines connect without individual engineering work. The company has yet to publish either pricing or the list of equipment it will support.",
+      "body": "Tesla released two videos dated December 31 in the United States showing its third-generation Optimus humanoid. Two robots play soccer against each other in one clip. Other scenes show a pair carrying a couch and a robot moving small items into a bin. Tesla says the footage shows control based on cameras and computers on the robots themselves, without a human steering them remotely.\n\nOn the field, kicking the ball changes where the robot needs to step. The other player can block the view of the ball or get in the way. The clip shows both machines running, dribbling and making contact as they compete for possession. Business Insider reports that their one-on-one game lasted three minutes and finished 4–1. The game shows how the robots turn and step around each other, though it gives no repeated trials of the same manoeuvre.\n\nIn another scene, a robot uses its hand to turn a large bolt. Tesla’s artificial intelligence lead, Ashok Elluswamy, said the new version has more degrees of freedom in its hands and torso. A degree of freedom is an independent way a part of the mechanism can move. The number of available movements affects how the machine can position its hand and fingers around an object.\n\nMoving items into a bin resembles a task a customer could specify for acceptance testing. That test would need a defined set of objects, repeated attempts and cycle times. The clip illustrates the operation, leaving buyers without a measured series of completion times.",
       "image": null
     },
     {
-      "id": "spacedata-daikoku-virtual-construction-and-inspection",
-      "title": "Yokohama construction site model lets planners compare layouts",
-      "summary": "Japan’s Space Data built a simulation of a construction site at Yokohama’s Daikoku Junction. Planners can compare where vehicles and workers go and change the conditions for a drone inspection.",
-      "details": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.",
-      "technical_novelty": "The simulation computes vehicle movements, stops when a person enters the work area and wind-driven drift for the drone.",
-      "engineering_impact": "Planners can vary where workers and machinery go or change the flight conditions, then compare the simulated runs.",
-      "limitations": "The reported limits apply to the models and scenarios used. Field trials are outside the published results.",
-      "evidence_status": "Space Data announced the simulation and reported example results.",
-      "published_at": "2026-12-29",
-      "organization": "Space Data",
+      "id": "nvidia-nus-memowrist-spatial-memory",
+      "title": "A table scan gives a robot arm another way to work without external cameras",
+      "summary": "NVIDIA and National University of Singapore researchers tested a real arm that maps its work area in advance using one wrist camera. It completed 28 of 30 unfamiliar layouts with the map and 17 with the live view alone.",
+      "details": "Mounting cameras around an existing workstation may be awkward. Researchers at NVIDIA and the National University of Singapore tested an alternative: a robot arm that makes a map using a camera on its wrist. They tested 30 unfamiliar arrangements to see whether a map built before work helped the arm finish when a held object obstructed its view.",
+      "technical_novelty": "The MemoWrist control method builds a map before the task and lets the arm consult it for objects outside its current field of view.",
+      "engineering_impact": "The approach can remove the need for external cameras in the tested setup, provided the robot can scan a new layout first.",
+      "limitations": "The physical comparison covers 30 layouts. Training in simulation and testing the same map-based model on the real arm yielded 60%.",
+      "evidence_status": "Research preprint with physical trials and separate simulation experiments.",
+      "published_at": "2026-12-31",
+      "organization": "NVIDIA / National University of Singapore",
       "source_ids": [
-        "spacedata-daikoku-release"
+        "arxiv-memowrist"
       ],
       "time_window": "72h",
-      "body": "Tokyo-based Space Data built a simulated construction site at the Daikoku Junction in Yokohama. Planners can use it to test how construction vehicles take turns and how wind pushes a drone away from its path during a bridge inspection. The company placed the imagined construction area beside the waterfront near the Yokohama Bay Bridge and defined the work scenarios itself.\n\nFive virtual vehicles share the construction site: an excavator, two dump trucks, a bulldozer and a roller. The two trucks take turns so that they do not meet in the passage. When a simulated person enters the work zone, the machines stop. They resume three seconds after the person leaves. The software marks places where people and equipment frequently come near each other. A planner can compare where those events occur after changing the layout.\n\nFor the inspection scenario, the simulation calculates thrust from the drone’s four propellers and how far the wind pushes it off course. The company tried three drone sizes at three distances from the bridge. The simulator rated flight for the medium model, a drone with a diagonal of 0.9 meters, as suitable at wind speeds up to ten meters per second, cautionary at twelve to fourteen, and unsuitable at sixteen or higher. These results depend on the model parameters.\n\nA contractor can compare layouts before hiring equipment for the work site. The announcement demonstrates planning checks such as moving machinery or changing the proposed inspection distance. Any permission to fly and approval of a particular machine will depend on the actual site and equipment.",
-      "image": null
-    },
-    {
-      "id": "xidian-cr-vla-compressed-robot-video",
-      "title": "A robot arm handles objects with compressed camera views",
-      "summary": "Researchers from Xidian University and the China Electronics Standardization Institute tested a robot arm whose movements were computed over a network. With the same changes in available bandwidth, their model improved average success by 32.5 percentage points over a comparison model trained with degraded images.",
-      "details": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.",
-      "technical_novelty": "The model uses signs of compression in both image processing and movement generation.",
-      "engineering_impact": "The approach helps retain details needed for grasping while sending almost the same amount of data.",
-      "limitations": "The gain was measured on one setup and four tasks with controlled changes in network capacity.",
-      "evidence_status": "The researchers report the setup and results in a preprint.",
-      "published_at": "2026-12-30",
-      "organization": "Xidian University and China Electronics Standardization Institute",
-      "source_ids": [
-        "arxiv-cr-vla"
-      ],
-      "time_window": "72h",
-      "body": "Researchers at Xidian University and the China Electronics Standardization Institute tested whether a robot arm could keep handling objects when a remote computer received lower-quality pictures. The robot used CR-VLA, a model that turns camera views and written instructions into actions. On a physical AgileX platform with varying network capacity, it improved mean task success by 32.5 percentage points across four tasks over a comparison model trained with degraded pictures.\n\nThe main camera and a wrist camera both sent ten frames per second, at 640 by 480 pixels. A computer on the robot encoded the pictures, and a server calculated the arm’s movements. The researchers set up a gateway between them and changed the upload limit every five seconds, between 1.81 and 3.61 megabits per second. Each model experienced the same recorded pattern of network changes, which made their results comparable.\n\nThe new model identifies signs of compression and uses them to improve its internal representation of the scene. It also takes these signs into account when choosing movements. On a drawer task, for instance, it finished 12 of 20 attempts, compared with 3 of 20 for the comparison model. Both used 50 training demonstrations per task. The average amount of data sent per second was almost the same.\n\nThe test makes robot performance measurable at a chosen level of network capacity. Average data use stayed almost unchanged, while slower capture-to-action responses took slightly longer. A decision to run control on a server will also depend on how much delay the buyer’s specific operation can tolerate.",
+      "body": "Mounting cameras around an existing workstation may be awkward. Researchers at NVIDIA and the National University of Singapore tested an alternative: a robot arm that makes a map using a camera on its wrist. They tested 30 unfamiliar arrangements to see whether a map built before work helped the arm finish when a held object obstructed its view.\n\nThe paper gives a concrete example. Once the arm lifts an ear of corn, the corn blocks the camera’s view of the destination plate. The controller using the live picture alone fails to locate that plate in the example. With a map, the arm can still act on information recorded before the corn was picked up. Both kinds of information come from the same camera, but they describe the scene at different moments.\n\nIn the physical comparison, the authors held the base control model fixed. It completed 28 of 30 attempts with the map, or 93.3%, and 17 of 30 from the wrist view alone, or 56.7%. Both versions used real setup data for training. In a separate set of trials, the map-based version trained in simulation and tested on the real arm scored 60%.\n\nThe initial scan would add a step to a customer’s workflow. That step takes place before the arm starts handling objects. The paper reports completions at the laboratory table, leaving cycle time and changeover costs at a customer site open.",
       "image": null
     }
   ],
   "technology_signal": {
-    "title": "Servicing imported machinery affects chip supply",
-    "summary": "Reuters reviewed purchases and maintenance arrangements at Chinese chip factories. One customer required experienced engineers in China as part of an order with Japan’s Tokyo Electron.",
-    "implications": "A factory needs parts and trained people after a machine arrives. Their availability can affect orders for processors used in equipment such as robots."
+    "title": "Maihama brings robot development and production under one roof",
+    "summary": "22 Robotics opened its Urayasu site after taking over the ZEALS robotics business. It plans to test assembled machines there before sending them to customers.",
+    "implications": "The targets of 100 robots and 10,000 operating hours give buyers two measures to track: production and the time machines spend operating."
   },
   "sources": [
     {
-      "id": "reuters-chip-factory-equipment-dec31",
-      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "id": "govinfo-s6088-enrolled",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "domain": "www.govinfo.gov",
+      "organization": "U.S. Congress",
+      "published_at": "2026-12-22",
+      "title": "S. 6088: Export Controls Modernization Act of 2026 (Enrolled Bill)"
+    },
+    {
+      "id": "reuters-s6088-january",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
       "domain": "www.reuters.com",
       "organization": "Reuters",
-      "published_at": "2026-12-31",
-      "title": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+      "published_at": "2027-01-01",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions"
     },
     {
-      "id": "asml-match-act-statement",
-      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "domain": "www.investor.asml.com",
-      "organization": "ASML",
-      "published_at": "2026-12-22",
-      "title": "ASML Statement on MATCH Act"
+      "id": "financial-express-chip-law",
+      "url": "https://www.financialexpress.com/world-news/how-the-new-us-chip-law-could-hit-china-nvidia-and-global-trade/4424006/",
+      "domain": "www.financialexpress.com",
+      "organization": "Financial Express",
+      "published_at": "2027-01-01",
+      "title": "How the new US chip law could hit China, Nvidia and global trade"
     },
     {
-      "id": "star-qianjue-b1",
-      "url": "https://finance.eastmoney.com/a/202612303968271160.html",
-      "domain": "finance.eastmoney.com",
-      "organization": "STAR Market Daily",
-      "published_at": "2026-12-30",
-      "title": "南京千诀科技完成数亿元B1轮融资 南京国资出手"
-    },
-    {
-      "id": "zhitong-qianjue-b1",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3732098",
-      "domain": "cn.investing.com",
-      "organization": "Zhitong Finance",
-      "published_at": "2026-12-30",
-      "title": "千诀科技完成数亿元B1轮融资 聚焦具身智能机器人大脑"
-    },
-    {
-      "id": "samsung-sds-robot-platform-release",
-      "url": "https://www.newswire.co.kr/newsRead.php?no=1050422",
-      "domain": "www.newswire.co.kr",
-      "organization": "Samsung SDS",
-      "published_at": "2026-12-29",
-      "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 선보인다"
-    },
-    {
-      "id": "sedaily-samsung-sds-platform",
-      "url": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
-      "domain": "en.sedaily.com",
-      "organization": "Seoul Economic Daily",
-      "published_at": "2026-12-29",
-      "title": "Samsung SDS to Unveil Robot Orchestration Platform at CES 2027"
-    },
-    {
-      "id": "spacedata-daikoku-release",
-      "url": "https://prtimes.com/main/html/rd/p/000000329.000080352.html",
+      "id": "22robotics-maihama-release",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000197319.html",
       "domain": "prtimes.com",
-      "organization": "Space Data",
-      "published_at": "2026-12-29",
-      "title": "スペースデータ、大黒ジャンクションを舞台に無人化・橋の点検・警備のシミュレーションを開発"
+      "organization": "22世紀ロボティクス株式会社",
+      "published_at": "2027-01-01",
+      "title": "22世紀ロボティクス株式会社発足。舞浜製作所を開所し、設立趣意書を発表。準国産ヒューマノイド「D1」の社会実装へ。"
     },
     {
-      "id": "arxiv-cr-vla",
-      "url": "https://arxiv.org/html/2612.48262v1",
-      "domain": "arxiv.org",
-      "organization": "Xidian University and China Electronics Standardization Institute",
+      "id": "pudu-funding-2026",
+      "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+      "domain": "www.prnewswire.com",
+      "organization": "Pudu Robotics",
       "published_at": "2026-12-30",
-      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment"
+      "title": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion"
+    },
+    {
+      "id": "tesla-gen3-video",
+      "url": "https://x.com/Tesla/status/2138683271575994818",
+      "domain": "x.com",
+      "organization": "Tesla",
+      "published_at": "2026-12-31",
+      "title": "Optimus Gen 3 soccer demonstration"
+    },
+    {
+      "id": "bi-tesla-gen3-video",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "domain": "www.businessinsider.com",
+      "organization": "Business Insider",
+      "published_at": "2027-01-01",
+      "title": "Tesla posts first videos of new Optimus humanoids playing a soccer match"
+    },
+    {
+      "id": "arxiv-memowrist",
+      "url": "https://arxiv.org/html/2612.49995v1",
+      "domain": "arxiv.org",
+      "organization": "NVIDIA / National University of Singapore",
+      "published_at": "2026-12-31",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera"
     }
   ]
 }
